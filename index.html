@@ -117,32 +117,13 @@ svg{ display:block; }
 .hero-fine{ margin-top:18px; font-size:13px; color:var(--md-on-surface-variant); display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
 .hero-fine .dot{ width:3px; height:3px; border-radius:50%; background:var(--md-outline); }
 
-/* ---- preview card (hero visual) ---- */
-.show-card{ position:relative; margin:0; background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--r-m); box-shadow:var(--elev-1); overflow:hidden; }
-.preview-media{ position:relative; background:var(--md-surface-container-high); padding:36px 24px; display:flex; align-items:center; justify-content:center; border-bottom:1px solid var(--md-outline-variant); }
-.preview-media .lic{ position:absolute; top:12px; right:12px; display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:600; color:var(--md-on-secondary-container); background:var(--md-secondary-container); padding:4px 10px 4px 8px; border-radius:var(--r-full); }
-.preview-media .lic .msym{ font-size:14px; }
-.preview-media .badge{ width:132px; height:132px; filter:drop-shadow(0 4px 10px rgba(0,0,0,.12)); transition:opacity .35s ease, transform .35s ease; will-change:opacity,transform; }
-.preview-media .badge svg{ width:100%; height:100%; }
-.preview-body{ padding:18px 20px 16px; }
-.preview-title .name{ font-size:20px; font-weight:500; letter-spacing:-.01em; line-height:1.2; transition:opacity .35s; }
-.preview-title .sub{ margin-top:2px; font-size:13px; color:var(--md-on-surface-variant); transition:opacity .35s; }
-.preview-endpoint{ margin-top:16px; display:flex; align-items:stretch; gap:8px; }
-.preview-endpoint code{ flex:1; min-width:0; display:flex; align-items:center; gap:8px; font-family:'Roboto Mono',monospace; font-size:12.5px; background:var(--md-surface-container-low); border:1px solid var(--md-outline-variant); border-radius:var(--r-xs); padding:0 12px; height:40px; overflow:hidden; }
-.preview-endpoint code .method{ color:var(--md-primary); font-weight:500; flex:0 0 auto; }
-.preview-endpoint code .path{ color:var(--md-on-surface); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.icon-btn{ flex:0 0 auto; width:40px; height:40px; border-radius:var(--r-full); border:1px solid var(--md-outline-variant); background:var(--md-surface); color:var(--md-on-surface-variant); cursor:pointer; display:inline-flex; align-items:center; justify-content:center; position:relative; overflow:hidden; transition:background .15s; }
-.icon-btn:hover{ background:var(--md-surface-container-high); }
-.icon-btn .msym{ font-size:18px; }
-.icon-btn .ic-done{ display:none; }
-.icon-btn.copied{ color:var(--md-primary); border-color:var(--md-primary); }
-.icon-btn.copied .ic-copy{ display:none; }
-.icon-btn.copied .ic-done{ display:inline-block; }
-.preview-foot{ margin-top:16px; display:flex; align-items:center; justify-content:space-between; }
-.preview-dots{ display:flex; gap:6px; }
-.preview-dots span{ width:6px; height:6px; border-radius:50%; background:var(--md-outline-variant); transition:background .3s,width .3s; cursor:pointer; }
-.preview-dots span.on{ width:18px; background:var(--md-primary); border-radius:var(--r-full); }
-.preview-foot .count{ font-size:12px; color:var(--md-on-surface-variant); font-variant-numeric:tabular-nums; }
+/* ---- lobby grid (badges shown small, with club names) ---- */
+.lobby-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.lobby-grid .gtile{ background:var(--md-surface-container); border-radius:var(--r-s); padding:16px 8px 12px; display:flex; flex-direction:column; align-items:center; gap:10px; text-align:center; transition:background .15s; }
+.lobby-grid .gtile:hover{ background:var(--md-surface-container-high); }
+.lobby-grid .gbadge{ width:44px; height:44px; filter:drop-shadow(0 2px 4px rgba(0,0,0,.12)); }
+.lobby-grid .gbadge svg{ width:100%; height:100%; }
+.lobby-grid .gname{ font-size:11px; font-weight:500; line-height:1.2; color:var(--md-on-surface-variant); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
 
 /* ---- trust strip ---- */
 .trust{ padding:8px 0 8px; }
@@ -153,6 +134,7 @@ svg{ display:block; }
 
 /* ---- alternating feature blocks ---- */
 .feature-row{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; padding:48px 0; }
+.feature-row > *{ min-width:0; }
 .feature-row + .feature-row{ border-top:1px solid var(--md-outline-variant); }
 .feature-row .kicker{ margin-bottom:14px; }
 .feature-row h2{ font-size:clamp(24px,3vw,32px); font-weight:500; letter-spacing:-.02em; line-height:1.15; }
@@ -164,11 +146,6 @@ svg{ display:block; }
 
 /* visual card wrapper */
 .visual-card{ background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--r-l); padding:24px; box-shadow:var(--elev-1); }
-
-/* badge grid */
-.badge-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
-.badge-grid .gb{ aspect-ratio:1; background:var(--md-surface-container); border-radius:var(--r-s); display:flex; align-items:center; justify-content:center; }
-.badge-grid .gb svg{ width:58%; height:58%; }
 
 /* compare card */
 .compare{ display:flex; flex-direction:column; gap:12px; }
@@ -202,7 +179,8 @@ svg{ display:block; }
 
 /* ---- stats band ---- */
 .statsband{ background:var(--md-surface); border-top:1px solid var(--md-outline-variant); border-bottom:1px solid var(--md-outline-variant); padding:48px 0; }
-.marquee{ overflow:hidden; position:relative; margin-bottom:40px; }
+.marquee{ overflow:hidden; position:relative; }
+.statsband .marquee{ margin-bottom:40px; }
 .marquee::before,.marquee::after{ content:""; position:absolute; top:0; bottom:0; width:64px; z-index:2; pointer-events:none; }
 .marquee::before{ left:0; background:linear-gradient(90deg,var(--md-surface),transparent); }
 .marquee::after{ right:0; background:linear-gradient(270deg,var(--md-surface),transparent); }
@@ -289,7 +267,7 @@ footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-vari
 /* ---- responsive ---- */
 @media (max-width:900px){
   .hero-grid{ grid-template-columns:1fr; gap:40px; }
-  .showcase{ max-width:420px; margin:0 auto; width:100%; }
+  .hero-visual{ max-width:440px; margin:0 auto; width:100%; }
   .feature-row{ grid-template-columns:1fr; gap:28px; padding:40px 0; }
   .feature-row--rev .feature-copy{ order:0; }
   .feature-row .feature-visual{ order:2; }
@@ -356,30 +334,8 @@ footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-vari
         <div class="hero-fine">SVG &amp; PNG <span class="dot"></span> instant <span class="dot"></span> cancel anytime</div>
       </div>
 
-      <div class="showcase">
-        <figure class="show-card" id="show-card">
-          <div class="preview-media">
-            <span class="lic"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Licence-free</span>
-            <div class="badge" id="hero-badge"></div>
-          </div>
-          <figcaption class="preview-body">
-            <div class="preview-title">
-              <div class="name" id="hero-name">—</div>
-              <div class="sub" id="hero-sub">—</div>
-            </div>
-            <div class="preview-endpoint">
-              <code><span class="method">GET</span> <span class="path" id="hero-slug">/v1/badge/…</span></code>
-              <button class="icon-btn" id="copy-endpoint" type="button" aria-label="Copy endpoint" title="Copy endpoint">
-                <svg class="msym ic-copy" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
-                <svg class="msym ic-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-              </button>
-            </div>
-            <div class="preview-foot">
-              <div class="preview-dots" id="hero-dots"></div>
-              <span class="count" id="hero-count"></span>
-            </div>
-          </figcaption>
-        </figure>
+      <div class="hero-visual">
+        <div class="visual-card"><div class="lobby-grid" id="hero-grid"></div></div>
       </div>
     </div>
   </section>
@@ -412,7 +368,7 @@ footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-vari
           </div>
         </div>
         <div class="feature-visual">
-          <div class="visual-card"><div class="badge-grid" id="badge-grid"></div></div>
+          <div class="visual-card" style="padding:22px 0;"><div class="marquee"><div class="marquee-track" id="marquee"></div></div></div>
         </div>
       </div>
 
@@ -493,7 +449,6 @@ Authorization: Bearer <span class="key">sk_live_••••</span><br>
   <!-- STATS + coverage -->
   <section class="statsband">
     <div class="wrap">
-      <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
       <div class="stats-row">
         <div class="stat"><div class="num">5,000+</div><div class="lbl">Club crests</div></div>
         <div class="stat"><div class="num">300+</div><div class="lbl">Leagues</div></div>
@@ -678,10 +633,6 @@ Authorization: Bearer <span class="key">sk_live_••••</span><br>
       '</linearGradient></defs></svg>'
     );
   }
-  function slugify(s){
-    return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')
-      .replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'') || 'club';
-  }
 
   var CLUBS = [
     {s:"Arsenal FC",l:"Arsenal Football Club",c:"England",lg:"Premier League",sf:"#EF0107",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#9C824A"},
@@ -697,59 +648,24 @@ Authorization: Bearer <span class="key">sk_live_••••</span><br>
     {s:"Northampton Town",l:"Northampton Town Football Club",c:"England",lg:"EFL League Two",sf:"#990000",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#990000"}
   ];
 
-  /* ---- hero cycling preview ---- */
-  var heroBadge = document.getElementById('hero-badge');
-  var heroName  = document.getElementById('hero-name');
-  var heroSub   = document.getElementById('hero-sub');
-  var heroSlug  = document.getElementById('hero-slug');
-  var heroDots  = document.getElementById('hero-dots');
-  var heroCount = document.getElementById('hero-count');
-  function pad2(n){ return (n < 10 ? '0' : '') + n; }
-
-  CLUBS.forEach(function(_,i){
-    var d = document.createElement('span');
-    if(i===0) d.className='on';
-    heroDots.appendChild(d);
-  });
-  var dots = heroDots.children;
-
-  var idx = 0;
-  function paintHero(i, first){
-    var c = CLUBS[i];
-    function set(){
-      heroBadge.innerHTML = badgeSVG(c, 'hero');
-      heroName.textContent = c.s;
-      heroSub.textContent = c.lg + ' · ' + c.c;
-      heroSlug.textContent = '/v1/badge/' + slugify(c.s) + '.svg';
-      heroCount.textContent = pad2(i + 1) + ' / ' + CLUBS.length;
-      heroBadge.style.opacity = 1; heroBadge.style.transform = 'scale(1)';
-      heroName.style.opacity = 1; heroSub.style.opacity = 1;
-      for(var k=0;k<dots.length;k++){ dots[k].className = (k===i)?'on':''; }
-    }
-    if(first){ set(); return; }
-    heroBadge.style.opacity = 0; heroBadge.style.transform = 'scale(.9)';
-    heroName.style.opacity = 0; heroSub.style.opacity = 0;
-    setTimeout(set, 380);
-  }
-  paintHero(0, true);
-  var heroTimer = setInterval(function(){ idx = (idx + 1) % CLUBS.length; paintHero(idx, false); }, 2600);
-  heroDots.addEventListener('click', function(e){
-    var i = Array.prototype.indexOf.call(dots, e.target);
-    if(i>=0){ clearInterval(heroTimer); idx=i; paintHero(i,false);
-      heroTimer = setInterval(function(){ idx=(idx+1)%CLUBS.length; paintHero(idx,false); }, 2600); }
-  });
-
-  /* ---- badge grid (feature 1) ---- */
+  /* ---- hero lobby grid (small badges + club names) ---- */
+  var SHORT = {
+    "Manchester City":"Man City",
+    "FC Barcelona":"Barcelona",
+    "Borussia Mönchengladbach":"M'gladbach",
+    "FC Toulouse":"Toulouse",
+    "Northampton Town":"Northampton"
+  };
   (function(){
-    var el = document.getElementById('badge-grid');
+    var el = document.getElementById('hero-grid');
     if(!el) return;
-    var pool = CLUBS.concat(CLUBS).slice(0, 12);
-    el.innerHTML = pool.map(function(c,i){
-      return '<div class="gb" title="' + c.s + '">' + badgeSVG(c, 'grid' + i) + '</div>';
+    el.innerHTML = CLUBS.slice(0, 9).map(function(c,i){
+      var name = SHORT[c.s] || c.s;
+      return '<div class="gtile" title="' + c.s + '"><div class="gbadge">' + badgeSVG(c, 'hg' + i) + '</div><div class="gname">' + name + '</div></div>';
     }).join('');
   })();
 
-  /* ---- marquee (stats band) ---- */
+  /* ---- coverage marquee ---- */
   (function(){
     var el = document.getElementById('marquee');
     if(!el) return;
@@ -757,20 +673,6 @@ Authorization: Bearer <span class="key">sk_live_••••</span><br>
       return '<div class="m-badge" title="' + c.s + '">' + badgeSVG(c, 'm' + i) + '</div>';
     }).join('');
   })();
-
-  /* ---- copy endpoint ---- */
-  var copyBtn = document.getElementById('copy-endpoint');
-  if(copyBtn){
-    copyBtn.addEventListener('click', function(){
-      var endpoint = 'https://api.footybadge.io' + heroSlug.textContent;
-      var flash = function(){
-        copyBtn.classList.add('copied'); copyBtn.setAttribute('title','Copied');
-        setTimeout(function(){ copyBtn.classList.remove('copied'); copyBtn.setAttribute('title','Copy endpoint'); }, 1300);
-      };
-      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(endpoint).then(flash, flash); }
-      else { flash(); }
-    });
-  }
 
   /* ---- app bar elevation on scroll ---- */
   var appbar = document.getElementById('appbar');
