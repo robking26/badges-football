@@ -112,29 +112,37 @@ svg{ display:block; }
 .hero-fine{ margin-top:18px; font-size:13px; color:var(--md-on-surface-variant); display:flex; align-items:center; gap:8px; }
 .hero-fine .dot{ width:3px; height:3px; border-radius:50%; background:var(--md-outline); }
 
-/* ---- showcase card (elevated Material card, live preview) ---- */
-.show-card{ position:relative; background:var(--md-surface); border-radius:var(--r-l); padding:28px; box-shadow:var(--elev-2); overflow:hidden; }
-.show-head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; }
-.show-head .tag{ font-family:'Roboto Mono',monospace; font-size:11px; color:var(--md-on-surface-variant); }
-.show-head .lic{ display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:600; color:var(--md-on-secondary-container); background:var(--md-secondary-container); padding:4px 10px; border-radius:var(--r-full); }
-.show-head .lic .msym{ font-size:14px; }
-.badge-stage{ position:relative; height:196px; display:flex; align-items:center; justify-content:center; }
-.badge-halo{ position:absolute; width:184px; height:184px; border-radius:50%;
-  background:radial-gradient(closest-side, var(--glow, rgba(15,107,65,.18)), transparent 72%), var(--md-surface-container-high);
-  transition:background .6s ease; }
-.badge-stage .badge{ position:relative; width:150px; height:150px; filter:drop-shadow(0 8px 16px rgba(0,0,0,.16));
-  transition:opacity .45s ease, transform .45s ease; will-change:opacity,transform; }
-.badge-stage .badge svg{ width:100%; height:100%; }
-.show-meta{ text-align:center; margin-top:10px; min-height:50px; }
-.show-meta .name{ font-size:20px; font-weight:500; letter-spacing:-.01em; transition:opacity .45s; }
-.show-meta .sub{ margin-top:3px; font-size:13px; color:var(--md-on-surface-variant); transition:opacity .45s; }
-.show-slug{ margin-top:16px; font-family:'Roboto Mono',monospace; font-size:12.5px; color:var(--md-on-surface-variant);
-  background:var(--md-surface-container); border-radius:var(--r-xs); padding:11px 14px; display:flex; align-items:center; gap:9px; overflow:hidden; }
-.show-slug .method{ color:var(--md-primary); font-weight:500; }
-.show-slug .path{ color:var(--md-on-surface); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.show-dots{ display:flex; gap:6px; justify-content:center; margin-top:16px; }
-.show-dots span{ width:6px; height:6px; border-radius:50%; background:var(--md-outline-variant); transition:background .3s,width .3s; cursor:pointer; }
-.show-dots span.on{ width:20px; background:var(--md-primary); border-radius:var(--r-full); }
+/* ---- badge preview (outlined Material card with a media panel) ---- */
+.show-card{ position:relative; margin:0; background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--r-m); box-shadow:var(--elev-1); overflow:hidden; }
+/* media region: a defined, flat tonal surface — no glow */
+.preview-media{ position:relative; background:var(--md-surface-container-high); padding:36px 24px; display:flex; align-items:center; justify-content:center; border-bottom:1px solid var(--md-outline-variant); }
+.preview-media .lic{ position:absolute; top:12px; right:12px; display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:600; color:var(--md-on-secondary-container); background:var(--md-secondary-container); padding:4px 10px 4px 8px; border-radius:var(--r-full); }
+.preview-media .lic .msym{ font-size:14px; }
+.preview-media .badge{ width:132px; height:132px; filter:drop-shadow(0 4px 10px rgba(0,0,0,.12));
+  transition:opacity .35s ease, transform .35s ease; will-change:opacity,transform; }
+.preview-media .badge svg{ width:100%; height:100%; }
+/* body region */
+.preview-body{ padding:18px 20px 16px; }
+.preview-title .name{ font-size:20px; font-weight:500; letter-spacing:-.01em; line-height:1.2; transition:opacity .35s; }
+.preview-title .sub{ margin-top:2px; font-size:13px; color:var(--md-on-surface-variant); transition:opacity .35s; }
+.preview-endpoint{ margin-top:16px; display:flex; align-items:stretch; gap:8px; }
+.preview-endpoint code{ flex:1; min-width:0; display:flex; align-items:center; gap:8px; font-family:'Roboto Mono',monospace; font-size:12.5px;
+  background:var(--md-surface-container-low); border:1px solid var(--md-outline-variant); border-radius:var(--r-xs); padding:0 12px; height:40px; overflow:hidden; }
+.preview-endpoint code .method{ color:var(--md-primary); font-weight:500; flex:0 0 auto; }
+.preview-endpoint code .path{ color:var(--md-on-surface); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.icon-btn{ flex:0 0 auto; width:40px; height:40px; border-radius:var(--r-full); border:1px solid var(--md-outline-variant); background:var(--md-surface);
+  color:var(--md-on-surface-variant); cursor:pointer; display:inline-flex; align-items:center; justify-content:center; position:relative; overflow:hidden; transition:background .15s; }
+.icon-btn:hover{ background:var(--md-surface-container-high); }
+.icon-btn .msym{ font-size:18px; }
+.icon-btn .ic-done{ display:none; }
+.icon-btn.copied{ color:var(--md-primary); border-color:var(--md-primary); }
+.icon-btn.copied .ic-copy{ display:none; }
+.icon-btn.copied .ic-done{ display:inline-block; }
+.preview-foot{ margin-top:16px; display:flex; align-items:center; justify-content:space-between; }
+.preview-dots{ display:flex; gap:6px; }
+.preview-dots span{ width:6px; height:6px; border-radius:50%; background:var(--md-outline-variant); transition:background .3s,width .3s; cursor:pointer; }
+.preview-dots span.on{ width:18px; background:var(--md-primary); border-radius:var(--r-full); }
+.preview-foot .count{ font-size:12px; color:var(--md-on-surface-variant); font-variant-numeric:tabular-nums; }
 
 /* ---- value cards ---- */
 .values{ padding:24px 0 8px; }
@@ -285,22 +293,29 @@ footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-vari
       </div>
 
       <div class="showcase">
-        <div class="show-card" id="show-card">
-          <div class="show-head">
-            <span class="tag">GET /v1/badge/</span>
+        <figure class="show-card" id="show-card">
+          <div class="preview-media">
             <span class="lic"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Licence-free</span>
-          </div>
-          <div class="badge-stage">
-            <div class="badge-halo"></div>
             <div class="badge" id="hero-badge"></div>
           </div>
-          <div class="show-meta">
-            <div class="name" id="hero-name">—</div>
-            <div class="sub" id="hero-sub">—</div>
-          </div>
-          <div class="show-slug"><span class="method">GET</span><span class="path" id="hero-slug">/v1/badge/…</span></div>
-          <div class="show-dots" id="hero-dots"></div>
-        </div>
+          <figcaption class="preview-body">
+            <div class="preview-title">
+              <div class="name" id="hero-name">—</div>
+              <div class="sub" id="hero-sub">—</div>
+            </div>
+            <div class="preview-endpoint">
+              <code><span class="method">GET</span> <span class="path" id="hero-slug">/v1/badge/…</span></code>
+              <button class="icon-btn" id="copy-endpoint" type="button" aria-label="Copy endpoint" title="Copy endpoint">
+                <svg class="msym ic-copy" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+                <svg class="msym ic-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              </button>
+            </div>
+            <div class="preview-foot">
+              <div class="preview-dots" id="hero-dots"></div>
+              <span class="count" id="hero-count"></span>
+            </div>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -490,7 +505,9 @@ footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-vari
   var heroSub   = document.getElementById('hero-sub');
   var heroSlug  = document.getElementById('hero-slug');
   var heroDots  = document.getElementById('hero-dots');
+  var heroCount = document.getElementById('hero-count');
   var showCard  = document.getElementById('show-card');
+  function pad2(n){ return (n < 10 ? '0' : '') + n; }
 
   CLUBS.forEach(function(_,i){
     var d = document.createElement('span');
@@ -507,7 +524,7 @@ footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-vari
       heroName.textContent = c.s;
       heroSub.textContent = c.lg + ' · ' + c.c;
       heroSlug.textContent = '/v1/badge/' + slugify(c.s) + '.svg';
-      showCard.style.setProperty('--glow', hexGlow(c.sf));
+      heroCount.textContent = pad2(i + 1) + ' / ' + CLUBS.length;
       heroBadge.style.opacity = 1; heroBadge.style.transform = 'scale(1)';
       heroName.style.opacity = 1; heroSub.style.opacity = 1;
       for(var k=0;k<dots.length;k++){ dots[k].className = (k===i)?'on':''; }
@@ -516,12 +533,6 @@ footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-vari
     heroBadge.style.opacity = 0; heroBadge.style.transform = 'scale(.9)';
     heroName.style.opacity = 0; heroSub.style.opacity = 0;
     setTimeout(set, 380);
-  }
-  function hexGlow(hex){
-    var h = hex.replace('#',''); if(h.length===3){ h=h.split('').map(function(x){return x+x;}).join(''); }
-    var r=parseInt(h.slice(0,2),16), g=parseInt(h.slice(2,4),16), b=parseInt(h.slice(4,6),16);
-    if(r+g+b < 120){ r=Math.min(255,r+60); g=Math.min(255,g+120); b=Math.min(255,b+90); }
-    return 'rgba(' + r + ',' + g + ',' + b + ',.28)';
   }
   paintHero(0, true);
   var heroTimer = setInterval(function(){
@@ -544,6 +555,22 @@ footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-vari
     });
     el.innerHTML = html;
   })();
+
+  /* ---- copy endpoint ---- */
+  var copyBtn = document.getElementById('copy-endpoint');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var endpoint = 'https://api.footybadge.io' + heroSlug.textContent;
+      var flash = function(){
+        copyBtn.classList.add('copied');
+        copyBtn.setAttribute('title','Copied');
+        setTimeout(function(){ copyBtn.classList.remove('copied'); copyBtn.setAttribute('title','Copy endpoint'); }, 1300);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(endpoint).then(flash, flash);
+      } else { flash(); }
+    });
+  }
 
   /* ---- app bar elevation on scroll ---- */
   var appbar = document.getElementById('appbar');
