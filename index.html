@@ -232,18 +232,18 @@ section{ padding:74px 0; }
 .api-list .row .tick{ flex:0 0 auto; width:22px; height:22px; border-radius:50%; background:var(--md-primary-container); color:var(--md-on-primary-container); display:flex; align-items:center; justify-content:center; margin-top:1px; font-size:13px; }
 .api-list .row b{ font-weight:700; }
 .api-list .row span{ color:var(--muted); }
-/* code panel uses Material inverse surface — the spec's dark-on-light role */
-.terminal{ background:var(--md-inverse-surface); border:1px solid var(--md-inverse-surface); border-radius:var(--radius); box-shadow:var(--elev-2); overflow:hidden; }
-.term-bar{ display:flex; align-items:center; gap:8px; padding:12px 16px; border-bottom:1px solid rgba(255,255,255,.10); }
+/* code panel — light Material surface-container */
+.terminal{ background:var(--md-surface-container); border:1px solid var(--md-outline-variant); border-radius:var(--radius); box-shadow:var(--elev-1); overflow:hidden; }
+.term-bar{ display:flex; align-items:center; gap:8px; padding:12px 16px; background:var(--md-surface-container-high); border-bottom:1px solid var(--md-outline-variant); }
 .term-bar i{ width:11px; height:11px; border-radius:50%; display:block; }
-.term-bar .t{ margin-left:10px; font-family:'Roboto Mono',monospace; font-size:12px; color:rgba(240,241,236,.55); }
-.term-body{ padding:20px 20px 24px; font-family:'Roboto Mono',monospace; font-size:13px; line-height:1.9; overflow-x:auto; color:var(--md-inverse-on-surface); }
-.term-body .c-com{ color:rgba(240,241,236,.5); }
-.term-body .c-mth{ color:#7EE3AC; font-weight:500; }
-.term-body .c-url{ color:var(--md-inverse-on-surface); }
-.term-body .c-key{ color:#F0C877; }
-.term-body .c-ok{ color:#7EE3AC; }
-.term-body .c-mut{ color:rgba(240,241,236,.7); }
+.term-bar .t{ margin-left:10px; font-family:'Roboto Mono',monospace; font-size:12px; color:var(--muted-2); }
+.term-body{ padding:20px 20px 24px; font-family:'Roboto Mono',monospace; font-size:13px; line-height:1.9; overflow-x:auto; color:var(--text); }
+.term-body .c-com{ color:var(--muted-2); }
+.term-body .c-mth{ color:var(--md-primary); font-weight:700; }
+.term-body .c-url{ color:var(--text); }
+.term-body .c-key{ color:var(--md-secondary); }
+.term-body .c-ok{ color:var(--md-primary); font-weight:700; }
+.term-body .c-mut{ color:var(--muted); }
 
 /* ---- pricing ---- */
 .pricing{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; align-items:stretch; }
