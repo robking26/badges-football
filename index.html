@@ -3,596 +3,381 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Footy Badge API — Licence-free club crests for sports & betting apps</title>
-<meta name="description" content="A licence-free API of 5,000+ football club crests across 300+ leagues. Drop-in SVG & PNG badges for betting, fantasy and sports products — no rights holders, no royalties, no takedowns.">
+<title>Footy Badge API — Licence-free club crests</title>
+<meta name="description" content="A licence-free API of 5,000+ football club crests across 300+ leagues. Drop-in SVG & PNG badges for betting, fantasy and sports apps — no rights holders, no royalties.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z' fill='%2316C172' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z' fill='%230F6B41' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
 <style>
 /* ============================================================
-   Footy Badge API — marketing landing page
-   Google Material Design 3 (light), pitch-green theme.
-   Palette mirrors the badge library it fronts so the marketing
-   site and the app read as one product. Self-contained, light-only.
+   Footy Badge API — landing page
+   Google Material Design 3 (light). Real MD components: top app
+   bar, filled/tonal/text/outlined buttons with state layers,
+   elevated & outlined cards, Material Symbols, MD type scale.
    ============================================================ */
 :root{
-  /* --- Material 3 tonal palette (light) --- */
-  --md-surface:                #FFFFFF;
-  --md-surface-dim:            #F4F7F4;
-  --md-surface-container-low:  #F0F4F0;
-  --md-surface-container:      #EDF3EE;
-  --md-surface-container-high: #E4ECE5;
-  --md-on-surface:             #1A1D1B;
-  --md-on-surface-variant:     #45483F;
-  --md-outline:                #C6CBC4;
-  --md-outline-variant:        #E0E5DD;
+  --md-surface:                #FDFDF8;
+  --md-surface-dim:            #EFF2EC;
+  --md-surface-container-low:  #F5F7F0;
+  --md-surface-container:      #EDF1E9;
+  --md-surface-container-high: #E6EAE1;
+  --md-on-surface:             #191D17;
+  --md-on-surface-variant:     #43483E;
+  --md-outline:                #74796E;
+  --md-outline-variant:        #C3C8BB;
 
   --md-primary:                #0F6B41;
-  --md-primary-hover:          #0C5836;
+  --md-primary-hover:          #0B5836;
   --md-on-primary:             #FFFFFF;
-  --md-primary-container:      #B6F2CB;
+  --md-primary-container:      #A6F2C6;
   --md-on-primary-container:   #00210F;
 
-  --md-secondary:              #8A6412;   /* trophy-gold, darkened for text contrast on white */
-  --md-secondary-container:    #FBE8BE;
+  --md-secondary:              #8A6412;
+  --md-secondary-container:    #FBE1A0;
   --md-on-secondary-container: #2A1D00;
 
-  --md-inverse-surface:        #2E312E;
-  --md-inverse-on-surface:     #F0F1EC;
-  --md-error:                  #BA1A1A;
+  --md-scrim:                  rgba(20,25,20,.45);
 
-  /* --- aliases kept from the previous build so inline styles keep working --- */
-  --bg:        var(--md-surface-dim);
-  --bg-2:      var(--md-surface-container);
-  --surface:   var(--md-surface);
-  --surface-2: var(--md-surface-container-low);
-  --border:    var(--md-outline-variant);
-  --border-2:  var(--md-outline);
-  --text:      var(--md-on-surface);
-  --muted:     var(--md-on-surface-variant);
-  --muted-2:   #71776D;
-  --acc:       var(--md-primary);
-  --acc-dim:   var(--md-primary-hover);
-  --acc-soft:  rgba(15,107,65,.09);
-  --gold:      var(--md-secondary);
-  --gold-soft: rgba(138,100,18,.12);
-  --danger:    var(--md-error);
+  --state: currentColor;
 
-  /* Material elevation levels */
-  --elev-1: 0 1px 2px rgba(0,0,0,.10), 0 1px 3px 1px rgba(0,0,0,.06);
-  --elev-2: 0 1px 2px rgba(0,0,0,.10), 0 2px 6px 2px rgba(0,0,0,.08);
-  --elev-3: 0 4px 8px 3px rgba(0,0,0,.08), 0 1px 3px rgba(0,0,0,.10);
-  --shadow:   var(--elev-2);
-  --shadow-lg:var(--elev-3);
+  --elev-1: 0 1px 2px rgba(0,0,0,.10), 0 1px 3px 1px rgba(0,0,0,.05);
+  --elev-2: 0 1px 2px rgba(0,0,0,.10), 0 2px 6px 2px rgba(0,0,0,.07);
+  --elev-3: 0 4px 8px 3px rgba(0,0,0,.07), 0 1px 3px rgba(0,0,0,.10);
 
-  --radius-s: 8px;
-  --radius:   16px;
-  --radius-l: 28px;
-  --maxw: 1180px;
+  --r-xs: 8px; --r-s: 12px; --r-m: 16px; --r-l: 28px; --r-full: 999px;
+  --maxw: 1120px;
 }
 *{ box-sizing:border-box; }
 html{ scroll-behavior:smooth; }
 body{
-  margin:0;
+  margin:0; background:var(--md-surface-dim); color:var(--md-on-surface);
   font-family:'Roboto',system-ui,-apple-system,'Segoe UI',sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  line-height:1.5;
-  -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
+  line-height:1.5; -webkit-font-smoothing:antialiased; overflow-x:hidden;
 }
 a{ color:inherit; text-decoration:none; }
-h1,h2,h3{ margin:0; line-height:1.15; letter-spacing:-.01em; }
+h1,h2,h3{ margin:0; }
 p{ margin:0; }
-img,svg{ display:block; }
-.wrap{ width:100%; max-width:var(--maxw); margin:0 auto; padding:0 22px; }
+svg{ display:block; }
+.wrap{ width:100%; max-width:var(--maxw); margin:0 auto; padding:0 24px; }
 
-/* ---- background flourishes (soft tonal, light) ---- */
-.bg-glow{
-  position:fixed; inset:0; z-index:0; pointer-events:none;
-  background:
-    radial-gradient(720px 460px at 82% -8%, rgba(15,107,65,.07), transparent 62%),
-    radial-gradient(560px 400px at 6% 2%, rgba(138,100,18,.05), transparent 60%);
+/* Material Symbols */
+.msym{ width:1em; height:1em; font-size:20px; fill:currentColor; display:inline-block; flex:0 0 auto; vertical-align:-.15em; }
+
+/* ---- Material buttons (with hover/press state layers) ---- */
+.btn{
+  position:relative; isolation:isolate; overflow:hidden;
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  font:inherit; font-weight:500; font-size:14px; letter-spacing:.01em; cursor:pointer;
+  height:40px; padding:0 24px; border-radius:var(--r-full); border:none;
+  transition:box-shadow .18s ease, background .18s ease;
 }
-.grain{ display:none; }
-main, header.nav{ position:relative; z-index:1; }
+.btn .msym{ font-size:18px; }
+.btn::after{ content:""; position:absolute; inset:0; z-index:-1; background:var(--state); opacity:0; transition:opacity .15s; }
+.btn:hover::after{ opacity:.08; }
+.btn:active::after{ opacity:.12; }
+.btn--filled{ background:var(--md-primary); color:var(--md-on-primary); --state:#fff; }
+.btn--filled:hover{ box-shadow:var(--elev-1); }
+.btn--tonal{ background:var(--md-primary-container); color:var(--md-on-primary-container); --state:var(--md-on-primary-container); }
+.btn--tonal:hover{ box-shadow:var(--elev-1); }
+.btn--outlined{ background:transparent; color:var(--md-primary); border:1px solid var(--md-outline); --state:var(--md-primary); }
+.btn--text{ background:transparent; color:var(--md-primary); padding:0 12px; --state:var(--md-primary); }
+.btn--block{ width:100%; }
 
 /* ---- top app bar ---- */
-header.nav{
-  position:sticky; top:0; z-index:50;
-  backdrop-filter:blur(12px);
-  background:rgba(255,255,255,.82);
-  border-bottom:1px solid var(--md-outline-variant);
-}
-.nav-inner{ display:flex; align-items:center; gap:24px; height:64px; }
-.brand{ display:flex; align-items:center; gap:11px; font-weight:900; font-size:18px; letter-spacing:-.01em; color:var(--text); }
-.brand .logo{ width:32px; height:32px; flex:0 0 auto; }
-.brand small{ display:block; font-size:10.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--muted-2); margin-top:1px; }
-.nav-links{ display:flex; gap:6px; margin-left:14px; }
-.nav-links a{ font-size:14px; font-weight:500; color:var(--muted); padding:8px 14px; border-radius:999px; transition:background .15s, color .15s; }
-.nav-links a:hover{ color:var(--md-primary); background:var(--acc-soft); }
-.nav-cta{ margin-left:auto; display:flex; align-items:center; gap:8px; }
-.nav-cta .signin{ font-size:14px; font-weight:600; color:var(--md-primary); cursor:pointer; padding:9px 16px; border-radius:999px; transition:background .15s; }
-.nav-cta .signin:hover{ background:var(--acc-soft); }
-
-/* ---- buttons (Material filled / outlined / tonal) ---- */
-.btn{
-  display:inline-flex; align-items:center; justify-content:center; gap:9px;
-  font:inherit; font-weight:600; font-size:14.5px; cursor:pointer;
-  padding:11px 24px; border-radius:999px; border:1px solid transparent;
-  transition:box-shadow .18s ease, background .18s, border-color .18s, transform .1s;
-  white-space:nowrap;
-}
-.btn:active{ transform:translateY(1px); }
-.btn-primary{ background:var(--md-primary); color:var(--md-on-primary); box-shadow:var(--elev-1); }
-.btn-primary:hover{ background:var(--md-primary-hover); box-shadow:var(--elev-2); }
-.btn-ghost{ background:transparent; border-color:var(--md-outline); color:var(--md-primary); }
-.btn-ghost:hover{ background:var(--acc-soft); border-color:var(--md-primary); }
-.btn-tonal{ background:var(--md-primary-container); color:var(--md-on-primary-container); }
-.btn-tonal:hover{ box-shadow:var(--elev-1); }
-.btn-sm{ padding:9px 18px; font-size:14px; }
-.btn-block{ width:100%; }
+.appbar{ position:sticky; top:0; z-index:50; background:var(--md-surface-dim); }
+.appbar.scrolled{ background:var(--md-surface); box-shadow:var(--elev-1); }
+.appbar-inner{ display:flex; align-items:center; height:64px; gap:12px; }
+.brand{ display:flex; align-items:center; gap:10px; font-weight:700; font-size:18px; color:var(--md-on-surface); }
+.brand .logo{ width:30px; height:30px; }
+.appbar-spacer{ flex:1; }
+.appbar-nav{ display:flex; align-items:center; gap:4px; }
 
 /* ---- hero ---- */
-.hero{ padding:72px 0 40px; }
-.hero-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:56px; align-items:center; }
-.eyebrow{
-  display:inline-flex; align-items:center; gap:8px; margin-bottom:22px;
-  font-size:12.5px; font-weight:600; letter-spacing:.01em;
-  color:var(--md-on-secondary-container); background:var(--md-secondary-container);
-  border:1px solid rgba(138,100,18,.28); padding:6px 14px; border-radius:999px;
+.hero{ padding:64px 0 40px; }
+.hero-grid{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+.chip-assist{
+  display:inline-flex; align-items:center; gap:7px; height:32px; padding:0 14px;
+  border-radius:var(--r-xs); border:1px solid var(--md-outline-variant);
+  background:var(--md-surface); color:var(--md-on-surface-variant);
+  font-size:13px; font-weight:500;
 }
-.eyebrow .pulse{ width:7px; height:7px; border-radius:50%; background:var(--md-primary); box-shadow:0 0 0 0 rgba(15,107,65,.5); animation:pulse 2s infinite; }
-@keyframes pulse{ 0%{box-shadow:0 0 0 0 rgba(15,107,65,.45);} 70%{box-shadow:0 0 0 8px rgba(15,107,65,0);} 100%{box-shadow:0 0 0 0 rgba(15,107,65,0);} }
-.hero h1{ font-size:clamp(38px,5vw,58px); font-weight:900; letter-spacing:-.02em; }
-.hero h1 .grad{ background:linear-gradient(100deg,var(--md-primary),var(--md-secondary)); -webkit-background-clip:text; background-clip:text; color:transparent; }
-.hero-sub{ margin-top:22px; font-size:18px; color:var(--muted); max-width:33em; }
-.hero-cta{ margin-top:32px; display:flex; gap:14px; flex-wrap:wrap; }
-.hero-trust{ margin-top:30px; display:flex; gap:26px; flex-wrap:wrap; align-items:center; color:var(--muted); font-size:13.5px; }
-.hero-trust b{ color:var(--text); font-weight:700; }
-.hero-trust .tick{ color:var(--md-primary); font-weight:700; }
+.chip-assist .msym{ font-size:18px; color:var(--md-primary); }
+.hero h1{
+  margin-top:22px; font-size:clamp(36px,5vw,52px); font-weight:500;
+  line-height:1.08; letter-spacing:-.015em; color:var(--md-on-surface);
+}
+.hero-sub{ margin-top:20px; font-size:18px; line-height:1.5; color:var(--md-on-surface-variant); max-width:30em; }
+.hero-cta{ margin-top:30px; display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+.hero-fine{ margin-top:18px; font-size:13px; color:var(--md-on-surface-variant); display:flex; align-items:center; gap:8px; }
+.hero-fine .dot{ width:3px; height:3px; border-radius:50%; background:var(--md-outline); }
 
-/* ---- hero showcase (cycling badge) ---- */
-.showcase{ position:relative; }
-.show-card{
-  position:relative; background:var(--md-surface);
-  border:1px solid var(--md-outline-variant); border-radius:var(--radius-l);
-  padding:34px 34px 26px; box-shadow:var(--elev-3); overflow:hidden;
-}
-.show-card::before{
-  content:""; position:absolute; left:50%; top:-40px; width:340px; height:280px; transform:translateX(-50%);
-  pointer-events:none; border-radius:50%;
-  background:radial-gradient(closest-side, var(--glow,rgba(15,107,65,.16)), transparent 72%);
-  transition:background .6s ease;
-}
-.show-head{ position:relative; display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; }
-.show-head .tag{ font-family:'Roboto Mono',monospace; font-size:11.5px; color:var(--muted-2); }
-.show-head .lic{ font-size:11px; font-weight:700; letter-spacing:.02em; color:var(--md-on-secondary-container); background:var(--md-secondary-container); border:1px solid rgba(138,100,18,.28); padding:4px 10px; border-radius:999px; }
-.badge-stage{ position:relative; height:190px; display:flex; align-items:center; justify-content:center; }
-.badge-stage .badge{
-  width:150px; height:150px; filter:drop-shadow(0 10px 18px rgba(0,0,0,.18));
-  transition:opacity .45s ease, transform .45s ease; will-change:opacity,transform;
-}
+/* ---- showcase card (elevated Material card, live preview) ---- */
+.show-card{ position:relative; background:var(--md-surface); border-radius:var(--r-l); padding:28px; box-shadow:var(--elev-2); overflow:hidden; }
+.show-head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; }
+.show-head .tag{ font-family:'Roboto Mono',monospace; font-size:11px; color:var(--md-on-surface-variant); }
+.show-head .lic{ display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:600; color:var(--md-on-secondary-container); background:var(--md-secondary-container); padding:4px 10px; border-radius:var(--r-full); }
+.show-head .lic .msym{ font-size:14px; }
+.badge-stage{ position:relative; height:196px; display:flex; align-items:center; justify-content:center; }
+.badge-halo{ position:absolute; width:184px; height:184px; border-radius:50%;
+  background:radial-gradient(closest-side, var(--glow, rgba(15,107,65,.18)), transparent 72%), var(--md-surface-container-high);
+  transition:background .6s ease; }
+.badge-stage .badge{ position:relative; width:150px; height:150px; filter:drop-shadow(0 8px 16px rgba(0,0,0,.16));
+  transition:opacity .45s ease, transform .45s ease; will-change:opacity,transform; }
 .badge-stage .badge svg{ width:100%; height:100%; }
-.show-meta{ position:relative; text-align:center; margin-top:8px; min-height:52px; }
-.show-meta .name{ font-size:21px; font-weight:900; letter-spacing:-.01em; transition:opacity .45s; }
-.show-meta .sub{ margin-top:4px; font-size:13.5px; color:var(--muted); transition:opacity .45s; }
-.show-slug{
-  position:relative; margin-top:16px; font-family:'Roboto Mono',monospace; font-size:12.5px;
-  color:var(--muted); background:var(--md-surface-container); border:1px solid var(--md-outline-variant);
-  border-radius:10px; padding:11px 14px; display:flex; align-items:center; gap:9px; overflow:hidden;
-}
-.show-slug .method{ color:var(--md-primary); font-weight:700; }
-.show-slug .path{ color:var(--text); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.show-dots{ position:relative; display:flex; gap:6px; justify-content:center; margin-top:16px; }
-.show-dots span{ width:6px; height:6px; border-radius:50%; background:var(--md-outline); transition:background .3s,width .3s; cursor:pointer; }
-.show-dots span.on{ width:20px; background:var(--md-primary); border-radius:999px; }
+.show-meta{ text-align:center; margin-top:10px; min-height:50px; }
+.show-meta .name{ font-size:20px; font-weight:500; letter-spacing:-.01em; transition:opacity .45s; }
+.show-meta .sub{ margin-top:3px; font-size:13px; color:var(--md-on-surface-variant); transition:opacity .45s; }
+.show-slug{ margin-top:16px; font-family:'Roboto Mono',monospace; font-size:12.5px; color:var(--md-on-surface-variant);
+  background:var(--md-surface-container); border-radius:var(--r-xs); padding:11px 14px; display:flex; align-items:center; gap:9px; overflow:hidden; }
+.show-slug .method{ color:var(--md-primary); font-weight:500; }
+.show-slug .path{ color:var(--md-on-surface); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.show-dots{ display:flex; gap:6px; justify-content:center; margin-top:16px; }
+.show-dots span{ width:6px; height:6px; border-radius:50%; background:var(--md-outline-variant); transition:background .3s,width .3s; cursor:pointer; }
+.show-dots span.on{ width:20px; background:var(--md-primary); border-radius:var(--r-full); }
 
-/* ---- marquee ---- */
-.marquee{ margin-top:22px; padding:20px 0; border-top:1px solid var(--md-outline-variant); border-bottom:1px solid var(--md-outline-variant); overflow:hidden; position:relative; }
-.marquee::before,.marquee::after{ content:""; position:absolute; top:0; bottom:0; width:80px; z-index:2; pointer-events:none; }
-.marquee::before{ left:0; background:linear-gradient(90deg,var(--bg),transparent); }
-.marquee::after{ right:0; background:linear-gradient(270deg,var(--bg),transparent); }
-.marquee-label{ text-align:center; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted-2); margin-bottom:16px; }
-.marquee-track{ display:flex; gap:40px; width:max-content; animation:scroll 34s linear infinite; }
+/* ---- value cards ---- */
+.values{ padding:24px 0 8px; }
+.values-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.vcard{ background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--r-m); padding:24px; }
+.vcard .ic{ width:48px; height:48px; border-radius:var(--r-full); display:flex; align-items:center; justify-content:center;
+  background:var(--md-primary-container); color:var(--md-on-primary-container); margin-bottom:16px; }
+.vcard .ic .msym{ font-size:26px; }
+.vcard h3{ font-size:17px; font-weight:500; }
+.vcard p{ margin-top:6px; font-size:14px; color:var(--md-on-surface-variant); }
+
+/* ---- marquee band ---- */
+.band{ padding:40px 0; }
+.band-label{ text-align:center; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--md-on-surface-variant); margin-bottom:18px; }
+.marquee{ overflow:hidden; position:relative; }
+.marquee::before,.marquee::after{ content:""; position:absolute; top:0; bottom:0; width:64px; z-index:2; pointer-events:none; }
+.marquee::before{ left:0; background:linear-gradient(90deg,var(--md-surface-dim),transparent); }
+.marquee::after{ right:0; background:linear-gradient(270deg,var(--md-surface-dim),transparent); }
+.marquee-track{ display:flex; gap:38px; width:max-content; animation:scroll 36s linear infinite; }
 .marquee:hover .marquee-track{ animation-play-state:paused; }
-.marquee-track .m-badge{ width:52px; height:52px; opacity:.92; transition:opacity .2s, transform .2s; }
-.marquee-track .m-badge:hover{ opacity:1; transform:translateY(-3px) scale(1.08); }
-@keyframes scroll{ from{ transform:translateX(0); } to{ transform:translateX(-50%); } }
-
-/* ---- section scaffolding ---- */
-section{ padding:74px 0; }
-.sec-head{ text-align:center; max-width:44em; margin:0 auto 50px; }
-.sec-kicker{ font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--md-primary); margin-bottom:14px; }
-.sec-head h2{ font-size:clamp(28px,3.6vw,40px); font-weight:900; letter-spacing:-.02em; }
-.sec-head p{ margin-top:16px; font-size:17px; color:var(--muted); }
-
-/* ---- stat strip ---- */
-.stats{ display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
-.stat{ background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--radius); padding:26px 22px; text-align:center; box-shadow:var(--elev-1); }
-.stat .num{ font-size:38px; font-weight:900; letter-spacing:-.03em; color:var(--md-primary); }
-.stat .lbl{ margin-top:6px; font-size:13.5px; color:var(--muted); }
-
-/* ---- features ---- */
-.features{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
-.feature{ background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--radius); padding:28px; box-shadow:var(--elev-1); transition:box-shadow .2s, transform .2s; }
-.feature:hover{ box-shadow:var(--elev-2); transform:translateY(-3px); }
-.feature .ic{ width:48px; height:48px; border-radius:14px; display:flex; align-items:center; justify-content:center; background:var(--md-primary-container); color:var(--md-on-primary-container); margin-bottom:18px; }
-.feature.gold .ic{ background:var(--md-secondary-container); color:var(--md-on-secondary-container); }
-.feature h3{ font-size:19px; font-weight:800; }
-.feature p{ margin-top:10px; font-size:14.5px; color:var(--muted); }
-
-/* ---- API / how ---- */
-.api-grid{ display:grid; grid-template-columns:1fr 1.1fr; gap:50px; align-items:center; }
-.api-copy h2{ font-size:clamp(26px,3.4vw,36px); font-weight:900; letter-spacing:-.02em; }
-.api-copy p{ margin-top:18px; font-size:16.5px; color:var(--muted); }
-.api-list{ margin-top:26px; display:flex; flex-direction:column; gap:16px; }
-.api-list .row{ display:flex; gap:13px; align-items:flex-start; }
-.api-list .row .tick{ flex:0 0 auto; width:22px; height:22px; border-radius:50%; background:var(--md-primary-container); color:var(--md-on-primary-container); display:flex; align-items:center; justify-content:center; margin-top:1px; font-size:13px; }
-.api-list .row b{ font-weight:700; }
-.api-list .row span{ color:var(--muted); }
-/* code panel — light Material surface-container */
-.terminal{ background:var(--md-surface-container); border:1px solid var(--md-outline-variant); border-radius:var(--radius); box-shadow:var(--elev-1); overflow:hidden; }
-.term-bar{ display:flex; align-items:center; gap:8px; padding:12px 16px; background:var(--md-surface-container-high); border-bottom:1px solid var(--md-outline-variant); }
-.term-bar i{ width:11px; height:11px; border-radius:50%; display:block; }
-.term-bar .t{ margin-left:10px; font-family:'Roboto Mono',monospace; font-size:12px; color:var(--muted-2); }
-.term-body{ padding:20px 20px 24px; font-family:'Roboto Mono',monospace; font-size:13px; line-height:1.9; overflow-x:auto; color:var(--text); }
-.term-body .c-com{ color:var(--muted-2); }
-.term-body .c-mth{ color:var(--md-primary); font-weight:700; }
-.term-body .c-url{ color:var(--text); }
-.term-body .c-key{ color:var(--md-secondary); }
-.term-body .c-ok{ color:var(--md-primary); font-weight:700; }
-.term-body .c-mut{ color:var(--muted); }
+.marquee-track .m-badge{ width:48px; height:48px; }
+@keyframes scroll{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
 
 /* ---- pricing ---- */
-.pricing{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; align-items:stretch; }
-.plan{ position:relative; display:flex; flex-direction:column; background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--radius-l); padding:32px 28px; box-shadow:var(--elev-1); transition:box-shadow .2s, transform .2s; }
-.plan:hover{ box-shadow:var(--elev-2); transform:translateY(-4px); }
-.plan.pop{ border:2px solid var(--md-primary); background:var(--md-surface); box-shadow:var(--elev-3); }
-.plan .pop-tag{ position:absolute; top:-13px; left:50%; transform:translateX(-50%); font-size:11.5px; font-weight:800; letter-spacing:.05em; text-transform:uppercase; color:var(--md-on-primary); background:var(--md-primary); padding:6px 15px; border-radius:999px; white-space:nowrap; box-shadow:var(--elev-1); }
-.plan .pname{ font-size:14px; font-weight:800; letter-spacing:.03em; text-transform:uppercase; color:var(--md-primary); }
-.plan .price{ margin-top:14px; display:flex; align-items:baseline; gap:6px; }
-.plan .price .amt{ font-size:46px; font-weight:900; letter-spacing:-.03em; }
-.plan .price .per{ font-size:15px; color:var(--muted); }
-.plan .ptag{ margin-top:8px; font-size:13.5px; color:var(--muted); min-height:20px; }
-.plan .pfeat{ list-style:none; padding:0; margin:24px 0 26px; display:flex; flex-direction:column; gap:13px; }
-.plan .pfeat li{ display:flex; gap:11px; align-items:flex-start; font-size:14.5px; }
-.plan .pfeat li .tick{ flex:0 0 auto; color:var(--md-primary); margin-top:2px; font-weight:700; }
-.plan .pfeat li.dim{ color:var(--muted-2); }
-.plan .pfeat li.dim .tick{ color:var(--muted-2); }
+.pricing{ padding:56px 0 72px; }
+.pricing h2{ text-align:center; font-size:clamp(26px,3.2vw,34px); font-weight:500; letter-spacing:-.01em; }
+.pricing .lead{ text-align:center; margin:12px auto 0; font-size:16px; color:var(--md-on-surface-variant); max-width:34em; }
+.plans{ margin-top:40px; display:grid; grid-template-columns:repeat(3,1fr); gap:20px; align-items:stretch; }
+.plan{ position:relative; display:flex; flex-direction:column; background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--r-l); padding:30px 26px; }
+.plan.pop{ border:2px solid var(--md-primary); box-shadow:var(--elev-2); }
+.plan .pop-tag{ position:absolute; top:-13px; left:24px; display:inline-flex; align-items:center; gap:5px;
+  font-size:11px; font-weight:600; letter-spacing:.02em; color:var(--md-on-primary); background:var(--md-primary);
+  padding:5px 12px; border-radius:var(--r-full); }
+.plan .pop-tag .msym{ font-size:14px; }
+.plan .pname{ font-size:14px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--md-primary); }
+.plan .role{ margin-top:4px; font-size:13px; color:var(--md-on-surface-variant); }
+.plan .price{ margin-top:16px; display:flex; align-items:baseline; gap:5px; }
+.plan .price .amt{ font-size:42px; font-weight:500; letter-spacing:-.02em; }
+.plan .price .per{ font-size:14px; color:var(--md-on-surface-variant); }
+.plan .pfeat{ list-style:none; padding:0; margin:22px 0 24px; display:flex; flex-direction:column; gap:12px; }
+.plan .pfeat li{ display:flex; gap:10px; align-items:center; font-size:14.5px; }
+.plan .pfeat li .msym{ font-size:19px; color:var(--md-primary); }
 .plan .buy{ margin-top:auto; }
-.pricing-note{ text-align:center; margin-top:26px; font-size:13.5px; color:var(--muted-2); }
-
-/* ---- final CTA ---- */
-.finalcta{ position:relative; overflow:hidden; background:var(--md-primary-container); border:1px solid rgba(15,107,65,.20); border-radius:var(--radius-l); padding:56px 40px; text-align:center; box-shadow:var(--elev-1); }
-.finalcta h2{ position:relative; font-size:clamp(26px,3.4vw,38px); font-weight:900; letter-spacing:-.02em; color:var(--md-on-primary-container); }
-.finalcta p{ position:relative; margin:16px auto 30px; font-size:17px; color:var(--md-on-primary-container); opacity:.85; max-width:36em; }
-.finalcta .hero-cta{ position:relative; justify-content:center; }
+.pricing-note{ text-align:center; margin-top:24px; font-size:13px; color:var(--md-on-surface-variant); }
 
 /* ---- footer ---- */
-footer{ border-top:1px solid var(--md-outline-variant); padding:44px 0 40px; color:var(--muted); font-size:13.5px; background:var(--md-surface); }
-.foot-grid{ display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; }
-.foot-legal{ max-width:52em; margin-top:22px; font-size:12px; color:var(--muted-2); line-height:1.6; }
+footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-variant); padding:32px 0; }
+.foot-grid{ display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; font-size:13px; color:var(--md-on-surface-variant); }
+.foot-legal{ margin-top:14px; font-size:11.5px; color:var(--md-on-surface-variant); line-height:1.55; max-width:60em; }
 
-/* ---- modal (Material dialog) ---- */
-.overlay{ position:fixed; inset:0; z-index:100; display:none; align-items:center; justify-content:center; padding:20px; background:rgba(20,25,22,.45); backdrop-filter:blur(3px); }
+/* ---- dialog ---- */
+.overlay{ position:fixed; inset:0; z-index:100; display:none; align-items:center; justify-content:center; padding:20px; background:var(--md-scrim); }
 .overlay.open{ display:flex; }
-.modal{ width:100%; max-width:430px; background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--radius-l); box-shadow:var(--elev-3); overflow:hidden; animation:rise .25s ease; }
-@keyframes rise{ from{ opacity:0; transform:translateY(14px); } to{ opacity:1; transform:none; } }
-.modal-head{ padding:26px 28px 0; }
-.modal-head .mrow{ display:flex; justify-content:space-between; align-items:center; }
-.modal-head h3{ font-size:22px; font-weight:900; letter-spacing:-.01em; }
-.modal-head .x{ background:transparent; border:0; color:var(--muted); cursor:pointer; padding:6px; border-radius:999px; transition:background .15s; }
-.modal-head .x:hover{ color:var(--text); background:var(--md-surface-container-high); }
-.modal-head .msub{ margin-top:8px; font-size:14px; color:var(--muted); }
-.modal-body{ padding:22px 28px 26px; }
-.plan-pick{ display:flex; align-items:center; justify-content:space-between; gap:10px; background:var(--md-primary-container); border:1px solid rgba(15,107,65,.2); border-radius:12px; padding:12px 15px; margin-bottom:20px; }
-.plan-pick .pp-l{ font-size:13px; color:var(--md-on-primary-container); opacity:.8; }
-.plan-pick .pp-r{ font-weight:800; color:var(--md-on-primary-container); }
-.plan-pick .pp-r span{ font-weight:400; opacity:.8; font-size:13px; }
-.field{ margin-bottom:15px; }
-.field label{ display:block; font-size:12.5px; font-weight:600; color:var(--muted); margin-bottom:7px; }
-.field input, .field select{
-  width:100%; font:inherit; font-size:15px; color:var(--text);
-  background:var(--md-surface); border:1px solid var(--md-outline); border-radius:10px; padding:12px 13px; outline:none;
-  transition:border-color .15s, box-shadow .15s;
-}
-.field input::placeholder{ color:var(--muted-2); }
-.field input:focus, .field select:focus{ border-color:var(--md-primary); box-shadow:0 0 0 2px var(--acc-soft); }
+.modal{ width:100%; max-width:420px; background:var(--md-surface); border-radius:var(--r-l); box-shadow:var(--elev-3); overflow:hidden; animation:rise .22s ease; }
+@keyframes rise{ from{ opacity:0; transform:translateY(12px);} to{ opacity:1; transform:none;} }
+.modal-head{ padding:26px 26px 0; }
+.modal-head .mrow{ display:flex; justify-content:space-between; align-items:flex-start; }
+.modal-head h3{ font-size:22px; font-weight:500; }
+.modal-head .x{ background:transparent; border:0; color:var(--md-on-surface-variant); cursor:pointer; padding:6px; border-radius:var(--r-full); position:relative; overflow:hidden; }
+.modal-head .x:hover{ background:var(--md-surface-container-high); }
+.modal-head .msub{ margin-top:8px; font-size:14px; color:var(--md-on-surface-variant); }
+.modal-body{ padding:20px 26px 24px; }
+.plan-pick{ display:flex; align-items:center; justify-content:space-between; gap:10px; background:var(--md-primary-container); border-radius:var(--r-s); padding:12px 15px; margin-bottom:18px; }
+.plan-pick .pp-l{ font-size:13px; color:var(--md-on-primary-container); opacity:.85; }
+.plan-pick .pp-r{ font-weight:600; color:var(--md-on-primary-container); }
+.plan-pick .pp-r span{ font-weight:400; opacity:.85; font-size:13px; }
+.field{ margin-bottom:14px; }
+.field label{ display:block; font-size:12.5px; font-weight:500; color:var(--md-on-surface-variant); margin-bottom:6px; }
+.field input{ width:100%; font:inherit; font-size:15px; color:var(--md-on-surface); background:var(--md-surface);
+  border:1px solid var(--md-outline); border-radius:var(--r-xs); padding:12px 13px; outline:none; transition:border-color .15s, box-shadow .15s; }
+.field input::placeholder{ color:var(--md-on-surface-variant); opacity:.7; }
+.field input:focus{ border-color:var(--md-primary); box-shadow:0 0 0 1px var(--md-primary); }
 .field-row{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-.card-block{ border:1px solid var(--md-outline-variant); border-radius:12px; padding:14px; margin-bottom:18px; background:var(--md-surface-container-low); }
-.card-block .cb-head{ display:flex; align-items:center; gap:8px; font-size:12.5px; font-weight:600; color:var(--muted); margin-bottom:12px; }
-.demo-note{ display:flex; gap:9px; align-items:flex-start; font-size:12px; color:var(--muted-2); margin-top:2px; margin-bottom:18px; line-height:1.5; }
-.demo-note svg{ flex:0 0 auto; margin-top:1px; color:var(--md-secondary); }
-.modal-foot{ font-size:12.5px; color:var(--muted-2); text-align:center; margin-top:16px; }
-.modal-foot a{ color:var(--md-primary); font-weight:600; cursor:pointer; }
+.card-block{ border:1px solid var(--md-outline-variant); border-radius:var(--r-s); padding:14px; margin-bottom:16px; background:var(--md-surface-container-low); }
+.card-block .cb-head{ display:flex; align-items:center; gap:7px; font-size:12.5px; font-weight:500; color:var(--md-on-surface-variant); margin-bottom:12px; }
+.card-block .cb-head .msym{ font-size:18px; }
+.demo-note{ display:flex; gap:8px; align-items:flex-start; font-size:12px; color:var(--md-on-surface-variant); margin-bottom:16px; line-height:1.5; }
+.demo-note .msym{ font-size:16px; color:var(--md-secondary); flex:0 0 auto; }
+.modal-foot{ font-size:12.5px; color:var(--md-on-surface-variant); text-align:center; margin-top:14px; }
+.modal-foot a{ color:var(--md-primary); font-weight:500; cursor:pointer; }
 
 /* ---- locked banner ---- */
-.locked-banner{ display:none; background:var(--md-secondary-container); border-bottom:1px solid rgba(138,100,18,.3); color:var(--md-on-secondary-container); text-align:center; font-size:13.5px; font-weight:600; padding:10px 16px; position:relative; z-index:40; }
+.locked-banner{ display:none; background:var(--md-secondary-container); color:var(--md-on-secondary-container);
+  text-align:center; font-size:13.5px; font-weight:500; padding:10px 16px; }
+.locked-banner .msym{ font-size:16px; vertical-align:-3px; margin-right:4px; }
 .locked-banner.show{ display:block; }
 
 /* ---- responsive ---- */
-@media (max-width:920px){
-  .hero-grid{ grid-template-columns:1fr; gap:44px; }
-  .showcase{ max-width:440px; margin:0 auto; width:100%; }
-  .api-grid{ grid-template-columns:1fr; gap:34px; }
-  .stats{ grid-template-columns:repeat(2,1fr); }
-  .features{ grid-template-columns:1fr; }
-  .pricing{ grid-template-columns:1fr; max-width:440px; margin:0 auto; }
+@media (max-width:900px){
+  .hero-grid{ grid-template-columns:1fr; gap:40px; }
+  .showcase{ max-width:420px; margin:0 auto; width:100%; }
+  .values-grid{ grid-template-columns:1fr; }
+  .plans{ grid-template-columns:1fr; max-width:420px; margin:40px auto 0; }
   .plan.pop{ order:-1; }
-  .nav-links{ display:none; }
 }
 @media (max-width:560px){
-  .hero{ padding:48px 0 24px; }
-  section{ padding:56px 0; }
-  .stats{ grid-template-columns:1fr 1fr; }
-  .hero-cta .btn{ flex:1; }
-  .field-row{ grid-template-columns:1fr; }
-  /* compact nav: shrink brand, drop subtitle & secondary CTA */
-  .nav-inner{ gap:12px; height:60px; }
-  .brand{ font-size:15px; gap:8px; }
-  .brand small{ display:none; }
+  .hero{ padding:40px 0 24px; }
+  .appbar-inner{ gap:8px; }
+  .brand{ font-size:15px; white-space:nowrap; }
   .brand .logo{ width:26px; height:26px; }
-  .nav-cta .signin{ display:none; }
-  .nav-cta .btn-sm{ padding:8px 14px; font-size:13.5px; }
+  .appbar-nav .btn--text{ display:none; }
+  .hero-cta .btn{ flex:1; }
 }
 @media (prefers-reduced-motion: reduce){
   .marquee-track{ animation:none; }
-  .eyebrow .pulse{ animation:none; }
   *{ scroll-behavior:auto; }
 }
 </style>
 </head>
 <body>
-<div class="bg-glow"></div>
-<div class="grain"></div>
 
-<div class="locked-banner" id="locked-banner">🔒 An active subscription is required to open the badge library. Choose a plan to get instant access.</div>
+<div class="locked-banner" id="locked-banner"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6zm3 11c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>Subscription required to open the library — pick a plan below.</div>
 
-<header class="nav">
-  <div class="wrap nav-inner">
+<header class="appbar" id="appbar">
+  <div class="wrap appbar-inner">
     <a class="brand" href="#top">
       <svg class="logo" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#16C172" stroke="white" stroke-width="1.5"/>
+        <path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0F6B41" stroke="white" stroke-width="1.5"/>
         <path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" stroke="url(#bg1)" stroke-width="1.5"/>
         <path d="M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V16.5V1.5Z" fill="white" fill-opacity="0.2"/>
-        <defs><linearGradient id="bg1" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.5" stop-color="#E0B34F" stop-opacity="0.6"/><stop offset="1" stop-color="#E0B34F" stop-opacity="0.2"/></linearGradient></defs>
+        <defs><linearGradient id="bg1" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.5" stop-color="#8A6412" stop-opacity="0.6"/><stop offset="1" stop-color="#8A6412" stop-opacity="0.2"/></linearGradient></defs>
       </svg>
-      <span>Footy Badge API<small>Licence-free crests</small></span>
+      Footy Badge API
     </a>
-    <nav class="nav-links">
-      <a href="#features">Product</a>
-      <a href="#coverage">Coverage</a>
-      <a href="#api">API</a>
-      <a href="#pricing">Pricing</a>
+    <div class="appbar-spacer"></div>
+    <nav class="appbar-nav">
+      <a class="btn btn--text" href="#pricing">Pricing</a>
+      <button class="btn btn--text" data-open="signin">Sign in</button>
+      <button class="btn btn--filled" data-open="signup" data-plan="growth">Get access</button>
     </nav>
-    <div class="nav-cta">
-      <span class="signin" data-open="signin">Sign in</span>
-      <button class="btn btn-primary btn-sm" data-open="signup" data-plan="growth">Get API access</button>
-    </div>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- ============ HERO ============ -->
+  <!-- HERO -->
   <section class="hero">
     <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <span class="eyebrow"><span class="pulse"></span> The licence-free crest layer for sports products</span>
-        <h1>Every club badge.<br><span class="grad">Zero licensing headaches.</span></h1>
-        <p class="hero-sub">A single API serving <b>5,000+ football club crests</b> across 300+ leagues — as clean SVG &amp; PNG. Original, unlicensed artwork built so betting, fantasy and sports apps can ship club identity without chasing rights holders or paying per-logo royalties.</p>
+      <div>
+        <span class="chip-assist"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg> Licence-free crest API</span>
+        <h1>Every club crest, without the licence.</h1>
+        <p class="hero-sub">5,000+ football badges across 300+ leagues. One API — no rights holders, no royalties.</p>
         <div class="hero-cta">
-          <button class="btn btn-primary" data-open="signup" data-plan="growth">Start your subscription →</button>
-          <a class="btn btn-ghost" href="#coverage">See the coverage</a>
+          <button class="btn btn--filled" data-open="signup" data-plan="growth"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg> Get access</button>
+          <a class="btn btn--text" href="#pricing">See pricing</a>
         </div>
-        <div class="hero-trust">
-          <span><span class="tick">✓</span> <b>No</b> rights holders</span>
-          <span><span class="tick">✓</span> <b>No</b> per-logo royalties</span>
-          <span><span class="tick">✓</span> <b>No</b> takedowns</span>
-        </div>
+        <div class="hero-fine">SVG &amp; PNG <span class="dot"></span> instant <span class="dot"></span> cancel anytime</div>
       </div>
 
       <div class="showcase">
         <div class="show-card" id="show-card">
           <div class="show-head">
-            <span class="tag">live preview · badge/</span>
-            <span class="lic">100% licence-free</span>
+            <span class="tag">GET /v1/badge/</span>
+            <span class="lic"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Licence-free</span>
           </div>
-          <div class="badge-stage"><div class="badge" id="hero-badge"></div></div>
+          <div class="badge-stage">
+            <div class="badge-halo"></div>
+            <div class="badge" id="hero-badge"></div>
+          </div>
           <div class="show-meta">
             <div class="name" id="hero-name">—</div>
             <div class="sub" id="hero-sub">—</div>
           </div>
-          <div class="show-slug">
-            <span class="method">GET</span>
-            <span class="path" id="hero-slug">/v1/badge/…</span>
-          </div>
+          <div class="show-slug"><span class="method">GET</span><span class="path" id="hero-slug">/v1/badge/…</span></div>
           <div class="show-dots" id="hero-dots"></div>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- marquee -->
-    <div class="wrap" style="margin-top:40px;">
-      <div class="marquee">
-        <div class="marquee-label">One consistent style · from giants to non-league</div>
-        <div class="marquee-track" id="marquee"></div>
+  <!-- VALUE -->
+  <section class="values">
+    <div class="wrap values-grid">
+      <div class="vcard">
+        <div class="ic"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></div>
+        <h3>Licence-free</h3>
+        <p>Original artwork — no rights holders, royalties or takedowns.</p>
+      </div>
+      <div class="vcard">
+        <div class="ic"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93C7.06 19.43 4 16.07 4 12c0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41C17.92 5.77 20 8.65 20 12c0 2.08-.81 3.98-2.1 5.39z"/></svg></div>
+        <h3>5,000+ clubs</h3>
+        <p>300+ leagues, 100+ countries. Giants to non-league.</p>
+      </div>
+      <div class="vcard">
+        <div class="ic"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 12l-2 2-2-2 2-2 2 2zm-2-6l2.12 2.12 2.5-2.5L12 1 7.38 5.62l2.5 2.5L12 6zm-6 6l2.12-2.12-2.5-2.5L1 12l4.62 4.62 2.5-2.5L6 12zm12 0l-2.12 2.12 2.5 2.5L23 12l-4.62-4.62-2.5 2.5L18 12zm-6 6l-2.12-2.12-2.5 2.5L12 23l4.62-4.62-2.5-2.5L12 18z"/></svg></div>
+        <h3>One API call</h3>
+        <p>SVG or PNG, any size, instant and CDN-served.</p>
       </div>
     </div>
   </section>
 
-  <!-- ============ STATS ============ -->
-  <section style="padding-top:20px;">
-    <div class="wrap stats">
-      <div class="stat"><div class="num">5,000+</div><div class="lbl">Club crests</div></div>
-      <div class="stat"><div class="num">300+</div><div class="lbl">Leagues covered</div></div>
-      <div class="stat"><div class="num">100+</div><div class="lbl">Countries</div></div>
-      <div class="stat"><div class="num">100%</div><div class="lbl">Licence-free</div></div>
-    </div>
-  </section>
-
-  <!-- ============ FEATURES ============ -->
-  <section id="features">
+  <!-- BAND -->
+  <section class="band">
     <div class="wrap">
-      <div class="sec-head">
-        <div class="sec-kicker">Why teams switch</div>
-        <h2>Club identity, without the licensing minefield</h2>
-        <p>Official crests are trademarked, expensive to license, and a legal risk if you get it wrong. We give you original, uniform badge artwork for every club — so you can move fast and stay clean.</p>
-      </div>
-      <div class="features">
-        <div class="feature gold">
-          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <h3>Legally clean by design</h3>
-          <p>Every badge is original, stylised artwork — not a scraped or trademarked club logo. No rights holders to license, no royalties, no takedown risk hanging over your product.</p>
-        </div>
-        <div class="feature">
-          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div>
-          <h3>Comprehensive coverage</h3>
-          <p>5,000+ clubs spanning 300+ leagues and 100+ countries — from the Premier League and La Liga down to non-league, lower divisions and clubs no other provider bothers with.</p>
-        </div>
-        <div class="feature">
-          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div>
-          <h3>One REST call</h3>
-          <p>Request any crest by slug and get back razor-sharp SVG (or PNG at any size) in milliseconds. Cache-friendly, CDN-served, and trivial to drop into web, native or server rendering.</p>
-        </div>
-        <div class="feature">
-          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
-          <h3>Uniform, brand-safe look</h3>
-          <p>Every club is rendered in the same crest style and recoloured from real club colours — so your grids, coupons and cards look consistent instead of a mismatched logo dump.</p>
-        </div>
-        <div class="feature">
-          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-6.2-8.5"/><path d="M21 3v6h-6"/></svg></div>
-          <h3>Always expanding</h3>
-          <p>New clubs, divisions and countries are added continuously and pushed to every subscriber automatically — no version bumps, no re-integration on your side.</p>
-        </div>
-        <div class="feature gold">
-          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-          <h3>Priced to scale</h3>
-          <p>Flat monthly subscription with generous request volumes — no surprise per-image fees or metered logo licensing that punishes you for growing.</p>
-        </div>
-      </div>
+      <div class="band-label">One consistent style — from giants to non-league</div>
+      <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
     </div>
   </section>
 
-  <!-- ============ API ============ -->
-  <section id="api">
-    <div class="wrap api-grid">
-      <div class="api-copy">
-        <div class="sec-kicker">Built for engineers</div>
-        <h2>Drop-in badges in a single request</h2>
-        <p>Authenticate with your key, request any club by slug, and render it anywhere. SVG scales perfectly for retina coupons and team grids; PNG endpoints cover native and email.</p>
-        <div class="api-list">
-          <div class="row"><span class="tick">✓</span><span><b>SVG &amp; PNG</b> from one endpoint — pick format and size per request.</span></div>
-          <div class="row"><span class="tick">✓</span><span><b>Slug or club ID</b> lookup, with search &amp; bulk manifest endpoints.</span></div>
-          <div class="row"><span class="tick">✓</span><span><b>Colour metadata</b> returned alongside artwork for theming.</span></div>
-          <div class="row"><span class="tick">✓</span><span><b>Global CDN</b> delivery with aggressive caching and 99.9% uptime.</span></div>
-        </div>
-      </div>
-      <div class="terminal">
-        <div class="term-bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><span class="t">footy-badge-api · shell</span></div>
-        <div class="term-body">
-<span class="c-com"># Fetch a crest as SVG — no licence, no attribution required</span><br>
-<span class="c-mth">curl</span> <span class="c-url">https://api.footybadge.io/v1/badge/arsenal-fc.svg</span> \<br>
-&nbsp;&nbsp;-H <span class="c-key">"Authorization: Bearer sk_live_••••••••"</span><br>
-<br>
-<span class="c-com">→</span> <span class="c-ok">200 OK</span>&nbsp;&nbsp;<span class="c-mut">content-type: image/svg+xml</span><br>
-<span class="c-mut">&lt;svg viewBox="0 0 18 18" …&gt;&lt;/svg&gt;</span><br>
-<br>
-<span class="c-com"># …or a 512px PNG for native &amp; email</span><br>
-<span class="c-url">GET</span> <span class="c-mut">/v1/badge/</span><span class="c-ok">cska-sofia</span><span class="c-mut">.png?size=512</span><br>
-</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ COVERAGE ============ -->
-  <section id="coverage">
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
     <div class="wrap">
-      <div class="sec-head">
-        <div class="sec-kicker">Coverage</div>
-        <h2>Giants and minnows, same catalogue</h2>
-        <p>Most providers stop at the top five leagues. We go all the way down — because your users follow clubs the big licensors ignore.</p>
-      </div>
-      <div class="marquee" style="border:1px solid var(--border); border-radius:var(--radius); padding:26px 0;">
-        <div class="marquee-track" id="marquee2"></div>
-      </div>
-      <p style="text-align:center; margin-top:22px; color:var(--muted); font-size:14.5px;">
-        Premier League · Bundesliga · Serie A · La Liga · Ligue 1 · Scottish Premiership · EFL · non-league · and <b style="color:var(--text)">hundreds</b> more, worldwide.
-      </p>
-    </div>
-  </section>
-
-  <!-- ============ PRICING ============ -->
-  <section id="pricing">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="sec-kicker">Pricing</div>
-        <h2>Simple monthly plans. Full catalogue on every tier.</h2>
-        <p>Every subscription unlocks the complete 5,000+ badge library and API. Scale your request volume and support as you grow.</p>
-      </div>
-      <div class="pricing">
+      <h2>Simple monthly pricing</h2>
+      <p class="lead">Every plan unlocks the full library and API. Cancel anytime.</p>
+      <div class="plans">
         <div class="plan">
           <div class="pname">Starter</div>
-          <div class="price"><span class="amt">£49</span><span class="per">/month</span></div>
-          <div class="ptag">For indie apps, side projects &amp; prototypes.</div>
+          <div class="role">Indie &amp; prototypes</div>
+          <div class="price"><span class="amt">£49</span><span class="per">/mo</span></div>
           <ul class="pfeat">
-            <li><span class="tick">✓</span> Full 5,000+ badge library</li>
-            <li><span class="tick">✓</span> 10,000 API requests / day</li>
-            <li><span class="tick">✓</span> SVG format</li>
-            <li><span class="tick">✓</span> 1 project / API key</li>
-            <li><span class="tick">✓</span> Community support</li>
+            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Full 5,000+ library</li>
+            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> 10k requests / day</li>
+            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> SVG format</li>
           </ul>
-          <button class="btn btn-ghost btn-block buy" data-open="signup" data-plan="starter">Choose Starter</button>
+          <button class="btn btn--outlined btn--block buy" data-open="signup" data-plan="starter">Choose Starter</button>
         </div>
 
         <div class="plan pop">
-          <span class="pop-tag">Most popular</span>
+          <span class="pop-tag"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> Most popular</span>
           <div class="pname">Growth</div>
-          <div class="price"><span class="amt">£199</span><span class="per">/month</span></div>
-          <div class="ptag">For live betting, fantasy &amp; sports media.</div>
+          <div class="role">Betting &amp; fantasy</div>
+          <div class="price"><span class="amt">£199</span><span class="per">/mo</span></div>
           <ul class="pfeat">
-            <li><span class="tick">✓</span> Everything in Starter</li>
-            <li><span class="tick">✓</span> 250,000 API requests / day</li>
-            <li><span class="tick">✓</span> SVG <b>+ PNG</b> at any size</li>
-            <li><span class="tick">✓</span> Up to 10 projects / keys</li>
-            <li><span class="tick">✓</span> Bulk export &amp; manifest API</li>
-            <li><span class="tick">✓</span> 99.9% uptime SLA · priority support</li>
+            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> 250k requests / day</li>
+            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> SVG + PNG, any size</li>
+            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Priority support &amp; SLA</li>
           </ul>
-          <button class="btn btn-primary btn-block buy" data-open="signup" data-plan="growth">Choose Growth</button>
+          <button class="btn btn--filled btn--block buy" data-open="signup" data-plan="growth">Choose Growth</button>
         </div>
 
         <div class="plan">
           <div class="pname">Enterprise</div>
-          <div class="price"><span class="amt">£799</span><span class="per">/month</span></div>
-          <div class="ptag">For sportsbooks &amp; platforms at scale.</div>
+          <div class="role">At scale</div>
+          <div class="price"><span class="amt">£799</span><span class="per">/mo</span></div>
           <ul class="pfeat">
-            <li><span class="tick">✓</span> Everything in Growth</li>
-            <li><span class="tick">✓</span> Unlimited API requests</li>
-            <li><span class="tick">✓</span> Dedicated CDN &amp; custom crests</li>
-            <li><span class="tick">✓</span> SSO &amp; team accounts</li>
-            <li><span class="tick">✓</span> Commercial indemnity cover</li>
-            <li><span class="tick">✓</span> Dedicated account manager</li>
+            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Unlimited requests</li>
+            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Dedicated CDN</li>
+            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Commercial indemnity</li>
           </ul>
-          <button class="btn btn-ghost btn-block buy" data-open="signup" data-plan="enterprise">Choose Enterprise</button>
+          <button class="btn btn--outlined btn--block buy" data-open="signup" data-plan="enterprise">Choose Enterprise</button>
         </div>
       </div>
-      <p class="pricing-note">All plans billed monthly, cancel anytime · 14-day money-back guarantee · VAT added where applicable.</p>
-    </div>
-  </section>
-
-  <!-- ============ FINAL CTA ============ -->
-  <section>
-    <div class="wrap">
-      <div class="finalcta">
-        <h2>Ship club identity this week</h2>
-        <p>Subscribe, grab your API key, and get instant access to every crest in the library. No sales call, no licensing lawyers.</p>
-        <div class="hero-cta">
-          <button class="btn btn-primary" data-open="signup" data-plan="growth">Get API access →</button>
-          <span class="signin btn btn-ghost" data-open="signin">I already have an account</span>
-        </div>
-      </div>
+      <p class="pricing-note">14-day money-back guarantee · VAT added where applicable.</p>
     </div>
   </section>
 </main>
@@ -600,30 +385,25 @@ footer{ border-top:1px solid var(--md-outline-variant); padding:44px 0 40px; col
 <footer>
   <div class="wrap">
     <div class="foot-grid">
-      <div class="brand" style="font-size:16px;">
-        <svg class="logo" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:26px;height:26px;">
-          <path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#16C172" stroke="white" stroke-width="1.5"/>
-          <path d="M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V16.5V1.5Z" fill="white" fill-opacity="0.2"/>
+      <div class="brand" style="font-size:15px;">
+        <svg class="logo" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:24px;height:24px;">
+          <path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0F6B41" stroke="white" stroke-width="1.5"/>
         </svg>
         Footy Badge API
       </div>
-      <div>© <span id="year"></span> Footy Badge API · Built for sports &amp; betting products</div>
+      <div>© <span id="year"></span> Footy Badge API</div>
     </div>
-    <p class="foot-legal">
-      Footy Badge API supplies original, stylised crest artwork intended as a licence-free alternative to official club logos. Badges are generated designs recoloured from publicly known club colours and are not affiliated with, endorsed by, or licensed from any club, league or governing body. Club names are used for identification only. This is a demonstration product.
-    </p>
+    <p class="foot-legal">Original, stylised crest artwork offered as a licence-free alternative to official club logos. Not affiliated with, endorsed by, or licensed from any club, league or governing body; club names are used for identification only. Demonstration product.</p>
   </div>
 </footer>
 
-<!-- ============ MODAL ============ -->
+<!-- DIALOG -->
 <div class="overlay" id="overlay">
   <div class="modal" role="dialog" aria-modal="true">
     <div class="modal-head">
       <div class="mrow">
         <h3 id="modal-title">Create your account</h3>
-        <button class="x" id="modal-close" aria-label="Close">
-          <svg width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-        </button>
+        <button class="x" id="modal-close" aria-label="Close"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
       </div>
       <p class="msub" id="modal-sub">Subscribe to unlock the full badge library and your API key.</p>
     </div>
@@ -644,10 +424,7 @@ footer{ border-top:1px solid var(--md-outline-variant); padding:44px 0 40px; col
         </div>
 
         <div class="card-block" id="card-block">
-          <div class="cb-head">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
-            Payment details
-          </div>
+          <div class="cb-head"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg> Payment details</div>
           <div class="field" style="margin-bottom:12px;">
             <input type="text" id="f-card" placeholder="Card number" inputmode="numeric" autocomplete="off">
           </div>
@@ -658,16 +435,14 @@ footer{ border-top:1px solid var(--md-outline-variant); padding:44px 0 40px; col
         </div>
 
         <div class="demo-note">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
-          <span>This is a demonstration. No payment is processed and nothing you type leaves your browser — submitting simply unlocks the demo library.</span>
+          <svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          <span>Demonstration only — no payment is processed and nothing you type leaves your browser. Submitting unlocks the demo library.</span>
         </div>
 
-        <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Subscribe &amp; unlock library</button>
+        <button type="submit" class="btn btn--filled btn--block" id="submit-btn">Subscribe &amp; unlock library</button>
       </form>
 
-      <p class="modal-foot" id="modal-foot">
-        Already subscribed? <a data-mode="signin">Sign in instead</a>
-      </p>
+      <p class="modal-foot" id="modal-foot">Already subscribed? <a data-mode="signin">Sign in instead</a></p>
     </div>
   </div>
 </div>
@@ -745,33 +520,36 @@ footer{ border-top:1px solid var(--md-outline-variant); padding:44px 0 40px; col
   function hexGlow(hex){
     var h = hex.replace('#',''); if(h.length===3){ h=h.split('').map(function(x){return x+x;}).join(''); }
     var r=parseInt(h.slice(0,2),16), g=parseInt(h.slice(2,4),16), b=parseInt(h.slice(4,6),16);
-    // brighten very dark crests so the glow still reads
     if(r+g+b < 120){ r=Math.min(255,r+60); g=Math.min(255,g+120); b=Math.min(255,b+90); }
-    return 'rgba(' + r + ',' + g + ',' + b + ',.30)';
+    return 'rgba(' + r + ',' + g + ',' + b + ',.28)';
   }
   paintHero(0, true);
   var heroTimer = setInterval(function(){
     idx = (idx + 1) % CLUBS.length;
     paintHero(idx, false);
   }, 2600);
-  // click a dot to jump
   heroDots.addEventListener('click', function(e){
     var i = Array.prototype.indexOf.call(dots, e.target);
     if(i>=0){ clearInterval(heroTimer); idx=i; paintHero(i,false);
       heroTimer = setInterval(function(){ idx=(idx+1)%CLUBS.length; paintHero(idx,false); }, 2600); }
   });
 
-  /* ---- marquees ---- */
-  function fillMarquee(el){
+  /* ---- marquee ---- */
+  (function(){
+    var el = document.getElementById('marquee');
+    if(!el) return;
     var html = '';
-    var loop = CLUBS.concat(CLUBS); // duplicate for seamless scroll
-    loop.forEach(function(c,i){
-      html += '<div class="m-badge" title="' + c.s + '">' + badgeSVG(c, 'm' + (el.id) + i) + '</div>';
+    CLUBS.concat(CLUBS).forEach(function(c,i){
+      html += '<div class="m-badge" title="' + c.s + '">' + badgeSVG(c, 'm' + i) + '</div>';
     });
     el.innerHTML = html;
-  }
-  fillMarquee(document.getElementById('marquee'));
-  fillMarquee(document.getElementById('marquee2'));
+  })();
+
+  /* ---- app bar elevation on scroll ---- */
+  var appbar = document.getElementById('appbar');
+  window.addEventListener('scroll', function(){
+    appbar.classList.toggle('scrolled', window.scrollY > 8);
+  }, {passive:true});
 
   /* ---- modal / access flow ---- */
   var overlay   = document.getElementById('overlay');
@@ -797,14 +575,14 @@ footer{ border-top:1px solid var(--md-outline-variant); padding:44px 0 40px; col
     if(plan && PLANS[plan]) currentPlan = plan;
     if(mode === 'signin'){
       mTitle.textContent = 'Sign in';
-      mSub.textContent = 'Welcome back — sign in to open your badge library.';
+      mSub.textContent = 'Welcome back — sign in to open your library.';
       planPick.style.display = 'none';
       cardBlock.style.display = 'none';
       submitBtn.textContent = 'Sign in & open library';
       modalFoot.innerHTML = 'Need an account? <a data-mode="signup">Start a subscription</a>';
     } else {
       mTitle.textContent = 'Create your account';
-      mSub.textContent = 'Subscribe to unlock the full badge library and your API key.';
+      mSub.textContent = 'Subscribe to unlock the full library and your API key.';
       planPick.style.display = 'flex';
       cardBlock.style.display = 'block';
       ppName.innerHTML = PLANS[currentPlan].name + ' <span>· ' + PLANS[currentPlan].price + '</span>';
