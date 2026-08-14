@@ -71,7 +71,14 @@ No build step and no network access — the club data is bundled in `ui.html`.
 - `ui.html` — plugin UI with the embedded club dataset (login, search, builder)
 
 ## Updating the club data
-The dataset is inlined into `ui.html` (the `const CLUBS = [...]` array). To
-refresh it from the master library, re-extract the slim records
-(`s, c, lg, sf, ss, sh, bs`) from `library.html`'s `window.DATA` and replace
-that array.
+The plugin uses two copies of the dataset: the live `clubs-api.json` (served
+by Vercel) and the bundled fallback array inside `ui.html`. Regenerate both
+from the master `library.html` in one command:
+
+```bash
+cd figma-plugin && npm run sync     # or: python3 scripts/sync-plugin-data.py
+```
+
+Then commit `clubs-api.json` and `figma-plugin/ui.html`. The live copy is
+picked up automatically on next login (no re-install); the bundled copy keeps
+the plugin working offline.

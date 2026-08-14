@@ -1,0 +1,9 @@
+{
+  "name": "footy-badge-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Figma plugin for the Footy Badge library — search & add crests, build component sets.",
+  "scripts": {
+    "sync": "python3 ../scripts/sync-plugin-data.py"
+  }
+}
