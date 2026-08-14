@@ -90,6 +90,47 @@ figma.ui.onmessage = async function (msg) {
       figma.ui.postMessage({ type: 'done', message: 'Built “' + set.name + '” — ' + items.length + ' variants' });
       return;
     }
+
+    if (msg.type === 'build-many') {
+      var groups = msg.groups || [];
+      if (!groups.length) { figma.notify('Nothing to build'); return; }
+      figma.notify('Building ' + groups.length + ' component sets…');
+      var origin = figma.viewport.center;
+      var cursorY = Math.round(origin.y);
+      var x0 = Math.round(origin.x);
+      var builtSets = 0, totalComps = 0, madeSets = [];
+      for (var g = 0; g < groups.length; g++) {
+        var gItems = groups[g].items || [];
+        if (!gItems.length) continue;
+        var gComps = [];
+        for (var k = 0; k < gItems.length; k++) {
+          gComps.push(makeComponent('Team=' + gItems[k].name, gItems[k].svg));
+        }
+        var gset = figma.combineAsVariants(gComps, figma.currentPage);
+        gset.name = groups[g].label || 'Footy Badges';
+        try {
+          gset.layoutMode = 'HORIZONTAL';
+          gset.layoutWrap = 'WRAP';
+          gset.primaryAxisSizingMode = 'AUTO';
+          gset.counterAxisSizingMode = 'AUTO';
+          gset.itemSpacing = 20;
+          gset.counterAxisSpacing = 20;
+          gset.paddingLeft = gset.paddingRight = gset.paddingTop = gset.paddingBottom = 28;
+          gset.maxWidth = 900;
+        } catch (e) {}
+        gset.x = x0;
+        gset.y = cursorY;
+        cursorY += Math.round(gset.height) + 60;
+        builtSets++; totalComps += gItems.length; madeSets.push(gset);
+      }
+      if (madeSets.length) {
+        figma.currentPage.selection = madeSets;
+        figma.viewport.scrollAndZoomIntoView(madeSets);
+      }
+      figma.notify('Built ' + builtSets + ' sets · ' + totalComps + ' badges');
+      figma.ui.postMessage({ type: 'done', message: 'Built ' + builtSets + ' component sets (' + totalComps + ' badges)' });
+      return;
+    }
   } catch (err) {
     var m = (err && err.message) ? err.message : String(err);
     figma.notify('Error: ' + m, { error: true });

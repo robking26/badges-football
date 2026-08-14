@@ -36,13 +36,23 @@ No build step and no network access — the club data is bundled in `ui.html`.
   instead of a plain frame.
 
 **Component set (the library)**
-- Open the **Component set** tab, pick a division (e.g. *England — Premier
-  League*), and click **Build component set**.
-- The plugin creates one component per club and combines them into a single
-  **component set** with a **`Team`** variant property.
-- Select any instance of that set and you get a **`Team` dropdown in the
-  right-hand panel** to switch between clubs. (You can also use Figma's
-  instance-swap on the individual components.)
+- Open the **Component set** tab, pick a **Country** and **Division**, then:
+  - **Build this division** — one component set for that division, or
+  - **Build all divisions in this country** — every division for the country
+    in one go, each as its own component set stacked down the page.
+- Each set has a **`Team`** variant property: select any instance and you get
+  a **`Team` dropdown in the right-hand panel** to switch between clubs. (You
+  can also use Figma's instance-swap on the individual components.)
+- Large countries (e.g. Germany ≈ 700 clubs) can take a moment to build.
+
+**Live vs bundled data**
+- On login the plugin fetches the latest dataset from
+  `https://badges-football.vercel.app/clubs-api.json`. A status line under the
+  tabs shows **“Live data · N clubs”** when it succeeds.
+- If the fetch is blocked/offline it silently falls back to the dataset
+  **bundled in `ui.html`**, shown as **“Bundled data · N clubs”**, so the
+  plugin always works. Change `API_URL` in `ui.html` if you host the JSON
+  elsewhere.
 
 ### Publishing as a Team Library
 1. Build the component set(s) you want in a Figma file.
