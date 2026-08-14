@@ -1,6 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
+  "rewrites": [
+    { "source": "/v1", "destination": "/api" },
+    { "source": "/v1/clubs", "destination": "/api/clubs" },
+    { "source": "/v1/club/:slug", "destination": "/api/club/:slug" },
+    { "source": "/v1/badge/:slug", "destination": "/api/badge/:slug" }
+  ],
   "headers": [
     {
       "source": "/clubs-api.json",

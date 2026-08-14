@@ -410,10 +410,11 @@ footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-vari
         </div>
         <div class="feature-visual">
           <div class="codecard">
-            <div class="cbar"><span class="method">GET</span> <span class="u">api.footybadge.io/v1/badge/arsenal-fc.svg</span></div>
+            <div class="cbar"><span class="method">GET</span> <span class="u">badges-football.vercel.app/v1/badge/arsenal-fc.svg</span></div>
             <div class="cbody">
-<span class="muted"># authenticated request</span><br>
-Authorization: Bearer <span class="key">sk_live_••••</span><br>
+<span class="muted"># live endpoint — try the demo key</span><br>
+curl <span class="url">.../v1/badge/arsenal-fc.svg?size=64</span> \<br>
+&nbsp;&nbsp;-H <span class="key">"Authorization: Bearer demo"</span><br>
 <br>
 <span class="ok">200 OK</span> <span class="muted">· content-type: image/svg+xml</span><br>
 <span class="muted">&lt;svg viewBox="0 0 18 18" …&gt;&lt;/svg&gt;</span>
