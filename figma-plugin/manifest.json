@@ -6,7 +6,7 @@
   "ui": "ui.html",
   "editorType": ["figma"],
   "networkAccess": {
-    "allowedDomains": ["https://badges-football.vercel.app"],
+    "allowedDomains": ["https://badges.football", "https://badges-football.vercel.app"],
     "reasoning": "Fetches the latest club dataset from the hosted Footy Badge library; falls back to bundled data when offline."
   }
 }

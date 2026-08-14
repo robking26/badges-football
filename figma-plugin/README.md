@@ -54,7 +54,7 @@ No build step and no network access — the club data is bundled in `ui.html`.
 
 **Live vs bundled data**
 - On login the plugin fetches the latest dataset from
-  `https://badges-football.vercel.app/clubs-api.json`. A status line under the
+  `https://badges.football/clubs-api.json`. A status line under the
   tabs shows **“Live data · N clubs”** when it succeeds.
 - If the fetch is blocked/offline it silently falls back to the dataset
   **bundled in `ui.html`**, shown as **“Bundled data · N clubs”**, so the

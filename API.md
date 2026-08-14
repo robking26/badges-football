@@ -4,7 +4,7 @@ Licence-free football club crests as **SVG**, served from Vercel serverless
 functions. External sites and apps call it to render club badges without
 licensing official logos.
 
-- **Base URL:** `https://badges-football.vercel.app`
+- **Base URL:** `https://badges.football` (the `badges-football.vercel.app` deployment URL also works)
 - **Versioned path:** `/v1/...` (rewrites to `/api/...`)
 - **Format:** SVG (`image/svg+xml`) — scales losslessly to any size
 - **CORS:** enabled (`Access-Control-Allow-Origin: *`) so browsers/apps can fetch or `<img>`-embed
@@ -53,18 +53,18 @@ Returns name, country, league, colours and ready-made SVG URLs at common sizes.
 
 **HTML embed**
 ```html
-<img src="https://badges-football.vercel.app/v1/badge/fc-barcelona.svg?key=demo&size=48" alt="Barcelona" width="48" height="48">
+<img src="https://badges.football/v1/badge/fc-barcelona.svg?key=demo&size=48" alt="Barcelona" width="48" height="48">
 ```
 
 **curl**
 ```bash
-curl "https://badges-football.vercel.app/v1/badge/inter-milan.svg?size=128" \
+curl "https://badges.football/v1/badge/inter-milan.svg?size=128" \
   -H "Authorization: Bearer demo" -o inter.svg
 ```
 
 **fetch (JS)**
 ```js
-const r = await fetch('https://badges-football.vercel.app/v1/clubs?q=rangers', {
+const r = await fetch('https://badges.football/v1/clubs?q=rangers', {
   headers: { 'x-api-key': 'demo' }
 });
 const { results } = await r.json();
