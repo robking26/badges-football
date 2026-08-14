@@ -979,7 +979,7 @@ window.DATA = [{"i":0,"s":"1.FC Saarbrücken","l":"1.Fußball-Club Saarbrücken 
 
 /* ---------------- Account chip (plan badge + sign out) ---------------- */
 (function(){
-  const PLAN_NAMES = { starter:'Starter', growth:'Growth', enterprise:'Enterprise' };
+  const PLAN_NAMES = { starter:'Starter', growth:'Growth', enterprise:'Enterprise', full:'Full library' };
   let access = null;
   try{ access = JSON.parse(localStorage.getItem('fba_access') || 'null'); }catch(e){}
   const planEl = document.getElementById('account-plan');
