@@ -1,0 +1,9 @@
+{
+  "name": "Footy Badge Kit",
+  "id": "footy-badge-kit-2026",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "networkAccess": { "allowedDomains": ["none"] }
+}
