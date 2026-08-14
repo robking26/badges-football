@@ -29,9 +29,14 @@ No build step and no network access — the club data is bundled in `ui.html`.
 
 ## Using it
 
+**Import size**
+- A **Size** selector (**16 / 20 / 24 / 32 px**, default 24) sits under the
+  tabs and applies to everything you insert — both single adds and the
+  components in a built set.
+
 **Search & add**
-- Type a club name, click a result — its crest is added to the canvas,
-  centred in the viewport and selected.
+- Type a club name, click a result — its crest is added to the canvas at the
+  chosen size, centred in the viewport and selected.
 - Tick **“Add as a component”** to insert it as a reusable component
   instead of a plain frame.
 

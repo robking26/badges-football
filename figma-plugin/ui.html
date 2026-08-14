@@ -55,6 +55,12 @@
   .empty{ color:var(--muted); text-align:center; padding:24px; }
   .opt{ display:flex; align-items:center; gap:6px; margin-top:10px; color:var(--muted); }
   .opt input{ width:auto; }
+  .sizebar{ display:flex; align-items:center; gap:8px; padding:8px 12px 2px; }
+  .sizebar .lbl{ color:var(--muted); font-weight:600; }
+  .seg{ display:inline-flex; border:1px solid var(--border); border-radius:8px; overflow:hidden; }
+  .seg button{ background:var(--bg); color:var(--text); padding:5px 11px; border-radius:0; border-right:1px solid var(--border); font-weight:600; }
+  .seg button:last-child{ border-right:none; }
+  .seg button.on{ background:var(--brand); color:var(--on-brand); }
   .toast{ position:fixed; left:12px; right:12px; bottom:12px; background:var(--brand); color:#fff; padding:9px 12px; border-radius:8px; font-weight:600; opacity:0; transform:translateY(8px); transition:.2s; pointer-events:none; }
   .toast.show{ opacity:1; transform:none; }
 </style>
@@ -85,6 +91,16 @@
     <button class="tab" data-tab="library">Component set</button>
   </div>
   <div class="hint" id="src-status" style="padding:2px 12px 0;"></div>
+  <div class="sizebar">
+    <span class="lbl">Size</span>
+    <div class="seg" id="size-seg">
+      <button data-size="16">16</button>
+      <button data-size="20">20</button>
+      <button data-size="24" class="on">24</button>
+      <button data-size="32">32</button>
+    </div>
+    <span class="lbl" style="font-weight:400;">px</span>
+  </div>
 
   <div class="pane" id="pane-search">
     <input id="q" placeholder="Search 2,950 clubs by name…" autocomplete="off">
@@ -174,6 +190,15 @@
   $('#u').addEventListener('keydown', e=>{ if(e.key==='Enter') $('#p').focus(); });
   $('#signout').addEventListener('click', ()=>{ post({type:'logout'}); $('#u').value=''; $('#p').value=''; $('#login-error').classList.remove('show'); showLogin(); });
 
+  /* ---------- import size ---------- */
+  let currentSize = 24;
+  const seg = $('#size-seg');
+  seg.addEventListener('click', e=>{
+    const btn = e.target.closest('button[data-size]'); if(!btn) return;
+    currentSize = +btn.dataset.size;
+    Array.prototype.forEach.call(seg.children, b=>b.classList.toggle('on', b===btn));
+  });
+
   /* ---------- tabs ---------- */
   document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click', ()=>{
     document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
@@ -204,7 +229,7 @@
   $('#results').addEventListener('click', e=>{
     const item = e.target.closest('.item'); if(!item) return;
     const c = CLUBS[+item.dataset.i];
-    post({ type:'add-badge', name:c.s, svg:badgeSVG(c, slug(c.s), 128), asComponent: $('#asComp').checked });
+    post({ type:'add-badge', name:c.s, svg:badgeSVG(c, slug(c.s), currentSize), asComponent: $('#asComp').checked });
   });
 
   /* ---------- data source: live with bundled fallback ---------- */
@@ -248,7 +273,7 @@
     const n=((BYC[c]||{})[l]||[]).length;
     $('#build-note').textContent = n>80 ? ('Heads up: '+n+' variants — large sets can take a moment to build.') : (n+' variants will be created.');
   }
-  function itemsFor(clubs){ return clubs.map(c=>({ name:c.s, svg:badgeSVG(c, slug(c.s), 128) })); }
+  function itemsFor(clubs){ return clubs.map(c=>({ name:c.s, svg:badgeSVG(c, slug(c.s), currentSize) })); }
   $('#country').addEventListener('change', fillDivisions);
   $('#division').addEventListener('change', updNote);
   $('#build').addEventListener('click', ()=>{
