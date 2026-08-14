@@ -24,6 +24,17 @@ confirmed and categorisation matters most.
 > — flagged with the amber "heuristic" confidence dot — since authoritative
 > rosters/colours for those tiers can't be sourced in this environment.
 
+> **Data source found — openfootball.** The public-domain
+> [openfootball](https://github.com/openfootball) project is reachable through
+> the session's git proxy (direct web fetch is blocked, but `git clone` of
+> public repos works). Its 2025/26 datasets now back the top-5 league
+> countries' tiers: **Spain 1–2, Germany 1–3, Italy 1–2, France 1–2**
+> (England 1–4 already built). Rosters are authoritative for 2025/26;
+> openfootball has no tier-3 file for Spain (Primera Federación), Italy (Serie C)
+> or France (National), and 2026/27 lower tiers aren't published yet, so those
+> stop at tier 2. Club colours for newly-added clubs are real where known, else
+> approximate. Dataset is now ~2,925 clubs.
+
 ## Method & confidence
 
 Direct access to football websites is blocked by this environment's egress
