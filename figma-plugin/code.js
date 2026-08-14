@@ -68,8 +68,8 @@ figma.ui.onmessage = async function (msg) {
       figma.notify('Building ' + items.length + ' badges…');
       var comps = [];
       for (var i = 0; i < items.length; i++) {
-        // "Team=<club>" gives the set a "Team" variant property
-        comps.push(makeComponent('Team=' + items[i].name, items[i].svg));
+        // items[i].variant is "Team=<club>, Size=<n>" -> Team + Size variant properties
+        comps.push(makeComponent(items[i].variant || ('Team=' + items[i].name), items[i].svg));
       }
       var set = figma.combineAsVariants(comps, figma.currentPage);
       set.name = msg.label || 'Footy Badges';
@@ -104,7 +104,7 @@ figma.ui.onmessage = async function (msg) {
         if (!gItems.length) continue;
         var gComps = [];
         for (var k = 0; k < gItems.length; k++) {
-          gComps.push(makeComponent('Team=' + gItems[k].name, gItems[k].svg));
+          gComps.push(makeComponent(gItems[k].variant || ('Team=' + gItems[k].name), gItems[k].svg));
         }
         var gset = figma.combineAsVariants(gComps, figma.currentPage);
         gset.name = groups[g].label || 'Footy Badges';

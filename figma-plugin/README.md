@@ -45,10 +45,12 @@ No build step and no network access — the club data is bundled in `ui.html`.
   - **Build this division** — one component set for that division, or
   - **Build all divisions in this country** — every division for the country
     in one go, each as its own component set stacked down the page.
-- Each set has a **`Team`** variant property: select any instance and you get
-  a **`Team` dropdown in the right-hand panel** to switch between clubs. (You
-  can also use Figma's instance-swap on the individual components.)
-- Large countries (e.g. Germany ≈ 700 clubs) can take a moment to build.
+- Each set is built at **all four sizes (16/20/24/32 px)**, giving two variant
+  properties: **`Team`** and **`Size`**. Select any instance and you get
+  **`Team` and `Size` dropdowns in the right-hand panel** to switch club and
+  size. (You can also use Figma's instance-swap on the individual components.)
+- Because every club is built × 4 sizes, sets are 4× the club count
+  (e.g. a 24-club division = 96 variants) — large countries can take a moment.
 
 **Live vs bundled data**
 - On login the plugin fetches the latest dataset from

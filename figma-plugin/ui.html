@@ -191,7 +191,8 @@
   $('#signout').addEventListener('click', ()=>{ post({type:'logout'}); $('#u').value=''; $('#p').value=''; $('#login-error').classList.remove('show'); showLogin(); });
 
   /* ---------- import size ---------- */
-  let currentSize = 24;
+  const SIZES = [16, 20, 24, 32];   // component sets build every size as a Size variant
+  let currentSize = 24;             // single "Search & add" imports use the selected size
   const seg = $('#size-seg');
   seg.addEventListener('click', e=>{
     const btn = e.target.closest('button[data-size]'); if(!btn) return;
@@ -270,17 +271,25 @@
   }
   function updNote(){
     const c=$('#country').value, l=$('#division').value;
-    const n=((BYC[c]||{})[l]||[]).length;
-    $('#build-note').textContent = n>80 ? ('Heads up: '+n+' variants — large sets can take a moment to build.') : (n+' variants will be created.');
+    const n=((BYC[c]||{})[l]||[]).length, v=n*SIZES.length;
+    $('#build-note').textContent = n+' clubs × '+SIZES.length+' sizes = '+v+' variants'+(v>120?' — large sets can take a moment.':'.');
   }
-  function itemsFor(clubs){ return clubs.map(c=>({ name:c.s, svg:badgeSVG(c, slug(c.s), currentSize) })); }
+  // one component per club PER SIZE -> a set with Team + Size variant properties
+  function itemsFor(clubs){
+    const out=[];
+    clubs.forEach(c=>{ SIZES.forEach(sz=>{
+      out.push({ variant:'Team='+c.s+', Size='+sz, svg:badgeSVG(c, slug(c.s)+'-'+sz, sz) });
+    }); });
+    return out;
+  }
   $('#country').addEventListener('change', fillDivisions);
   $('#division').addEventListener('change', updNote);
   $('#build').addEventListener('click', ()=>{
     const c=$('#country').value, l=$('#division').value; const clubs=(BYC[c]||{})[l]||[];
     if(!clubs.length) return;
-    post({ type:'build-variants', label:'Footy Badges — '+c+' — '+l, items:itemsFor(clubs) });
-    toast('Building '+clubs.length+' badges…');
+    const items=itemsFor(clubs);
+    post({ type:'build-variants', label:'Footy Badges — '+c+' — '+l, items });
+    toast('Building '+items.length+' variants…');
   });
   $('#build-all').addEventListener('click', ()=>{
     const c=$('#country').value; const lgs=divOrder(c);
