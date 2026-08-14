@@ -15,6 +15,15 @@ confirmed and categorisation matters most.
 > now 2,759 clubs. The wider gaps in §"Systemic findings" (full lower divisions,
 > other countries, reserve/youth entries) are **not** yet addressed.
 
+> **England pyramid (added later): built out to 24 clubs per tier, down to Step 5.**
+> Championship, League One, League Two, National League, National League North,
+> National League South and Non-League Steps 3–5 are now 24 clubs each (existing
+> clubs recategorised where present; the rest added as placeholders). Dataset is
+> now 2,900 clubs. Upper tiers (to National League) use real 2025/26–26/27
+> membership; Steps 3–5 are best-effort real club names with approximate colours
+> — flagged with the amber "heuristic" confidence dot — since authoritative
+> rosters/colours for those tiers can't be sourced in this environment.
+
 ## Method & confidence
 
 Direct access to football websites is blocked by this environment's egress
