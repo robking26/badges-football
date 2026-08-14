@@ -124,9 +124,35 @@
       '<stop offset="1" stop-color="'+c.bs+'" stop-opacity="0.2"/></linearGradient></defs></svg>';
   }
   function post(m){ parent.postMessage({ pluginMessage: m }, '*'); }
-  async function sha256hex(str){
-    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
-    return Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,'0')).join('');
+  // Pure-JS SHA-256 (Figma's plugin iframe is a null-origin sandbox where
+  // crypto.subtle is unavailable, so we can't rely on the Web Crypto API).
+  function sha256hex(ascii){
+    function rr(v,a){ return (v>>>a) | (v<<(32-a)); }
+    var mp=Math.pow, maxWord=mp(2,32), i, j, result='';
+    var words=[], bitLen=ascii.length*8;
+    var hash=sha256hex.h=sha256hex.h||[], k=sha256hex.k=sha256hex.k||[], pc=k.length, comp={};
+    for(var cand=2; pc<64; cand++){
+      if(!comp[cand]){
+        for(i=0;i<313;i+=cand){ comp[i]=cand; }
+        hash[pc]=(mp(cand,.5)*maxWord)|0; k[pc++]=(mp(cand,1/3)*maxWord)|0;
+      }
+    }
+    ascii+='\x80'; while(ascii.length%64-56) ascii+='\x00';
+    for(i=0;i<ascii.length;i++){ j=ascii.charCodeAt(i); if(j>>8) return; words[i>>2]|=j<<((3-i)%4)*8; }
+    words[words.length]=((bitLen/maxWord)|0); words[words.length]=(bitLen);
+    for(j=0;j<words.length;){
+      var w=words.slice(j,j+=16), old=hash; hash=hash.slice(0,8);
+      for(i=0;i<64;i++){
+        var w15=w[i-15],w2=w[i-2],a=hash[0],e=hash[4];
+        var t1=hash[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]
+          +(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]+(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+        var t2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+        hash=[(t1+t2)|0].concat(hash); hash[4]=(hash[4]+t1)|0;
+      }
+      for(i=0;i<8;i++){ hash[i]=(hash[i]+old[i])|0; }
+    }
+    for(i=0;i<8;i++){ for(j=3;j+1;j--){ var b=(hash[i]>>(j*8))&255; result+=((b<16)?0:'')+b.toString(16); } }
+    return result;
   }
   let toastT;
   function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove('show'),1800); }
@@ -135,11 +161,13 @@
   function showApp(){ $('#login').classList.add('hidden'); $('#app').classList.remove('hidden'); rebuild(); loadLive(); }
   function showLogin(){ $('#app').classList.add('hidden'); $('#login').classList.remove('hidden'); $('#u').focus(); }
 
-  async function trySignin(){
-    const u = $('#u').value.trim().toLowerCase();
-    const h = await sha256hex($('#p').value);
-    if(u === 'admin' && h === PW_HASH){ post({type:'set-auth'}); showApp(); }
-    else { $('#login-error').classList.add('show'); $('#p').select(); }
+  function trySignin(){
+    try{
+      const u = $('#u').value.trim().toLowerCase();
+      const h = sha256hex($('#p').value);
+      if(u === 'admin' && h === PW_HASH){ post({type:'set-auth'}); showApp(); return; }
+    }catch(e){ /* fall through to error */ }
+    $('#login-error').classList.add('show'); $('#p').select();
   }
   $('#signin').addEventListener('click', trySignin);
   $('#p').addEventListener('keydown', e=>{ if(e.key==='Enter') trySignin(); });
