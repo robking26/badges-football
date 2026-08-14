@@ -6,6 +6,15 @@
 Spain, Germany, France, Scotland). These are where 26/27 membership is
 confirmed and categorisation matters most.
 
+> **Status: applied.** All top-flight re-categorisations below have been made
+> in the dataset, and placeholder entries (recoloured shields in each club's
+> real colours) were created for the missing clubs — RB Leipzig, SV Elversberg,
+> RCD Espanyol, CA Osasuna, Deportivo La Coruña, OGC Nice, Stade Brestois,
+> RC Strasbourg, AJ Auxerre, FC Lorient, Paris FC, ES Troyes AC, Le Mans FC,
+> Bolton Wanderers (Stade Rennais already existed and was re-tagged). Dataset is
+> now 2,759 clubs. The wider gaps in §"Systemic findings" (full lower divisions,
+> other countries, reserve/youth entries) are **not** yet addressed.
+
 ## Method & confidence
 
 Direct access to football websites is blocked by this environment's egress
