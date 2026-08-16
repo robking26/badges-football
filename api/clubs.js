@@ -1,12 +1,12 @@
 /* GET /api/clubs  (also /v1/clubs)
    Search / list clubs. Params: ?q= ?country= ?league= ?limit= ?offset= ?key= */
-const { CLUBS, slugify, baseUrl, requireKey, cors } = require('../lib/badges');
+const { CLUBS, slugify, baseUrl, authorize, cors } = require('../lib/badges');
 const { idOf, providerIdsFor } = require('../lib/providers');
 
-module.exports = (req, res) => {
+module.exports = async (req, res) => {
   cors(res);
   if (req.method === 'OPTIONS') { res.status(204).end(); return; }
-  if (!requireKey(req, res)) return;
+  if (!(await authorize(req, res))) return;
 
   const q = (req.query.q || '').toString().toLowerCase();
   const country = (req.query.country || '').toString().toLowerCase();

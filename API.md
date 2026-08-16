@@ -28,10 +28,47 @@ Every data/image endpoint needs an API key. Pass it any of three ways:
 | Header | `x-api-key: YOUR_KEY` |
 | Bearer | `Authorization: Bearer YOUR_KEY` |
 
-- **Public demo key:** `demo` (works out of the box for testing).
-- **Real keys:** set `FBA_API_KEYS` in the Vercel project env (comma-separated).
-  Set `FBA_DISABLE_DEMO=1` to turn off the `demo` key in production.
+- **Per-customer keys.** Each customer gets their own key, with its own plan,
+  rate limit and daily quota. A key identifies the customer for metering; there
+  is no shared production key.
+- **Public demo key:** `demo` (works out of the box for testing; heavily rate
+  limited). Disable in production with `FBA_DISABLE_DEMO=1`.
 - For `<img>` embeds (which can't send headers) use the `?key=` query param.
+- Check your own plan and remaining quota any time at
+  [`GET /v1/account`](#get-v1account--your-key-plan--usage).
+
+### Plans & rate limits
+
+Plans set default limits; a key can override `rpm`/`daily` individually
+(`0` = unlimited).
+
+| Plan | Requests/min | Requests/day |
+|---|---|---|
+| `demo` | 30 | 5,000 |
+| `coverage` | 120 | 50,000 |
+| `integration` | 600 | 500,000 |
+| `scale` | 2,000 | unlimited |
+
+Every response carries rate-limit headers:
+
+```
+X-RateLimit-Limit: 600
+X-RateLimit-Remaining: 599
+X-RateLimit-Reset: 1755302400        # unix seconds, start of next window
+```
+
+When a limit is exceeded the API returns **`429`** with a `Retry-After`
+(seconds) header and a JSON body describing the `scope` (`minute` or `day`).
+
+### Issuing & revoking keys (operators)
+
+- Mint a key: `node scripts/gen-key.js --label "Acme" --owner acme --plan integration`
+  — it prints the key and a JSON entry.
+- Add that entry to the `FBA_KEYS_JSON` env var in the Vercel project (a JSON
+  object of `{ "<key>": { label, owner, plan, rpm, daily, active } }`).
+- Revoke by removing the entry or setting `"active": false`.
+- Set `UPSTASH_REDIS_REST_URL` + `UPSTASH_REDIS_REST_TOKEN` to enforce limits
+  and count usage globally across serverless instances (see `.env.example`).
 
 ## Identity model
 
@@ -96,6 +133,17 @@ GET /v1/teams/resolve?provider=opta&team_ids=OPTA-DEMO-BLBR,UNKNOWN&key=demo
 ### `GET /v1/providers` — supported data-provider mappings
 Lists the providers Badges can map from, with a non-affiliation note.
 
+### `GET /v1/account` — your key, plan & usage
+Returns the calling key (masked), its plan, limits and today's usage.
+```
+GET /v1/account?key=demo
+{ "key": "bf_live_…a79b", "label": "Acme Sportsbook", "owner": "acme",
+  "plan": "integration", "active": true,
+  "limits": { "requests_per_minute": 600, "requests_per_day": 500000 },
+  "usage_today": { "used": 42, "remaining": 499958, "resets_at": "…T00:00:00.000Z" },
+  "metering_backend": "upstash" }
+```
+
 ### `GET /v1/clubs` — search / list
 Query: `q` (name contains), `country`, `league`, `limit` (≤500, default 50), `offset`, `key`.
 ```
@@ -145,7 +193,7 @@ img.src = team.assets.svg + '?key=demo&size=48';
 ```
 
 ## Responses & errors
-- `200` success · `400` bad request / unknown provider · `401` missing/invalid key · `404` unknown team · `501` PNG (not enabled) · `204` CORS preflight.
+- `200` success · `400` bad request / unknown provider · `401` missing/invalid/revoked key · `404` unknown team · `429` rate limit exceeded · `501` PNG (not enabled) · `204` CORS preflight.
 - Error bodies are JSON: `{ "error": "...", "message": "..." }`.
 
 ## Notes
@@ -153,8 +201,9 @@ img.src = team.assets.svg + '?key=demo&size=48';
   returns `501`; it can be added later with a rasterizer (e.g. `@resvg/resvg-js`).
 - **Caching:** badges are sent with long cache headers (`s-maxage` for the CDN),
   so repeat requests are served from Vercel's edge.
-- **Rate limiting** is not enforced in this build (would use Vercel KV / Upstash);
-  add it before opening the `demo` key to the public.
+- **Rate limiting & usage** are enforced per key. With Upstash Redis configured
+  they are global across serverless instances; without it, limiting falls back
+  to a best-effort per-instance in-memory counter (fine for low volume / dev).
 - Team data comes from `clubs-api.json`; provider mappings from
   `provider-mappings.json`. Regenerate the team data with
   `python3 scripts/sync-plugin-data.py` when the library changes.

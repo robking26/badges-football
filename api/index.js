@@ -13,10 +13,13 @@ module.exports = (req, res) => {
     teams: CLUBS.length,
     description: 'Independent football team identity as SVG, delivered through one consistent visual system. Resolve teams by slug, canonical Badges ID, or the team IDs your sports-data provider already uses. CORS enabled; SVG scales to any size.',
     auth: {
-      how: 'Pass an API key via ?key=, the x-api-key header, or Authorization: Bearer <key>.',
+      how: 'Pass your API key via ?key=, the x-api-key header, or Authorization: Bearer <key>.',
+      per_customer: 'Each customer has their own key with its own plan, rate limit and daily quota. Check yours at /v1/account.',
+      rate_limit_headers: ['X-RateLimit-Limit', 'X-RateLimit-Remaining', 'X-RateLimit-Reset', 'Retry-After (on 429)'],
       demo_key: process.env.FBA_DISABLE_DEMO ? undefined : 'demo'
     },
     endpoints: {
+      account: base + '/v1/account?key=demo',
       list: base + '/v1/clubs?q=blackburn&key=demo',
       team: base + '/v1/club/blackburn-rovers?key=demo',
       badge: base + '/v1/badge/blackburn-rovers.svg?key=demo&size=64',

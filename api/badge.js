@@ -6,13 +6,13 @@
      slug=                  resolve by team slug
      size=8..1024, format=svg|png, key=
 */
-const { requireKey, cors } = require('../lib/badges');
+const { authorize, cors } = require('../lib/badges');
 const { resolveOne, badgeSVG } = require('../lib/providers');
 
-module.exports = (req, res) => {
+module.exports = async (req, res) => {
   cors(res);
   if (req.method === 'OPTIONS') { res.status(204).end(); return; }
-  if (!requireKey(req, res)) return;
+  if (!(await authorize(req, res))) return;
 
   const q = req.query || {};
   const r = resolveOne(q);

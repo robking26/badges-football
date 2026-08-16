@@ -2,13 +2,13 @@
    List the data-provider mappings Badges supports. Provider names identify
    third-party feeds for interoperability only — no affiliation is implied and
    seeded IDs are placeholders. Params: key= */
-const { requireKey, cors } = require('../lib/badges');
+const { authorize, cors } = require('../lib/badges');
 const { providers, STORE } = require('../lib/providers');
 
-module.exports = (req, res) => {
+module.exports = async (req, res) => {
   cors(res);
   if (req.method === 'OPTIONS') { res.status(204).end(); return; }
-  if (!requireKey(req, res)) return;
+  if (!(await authorize(req, res))) return;
 
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
   res.setHeader('Cache-Control', 'public, max-age=600, s-maxage=3600');

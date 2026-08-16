@@ -1,13 +1,13 @@
 /* GET /api/badge/{slug}.svg  (also /v1/badge/{slug}.svg)
    Returns a team crest as SVG. The path segment may be a team slug or a
    canonical Badges ID. Params: ?size=16..1024, ?key= */
-const { BY_SLUG, badgeSVG, requireKey, cors } = require('../../lib/badges');
+const { BY_SLUG, badgeSVG, authorize, cors } = require('../../lib/badges');
 const { BY_ID } = require('../../lib/providers');
 
-module.exports = (req, res) => {
+module.exports = async (req, res) => {
   cors(res);
   if (req.method === 'OPTIONS') { res.status(204).end(); return; }
-  if (!requireKey(req, res)) return;
+  if (!(await authorize(req, res))) return;
 
   let slug = String((req.query && req.query.slug) || '');
   let format = 'svg';

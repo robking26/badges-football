@@ -9,13 +9,13 @@
    Params: key=
    Returns the canonical record incl. providers{} and asset URLs; unmatched
    provider IDs are reported so callers can flag gaps in their coverage. */
-const { baseUrl, requireKey, cors } = require('../../lib/badges');
+const { baseUrl, authorize, cors } = require('../../lib/badges');
 const { resolveOne, resolveProvider, hasProvider, teamRecord } = require('../../lib/providers');
 
-module.exports = (req, res) => {
+module.exports = async (req, res) => {
   cors(res);
   if (req.method === 'OPTIONS') { res.status(204).end(); return; }
-  if (!requireKey(req, res)) return;
+  if (!(await authorize(req, res))) return;
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
 
   const q = req.query || {};
