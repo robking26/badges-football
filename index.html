@@ -670,6 +670,10 @@ GET <span class="url">/v1/badge?provider=opta&amp;team_id=…</span>
     </div>
     <div class="modal-body">
       <form id="contact-form">
+        <div style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true">
+          <label for="c-website">Website</label>
+          <input type="text" id="c-website" name="company_website" tabindex="-1" autocomplete="off">
+        </div>
         <div class="field"><label for="c-email">Work email</label><input type="email" id="c-email" placeholder="you@company.com" required></div>
         <div class="field-row">
           <div class="field"><label for="c-company">Company</label><input type="text" id="c-company" placeholder="Company" required></div>
@@ -825,12 +829,27 @@ GET <span class="url">/v1/badge?provider=opta&amp;team_id=…</span>
       ts: Date.now()
     };
     cSubmit.disabled = true; cSubmit.textContent = 'Sending…';
+    // local copy (fallback if the network request fails)
     try{
       var leads = JSON.parse(localStorage.getItem('fba_leads') || '[]');
       leads.push(lead); localStorage.setItem('fba_leads', JSON.stringify(leads));
     }catch(err){}
     track('contact_submit', { domain: domain, product: lead.product, coverage: lead.coverage, provider: lead.provider, volume: lead.volume });
-    cForm.style.display = 'none'; cFoot.style.display = 'none'; cThanks.style.display = 'block';
+    // send to the lead endpoint (best-effort — thanks shows regardless)
+    var hp = document.getElementById('c-website');
+    var payload = {
+      email: lead.email, company: lead.company, name: lead.name, product: lead.product,
+      coverage: lead.coverage, provider: lead.provider, volume: lead.volume, use: lead.use,
+      company_website: hp ? hp.value : ''
+    };
+    function done(){ cForm.style.display = 'none'; cFoot.style.display = 'none'; cThanks.style.display = 'block'; }
+    try{
+      fetch('/v1/lead', { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify(payload) })
+        .then(function(r){ return r.json().catch(function(){ return {}; }); })
+        .then(function(res){ track('lead_sent', { delivered: !!(res && res.delivered) }); })
+        .catch(function(){ track('lead_send_failed'); })
+        .then(done, done);
+    }catch(err){ done(); }
   });
 
   /* ---- section-view analytics for key sections ---- */

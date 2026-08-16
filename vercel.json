@@ -6,6 +6,7 @@
     { "source": "/v1/clubs", "destination": "/api/clubs" },
     { "source": "/v1/providers", "destination": "/api/providers" },
     { "source": "/v1/account", "destination": "/api/account" },
+    { "source": "/v1/lead", "destination": "/api/lead" },
     { "source": "/v1/teams/resolve", "destination": "/api/teams/resolve" },
     { "source": "/v1/badge", "destination": "/api/badge" },
     { "source": "/v1/club/:slug", "destination": "/api/club/:slug" },

@@ -204,6 +204,10 @@ img.src = team.assets.svg + '?key=demo&size=48';
 - **Rate limiting & usage** are enforced per key. With Upstash Redis configured
   they are global across serverless instances; without it, limiting falls back
   to a best-effort per-instance in-memory counter (fine for low volume / dev).
+  Setup: [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
+- **Contact form** submissions post to `POST /v1/lead` and are emailed via
+  Resend when configured (see `docs/DEPLOYMENT.md`); otherwise the page keeps a
+  local copy. Not part of the authenticated data API.
 - Team data comes from `clubs-api.json`; provider mappings from
   `provider-mappings.json`. Regenerate the team data with
   `python3 scripts/sync-plugin-data.py` when the library changes.
