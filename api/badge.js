@@ -1,0 +1,39 @@
+/* GET /api/badge  (also /v1/badge)
+   Resolve a team by data-provider ID, Badges ID, or slug and return its crest.
+   Params:
+     provider= & team_id=   resolve via a sports-data provider mapping
+     badges_id=             resolve by canonical Badges ID
+     slug=                  resolve by team slug
+     size=8..1024, format=svg|png, key=
+*/
+const { requireKey, cors } = require('../lib/badges');
+const { resolveOne, badgeSVG } = require('../lib/providers');
+
+module.exports = (req, res) => {
+  cors(res);
+  if (req.method === 'OPTIONS') { res.status(204).end(); return; }
+  if (!requireKey(req, res)) return;
+
+  const q = req.query || {};
+  const r = resolveOne(q);
+  if (r.error) {
+    res.setHeader('Content-Type', 'application/json; charset=utf-8');
+    res.status(r.error === 'not_found' ? 404 : 400).json({ error: r.error, message: r.message });
+    return;
+  }
+
+  const format = String(q.format || 'svg').toLowerCase();
+  if (format === 'png') {
+    res.setHeader('Content-Type', 'application/json; charset=utf-8');
+    res.status(501).json({ error: 'not_implemented', message: 'PNG output is not enabled. Use SVG — it scales losslessly via ?size=.' });
+    return;
+  }
+
+  let size = parseInt(q.size, 10);
+  if (!size || size < 8) size = 128;
+  if (size > 1024) size = 1024;
+
+  res.setHeader('Content-Type', 'image/svg+xml; charset=utf-8');
+  res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=604800, immutable');
+  res.status(200).send(badgeSVG(r.club, size));
+};

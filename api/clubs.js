@@ -1,6 +1,7 @@
 /* GET /api/clubs  (also /v1/clubs)
    Search / list clubs. Params: ?q= ?country= ?league= ?limit= ?offset= ?key= */
 const { CLUBS, slugify, baseUrl, requireKey, cors } = require('../lib/badges');
+const { idOf, providerIdsFor } = require('../lib/providers');
 
 module.exports = (req, res) => {
   cors(res);
@@ -22,11 +23,14 @@ module.exports = (req, res) => {
   const base = baseUrl(req);
   const results = list.slice(offset, offset + limit).map(c => {
     const sl = slugify(c.s);
-    return {
-      slug: sl, name: c.s, country: c.c, league: c.lg,
+    const rec = {
+      badges_id: idOf(c), slug: sl, name: c.s, country: c.c, league: c.lg,
       colours: { primary: c.sf, secondary: c.ss, stroke: c.bs },
-      svg: base + '/api/badge/' + sl + '.svg'
+      svg: base + '/v1/badge/' + sl + '.svg'
     };
+    const pv = providerIdsFor(c);
+    if (Object.keys(pv).length) rec.providers = pv;
+    return rec;
   });
 
   res.setHeader('Content-Type', 'application/json; charset=utf-8');

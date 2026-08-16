@@ -1,6 +1,8 @@
 /* GET /api/badge/{slug}.svg  (also /v1/badge/{slug}.svg)
-   Returns a licence-free crest as SVG. Params: ?size=16..1024, ?key= */
+   Returns a team crest as SVG. The path segment may be a team slug or a
+   canonical Badges ID. Params: ?size=16..1024, ?key= */
 const { BY_SLUG, badgeSVG, requireKey, cors } = require('../../lib/badges');
+const { BY_ID } = require('../../lib/providers');
 
 module.exports = (req, res) => {
   cors(res);
@@ -12,10 +14,10 @@ module.exports = (req, res) => {
   const m = slug.match(/\.(svg|png)$/i);
   if (m) { format = m[1].toLowerCase(); slug = slug.slice(0, -m[0].length); }
 
-  const club = BY_SLUG[slug];
+  const club = BY_SLUG[slug] || BY_ID[slug];
   if (!club) {
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
-    res.status(404).json({ error: 'not_found', message: 'No club with slug "' + slug + '". Try /api/clubs?q=… to find slugs.' });
+    res.status(404).json({ error: 'not_found', message: 'No team with slug or badges_id "' + slug + '". Try /v1/clubs?q=… or /v1/teams/resolve.' });
     return;
   }
 

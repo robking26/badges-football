@@ -1,0 +1,16 @@
+{
+  "note": "Maps external sports-data provider team identifiers to canonical Badges teams. Provider names identify third-party data feeds for interoperability only; Badges is not affiliated with, endorsed by, or partnered with any listed provider. The example IDs below are placeholders, not real provider identifiers.",
+  "providers": [
+    { "id": "opta", "name": "Opta", "status": "example", "description": "Example mapping target for an Opta-style feed. Placeholder IDs only." },
+    { "id": "sportradar", "name": "Sportradar", "status": "example", "description": "Example mapping target for a Sportradar-style feed. Placeholder IDs only." },
+    { "id": "statsbomb", "name": "StatsBomb", "status": "example", "description": "Example mapping target for a StatsBomb-style feed. Placeholder IDs only." }
+  ],
+  "mappings": {
+    "opta": {
+      "OPTA-DEMO-BLBR": "blackburn-rovers"
+    },
+    "sportradar": {
+      "SR-DEMO-BLBR": "blackburn-rovers"
+    }
+  }
+}

@@ -4,6 +4,9 @@
   "rewrites": [
     { "source": "/v1", "destination": "/api" },
     { "source": "/v1/clubs", "destination": "/api/clubs" },
+    { "source": "/v1/providers", "destination": "/api/providers" },
+    { "source": "/v1/teams/resolve", "destination": "/api/teams/resolve" },
+    { "source": "/v1/badge", "destination": "/api/badge" },
     { "source": "/v1/club/:slug", "destination": "/api/club/:slug" },
     { "source": "/v1/badge/:slug", "destination": "/api/badge/:slug" }
   ],
