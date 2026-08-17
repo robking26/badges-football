@@ -95,12 +95,81 @@ If you get `"delivered":false`:
 
 ---
 
-## 3. Issuing customer API keys (recap)
+## 3. Client accounts (library + Figma plugin login)
+
+Clients sign in to the **library** and the **Figma plugin** with an
+**email + password**. On success they're handed the **API key** assigned to
+their account — the same key powers the API. One credential, all three surfaces.
+
+### Create an account
 
 ```bash
-node scripts/gen-key.js --label "Acme Sportsbook" --owner acme --plan integration
+node scripts/gen-account.js --email buyer@acme.com --label "Acme Sportsbook" --plan integration
 ```
 
-Add the printed entry to the `FBA_KEYS_JSON` environment variable (a JSON
-object merging all customer keys), then redeploy. Revoke by removing the entry
-or setting `"active": false`. Full details in [`API.md`](../API.md).
+This prints:
+- the **login email + password** to give the client (password auto-generated
+  unless you pass `--password`),
+- their **API key**, and
+- a JSON entry to add to the **`FBA_ACCOUNTS_JSON`** env var (a JSON object
+  merging all client accounts).
+
+Add the entry in Vercel and redeploy. Because the account carries its own key,
+this **also provisions API access** — no separate `FBA_KEYS_JSON` entry needed.
+
+- Passwords are pbkdf2-hashed; only the salt + hash are stored, never plaintext.
+- Revoke a client (all three surfaces at once) by removing their entry or
+  setting `"active": false`.
+- Clients can view/copy their key any time from the **API key** button in the
+  library header.
+
+### Keys without a login (server-to-server only)
+
+If a customer only needs the API (no library/plugin login), mint a bare key
+instead and add it to `FBA_KEYS_JSON`:
+
+```bash
+node scripts/gen-key.js --label "Acme" --owner acme --plan integration
+```
+
+Full API details in [`API.md`](../API.md).
+
+---
+
+## 4. Onboarding a client's provider IDs (Opta, Sportradar, …)
+
+To let a client call `/v1/badge?provider=opta&team_id=<their id>`, badges.football
+must hold the mapping from their provider's team IDs to canonical teams. Those
+IDs are the client's own licensed data — we never fabricate them.
+
+1. Ask the client to export a CSV from their feed with a header row and columns
+   for the provider **id** and team **name** (optionally **country** and
+   **league**, which improve matching):
+
+   ```csv
+   opta_id,team_name,country,league
+   1001,Blackburn Rovers,England,Championship
+   1002,Arsenal FC,England,Premier League
+   ```
+
+2. Dry-run the importer to see what matches:
+
+   ```bash
+   node scripts/import-provider-map.js --provider opta --csv acme-opta.csv
+   ```
+
+   It reports matched / ambiguous / unmatched rows. Add country/league columns
+   to resolve ambiguities; hand-check any unmatched teams.
+
+3. Apply and redeploy:
+
+   ```bash
+   node scripts/import-provider-map.js --provider opta --csv acme-opta.csv --write
+   ```
+
+   This merges the mapping into `provider-mappings.json` and registers the
+   provider. Commit the change and redeploy to publish it.
+
+Clients who'd rather not map by provider ID can instead match once to Badges
+`slug`/`badges_id` values via `/v1/clubs?q=…` — no import needed. See
+[`API.md`](../API.md) for both integration paths.

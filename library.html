@@ -453,16 +453,74 @@ button{ font-family:inherit; touch-action:manipulation; }
 </style>
 </head>
 <body>
-<script>
-/* ---- Access gate: library is unlocked only after "signing up" on the landing page ---- */
-(function(){
-  try{
-    if(!localStorage.getItem('fba_access')){
-      location.replace('index.html?locked=1');
-    }
-  }catch(e){/* if storage unavailable, fail open */}
-})();
-</script>
+<style>
+/* ---- client login gate + account key dialog ---- */
+.login-gate{ position:fixed; inset:0; z-index:2000; display:flex; align-items:center; justify-content:center; padding:24px;
+  background:var(--md-surface, #fdfdf6); }
+.login-gate.hidden{ display:none; }
+.login-card{ width:100%; max-width:380px; background:var(--md-surface-container-low, #f3f4ec); border:1px solid var(--md-outline-variant, #c5c7bd);
+  border-radius:20px; padding:30px 26px; box-shadow:0 10px 30px rgba(0,0,0,.10); }
+.login-brand{ display:flex; align-items:center; gap:9px; font-weight:600; font-size:16px; color:var(--md-on-surface,#1a1c17); margin-bottom:18px; }
+.login-card h1{ font-size:21px; font-weight:500; color:var(--md-on-surface,#1a1c17); margin:0 0 4px; }
+.login-sub{ font-size:14px; color:var(--md-on-surface-variant,#44483d); margin:0 0 18px; }
+.login-card label{ display:block; font-size:13px; font-weight:600; color:var(--md-on-surface-variant,#44483d); margin:12px 0 6px; }
+.login-card input{ width:100%; font:inherit; font-size:15px; color:var(--md-on-surface,#1a1c17); background:var(--md-surface,#fff);
+  border:1px solid var(--md-outline,#75796c); border-radius:10px; padding:12px 13px; outline:none; }
+.login-card input:focus{ border-color:var(--md-primary,#0F6B41); box-shadow:0 0 0 1px var(--md-primary,#0F6B41); }
+.login-card button.primary{ width:100%; margin-top:18px; font:inherit; font-size:15px; font-weight:600; cursor:pointer;
+  color:#fff; background:var(--md-primary,#0F6B41); border:none; border-radius:999px; padding:13px; }
+.login-card button.primary:disabled{ opacity:.6; cursor:default; }
+.login-error{ display:none; color:var(--md-error,#ba1a1a); font-size:13px; margin:12px 0 0; }
+.login-error.show{ display:block; }
+.login-foot{ font-size:13px; color:var(--md-on-surface-variant,#44483d); margin:16px 0 0; text-align:center; }
+.login-foot a{ color:var(--md-primary,#0F6B41); font-weight:600; text-decoration:none; }
+.key-reveal{ margin-top:14px; }
+.key-reveal code{ display:block; font-family:'Roboto Mono',monospace; font-size:13px; word-break:break-all;
+  background:var(--md-surface,#fff); border:1px solid var(--md-outline-variant,#c5c7bd); border-radius:10px; padding:11px 12px; color:var(--md-on-surface,#1a1c17); }
+.account-email{ font-size:12px; color:var(--md-on-surface-variant,#44483d); white-space:nowrap; }
+.account-key-btn{ border:1px solid var(--md-outline,#75796c); background:transparent; color:var(--md-on-surface-variant,#44483d);
+  font:inherit; font-size:13px; font-weight:600; padding:6px 12px; border-radius:999px; cursor:pointer; white-space:nowrap; }
+</style>
+
+<!-- client login gate -->
+<div id="login-gate" class="login-gate">
+  <div class="login-card">
+    <div class="login-brand">
+      <svg width="26" height="26" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0F6B41" stroke="white" stroke-width="1.5"/>
+      </svg>
+      badges.football
+    </div>
+    <h1>Client sign in</h1>
+    <p class="login-sub">Sign in to open the team identity library.</p>
+    <form id="login-form">
+      <label for="login-email">Work email</label>
+      <input id="login-email" type="email" autocomplete="username" placeholder="you@company.com" required>
+      <label for="login-password">Password</label>
+      <input id="login-password" type="password" autocomplete="current-password" placeholder="Password" required>
+      <p id="login-error" class="login-error"></p>
+      <button type="submit" class="primary" id="login-submit">Sign in</button>
+    </form>
+    <p class="login-foot">Don’t have access yet? <a href="index.html#top">Talk to us</a></p>
+  </div>
+</div>
+
+<!-- API key dialog -->
+<div id="apikey-gate" class="login-gate hidden">
+  <div class="login-card">
+    <div class="login-brand">
+      <svg width="26" height="26" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0F6B41" stroke="white" stroke-width="1.5"/>
+      </svg>
+      Your API key
+    </div>
+    <p class="login-sub">Use this key to call the badges.football API from your product. Keep it secret.</p>
+    <div class="key-reveal"><code id="apikey-value">—</code></div>
+    <button type="button" class="primary" id="apikey-copy">Copy key</button>
+    <p class="login-foot"><a href="#" id="apikey-close">Close</a></p>
+  </div>
+</div>
+
 <div id="app">
 
   <header class="topbar">
@@ -496,10 +554,12 @@ button{ font-family:inherit; touch-action:manipulation; }
     <div class="topbar-stats" id="topbar-stats"></div>
 
     <div id="account-chip" style="display:flex;align-items:center;gap:10px;margin-left:auto;padding-left:12px;">
+      <span id="account-email" class="account-email"></span>
       <span id="account-plan" style="display:none;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--md-on-primary-container);background:var(--md-primary-container);padding:5px 10px;border-radius:999px;white-space:nowrap;">
         <span style="width:7px;height:7px;border-radius:50%;background:var(--md-primary);"></span>
         <span id="account-plan-label">Active</span>
       </span>
+      <button id="account-key" class="account-key-btn" title="Show your API key">API key</button>
       <button id="account-signout" title="Sign out" style="border:1px solid var(--md-outline);background:transparent;color:var(--md-on-surface-variant);font:inherit;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;">Sign out</button>
     </div>
   </header>
@@ -1002,24 +1062,104 @@ window.DATA = [{"i":0,"s":"1.FC Saarbrücken","l":"1.Fußball-Club Saarbrücken 
   render();
 })();
 
-/* ---------------- Account chip (plan badge + sign out) ---------------- */
+/* ---------------- Client auth: login gate, account chip, API key ---------------- */
 (function(){
-  const PLAN_NAMES = { starter:'Starter', growth:'Growth', enterprise:'Enterprise', full:'Full library' };
-  let access = null;
-  try{ access = JSON.parse(localStorage.getItem('fba_access') || 'null'); }catch(e){}
-  const planEl = document.getElementById('account-plan');
+  const PLAN_NAMES = { demo:'Demo', coverage:'Coverage', integration:'Integration', scale:'Scale', internal:'Internal', full:'Full library' };
+  const gate    = document.getElementById('login-gate');
+  const form    = document.getElementById('login-form');
+  const emailIn = document.getElementById('login-email');
+  const passIn  = document.getElementById('login-password');
+  const errEl   = document.getElementById('login-error');
+  const submit  = document.getElementById('login-submit');
+
+  const planEl  = document.getElementById('account-plan');
   const labelEl = document.getElementById('account-plan-label');
+  const emailEl = document.getElementById('account-email');
+  const keyBtn  = document.getElementById('account-key');
   const signout = document.getElementById('account-signout');
-  if(access && planEl && labelEl){
-    labelEl.textContent = (PLAN_NAMES[access.plan] || 'Active') + ' plan';
-    planEl.style.display = 'inline-flex';
+
+  const keyGate = document.getElementById('apikey-gate');
+  const keyVal  = document.getElementById('apikey-value');
+  const keyCopy = document.getElementById('apikey-copy');
+  const keyClose= document.getElementById('apikey-close');
+
+  function readAccess(){ try{ return JSON.parse(localStorage.getItem('fba_access') || 'null'); }catch(e){ return null; } }
+  function writeAccess(a){ try{ localStorage.setItem('fba_access', JSON.stringify(a)); }catch(e){} }
+  function clearAccess(){ try{ localStorage.removeItem('fba_access'); }catch(e){} }
+
+  function showGate(){ gate.classList.remove('hidden'); document.body.style.overflow='hidden'; setTimeout(function(){ emailIn.focus(); }, 60); }
+  function hideGate(){ gate.classList.add('hidden'); document.body.style.overflow=''; }
+
+  function paintAccount(a){
+    if(emailEl) emailEl.textContent = a.email || '';
+    if(planEl && labelEl){ labelEl.textContent = (PLAN_NAMES[a.plan] || 'Active') + (a.plan ? ' plan' : ''); planEl.style.display='inline-flex'; }
   }
-  if(signout){
-    signout.addEventListener('click', function(){
-      try{ localStorage.removeItem('fba_access'); }catch(e){}
-      location.href = 'index.html';
-    });
+
+  // Validate a stored key against the API; keeps revocation effective.
+  function validate(a){
+    if(!a || !a.key) return Promise.resolve(false);
+    return fetch('/v1/account?key=' + encodeURIComponent(a.key))
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(info){
+        if(!info) return false;
+        a.plan = info.plan || a.plan; writeAccess(a); return true;
+      })
+      .catch(function(){ return !!a.key; }); // network down: trust stored key
   }
+
+  // ---- init ----
+  (function init(){
+    const a = readAccess();
+    if(a && a.key){
+      paintAccount(a);
+      validate(a).then(function(ok){ if(ok){ hideGate(); } else { clearAccess(); showGate(); } });
+    } else {
+      showGate();
+    }
+  })();
+
+  // ---- login ----
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    errEl.classList.remove('show');
+    const email = (emailIn.value||'').trim();
+    const password = passIn.value||'';
+    if(!email || !password) return;
+    submit.disabled = true; submit.textContent = 'Signing in…';
+    fetch('/v1/login', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ email: email, password: password }) })
+      .then(function(r){ return r.json().then(function(j){ return { ok:r.ok, j:j }; }); })
+      .then(function(res){
+        if(res.ok && res.j && res.j.key){
+          const a = { key: res.j.key, email: res.j.email, plan: res.j.plan, label: res.j.label, ts: Date.now() };
+          writeAccess(a); paintAccount(a); hideGate();
+          submit.disabled = false; submit.textContent = 'Sign in'; form.reset();
+        } else {
+          errEl.textContent = (res.j && res.j.message) || 'Invalid email or password.';
+          errEl.classList.add('show'); submit.disabled = false; submit.textContent = 'Sign in'; passIn.select();
+        }
+      })
+      .catch(function(){
+        errEl.textContent = 'Could not sign in — please try again.';
+        errEl.classList.add('show'); submit.disabled = false; submit.textContent = 'Sign in';
+      });
+  });
+
+  // ---- API key dialog ----
+  if(keyBtn){ keyBtn.addEventListener('click', function(){
+    const a = readAccess(); if(!a) return;
+    keyVal.textContent = a.key || '—';
+    keyGate.classList.remove('hidden'); document.body.style.overflow='hidden';
+  }); }
+  if(keyCopy){ keyCopy.addEventListener('click', function(){
+    const a = readAccess(); if(!a || !a.key) return;
+    try{ navigator.clipboard.writeText(a.key); keyCopy.textContent='Copied'; setTimeout(function(){ keyCopy.textContent='Copy key'; }, 1500); }catch(e){}
+  }); }
+  function closeKey(e){ if(e) e.preventDefault(); keyGate.classList.add('hidden'); document.body.style.overflow=''; }
+  if(keyClose) keyClose.addEventListener('click', closeKey);
+  if(keyGate) keyGate.addEventListener('click', function(e){ if(e.target===keyGate) closeKey(); });
+
+  // ---- sign out ----
+  if(signout){ signout.addEventListener('click', function(){ clearAccess(); location.href='index.html'; }); }
 })();
 
 </script>

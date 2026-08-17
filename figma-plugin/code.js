@@ -10,6 +10,7 @@
 figma.showUI(__html__, { width: 360, height: 560, themeColors: true });
 
 var AUTH_KEY = 'fbk_authed';
+var ACCT_KEY = 'fbk_account';
 
 function centreOn(node) {
   var c = figma.viewport.center;
@@ -37,11 +38,13 @@ figma.ui.onmessage = async function (msg) {
 
     if (msg.type === 'set-auth') {
       await figma.clientStorage.setAsync(AUTH_KEY, true);
+      await figma.clientStorage.setAsync(ACCT_KEY, { key: msg.key || null, email: msg.email || null, plan: msg.plan || null });
       return;
     }
 
     if (msg.type === 'logout') {
       await figma.clientStorage.setAsync(AUTH_KEY, false);
+      await figma.clientStorage.setAsync(ACCT_KEY, null);
       return;
     }
 

@@ -60,15 +60,34 @@ X-RateLimit-Reset: 1755302400        # unix seconds, start of next window
 When a limit is exceeded the API returns **`429`** with a `Retry-After`
 (seconds) header and a JSON body describing the `scope` (`minute` or `day`).
 
+### Client accounts (library + Figma plugin)
+
+Clients sign in to the **library** and the **Figma plugin** with an
+**email + password** and are handed the API key assigned to their account —
+the same key used for the API. One account unlocks all three surfaces, and
+revoking it cuts off all three.
+
+`POST /v1/login` with `{ email, password }` returns the assigned key:
+
+```
+POST /v1/login   { "email": "buyer@acme.com", "password": "…" }
+->  { "ok": true, "email": "buyer@acme.com", "key": "bf_live_…", "plan": "integration", "label": "Acme Sportsbook" }
+```
+
+Wrong credentials return `401`; too many attempts return `429`.
+
 ### Issuing & revoking keys (operators)
 
-- Mint a key: `node scripts/gen-key.js --label "Acme" --owner acme --plan integration`
-  — it prints the key and a JSON entry.
-- Add that entry to the `FBA_KEYS_JSON` env var in the Vercel project (a JSON
-  object of `{ "<key>": { label, owner, plan, rpm, daily, active } }`).
+- Create a client account (email/password + key): `node scripts/gen-account.js
+  --email buyer@acme.com --label "Acme" --plan integration` — prints the
+  credentials and an `FBA_ACCOUNTS_JSON` entry. This also provisions the key.
+- API-only key (no login): `node scripts/gen-key.js --label "Acme" --plan
+  integration` — add to `FBA_KEYS_JSON`.
 - Revoke by removing the entry or setting `"active": false`.
 - Set `UPSTASH_REDIS_REST_URL` + `UPSTASH_REDIS_REST_TOKEN` to enforce limits
   and count usage globally across serverless instances (see `.env.example`).
+
+Full setup: [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
 
 ## Identity model
 
@@ -94,6 +113,17 @@ Each team has a **canonical record**:
 Provider mappings are stored separately from the team record and are
 **extensible to any provider with no schema change** — a new provider is just
 another key. See `GET /v1/providers` for the currently supported set.
+
+### Two ways to integrate
+
+1. **Match to Badges IDs once (no mapping needed).** Look each team up with
+   `GET /v1/clubs?q=<name>`, store its `slug`/`badges_id` alongside your team
+   record, then render with `/v1/badge/<slug>.svg`. Fastest to go live.
+2. **Use your provider's team IDs.** We load a mapping from your provider's team
+   IDs (from your own licensed feed) to canonical teams, so you call
+   `/v1/badge?provider=opta&team_id=<your id>` directly — no matching in your
+   product. Send us a CSV of `id,name[,country,league]` to onboard (operators:
+   `scripts/import-provider-map.js`).
 
 ## Endpoints
 
