@@ -10765,16 +10765,17 @@
   "country": "Andorra",
   "league": "Primera Divisió",
   "colours": {
-   "primary": "#009639",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: en.wikipedia.org/wiki/CF_Esperanca_d'Andorra",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Wikipedia/search: club colours are blue and white (corrected from green)"
  },
  {
   "action": "add-club",
