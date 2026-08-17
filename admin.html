@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>badges.football — Admin</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z' fill='%230F6B41' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --p:#0F6B41; --on-p:#fff; --pc:#a6f2c6; --on-pc:#00210f;
+    --surface:#fdfdf6; --surface-2:#f3f4ec; --surface-3:#e9ebe2;
+    --on:#1a1c17; --on-var:#44483d; --outline:#75796c; --outline-2:#c5c7bd;
+    --err:#ba1a1a; --ok:#0F6B41; --r:14px;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--surface); color:var(--on); font-family:'Roboto',system-ui,-apple-system,Segoe UI,sans-serif; font-size:14px; }
+  code,.mono{ font-family:'Roboto Mono',ui-monospace,Menlo,monospace; }
+  a{ color:var(--p); }
+  .wrap{ max-width:1080px; margin:0 auto; padding:22px 20px 60px; }
+
+  /* login */
+  .login{ min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; }
+  .card{ background:var(--surface-2); border:1px solid var(--outline-2); border-radius:20px; padding:28px 26px; width:100%; max-width:380px; box-shadow:0 10px 30px rgba(0,0,0,.08); }
+  .brand{ display:flex; align-items:center; gap:9px; font-weight:600; font-size:16px; margin-bottom:16px; }
+  h1{ font-size:21px; font-weight:500; margin:0 0 4px; }
+  h2{ font-size:17px; font-weight:500; margin:0 0 14px; }
+  .sub{ color:var(--on-var); margin:0 0 16px; }
+  label{ display:block; font-size:13px; font-weight:600; color:var(--on-var); margin:12px 0 6px; }
+  input,select{ width:100%; font:inherit; font-size:15px; color:var(--on); background:var(--surface); border:1px solid var(--outline); border-radius:10px; padding:11px 12px; outline:none; }
+  input:focus,select:focus{ border-color:var(--p); box-shadow:0 0 0 1px var(--p); }
+  .btn{ font:inherit; font-size:14px; font-weight:600; cursor:pointer; border:none; border-radius:999px; padding:11px 18px; background:var(--p); color:var(--on-p); }
+  .btn:disabled{ opacity:.6; cursor:default; }
+  .btn.ghost{ background:transparent; color:var(--on-var); border:1px solid var(--outline); }
+  .btn.sm{ padding:7px 12px; font-size:13px; }
+  .btn.danger{ background:transparent; color:var(--err); border:1px solid var(--err); }
+  .err{ display:none; color:var(--err); font-size:13px; margin:12px 0 0; }
+  .err.show{ display:block; }
+
+  /* app */
+  .topbar{ display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+  .topbar .spacer{ flex:1; }
+  .banner{ border-radius:12px; padding:12px 14px; font-size:13px; margin-bottom:18px; }
+  .banner.warn{ background:#fff3d6; color:#5a4300; border:1px solid #e8cf8a; }
+  .banner.ok{ background:var(--pc); color:var(--on-pc); }
+  .panel{ background:var(--surface-2); border:1px solid var(--outline-2); border-radius:var(--r); padding:18px; margin-bottom:22px; }
+  .row{ display:flex; gap:12px; flex-wrap:wrap; align-items:flex-end; }
+  .row .f{ flex:1; min-width:160px; }
+  .result{ margin-top:14px; background:var(--surface); border:1px solid var(--outline-2); border-radius:12px; padding:14px; }
+  .result .kv{ display:flex; gap:8px; margin:4px 0; font-size:13px; align-items:center; flex-wrap:wrap; }
+  .result .kv b{ min-width:82px; color:var(--on-var); font-weight:600; }
+  .result code{ background:var(--surface-3); padding:3px 8px; border-radius:8px; word-break:break-all; }
+  table{ width:100%; border-collapse:collapse; }
+  th,td{ text-align:left; padding:10px 10px; border-bottom:1px solid var(--outline-2); font-size:13px; vertical-align:middle; }
+  th{ font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--on-var); }
+  .pill{ display:inline-block; font-size:11px; font-weight:600; padding:3px 9px; border-radius:999px; background:var(--surface-3); color:var(--on-var); }
+  .pill.on{ background:var(--pc); color:var(--on-pc); }
+  .pill.off{ background:#ffdad6; color:#410002; }
+  .pill.env{ background:#e3e1ec; color:#1d1a2e; }
+  .tbl-actions{ display:flex; gap:6px; flex-wrap:wrap; }
+  .keycell{ display:flex; gap:6px; align-items:center; }
+  .muted{ color:var(--on-var); }
+  .hidden{ display:none !important; }
+  .toast{ position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:var(--on); color:var(--surface); padding:10px 16px; border-radius:999px; font-size:13px; opacity:0; transition:opacity .2s; pointer-events:none; }
+  .toast.show{ opacity:1; }
+  @media(max-width:640px){ th.hide-sm,td.hide-sm{ display:none; } }
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<section id="login" class="login">
+  <div class="card">
+    <div class="brand">
+      <svg width="26" height="26" viewBox="0 0 18 18" fill="none"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#0F6B41" stroke="white" stroke-width="1.5"/></svg>
+      badges.football
+    </div>
+    <h1>Admin sign in</h1>
+    <p class="sub">Manage client accounts.</p>
+    <form id="admin-login-form">
+      <label for="admin-pw">Admin password</label>
+      <input id="admin-pw" type="password" autocomplete="current-password" placeholder="Password" required>
+      <p id="admin-login-error" class="err"></p>
+      <button type="submit" class="btn" id="admin-login-btn" style="width:100%;margin-top:16px;">Sign in</button>
+    </form>
+  </div>
+</section>
+
+<!-- APP -->
+<section id="app" class="hidden">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand" style="margin:0;">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#0F6B41" stroke="white" stroke-width="1.5"/></svg>
+        Admin — client accounts
+      </div>
+      <div class="spacer"></div>
+      <button class="btn ghost sm" id="admin-refresh">Refresh</button>
+      <button class="btn ghost sm" id="admin-signout">Sign out</button>
+    </div>
+
+    <div id="store-banner" class="banner"></div>
+
+    <!-- create -->
+    <div class="panel">
+      <h2>Create account</h2>
+      <form id="create-form">
+        <div class="row">
+          <div class="f"><label for="c-email">Client email</label><input id="c-email" type="email" placeholder="buyer@company.com" required></div>
+          <div class="f"><label for="c-label">Company / label</label><input id="c-label" type="text" placeholder="Acme Sportsbook"></div>
+          <div class="f"><label for="c-plan">Plan</label>
+            <select id="c-plan">
+              <option value="coverage">Coverage</option>
+              <option value="integration" selected>Integration</option>
+              <option value="scale">Scale</option>
+              <option value="demo">Demo</option>
+              <option value="internal">Internal</option>
+            </select>
+          </div>
+          <div class="f" style="flex:0 0 auto;"><label>&nbsp;</label><button type="submit" class="btn" id="create-btn">Create account</button></div>
+        </div>
+        <p id="create-error" class="err"></p>
+      </form>
+      <div id="create-result" class="result hidden"></div>
+    </div>
+
+    <!-- list -->
+    <div class="panel">
+      <h2>Accounts</h2>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr>
+            <th>Email</th><th class="hide-sm">Label</th><th>Plan</th><th>Status</th><th class="hide-sm">API key</th><th>Actions</th>
+          </tr></thead>
+          <tbody id="acct-rows"><tr><td colspan="6" class="muted">Loading…</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="toast" class="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s){ return document.querySelector(s); };
+  var TOKEN = null;
+  try{ TOKEN = sessionStorage.getItem('fba_admin_token'); }catch(e){}
+
+  var PLAN_NAMES = { demo:'Demo', coverage:'Coverage', integration:'Integration', scale:'Scale', internal:'Internal' };
+
+  function toast(msg){ var t=$('#toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toast._t); toast._t=setTimeout(function(){ t.classList.remove('show'); }, 1600); }
+  function mask(k){ if(!k) return '—'; return k.length>14 ? k.slice(0,10)+'…'+k.slice(-4) : k; }
+
+  function api(method, body){
+    var opts = { method: method, headers: { 'Authorization': 'Bearer ' + TOKEN } };
+    if(body){ opts.headers['Content-Type']='application/json'; opts.body=JSON.stringify(body); }
+    return fetch('/v1/admin/accounts', opts).then(function(r){
+      if(r.status===401){ signout(); throw new Error('Session expired — sign in again.'); }
+      return r.json().then(function(j){ return { ok:r.ok, status:r.status, j:j }; });
+    });
+  }
+
+  /* ---- login ---- */
+  function showApp(){ $('#login').classList.add('hidden'); $('#app').classList.remove('hidden'); load(); }
+  function showLogin(){ $('#app').classList.add('hidden'); $('#login').classList.remove('hidden'); setTimeout(function(){ $('#admin-pw').focus(); }, 50); }
+  function signout(){ TOKEN=null; try{ sessionStorage.removeItem('fba_admin_token'); }catch(e){} showLogin(); }
+
+  $('#admin-login-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var err=$('#admin-login-error'); err.classList.remove('show');
+    var btn=$('#admin-login-btn'); btn.disabled=true; btn.textContent='Signing in…';
+    fetch('/v1/admin/login', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ password: $('#admin-pw').value }) })
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok,status:r.status,j:j}; }); })
+      .then(function(res){
+        if(res.ok && res.j.token){ TOKEN=res.j.token; try{ sessionStorage.setItem('fba_admin_token', TOKEN); }catch(e){} $('#admin-pw').value=''; showApp(); }
+        else { err.textContent = res.j.message || 'Incorrect password.'; err.classList.add('show'); }
+      })
+      .catch(function(){ err.textContent='Could not sign in — try again.'; err.classList.add('show'); })
+      .then(function(){ btn.disabled=false; btn.textContent='Sign in'; });
+  });
+  $('#admin-signout').addEventListener('click', signout);
+  $('#admin-refresh').addEventListener('click', load);
+
+  /* ---- store banner ---- */
+  function banner(storeEnabled){
+    var b=$('#store-banner');
+    if(storeEnabled){ b.className='banner ok'; b.textContent='Live management enabled (Upstash connected) — changes take effect immediately.'; }
+    else { b.className='banner warn'; b.innerHTML='Upstash is not configured, so accounts can’t be persisted here. “Create account” will return an entry to paste into <code>FBA_ACCOUNTS_JSON</code>. Set <code>UPSTASH_REDIS_REST_URL</code> / <code>_TOKEN</code> for live management.'; }
+  }
+
+  /* ---- list ---- */
+  function load(){
+    api('GET').then(function(res){
+      if(!res.ok){ toast(res.j.message||'Failed to load'); return; }
+      banner(res.j.store_enabled);
+      renderRows(res.j.accounts||[], res.j.store_enabled);
+    }).catch(function(e){ /* signout handled */ });
+  }
+
+  function renderRows(list, storeEnabled){
+    var tb=$('#acct-rows');
+    if(!list.length){ tb.innerHTML='<tr><td colspan="6" class="muted">No accounts yet.</td></tr>'; return; }
+    tb.innerHTML='';
+    list.forEach(function(a){
+      var tr=document.createElement('tr');
+      var isEnv = a.source==='env';
+      var planCell = isEnv
+        ? '<span class="pill">'+(PLAN_NAMES[a.plan]||a.plan||'—')+'</span>'
+        : '<select data-email="'+a.email+'" class="plan-sel" style="padding:6px 8px;font-size:12px;width:auto;">'+
+            ['coverage','integration','scale','demo','internal'].map(function(p){ return '<option value="'+p+'"'+(p===a.plan?' selected':'')+'>'+PLAN_NAMES[p]+'</option>'; }).join('')+'</select>';
+      var statusCell = isEnv
+        ? '<span class="pill env">env</span>'
+        : '<span class="pill '+(a.active?'on':'off')+'">'+(a.active?'active':'inactive')+'</span>';
+      var actions = isEnv
+        ? '<span class="muted">read-only</span>'
+        : '<div class="tbl-actions">'+
+            '<button class="btn ghost sm" data-act="toggle" data-email="'+a.email+'" data-active="'+(a.active?1:0)+'">'+(a.active?'Deactivate':'Activate')+'</button>'+
+            '<button class="btn ghost sm" data-act="resetpw" data-email="'+a.email+'">Reset password</button>'+
+            '<button class="btn danger sm" data-act="delete" data-email="'+a.email+'">Delete</button>'+
+          '</div>';
+      tr.innerHTML =
+        '<td class="mono">'+a.email+'</td>'+
+        '<td class="hide-sm">'+(a.label||'—')+'</td>'+
+        '<td>'+planCell+'</td>'+
+        '<td>'+statusCell+'</td>'+
+        '<td class="hide-sm"><div class="keycell"><code>'+mask(a.key)+'</code>'+(a.key?'<button class="btn ghost sm" data-act="copykey" data-key="'+a.key+'">Copy</button>':'')+'</div></td>'+
+        '<td>'+actions+'</td>';
+      tb.appendChild(tr);
+    });
+  }
+
+  /* ---- create ---- */
+  $('#create-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var err=$('#create-error'); err.classList.remove('show');
+    var btn=$('#create-btn'); btn.disabled=true; btn.textContent='Creating…';
+    var payload={ email: $('#c-email').value.trim().toLowerCase(), label: $('#c-label').value.trim(), plan: $('#c-plan').value };
+    api('POST', payload).then(function(res){
+      if(!res.ok){ err.textContent=res.j.message||'Could not create account.'; err.classList.add('show'); return; }
+      showResult(res.j);
+      $('#create-form').reset(); $('#c-plan').value='integration';
+      load();
+    }).catch(function(){ err.textContent='Request failed.'; err.classList.add('show'); })
+      .then(function(){ btn.disabled=false; btn.textContent='Create account'; });
+  });
+
+  function showResult(j){
+    var el=$('#create-result'); el.classList.remove('hidden');
+    var note = j.persisted ? '<span class="pill on">saved</span>' : '<span class="pill">not persisted — paste env_entry</span>';
+    var html = '<div class="kv"><b>Status</b>'+note+'</div>'+
+      '<div class="kv"><b>Email</b><code>'+j.email+'</code></div>'+
+      '<div class="kv"><b>Password</b><code>'+j.password+'</code><button class="btn ghost sm" data-copy="'+j.password+'">Copy</button></div>'+
+      '<div class="kv"><b>API key</b><code>'+j.key+'</code><button class="btn ghost sm" data-copy="'+j.key+'">Copy</button></div>'+
+      '<div class="kv"><b>Plan</b><span class="pill">'+(PLAN_NAMES[j.plan]||j.plan)+'</span></div>';
+    if(j.env_entry){ html += '<div class="kv"><b>Env entry</b></div><code style="display:block;white-space:pre-wrap;">'+JSON.stringify(j.env_entry,null,2)+'</code>'; }
+    html += '<p class="muted" style="margin:10px 0 0;">Share the email + password with the client (they can also copy their key from the library).</p>';
+    el.innerHTML = html;
+  }
+
+  /* ---- row actions (event delegation) ---- */
+  document.addEventListener('click', function(e){
+    var b=e.target.closest('[data-act]'); if(!b) return;
+    var act=b.getAttribute('data-act'), email=b.getAttribute('data-email');
+    if(act==='copykey'){ copy(b.getAttribute('data-key')); return; }
+    if(act==='toggle'){ var to = b.getAttribute('data-active')==='1' ? false : true; api('PATCH',{email:email,active:to}).then(function(r){ toast(r.ok?'Updated':(r.j.message||'Failed')); load(); }); return; }
+    if(act==='resetpw'){ if(!confirm('Reset password for '+email+'?')) return; api('PATCH',{email:email,resetPassword:true}).then(function(r){ if(r.ok){ prompt('New password for '+email+' (copy & share):', r.j.password); } else toast(r.j.message||'Failed'); }); return; }
+    if(act==='delete'){ if(!confirm('Delete account '+email+'? This revokes their key.')) return; api('DELETE',{email:email}).then(function(r){ toast(r.ok?'Deleted':(r.j.message||'Failed')); load(); }); return; }
+  });
+  document.addEventListener('change', function(e){
+    var sel=e.target.closest('.plan-sel'); if(!sel) return;
+    api('PATCH',{ email: sel.getAttribute('data-email'), plan: sel.value }).then(function(r){ toast(r.ok?'Plan updated':(r.j.message||'Failed')); });
+  });
+  document.addEventListener('click', function(e){
+    var c=e.target.closest('[data-copy]'); if(!c) return; copy(c.getAttribute('data-copy'));
+  });
+  function copy(txt){ try{ navigator.clipboard.writeText(txt); toast('Copied'); }catch(e){ toast('Copy failed'); } }
+
+  /* ---- init ---- */
+  if(TOKEN) showApp(); else showLogin();
+})();
+</script>
+</body>
+</html>

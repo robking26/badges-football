@@ -3,7 +3,7 @@
    password and returns the API key assigned to that account. No API key is
    required to call it. Brute-force throttled per IP and per email.
    Body: { email, password }  ->  { ok, email, key, plan, label } */
-const { verify } = require('../lib/accounts');
+const { verifyAsync } = require('../lib/accounts');
 const ratelimit = require('../lib/ratelimit');
 
 function cors(res) {
@@ -49,7 +49,7 @@ module.exports = async (req, res) => {
     }
   } catch (e) { /* fail open */ }
 
-  const acc = verify(email, password);
+  const acc = await verifyAsync(email, password);
   if (!acc) { res.status(401).json({ error: 'invalid_credentials', message: 'Invalid email or password.' }); return; }
 
   res.status(200).json({

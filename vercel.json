@@ -8,6 +8,8 @@
     { "source": "/v1/account", "destination": "/api/account" },
     { "source": "/v1/lead", "destination": "/api/lead" },
     { "source": "/v1/login", "destination": "/api/login" },
+    { "source": "/v1/admin/login", "destination": "/api/admin/login" },
+    { "source": "/v1/admin/accounts", "destination": "/api/admin/accounts" },
     { "source": "/v1/teams/resolve", "destination": "/api/teams/resolve" },
     { "source": "/v1/badge", "destination": "/api/badge" },
     { "source": "/v1/club/:slug", "destination": "/api/club/:slug" },

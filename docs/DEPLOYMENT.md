@@ -123,6 +123,25 @@ this **also provisions API access** — no separate `FBA_KEYS_JSON` entry needed
 - Clients can view/copy their key any time from the **API key** button in the
   library header.
 
+### Admin UI (`/admin.html`)
+
+Instead of the CLI, you can create and manage client accounts from a web UI at
+**`https://badges.football/admin.html`**.
+
+1. Set **`FBA_ADMIN_PASSWORD`** in Vercel (and optionally `FBA_ADMIN_SECRET`);
+   redeploy. Sign in at `/admin.html` with that password.
+2. **Create account** — enter email, company and plan. The UI shows the
+   generated password and API key to copy and send to the client.
+3. **Manage** — change a client's plan, activate/deactivate (deactivating
+   instantly revokes their key across API, library and plugin), reset their
+   password, copy their key, or delete the account.
+
+Live create/edit/delete **requires the Upstash store** (section 1) so accounts
+persist and take effect immediately. Without Upstash, the admin UI still works
+but "Create account" just returns an `FBA_ACCOUNTS_JSON` entry for you to paste
+and redeploy (same as the CLI). The admin page is `noindex` and gated by the
+admin password; keep that password strong.
+
 ### Keys without a login (server-to-server only)
 
 If a customer only needs the API (no library/plugin login), mint a bare key
