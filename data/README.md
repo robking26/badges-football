@@ -22,6 +22,18 @@ not guessed.
 | `review-queue-2026-27.json` | Clubs in the 2026/27 rosters that are **not yet in the DB**. Membership is known; **colours are required** before they can render a badge. `tier` = `top`/`lower`. Nothing here was added to production (no verifiable colour source). |
 | `duplicates-blocked-2026-27.json` | Re-files that were **skipped** because applying them would have collided with an existing same-name+country record (likely a pre-existing duplicate to merge manually). |
 | `ambiguous-2026-27.json` | Rows the matcher could not resolve to a single club (multiple candidates). |
+| `added-clubs-2026-27.json` | The 590 new clubs added to the dataset with model-supplied colours (`{i,name,country,league,p,s2,t3,confidence}`). |
+| `queue-dup-skipped-2026-27.json` | Queued clubs NOT added because they duplicate an existing club (formal-name/variant), with what they matched. |
+| `queue-reserves-skipped-2026-27.json` | Queued reserve/youth sides ("… II", "… B", Jong …) intentionally not added. |
+| `corrections-applied-2026-27.json` / `corrections-skipped-2026-27.json` | The 182 applied membership corrections / 4 blocked false matches. |
+| `duplicates-merged-2026-27.json` | The 8 duplicate pairs merged (base-slug record kept). |
+| `needs-disambiguation-2026-27.json` | San Marino national-team vs club name clash — needs a manual rename decision. |
+
+**Colour provenance note:** colours for the added clubs are `sourceType: model_knowledge`
+— interpreted club-identity colours (home kit / crest), not official brand HEX — each
+carrying a `confidence` of high/medium/low. Low-confidence entries (obscure lower-tier /
+small-nation clubs) are flagged `cf: "heuristic"` in the dataset and should be verified
+against official sources when access allows.
 
 ## Reproducing / re-running
 

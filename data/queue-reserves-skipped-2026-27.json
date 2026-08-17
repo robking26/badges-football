@@ -1,0 +1,152 @@
+[
+ {
+  "name": "B.93 København",
+  "country": "Denmark",
+  "league": "1st Division"
+ },
+ {
+  "name": "Austria Wien II",
+  "country": "Austria",
+  "league": "2. Liga"
+ },
+ {
+  "name": "LASK Amateure OÖ",
+  "country": "Austria",
+  "league": "Regionalliga Mitte"
+ },
+ {
+  "name": "Rapid Wien II",
+  "country": "Austria",
+  "league": "2. Liga"
+ },
+ {
+  "name": "Sturm Graz II",
+  "country": "Austria",
+  "league": "2. Liga"
+ },
+ {
+  "name": "SV Ried II",
+  "country": "Austria",
+  "league": "Regionalliga Mitte"
+ },
+ {
+  "name": "Wolfsberger AC II",
+  "country": "Austria",
+  "league": "Regionalliga Mitte"
+ },
+ {
+  "name": "Bayern München II",
+  "country": "Germany",
+  "league": "Regionalliga Bayern"
+ },
+ {
+  "name": "Bor. Mönchengladbach II",
+  "country": "Germany",
+  "league": "Regionalliga West"
+ },
+ {
+  "name": "Eintracht Frankfurt II",
+  "country": "Germany",
+  "league": "Regionalliga Südwest"
+ },
+ {
+  "name": "FC Augsburg II",
+  "country": "Germany",
+  "league": "Regionalliga Bayern"
+ },
+ {
+  "name": "FC Schalke 04 II",
+  "country": "Germany",
+  "league": "Regionalliga West"
+ },
+ {
+  "name": "FC St. Pauli II",
+  "country": "Germany",
+  "league": "Regionalliga Nord"
+ },
+ {
+  "name": "Fortuna Düsseldorf II",
+  "country": "Germany",
+  "league": "Regionalliga West"
+ },
+ {
+  "name": "Hamburger SV II",
+  "country": "Germany",
+  "league": "Regionalliga Nord"
+ },
+ {
+  "name": "Hertha BSC II",
+  "country": "Germany",
+  "league": "Regionalliga Nordost"
+ },
+ {
+  "name": "Holstein Kiel II",
+  "country": "Germany",
+  "league": "Regionalliga Nord"
+ },
+ {
+  "name": "SC Freiburg II",
+  "country": "Germany",
+  "league": "Regionalliga Südwest"
+ },
+ {
+  "name": "SC Paderborn 07 II",
+  "country": "Germany",
+  "league": "Regionalliga West"
+ },
+ {
+  "name": "SpVgg Greuther Fürth II",
+  "country": "Germany",
+  "league": "Regionalliga Bayern"
+ },
+ {
+  "name": "SSV Jeddeloh II",
+  "country": "Germany",
+  "league": "Regionalliga Nord"
+ },
+ {
+  "name": "Werder Bremen II",
+  "country": "Germany",
+  "league": "Regionalliga Nord"
+ },
+ {
+  "name": "Willem II Tilburg",
+  "country": "Netherlands",
+  "league": "Eredivisie"
+ },
+ {
+  "name": "AC Milan II",
+  "country": "Italy",
+  "league": "Serie C Group B"
+ },
+ {
+  "name": "Atalanta II",
+  "country": "Italy",
+  "league": "Serie C Group A"
+ },
+ {
+  "name": "Juventus II",
+  "country": "Italy",
+  "league": "Serie C Group C"
+ },
+ {
+  "name": "AC Sparta Praha B",
+  "country": "Czechia",
+  "league": "Czech National Football League"
+ },
+ {
+  "name": "Baník Ostrava B",
+  "country": "Czechia",
+  "league": "Czech National Football League"
+ },
+ {
+  "name": "Slavia Praha B",
+  "country": "Czechia",
+  "league": "Czech National Football League"
+ },
+ {
+  "name": "FC Bălţi",
+  "country": "Moldova",
+  "league": "Super Liga"
+ }
+]

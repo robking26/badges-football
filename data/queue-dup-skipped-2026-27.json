@@ -1,0 +1,172 @@
+[
+ {
+  "name": "Lyn Oslo",
+  "country": "Norway",
+  "matched": "FK Lyn (manual: duplicate)"
+ },
+ {
+  "name": "SV 07 Elversberg",
+  "country": "Germany",
+  "matched": "SV Elversberg (manual: duplicate)"
+ },
+ {
+  "name": "AZ Alkmaar J",
+  "country": "Netherlands",
+  "matched": "AZ Alkmaar (manual: duplicate)"
+ },
+ {
+  "name": "FC Utrecht J",
+  "country": "Netherlands",
+  "matched": "FC Utrecht (manual: duplicate)"
+ },
+ {
+  "name": "Telstar 1963",
+  "country": "Netherlands",
+  "matched": "SC Telstar (manual: duplicate)"
+ },
+ {
+  "name": "FC Thun Berner Oberland",
+  "country": "Switzerland",
+  "matched": "FC Thun (manual: duplicate)"
+ },
+ {
+  "name": "Lille OSC",
+  "country": "France",
+  "matched": "LOSC Lille (manual: duplicate)"
+ },
+ {
+  "name": "Racing Club de Lens",
+  "country": "France",
+  "matched": "RC Lens (manual: duplicate)"
+ },
+ {
+  "name": "Stade Rennais FC 1901",
+  "country": "France",
+  "matched": "Stade Rennais FC (manual: duplicate)"
+ },
+ {
+  "name": "Mantova 1911 SSD",
+  "country": "Italy",
+  "matched": "Mantova FC (manual: duplicate)"
+ },
+ {
+  "name": "Sport Lisboa e Benfica",
+  "country": "Portugal",
+  "matched": "SL Benfica (manual: duplicate)"
+ },
+ {
+  "name": "Sporting Clube de Braga",
+  "country": "Portugal",
+  "matched": "SC Braga (token-set equal)"
+ },
+ {
+  "name": "Sporting Clube de Portugal",
+  "country": "Portugal",
+  "matched": "Portugal (token-set equal)"
+ },
+ {
+  "name": "Rayo Vallecano de Madrid",
+  "country": "Spain",
+  "matched": "Atlético Madrid (manual: duplicate)"
+ },
+ {
+  "name": "RCD Espanyol de Barcelona",
+  "country": "Spain",
+  "matched": "FC Barcelona (manual: duplicate)"
+ },
+ {
+  "name": "Real Racing Club de Santander",
+  "country": "Spain",
+  "matched": "Racing Santander (token-set equal)"
+ },
+ {
+  "name": "GKS Tychy '71",
+  "country": "Poland",
+  "matched": "GKS Tychy (manual: duplicate)"
+ },
+ {
+  "name": "KS Cracovia",
+  "country": "Poland",
+  "matched": "Cracovia (manual: duplicate)"
+ },
+ {
+  "name": "Belgrano de Córdoba",
+  "country": "Argentina",
+  "matched": "Belgrano (manual: duplicate)"
+ },
+ {
+  "name": "Instituto de Córdoba",
+  "country": "Argentina",
+  "matched": "Instituto (manual: duplicate)"
+ },
+ {
+  "name": "Sarmiento de Junín",
+  "country": "Argentina",
+  "matched": "Sarmiento (manual: duplicate)"
+ },
+ {
+  "name": "Talleres de Córdoba",
+  "country": "Argentina",
+  "matched": "Talleres (manual: duplicate)"
+ },
+ {
+  "name": "Botafogo FR",
+  "country": "Brazil",
+  "matched": "Botafogo (manual: duplicate)"
+ },
+ {
+  "name": "Chapecoense AF",
+  "country": "Brazil",
+  "matched": "Chapecoense (manual: duplicate)"
+ },
+ {
+  "name": "CR Flamengo",
+  "country": "Brazil",
+  "matched": "Flamengo (manual: duplicate)"
+ },
+ {
+  "name": "CR Vasco da Gama",
+  "country": "Brazil",
+  "matched": "Vasco Da Gama (manual: duplicate)"
+ },
+ {
+  "name": "Cruzeiro EC",
+  "country": "Brazil",
+  "matched": "Cruzeiro (manual: duplicate)"
+ },
+ {
+  "name": "Cuiabá MT",
+  "country": "Brazil",
+  "matched": "Cuiabá (manual: duplicate)"
+ },
+ {
+  "name": "EC Bahia",
+  "country": "Brazil",
+  "matched": "Bahia (manual: duplicate)"
+ },
+ {
+  "name": "EC Vitória",
+  "country": "Brazil",
+  "matched": "Vitória (manual: duplicate)"
+ },
+ {
+  "name": "Grêmio FBPA",
+  "country": "Brazil",
+  "matched": "Grêmio (manual: duplicate)"
+ },
+ {
+  "name": "SE Palmeiras",
+  "country": "Brazil",
+  "matched": "Palmeiras (manual: duplicate)"
+ },
+ {
+  "name": "Atlético Junior",
+  "country": "Colombia",
+  "matched": "Junior FC (token-set equal)"
+ },
+ {
+  "name": "Al Ahli SFC",
+  "country": "Saudi Arabia",
+  "matched": "Al Ahli (manual: duplicate)"
+ }
+]

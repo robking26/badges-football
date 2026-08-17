@@ -1,0 +1,5902 @@
+[
+ {
+  "i": 3035,
+  "name": "Aalborg BK",
+  "country": "Denmark",
+  "league": "Superliga",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "high"
+ },
+ {
+  "i": 3036,
+  "name": "Aarhus GF",
+  "country": "Denmark",
+  "league": "Superliga",
+  "p": "#FFFFFF",
+  "s2": "#0093D0",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3037,
+  "name": "AC Horsens",
+  "country": "Denmark",
+  "league": "1st Division",
+  "p": "#FFCC00",
+  "s2": "#1A1A1A",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3038,
+  "name": "Esbjerg fB",
+  "country": "Denmark",
+  "league": "1st Division",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3039,
+  "name": "FC Fredericia",
+  "country": "Denmark",
+  "league": "1st Division",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3040,
+  "name": "FC Nordsjælland",
+  "country": "Denmark",
+  "league": "Superliga",
+  "p": "#FFDD00",
+  "s2": "#000000",
+  "t3": "#E30613",
+  "confidence": "high"
+ },
+ {
+  "i": 3041,
+  "name": "FC Roskilde",
+  "country": "Denmark",
+  "league": "1st Division",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3042,
+  "name": "HB Køge",
+  "country": "Denmark",
+  "league": "1st Division",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3043,
+  "name": "Hillerød GI",
+  "country": "Denmark",
+  "league": "1st Division",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3044,
+  "name": "Hobro IK",
+  "country": "Denmark",
+  "league": "1st Division",
+  "p": "#FFDD00",
+  "s2": "#005BAC",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3045,
+  "name": "Hvidovre IF",
+  "country": "Denmark",
+  "league": "1st Division",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#003399",
+  "confidence": "low"
+ },
+ {
+  "i": 3046,
+  "name": "Lyngby BK",
+  "country": "Denmark",
+  "league": "Superliga",
+  "p": "#6CACE4",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3047,
+  "name": "Odense BK",
+  "country": "Denmark",
+  "league": "1st Division",
+  "p": "#003C7D",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3048,
+  "name": "Randers FC",
+  "country": "Denmark",
+  "league": "Superliga",
+  "p": "#0F52BA",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3049,
+  "name": "Silkeborg IF",
+  "country": "Denmark",
+  "league": "Superliga",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3050,
+  "name": "SønderjyskE",
+  "country": "Denmark",
+  "league": "Superliga",
+  "p": "#003399",
+  "s2": "#FFD700",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3051,
+  "name": "Viborg FF",
+  "country": "Denmark",
+  "league": "Superliga",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3052,
+  "name": "FC Kuressaare",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "p": "#005BAC",
+  "s2": "#FFD700",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3053,
+  "name": "Harju JK",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3054,
+  "name": "JK Nõmme Kalju",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3055,
+  "name": "JK Tallinna Kalev",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3056,
+  "name": "JK Tammeka",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "p": "#007A33",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3057,
+  "name": "Paide Linnameeskond",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3058,
+  "name": "Pärnu JK Vaprus",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3059,
+  "name": "B36 Tórshavn",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3060,
+  "name": "B68 Toftir",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "p": "#FFD700",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3061,
+  "name": "EB/Streymur",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3062,
+  "name": "FC Suðuroy",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3063,
+  "name": "HB Tórshavn",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "p": "#000000",
+  "s2": "#E30613",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3064,
+  "name": "KÍ Klaksvík",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3065,
+  "name": "NSÍ Runavík",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3066,
+  "name": "TB Tvøroyri",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "p": "#FFFFFF",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3067,
+  "name": "AC Oulu",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3068,
+  "name": "FF Jaro",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3069,
+  "name": "Haka Valkeakoski",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3070,
+  "name": "HJK Helsinki",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "p": "#002F87",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3071,
+  "name": "IF Gnistan",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "p": "#F7941E",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3072,
+  "name": "IFK Mariehamn",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3073,
+  "name": "Inter Turku",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "p": "#003DA5",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3074,
+  "name": "KTP",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3075,
+  "name": "Kuopion PS",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "p": "#FFDE00",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3076,
+  "name": "SJK Seinäjoki",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3077,
+  "name": "Vaasan PS",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3078,
+  "name": "Fram Reykjavík",
+  "country": "Iceland",
+  "league": "Besta deild",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3079,
+  "name": "IF Vestri",
+  "country": "Iceland",
+  "league": "Besta deild",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3080,
+  "name": "UMF Afturelding",
+  "country": "Iceland",
+  "league": "Besta deild",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3081,
+  "name": "UMF Stjarnan",
+  "country": "Iceland",
+  "league": "Besta deild",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3082,
+  "name": "BFC Daugavpils",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3083,
+  "name": "FK Auda",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3084,
+  "name": "FK Liepāja",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3085,
+  "name": "FK Metta",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "p": "#005BAC",
+  "s2": "#FFD700",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3086,
+  "name": "FK RFS",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "p": "#7A263A",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3087,
+  "name": "FK Tukums 2000",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3088,
+  "name": "FS Jelgava",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3089,
+  "name": "Grobiņas SC",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3090,
+  "name": "SK Super Nova",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "p": "#F7941E",
+  "s2": "#003399",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3091,
+  "name": "Banga Gargždai",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3092,
+  "name": "DFK Dainava",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "p": "#005BAC",
+  "s2": "#FFD700",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3093,
+  "name": "FA Šiauliai",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3094,
+  "name": "FC Džiugas",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3095,
+  "name": "FC Hegelmann",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "p": "#000000",
+  "s2": "#FFD700",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3096,
+  "name": "FK Panevėžys",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3097,
+  "name": "FK Riteriai",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3098,
+  "name": "FK Žalgiris",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3099,
+  "name": "Kauno Žalgiris",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3100,
+  "name": "Bryne FK",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3101,
+  "name": "Egersunds IK",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3102,
+  "name": "Hamarkameratene",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "p": "#007A33",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3103,
+  "name": "IL Hødd",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3104,
+  "name": "KFUM Oslo",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "p": "#6CACE4",
+  "s2": "#E30613",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3105,
+  "name": "Kongsvinger IL",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3106,
+  "name": "Kristiansund BK",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3107,
+  "name": "Mjøndalen IF",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "p": "#5C3317",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3108,
+  "name": "Ranheim IL",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3109,
+  "name": "Sandefjord Fotball",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3110,
+  "name": "Sarpsborg 08",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "p": "#002D62",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3111,
+  "name": "Skeid Fotball",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3112,
+  "name": "AIK Solna",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "p": "#000000",
+  "s2": "#C8A951",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3113,
+  "name": "Ängelholms FF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3114,
+  "name": "Ariana FC",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3115,
+  "name": "BK Häcken",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "p": "#FFDD00",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3116,
+  "name": "Degerfors IF",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3117,
+  "name": "Eskilsminne IF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3118,
+  "name": "Falkenbergs FF",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3119,
+  "name": "FC Rosengård 1917",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3120,
+  "name": "FC Trollhättan",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3121,
+  "name": "GAIS Göteborg",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "p": "#006B3F",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3122,
+  "name": "GIF Sundsvall",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#003399",
+  "s2": "#6CACE4",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3123,
+  "name": "Halmstads BK",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "p": "#004B9F",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3124,
+  "name": "Hässleholms IF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3125,
+  "name": "Helsingborgs IF",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#005BAC",
+  "s2": "#E30613",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3126,
+  "name": "Husqvarna FF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3127,
+  "name": "IF Elfsborg",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "p": "#FFDD00",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3128,
+  "name": "IFK Göteborg",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "p": "#002F87",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3129,
+  "name": "IFK Norrköping",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "p": "#005BAA",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3130,
+  "name": "IFK Skövde",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3131,
+  "name": "IFK Värnamo",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3132,
+  "name": "IK Brage",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3133,
+  "name": "IK Oddevold",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3134,
+  "name": "IK Sirius",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "p": "#4FA8DE",
+  "s2": "#003399",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3135,
+  "name": "Jönköpings Södra IF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3136,
+  "name": "Kalmar FF",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#E2001A",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3137,
+  "name": "Landskrona BoIS",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#6CACE4",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3138,
+  "name": "Ljungskile SK",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3139,
+  "name": "Lunds BK",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#000000",
+  "s2": "#FFDD00",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3140,
+  "name": "Norrby IF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3141,
+  "name": "Örebro SK",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3142,
+  "name": "Örgryte IS",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#E30613",
+  "s2": "#002147",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3143,
+  "name": "Oskarshamns AIK",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3144,
+  "name": "Östers IF",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3145,
+  "name": "Östersunds FK",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3146,
+  "name": "Sandvikens IF",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3147,
+  "name": "Skövde AIK",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#005BAC",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3148,
+  "name": "Torslanda IK",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3149,
+  "name": "Trelleborgs FF",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#FFFFFF",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3150,
+  "name": "Umeå FC",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#003399",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3151,
+  "name": "Utsiktens BK",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#005BAC",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3152,
+  "name": "Varbergs BoIS",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3153,
+  "name": "Västerås SK",
+  "country": "Sweden",
+  "league": "Superettan",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3154,
+  "name": "ASKÖ Oedt",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3155,
+  "name": "Deutschlandsberger SC",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3156,
+  "name": "DSV Leoben",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3157,
+  "name": "Favoritner AC",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3158,
+  "name": "FC Hertha Wels",
+  "country": "Austria",
+  "league": "2. Liga",
+  "p": "#005CA9",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3159,
+  "name": "FC Liefering",
+  "country": "Austria",
+  "league": "2. Liga",
+  "p": "#C8102E",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3160,
+  "name": "FCM Traiskirchen",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3161,
+  "name": "Kapfenberger SV 1919",
+  "country": "Austria",
+  "league": "2. Liga",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3162,
+  "name": "Kremser SC",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3163,
+  "name": "SC Neusiedl/See 1919",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "p": "#005CA9",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3164,
+  "name": "SC Retz",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3165,
+  "name": "SC Weiz",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3166,
+  "name": "SK Austria Klagenfurt",
+  "country": "Austria",
+  "league": "2. Liga",
+  "p": "#5B2A86",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3167,
+  "name": "SK Treibach",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3168,
+  "name": "Sportunion Mauer",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3169,
+  "name": "SV Donau Wien",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "p": "#005CA9",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3170,
+  "name": "SV Gloggnitz",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3171,
+  "name": "SV Oberwart",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3172,
+  "name": "SV Stripfing/Weiden",
+  "country": "Austria",
+  "league": "2. Liga",
+  "p": "#D50000",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3173,
+  "name": "SV Wildon",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3174,
+  "name": "TWL Elektra",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "p": "#003DA5",
+  "s2": "#FFD200",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3175,
+  "name": "Union Gurten",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3176,
+  "name": "USV St. Anna",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3177,
+  "name": "WSC Hertha",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3178,
+  "name": "Blau-Weiß Lohne",
+  "country": "Germany",
+  "league": "Regionalliga Nord",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3179,
+  "name": "DJK Vilzing",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3180,
+  "name": "Eintracht Hohkeppel",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3181,
+  "name": "FC 08 Homburg",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3182,
+  "name": "FC 08 Villingen",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3183,
+  "name": "FC Gießen",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "p": "#0033A0",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3184,
+  "name": "FC Gütersloh",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3185,
+  "name": "FC Viktoria 1889 Berlin",
+  "country": "Germany",
+  "league": "Regionalliga Nordost",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3186,
+  "name": "FC-Astoria Walldorf",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3187,
+  "name": "Göppinger SV",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "p": "#FFD200",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3188,
+  "name": "Greifswalder FC",
+  "country": "Germany",
+  "league": "Regionalliga Nordost",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3189,
+  "name": "Hessen Kassel",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3190,
+  "name": "SC Wiedenbrück",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3191,
+  "name": "SG Barockstadt Fulda-Lehnerz",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "p": "#0033A0",
+  "s2": "#FFD200",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3192,
+  "name": "SGV Freiberg",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "p": "#D50000",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3193,
+  "name": "SpVgg Ansbach",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3194,
+  "name": "SpVgg Hankofen-Hailing",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3195,
+  "name": "SV Rödinghausen",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3196,
+  "name": "TSV Aubstadt",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3197,
+  "name": "TSV Buchbach",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "p": "#D50000",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3198,
+  "name": "TSV Schwaben Augsburg",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3199,
+  "name": "TSV Steinbach Haiger",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "p": "#D50000",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3200,
+  "name": "Türkspor Dortmund",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "p": "#E30A17",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3201,
+  "name": "Viktoria Aschaffenburg",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "p": "#FFD200",
+  "s2": "#0033A0",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3202,
+  "name": "Wuppertaler SV",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "p": "#D50000",
+  "s2": "#0033A0",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3203,
+  "name": "FC Mondercange",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3204,
+  "name": "FC Rodange 91",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3205,
+  "name": "Progrès Niedercorn",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "p": "#000000",
+  "s2": "#FFD200",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3206,
+  "name": "RFCU Luxemburg",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3207,
+  "name": "SC Bettembourg",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "p": "#D50000",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3208,
+  "name": "UNA Strassen",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3209,
+  "name": "Union Titus Pétange",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "p": "#D50000",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3210,
+  "name": "US Hostert",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3211,
+  "name": "US Mondorf",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "p": "#D50000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3212,
+  "name": "FC Twente '65",
+  "country": "Netherlands",
+  "league": "Eredivisie",
+  "p": "#E2001A",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3213,
+  "name": "Jong Ajax",
+  "country": "Netherlands",
+  "league": "Eerste Divisie",
+  "p": "#D2122E",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3214,
+  "name": "Jong PSV",
+  "country": "Netherlands",
+  "league": "Eerste Divisie",
+  "p": "#ED1C24",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3215,
+  "name": "Etoile Carouge FC",
+  "country": "Switzerland",
+  "league": "Challenge League",
+  "p": "#000000",
+  "s2": "#D50000",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3216,
+  "name": "FC Stade Nyonnais",
+  "country": "Switzerland",
+  "league": "Challenge League",
+  "p": "#D50000",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3217,
+  "name": "Stade Lausanne-Ouchy",
+  "country": "Switzerland",
+  "league": "Challenge League",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3218,
+  "name": "Yverdon Sport FC",
+  "country": "Switzerland",
+  "league": "Swiss Super League",
+  "p": "#009640",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3219,
+  "name": "Atlétic Escaldes",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3220,
+  "name": "CF Esperança d'Andorra",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3221,
+  "name": "FC Ordino",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "p": "#1E5BB8",
+  "s2": "#D4AF37",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3222,
+  "name": "FC Pas de la Casa",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3223,
+  "name": "FC Rànger's",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3224,
+  "name": "FC Santa Coloma",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3225,
+  "name": "FS La Massana",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "p": "#D0021B",
+  "s2": "#1E5BB8",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3226,
+  "name": "Inter Club d'Escaldes",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "p": "#0A2472",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3227,
+  "name": "Penya Encarnada",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3228,
+  "name": "UE Santa Coloma",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "p": "#1E5BB8",
+  "s2": "#D0021B",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3229,
+  "name": "AEK Larnaca",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#F7C600",
+  "s2": "#009639",
+  "t3": "#000000",
+  "confidence": "high"
+ },
+ {
+  "i": 3230,
+  "name": "Anorthosis Famagusta",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3231,
+  "name": "APOEL Nikosia",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#F5A800",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "high"
+ },
+ {
+  "i": 3232,
+  "name": "Apollon Limassol",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3233,
+  "name": "Aris Limassol",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#F7C600",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3234,
+  "name": "Enosis Neon Paralimni",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3235,
+  "name": "Ethnikos Achna",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3236,
+  "name": "Karmiotissa Polemidion",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#F7C600",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3237,
+  "name": "Nea Salamina",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3238,
+  "name": "Omonia 29is Maiou",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3239,
+  "name": "Omonia Aradippou",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3240,
+  "name": "Omonia Nikosia",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3241,
+  "name": "Paphos FC",
+  "country": "Cyprus",
+  "league": "First Division",
+  "p": "#0A2472",
+  "s2": "#EE7203",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3242,
+  "name": "ESTAC Troyes",
+  "country": "France",
+  "league": "Ligue 2",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3243,
+  "name": "College 1975 FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3244,
+  "name": "Europa FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "p": "#1E5BB8",
+  "s2": "#F7C600",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3245,
+  "name": "Europa Point FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "p": "#0A2472",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3246,
+  "name": "FCB Magpies",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3247,
+  "name": "Glacis United FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3248,
+  "name": "Lincoln Red Imps",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "p": "#D0021B",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3249,
+  "name": "Lions Gibraltar",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "p": "#F7C600",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3250,
+  "name": "Lynx FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "p": "#000000",
+  "s2": "#F5A800",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3251,
+  "name": "Manchester 62 FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3252,
+  "name": "Mons Calpe S.C.",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3253,
+  "name": "St. Joseph's FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3254,
+  "name": "AE Kifisias",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#F7C600",
+  "s2": "#1E5BB8",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3255,
+  "name": "AE Lárissa",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3256,
+  "name": "AEK Athen",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#F7C600",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "high"
+ },
+ {
+  "i": 3257,
+  "name": "Aris Saloniki",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#F7C600",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "high"
+ },
+ {
+  "i": 3258,
+  "name": "Asteras Tripolis",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#F7C600",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3259,
+  "name": "Atromitos",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3260,
+  "name": "Levadiakos",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3261,
+  "name": "OFI Heraklion",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3262,
+  "name": "Olympiakos Piraeus",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3263,
+  "name": "Panetolikos",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#D0021B",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3264,
+  "name": "Panserraikos",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3265,
+  "name": "PAOK Saloniki",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3266,
+  "name": "Volos NFC",
+  "country": "Greece",
+  "league": "Super League",
+  "p": "#0A2472",
+  "s2": "#D0021B",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3267,
+  "name": "AC Renate",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "p": "#6CACE4",
+  "s2": "#7A263A",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3268,
+  "name": "Arzignano Valchiampo",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "p": "#F7C600",
+  "s2": "#1E5BB8",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3269,
+  "name": "ASC Alcione",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "p": "#EE7203",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3270,
+  "name": "ASD Pineto Calcio",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "p": "#F7C600",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3271,
+  "name": "Audace Cerignola",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "p": "#F7C600",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3272,
+  "name": "AZ Picerno",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "p": "#D0021B",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3273,
+  "name": "Caldiero Terme",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3274,
+  "name": "Clodiense SSD",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "p": "#6CACE4",
+  "s2": "#D0021B",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3275,
+  "name": "FC Internazionale Milano",
+  "country": "Italy",
+  "league": "Serie A",
+  "p": "#0A2472",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "high"
+ },
+ {
+  "i": 3276,
+  "name": "FC Legnago Salus",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3277,
+  "name": "Giana Erminio",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3278,
+  "name": "Giugliano",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "p": "#F7C600",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3279,
+  "name": "L.R. Vicenza",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3280,
+  "name": "Latina Calcio",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "p": "#6CACE4",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3281,
+  "name": "Pro Vercelli",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "p": "#FFFFFF",
+  "s2": "#D0021B",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3282,
+  "name": "SPAL 2013 Ferrara",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3283,
+  "name": "SS Monopoli 1966",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3284,
+  "name": "Team Altamura",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3285,
+  "name": "Trento Calcio 1921",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "p": "#F7C600",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3286,
+  "name": "US Pergolettese",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "p": "#808080",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3287,
+  "name": "US Pianese",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "p": "#FFFFFF",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3288,
+  "name": "US Pontedera",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "p": "#7A263A",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3289,
+  "name": "USD Sestri Levante",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "p": "#D0021B",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3290,
+  "name": "Virtus Verona",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "p": "#D0021B",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3291,
+  "name": "Balzan FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#D0021B",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3292,
+  "name": "Birkirkara FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#D0021B",
+  "s2": "#F7C600",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3293,
+  "name": "Floriana FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3294,
+  "name": "Gżira United",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#7A263A",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3295,
+  "name": "Hamrun Spartans",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#D0021B",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3296,
+  "name": "Hibernians FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3297,
+  "name": "Marsaxlokk FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3298,
+  "name": "Melita FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#F7C600",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3299,
+  "name": "Mosta FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#D0021B",
+  "s2": "#1E5BB8",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3300,
+  "name": "Naxxar Lions FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#F7C600",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3301,
+  "name": "Sliema Wanderers",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3302,
+  "name": "St. Patrick FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3303,
+  "name": "Casa Pia AC",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3304,
+  "name": "CD Feirense",
+  "country": "Portugal",
+  "league": "Liga Portugal 2",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3305,
+  "name": "CD Mafra",
+  "country": "Portugal",
+  "league": "Liga Portugal 2",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3306,
+  "name": "CD Santa Clara",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3307,
+  "name": "CF Estrela da Amadora",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "p": "#009639",
+  "s2": "#D0021B",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3308,
+  "name": "CS Marítimo",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "p": "#D0021B",
+  "s2": "#009639",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3309,
+  "name": "FC Alverca",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "p": "#D0021B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3310,
+  "name": "FC Arouca",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "p": "#F7C600",
+  "s2": "#1E5BB8",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3311,
+  "name": "GD Estoril Praia",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "p": "#F7C600",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3312,
+  "name": "Gil Vicente FC",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "p": "#D0021B",
+  "s2": "#0A2472",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3313,
+  "name": "Moreirense FC",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3314,
+  "name": "Rio Ave FC",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3315,
+  "name": "UD Oliveirense",
+  "country": "Portugal",
+  "league": "Liga Portugal 2",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3316,
+  "name": "União Torreense",
+  "country": "Portugal",
+  "league": "Liga Portugal 2",
+  "p": "#009639",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3317,
+  "name": "AF Elbasani",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3318,
+  "name": "Egnatia Rrogozhine",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3319,
+  "name": "FC Dinamo City",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3320,
+  "name": "KF Bylis Ballsh",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "p": "#D4001A",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3321,
+  "name": "KF Laçi",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": "#E30613",
+  "confidence": "medium"
+ },
+ {
+  "i": 3322,
+  "name": "KF Skënderbeu",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3323,
+  "name": "KF Teuta Durrës",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3324,
+  "name": "KF Tiranë",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "p": "#5A2D82",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3325,
+  "name": "Borac Banja Luka",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "p": "#E30613",
+  "s2": "#0033A0",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3326,
+  "name": "HŠK Posušje",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3327,
+  "name": "Igman Konjic",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3328,
+  "name": "NK GOŠK Gabela",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3329,
+  "name": "Radnik Bijeljina",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3330,
+  "name": "Široki Brijeg",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3331,
+  "name": "Sloboda Tuzla",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3332,
+  "name": "Sloga Doboj",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3333,
+  "name": "Željezničar Sarajevo",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "p": "#00539F",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3334,
+  "name": "Zrinjski Mostar",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "high"
+ },
+ {
+  "i": 3335,
+  "name": "Arda Kardzhali",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3336,
+  "name": "Botev Vratsa",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3337,
+  "name": "CSKA 1948 Sofia",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#0033A0",
+  "confidence": "medium"
+ },
+ {
+  "i": 3338,
+  "name": "FK Krumovgrad",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3339,
+  "name": "Hebar Pazardzhik",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "p": "#008751",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3340,
+  "name": "PFC Ludogorets Razgrad",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "p": "#008751",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "high"
+ },
+ {
+  "i": 3341,
+  "name": "Septemvri Sofia",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3342,
+  "name": "Spartak Varna",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3343,
+  "name": "Hajduk Split",
+  "country": "Croatia",
+  "league": "HNL",
+  "p": "#0067B1",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3344,
+  "name": "HNK Gorica",
+  "country": "Croatia",
+  "league": "HNL",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3345,
+  "name": "HNK Rijeka",
+  "country": "Croatia",
+  "league": "HNL",
+  "p": "#A6192E",
+  "s2": "#FFFFFF",
+  "t3": "#0033A0",
+  "confidence": "high"
+ },
+ {
+  "i": 3346,
+  "name": "Lokomotiva Zagreb",
+  "country": "Croatia",
+  "league": "HNL",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": "#F4C400",
+  "confidence": "medium"
+ },
+ {
+  "i": 3347,
+  "name": "NK Istra 1961",
+  "country": "Croatia",
+  "league": "HNL",
+  "p": "#009639",
+  "s2": "#F4C400",
+  "t3": "#0033A0",
+  "confidence": "medium"
+ },
+ {
+  "i": 3348,
+  "name": "Baník Ostrava",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3349,
+  "name": "Bohemians Praha 1905",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3350,
+  "name": "Dynamo České Budějovice",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3351,
+  "name": "FC Sellier & Bellot Vlašim",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#0033A0",
+  "confidence": "low"
+ },
+ {
+  "i": 3352,
+  "name": "FC Zlín",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "p": "#009639",
+  "s2": "#F4C400",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3353,
+  "name": "FK Dukla Praha",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "p": "#7A263A",
+  "s2": "#F4C400",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3354,
+  "name": "FK Jablonec",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": "#F4C400",
+  "confidence": "medium"
+ },
+ {
+  "i": 3355,
+  "name": "FK MAS Táborsko",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3356,
+  "name": "FK Mladá Boleslav",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3357,
+  "name": "FK Pardubice",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3358,
+  "name": "FK Teplice",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "p": "#F4C400",
+  "s2": "#0033A0",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3359,
+  "name": "FK Varnsdorf",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3360,
+  "name": "MFK Chrudim",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3361,
+  "name": "MFK Karviná",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3362,
+  "name": "MFK Vyškov",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3363,
+  "name": "SFC Opava",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3364,
+  "name": "SK Líšeň",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3365,
+  "name": "Slavia Praha",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3366,
+  "name": "Slovan Liberec",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3367,
+  "name": "Viktoria Žižkov",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3368,
+  "name": "Vysočina Jihlava",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3369,
+  "name": "Zbrojovka Brno",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "p": "#E30613",
+  "s2": "#0033A0",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3370,
+  "name": "Győri ETO FC",
+  "country": "Hungary",
+  "league": "NB I",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3371,
+  "name": "Paksi SE",
+  "country": "Hungary",
+  "league": "NB I",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3372,
+  "name": "Drita Gjilan",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3373,
+  "name": "FC Suhareka",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3374,
+  "name": "KF Ballkani",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3375,
+  "name": "KF Dukagjini",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3376,
+  "name": "KF Ferizaj",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3377,
+  "name": "KF Feronikeli",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3378,
+  "name": "KF Gjilani",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3379,
+  "name": "KF Llapi",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "p": "#0033A0",
+  "s2": "#F4C400",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3380,
+  "name": "KF Malisheva",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3381,
+  "name": "FK Bokelj",
+  "country": "Montenegro",
+  "league": "First League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3382,
+  "name": "FK Budućnost Podgorica",
+  "country": "Montenegro",
+  "league": "First League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3383,
+  "name": "FK Jezero",
+  "country": "Montenegro",
+  "league": "First League",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3384,
+  "name": "FK Mornar",
+  "country": "Montenegro",
+  "league": "First League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3385,
+  "name": "FK Otrant",
+  "country": "Montenegro",
+  "league": "First League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3386,
+  "name": "FK Sutjeska",
+  "country": "Montenegro",
+  "league": "First League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3387,
+  "name": "Jedinstvo Bijelo Polje",
+  "country": "Montenegro",
+  "league": "First League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3388,
+  "name": "OFK Petrovac",
+  "country": "Montenegro",
+  "league": "First League",
+  "p": "#E30613",
+  "s2": "#0033A0",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3389,
+  "name": "FC Struga",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#000000",
+  "s2": "#E30613",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3390,
+  "name": "FK AP Brera Strumica",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3391,
+  "name": "FK Pelister",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3392,
+  "name": "FK Rabotnički",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3393,
+  "name": "FK Voska Sport",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3394,
+  "name": "GFK Tikvesh",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3395,
+  "name": "KF Besa Dobërdoll",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3396,
+  "name": "KF Gostivari",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3397,
+  "name": "KF Shkëndija 79",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "high"
+ },
+ {
+  "i": 3398,
+  "name": "KF Shkupi",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3399,
+  "name": "Sileks Kratovo",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#F4C400",
+  "s2": "#000000",
+  "t3": "#E30613",
+  "confidence": "low"
+ },
+ {
+  "i": 3400,
+  "name": "Vardar Skopje",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "high"
+ },
+ {
+  "i": 3401,
+  "name": "FKS Stal Mielec",
+  "country": "Poland",
+  "league": "Ekstraklasa",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3402,
+  "name": "Polonia Warszawa",
+  "country": "Poland",
+  "league": "I Liga",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": "#E30613",
+  "confidence": "medium"
+ },
+ {
+  "i": 3403,
+  "name": "Puszcza Niepołomice",
+  "country": "Poland",
+  "league": "Ekstraklasa",
+  "p": "#009639",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3404,
+  "name": "CS Universitatea Craiova",
+  "country": "Romania",
+  "league": "Liga I",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3405,
+  "name": "Dinamo Bucureşti",
+  "country": "Romania",
+  "league": "Liga I",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#0033A0",
+  "confidence": "high"
+ },
+ {
+  "i": 3406,
+  "name": "FC Hermannstadt",
+  "country": "Romania",
+  "league": "Liga I",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3407,
+  "name": "FC Politehnica Iași",
+  "country": "Romania",
+  "league": "Liga I",
+  "p": "#00539F",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3408,
+  "name": "Rapid Bucureşti",
+  "country": "Romania",
+  "league": "Liga I",
+  "p": "#7A263A",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3409,
+  "name": "Sepsi OSK",
+  "country": "Romania",
+  "league": "Liga I",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3410,
+  "name": "Unirea Slobozia",
+  "country": "Romania",
+  "league": "Liga I",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3411,
+  "name": "Crvena Zvezda",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#0033A0",
+  "confidence": "high"
+ },
+ {
+  "i": 3412,
+  "name": "FK Radnički 1923",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3413,
+  "name": "IMT Beograd",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3414,
+  "name": "Jedinstvo Ub",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3415,
+  "name": "Tekstilac Odžaci",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3416,
+  "name": "Železničar Pančevo",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "p": "#0033A0",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3417,
+  "name": "Dukla Banská Bystrica",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "p": "#7A263A",
+  "s2": "#F4C400",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3418,
+  "name": "FC DAC 1904",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "p": "#F4C400",
+  "s2": "#0033A0",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3419,
+  "name": "FK Železiarne Podbrezová",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3420,
+  "name": "KFC Komárno",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "p": "#FFFFFF",
+  "s2": "#0033A0",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3421,
+  "name": "MFK Skalica",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "p": "#000000",
+  "s2": "#F4C400",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3422,
+  "name": "MFK Zemplín Michalovce",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "p": "#0033A0",
+  "s2": "#F4C400",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3423,
+  "name": "ND Primorje",
+  "country": "Slovenia",
+  "league": "PrvaLiga",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3424,
+  "name": "NK Bravo",
+  "country": "Slovenia",
+  "league": "PrvaLiga",
+  "p": "#F4C400",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3425,
+  "name": "NK Radomlje",
+  "country": "Slovenia",
+  "league": "PrvaLiga",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3426,
+  "name": "BKMA Yerevan",
+  "country": "Armenia",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#1E5BB8",
+  "confidence": "low"
+ },
+ {
+  "i": 3427,
+  "name": "FC Alashkert",
+  "country": "Armenia",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3428,
+  "name": "FC Ararat-Armenia",
+  "country": "Armenia",
+  "league": "Premier League",
+  "p": "#B71C1C",
+  "s2": "#1E5BB8",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3429,
+  "name": "FC Noah",
+  "country": "Armenia",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": "#D4AF37",
+  "confidence": "low"
+ },
+ {
+  "i": 3430,
+  "name": "FC West Armenia",
+  "country": "Armenia",
+  "league": "Premier League",
+  "p": "#C8102E",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3431,
+  "name": "FK Van",
+  "country": "Armenia",
+  "league": "Premier League",
+  "p": "#E8730C",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3432,
+  "name": "Gandzasar Kapan",
+  "country": "Armenia",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3433,
+  "name": "Araz-Naxçıvan PFK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#0A2A66",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3434,
+  "name": "Kapaz PFK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "p": "#2E8B57",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3435,
+  "name": "Neftçi PFK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3436,
+  "name": "Sabah FK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "p": "#0A2A66",
+  "s2": "#FFFFFF",
+  "t3": "#6CACE4",
+  "confidence": "medium"
+ },
+ {
+  "i": 3437,
+  "name": "Şamaxı FK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3438,
+  "name": "Səbail FK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "p": "#0A2A66",
+  "s2": "#6CACE4",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3439,
+  "name": "Sumgayıt FK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": "#D4AF37",
+  "confidence": "low"
+ },
+ {
+  "i": 3440,
+  "name": "Turan Tovuz",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3441,
+  "name": "Zira FK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3442,
+  "name": "Arsenal Dzerzhinsk",
+  "country": "Belarus",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#0A2A66",
+  "confidence": "low"
+ },
+ {
+  "i": 3443,
+  "name": "Dinamo Brest",
+  "country": "Belarus",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3444,
+  "name": "FK Isloch Minsk",
+  "country": "Belarus",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#F5A623",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3445,
+  "name": "FK Maxline Vitebsk",
+  "country": "Belarus",
+  "league": "Premier League",
+  "p": "#F5A623",
+  "s2": "#1E5BB8",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3446,
+  "name": "FK Molodechno",
+  "country": "Belarus",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3447,
+  "name": "FK Slaviya Mozyr",
+  "country": "Belarus",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": "#D50032",
+  "confidence": "low"
+ },
+ {
+  "i": 3448,
+  "name": "FK Slutsk",
+  "country": "Belarus",
+  "league": "Premier League",
+  "p": "#2E8B57",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3449,
+  "name": "FK Smorgon",
+  "country": "Belarus",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3450,
+  "name": "Dila Gori",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3451,
+  "name": "FC Gagra",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#0A2A66",
+  "confidence": "low"
+ },
+ {
+  "i": 3452,
+  "name": "FC Gareji Sagarejo",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "p": "#1E5BB8",
+  "s2": "#F5A623",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3453,
+  "name": "FC Iberia 1999",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "p": "#7A263A",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3454,
+  "name": "FC Telavi",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#0A2A66",
+  "confidence": "low"
+ },
+ {
+  "i": 3455,
+  "name": "Kolkheti Poti",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "p": "#2E8B57",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3456,
+  "name": "Samgurali Tskhaltubo",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": "#D4AF37",
+  "confidence": "low"
+ },
+ {
+  "i": 3457,
+  "name": "Bnei Sachnin FC",
+  "country": "Israel",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3458,
+  "name": "Hapoel Afula",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3459,
+  "name": "Hapoel Be'er Sheva",
+  "country": "Israel",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3460,
+  "name": "Hapoel Hadera",
+  "country": "Israel",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3461,
+  "name": "Hapoel Jerusalem",
+  "country": "Israel",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3462,
+  "name": "Hapoel Kfar Shalem",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3463,
+  "name": "Hapoel Nir Ramat HaSharon",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3464,
+  "name": "Hapoel Petach-Tikva",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "p": "#D50032",
+  "s2": "#0A2A66",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3465,
+  "name": "Hapoel Ra'anana",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3466,
+  "name": "Hapoel Ramat Gan",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3467,
+  "name": "Hapoel Umm al-Fahm",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3468,
+  "name": "Ironi Tiberias",
+  "country": "Israel",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3469,
+  "name": "Maccabi Bnei Raina",
+  "country": "Israel",
+  "league": "Premier League",
+  "p": "#F5C518",
+  "s2": "#0A2A66",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3470,
+  "name": "Maccabi Herzliya",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "p": "#F5C518",
+  "s2": "#1E5BB8",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3471,
+  "name": "Maccabi Kabilio Jaffa",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "p": "#F5C518",
+  "s2": "#0A2A66",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3472,
+  "name": "Maccabi Petach-Tikva",
+  "country": "Israel",
+  "league": "Premier League",
+  "p": "#0A2A66",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3473,
+  "name": "MS Kafr Qasim",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "p": "#2E8B57",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3474,
+  "name": "FK Kyzylzhar",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#0A2A66",
+  "confidence": "low"
+ },
+ {
+  "i": 3475,
+  "name": "FK Okzhetpes",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3476,
+  "name": "FK Ulytau",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "p": "#2E8B57",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3477,
+  "name": "FK Yelimay",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3478,
+  "name": "FK Zhenis",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "p": "#0A2A66",
+  "s2": "#F5C518",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3479,
+  "name": "Tobyl Kostanay",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#F5C518",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3480,
+  "name": "CS Petrocub",
+  "country": "Moldova",
+  "league": "Super Liga",
+  "p": "#1E5BB8",
+  "s2": "#D50032",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3481,
+  "name": "Dacia Buiucani",
+  "country": "Moldova",
+  "league": "Super Liga",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#0A2A66",
+  "confidence": "low"
+ },
+ {
+  "i": 3482,
+  "name": "FC Floreşti",
+  "country": "Moldova",
+  "league": "Super Liga",
+  "p": "#2E8B57",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3483,
+  "name": "FC Milsami",
+  "country": "Moldova",
+  "league": "Super Liga",
+  "p": "#2E8B57",
+  "s2": "#FFFFFF",
+  "t3": "#D4AF37",
+  "confidence": "low"
+ },
+ {
+  "i": 3484,
+  "name": "Spartanii Sportul",
+  "country": "Moldova",
+  "league": "Super Liga",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3485,
+  "name": "Ballymena United",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "p": "#6CACE4",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3486,
+  "name": "Crusaders FC",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "p": "#D50032",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3487,
+  "name": "Dungannon Swifts",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3488,
+  "name": "Larne FC",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "p": "#D50032",
+  "s2": "#0A2A66",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3489,
+  "name": "Loughgall FC",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "p": "#F5C518",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3490,
+  "name": "Portadown FC",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3491,
+  "name": "St Patrick's Athletic",
+  "country": "Republic of Ireland",
+  "league": "League of Ireland Premier Division",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "high"
+ },
+ {
+  "i": 3492,
+  "name": "Akron Tolyatti",
+  "country": "Russia",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#F5C518",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3493,
+  "name": "CSKA Moskva",
+  "country": "Russia",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#1E3A8A",
+  "t3": "#FFFFFF",
+  "confidence": "high"
+ },
+ {
+  "i": 3494,
+  "name": "Dinamo Moskva",
+  "country": "Russia",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3495,
+  "name": "Fakel Voronezh",
+  "country": "Russia",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": "#D50032",
+  "confidence": "low"
+ },
+ {
+  "i": 3496,
+  "name": "FK Dinamo Makhachkala",
+  "country": "Russia",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3497,
+  "name": "FK Nizhny Novgorod",
+  "country": "Russia",
+  "league": "Premier League",
+  "p": "#0A2A66",
+  "s2": "#6CACE4",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3498,
+  "name": "Krylia Sovetov",
+  "country": "Russia",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3499,
+  "name": "Lokomotiv Moskva",
+  "country": "Russia",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#00843D",
+  "t3": "#FFFFFF",
+  "confidence": "high"
+ },
+ {
+  "i": 3500,
+  "name": "Spartak Moskva",
+  "country": "Russia",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3501,
+  "name": "Fatih Karagümrük",
+  "country": "Turkey",
+  "league": "Süper Lig",
+  "p": "#D50032",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3502,
+  "name": "Kasımpaşa SK",
+  "country": "Turkey",
+  "league": "Süper Lig",
+  "p": "#0A2A66",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3503,
+  "name": "Kayserispor",
+  "country": "Turkey",
+  "league": "Süper Lig",
+  "p": "#F5C518",
+  "s2": "#D50032",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3504,
+  "name": "Kocaelispor",
+  "country": "Turkey",
+  "league": "Süper Lig",
+  "p": "#00843D",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3505,
+  "name": "Chernomorets Odessa",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3506,
+  "name": "Dinamo Kiev",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3507,
+  "name": "FC LNZ Cherkasy",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "p": "#00843D",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3508,
+  "name": "FK Obolon",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#F5C518",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3509,
+  "name": "Inhulets Petrove",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "p": "#00843D",
+  "s2": "#F5C518",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3510,
+  "name": "Kolos Kovalivka",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "p": "#00843D",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3511,
+  "name": "Kryvbas Kryvyi Rih",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3512,
+  "name": "Livyi Bereh",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "p": "#0A2A66",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3513,
+  "name": "NK Veres",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "p": "#00843D",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3514,
+  "name": "Polissya Zhytomyr",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "p": "#1E5BB8",
+  "s2": "#F5C518",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3515,
+  "name": "Rukh Lviv",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "p": "#D50032",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3516,
+  "name": "Aberystwyth Town",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#00843D",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3517,
+  "name": "Bala Town",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#FFFFFF",
+  "s2": "#D50032",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3518,
+  "name": "Barry Town United",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#F5C518",
+  "s2": "#0A2A66",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3519,
+  "name": "Briton Ferry Llansawel AFC",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#00843D",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3520,
+  "name": "Caernarfon Town",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#F5C518",
+  "s2": "#00843D",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3521,
+  "name": "Cardiff Metropolitan",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#00843D",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3522,
+  "name": "Connah's Quay Nomads",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3523,
+  "name": "Flint Town United",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#1E5BB8",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3524,
+  "name": "Haverfordwest County",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#0A2A66",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3525,
+  "name": "Newtown AFC",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#D50032",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3526,
+  "name": "Penybont FC",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#1E5BB8",
+  "s2": "#F5C518",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3527,
+  "name": "The New Saints",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "p": "#00843D",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3528,
+  "name": "Barracas Central",
+  "country": "Argentina",
+  "league": "Primera División",
+  "p": "#C8102E",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3529,
+  "name": "Central Córdoba SdE",
+  "country": "Argentina",
+  "league": "Primera División",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3530,
+  "name": "Deportivo Riestra",
+  "country": "Argentina",
+  "league": "Primera División",
+  "p": "#FFFFFF",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3531,
+  "name": "Independiente Rivadavia",
+  "country": "Argentina",
+  "league": "Primera División",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3532,
+  "name": "San Martín de San Juan",
+  "country": "Argentina",
+  "league": "Primera División",
+  "p": "#007A33",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3533,
+  "name": "Adelaide United",
+  "country": "Australia",
+  "league": "A-League Men",
+  "p": "#E31B23",
+  "s2": "#001E62",
+  "t3": "#D4AF37",
+  "confidence": "high"
+ },
+ {
+  "i": 3534,
+  "name": "Macarthur FC",
+  "country": "Australia",
+  "league": "A-League Men",
+  "p": "#000000",
+  "s2": "#8A1538",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3535,
+  "name": "Melbourne City FC",
+  "country": "Australia",
+  "league": "A-League Men",
+  "p": "#6CABDD",
+  "s2": "#FFFFFF",
+  "t3": "#1C2C5B",
+  "confidence": "high"
+ },
+ {
+  "i": 3536,
+  "name": "Melbourne Victory",
+  "country": "Australia",
+  "league": "A-League Men",
+  "p": "#12326B",
+  "s2": "#C0C0C0",
+  "t3": "#FFFFFF",
+  "confidence": "high"
+ },
+ {
+  "i": 3537,
+  "name": "Newcastle United Jets",
+  "country": "Australia",
+  "league": "A-League Men",
+  "p": "#FFD200",
+  "s2": "#002E5D",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3538,
+  "name": "Sydney FC",
+  "country": "Australia",
+  "league": "A-League Men",
+  "p": "#4FB3E8",
+  "s2": "#0A1E3C",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3539,
+  "name": "Wellington Phoenix",
+  "country": "Australia",
+  "league": "A-League Men",
+  "p": "#FDD100",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3540,
+  "name": "Western Sydney Wanderers",
+  "country": "Australia",
+  "league": "A-League Men",
+  "p": "#BE1E2D",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3541,
+  "name": "Western United",
+  "country": "Australia",
+  "league": "A-League Men",
+  "p": "#0A3D2E",
+  "s2": "#B7A16A",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3542,
+  "name": "Amazonas FC AM",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#0A6E3B",
+  "s2": "#FFFFFF",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3543,
+  "name": "América MG",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#0A6E3B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3544,
+  "name": "Avaí SC",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#005CA9",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3545,
+  "name": "Botafogo SP",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3546,
+  "name": "Chapecoense",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#00954C",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3547,
+  "name": "Clube do Remo",
+  "country": "Brazil",
+  "league": "Série A",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3548,
+  "name": "Coritiba FBC",
+  "country": "Brazil",
+  "league": "Série A",
+  "p": "#006437",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3549,
+  "name": "Coritiba PR",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#006437",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3550,
+  "name": "CR Brasil AL",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#C8102E",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3551,
+  "name": "Ferroviária SP",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#6E1E32",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3552,
+  "name": "Goiás GO",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3553,
+  "name": "Grêmio Novorizontino SP",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#F26522",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3554,
+  "name": "Mirassol FC",
+  "country": "Brazil",
+  "league": "Série A",
+  "p": "#FFD200",
+  "s2": "#006B3F",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3555,
+  "name": "Operário Ferroviário PR",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3556,
+  "name": "Paysandu PA",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3557,
+  "name": "Remo PA",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3558,
+  "name": "Volta Redonda RJ",
+  "country": "Brazil",
+  "league": "Série B",
+  "p": "#F26522",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3559,
+  "name": "Chengdu Rongcheng",
+  "country": "China",
+  "league": "Chinese Super League",
+  "p": "#C8102E",
+  "s2": "#FFD200",
+  "t3": "#000000",
+  "confidence": "medium"
+ },
+ {
+  "i": 3560,
+  "name": "Dalian Yingbo",
+  "country": "China",
+  "league": "Chinese Super League",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3561,
+  "name": "Meizhou Hakka",
+  "country": "China",
+  "league": "Chinese Super League",
+  "p": "#FFC72C",
+  "s2": "#003DA5",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3562,
+  "name": "Qingdao Hainiu",
+  "country": "China",
+  "league": "Chinese Super League",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3563,
+  "name": "Qingdao West Coast",
+  "country": "China",
+  "league": "Chinese Super League",
+  "p": "#00529B",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3564,
+  "name": "Shanghai Port FC",
+  "country": "China",
+  "league": "Chinese Super League",
+  "p": "#C8102E",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3565,
+  "name": "Shenzhen Peng City",
+  "country": "China",
+  "league": "Chinese Super League",
+  "p": "#E30613",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3566,
+  "name": "Tianjin Jinmen Tiger",
+  "country": "China",
+  "league": "Chinese Super League",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3567,
+  "name": "Wuhan Three Towns",
+  "country": "China",
+  "league": "Chinese Super League",
+  "p": "#C8102E",
+  "s2": "#D4AF37",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3568,
+  "name": "Yunnan Yukun",
+  "country": "China",
+  "league": "Chinese Super League",
+  "p": "#C8102E",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3569,
+  "name": "Zhejiang Professional",
+  "country": "China",
+  "league": "Chinese Super League",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3570,
+  "name": "Águilas Doradas",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "p": "#007A33",
+  "s2": "#D4AF37",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3571,
+  "name": "Atlético Bucaramanga",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "p": "#FFD200",
+  "s2": "#006B3F",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3572,
+  "name": "Boyacá Chicó",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3573,
+  "name": "Deportes Tolima",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "p": "#7A1F2B",
+  "s2": "#D4AF37",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3574,
+  "name": "Deportivo Pasto",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "p": "#7A263A",
+  "s2": "#F26522",
+  "t3": "#006B3F",
+  "confidence": "low"
+ },
+ {
+  "i": 3575,
+  "name": "Independiente Medellín",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "p": "#E30613",
+  "s2": "#1E3A8A",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3576,
+  "name": "La Equidad",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3577,
+  "name": "Llaneros FC",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3578,
+  "name": "Millonarios",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3579,
+  "name": "Once Caldas",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "p": "#FFFFFF",
+  "s2": "#E30613",
+  "t3": "#007A33",
+  "confidence": "medium"
+ },
+ {
+  "i": 3580,
+  "name": "AD Guanacasteca",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "p": "#F26522",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3581,
+  "name": "AD San Carlos",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3582,
+  "name": "CS Cartaginés",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3583,
+  "name": "Municipal Liberia",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "p": "#FFD200",
+  "s2": "#E30613",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3584,
+  "name": "Municipal Pérez Zeledón",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3585,
+  "name": "Santa Ana",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "p": "#C8102E",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3586,
+  "name": "Santos de Guápiles",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3587,
+  "name": "Libertad de Loja",
+  "country": "Ecuador",
+  "league": "LigaPro Serie A",
+  "p": "#C8102E",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3588,
+  "name": "Manta",
+  "country": "Ecuador",
+  "league": "LigaPro Serie A",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3589,
+  "name": "Mushuc Runa",
+  "country": "Ecuador",
+  "league": "LigaPro Serie A",
+  "p": "#003DA5",
+  "s2": "#E30613",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3590,
+  "name": "Orense SC",
+  "country": "Ecuador",
+  "league": "LigaPro Serie A",
+  "p": "#003DA5",
+  "s2": "#FFD200",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3591,
+  "name": "Vinotinto",
+  "country": "Ecuador",
+  "league": "LigaPro Serie A",
+  "p": "#7A263A",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3592,
+  "name": "Fagiano Okayama",
+  "country": "Japan",
+  "league": "J1 League",
+  "p": "#6E1E32",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3593,
+  "name": "Alebrijes de Oaxaca",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#007A33",
+  "s2": "#E30613",
+  "t3": "#FFD200",
+  "confidence": "low"
+ },
+ {
+  "i": 3594,
+  "name": "Atlante",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#002F6C",
+  "s2": "#E30613",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3595,
+  "name": "Atlético La Paz",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#1C1C1C",
+  "s2": "#C0C0C0",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3596,
+  "name": "Atlético Morelia",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#FFD200",
+  "s2": "#E30613",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3597,
+  "name": "Atlético San Luis",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "p": "#CB3524",
+  "s2": "#FFFFFF",
+  "t3": "#132257",
+  "confidence": "high"
+ },
+ {
+  "i": 3598,
+  "name": "Cancún FC",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#E30613",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3599,
+  "name": "CF Pachuca",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "p": "#00549F",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3600,
+  "name": "Club Celaya",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#6CACE4",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3601,
+  "name": "Correcaminos UAT",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#F26522",
+  "s2": "#003DA5",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3602,
+  "name": "Coyotes de Tlaxcala",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#8A5A2B",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3603,
+  "name": "Deportivo Toluca",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "p": "#E1140A",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3604,
+  "name": "Dorados de Sinaloa",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#D4AF37",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3605,
+  "name": "FC Juárez",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "p": "#006B3F",
+  "s2": "#E30613",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3606,
+  "name": "Gallos Blancos",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "p": "#002D62",
+  "s2": "#000000",
+  "t3": "#FFFFFF",
+  "confidence": "medium"
+ },
+ {
+  "i": 3607,
+  "name": "Leones Negros",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#000000",
+  "s2": "#F26522",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3608,
+  "name": "Mazatlán FC",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "p": "#5A2D82",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3609,
+  "name": "Mineros de Zacatecas",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#E30613",
+  "s2": "#C0C0C0",
+  "t3": "#000000",
+  "confidence": "low"
+ },
+ {
+  "i": 3610,
+  "name": "Santos Laguna",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "p": "#009639",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3611,
+  "name": "Tampico Madero",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#6CACE4",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3612,
+  "name": "Tapatío",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#C8102E",
+  "s2": "#FFFFFF",
+  "t3": "#132257",
+  "confidence": "medium"
+ },
+ {
+  "i": 3613,
+  "name": "Tepatitlán",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "p": "#007A33",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3614,
+  "name": "Atlético Tembetary",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "p": "#C8102E",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3615,
+  "name": "Cerro Porteño",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "p": "#E30613",
+  "s2": "#003DA5",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3616,
+  "name": "Deportivo Recoleta",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "p": "#C8102E",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3617,
+  "name": "General Caballero DJLM",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3618,
+  "name": "Guaraní",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "p": "#FFD200",
+  "s2": "#000000",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3619,
+  "name": "Libertad",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "p": "#000000",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "high"
+ },
+ {
+  "i": 3620,
+  "name": "Sportivo Ameliano",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "p": "#C8102E",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3621,
+  "name": "Sportivo Luqueño",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "p": "#003DA5",
+  "s2": "#FFD200",
+  "t3": null,
+  "confidence": "medium"
+ },
+ {
+  "i": 3622,
+  "name": "Sportivo Trinidense",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "p": "#003DA5",
+  "s2": "#FFFFFF",
+  "t3": null,
+  "confidence": "low"
+ },
+ {
+  "i": 3623,
+  "name": "Al Ra'ed",
+  "country": "Saudi Arabia",
+  "league": "Saudi Pro League",
+  "p": "#000000",
+  "s2": "#D4AF37",
+  "t3": "#FFFFFF",
+  "confidence": "low"
+ },
+ {
+  "i": 3624,
+  "name": "New York RB",
+  "country": "United States",
+  "league": "Major League Soccer",
+  "p": "#ED1C24",
+  "s2": "#002D62",
+  "t3": "#FFD200",
+  "confidence": "high"
+ }
+]

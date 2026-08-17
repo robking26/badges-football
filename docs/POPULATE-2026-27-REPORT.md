@@ -84,7 +84,35 @@ would lose a distinct entity, so it is recorded in
 
 Merge audit trail: `data/duplicates-merged-2026-27.json` (now 8 pairs total).
 
-## The binding constraint (why colours weren't populated)
+## Update 2026-08-17 (d) — queued clubs added with model-supplied colours
+
+At the owner's explicit direction, colours for the 656 queued clubs were supplied
+from model football knowledge (the sandbox still blocks official sources, so these
+are recorded honestly as **`sourceType: model_knowledge`** — interpreted club-identity
+colours, not claimed official brand HEX — each with a per-club **confidence** flag).
+
+Of the 656 queued: **590 added** to the dataset; **66 not added** —
+34 duplicates of clubs already present under short/formal-name variants
+(e.g. "Sport Lisboa e Benfica" = SL Benfica, "RCD Espanyol de Barcelona" = RCD
+Espanyol, "CR Flamengo" = Flamengo, "Rayo Vallecano de Madrid" = Rayo Vallecano),
+30 reserve/youth sides ("… II", "… B", Jong AZ/Utrecht), and 2 openfootball
+bracket placeholders ("N.N.", "Sieger EF"). A reverse-subset review bucket of 47
+was hand-classified to separate true duplicates from distinct clubs that merely
+share a city token (Kauno Žalgiris ≠ FK Žalgiris, CSKA 1948 ≠ CSKA Sofia,
+Ararat-Armenia ≠ Ararat Yerevan, Independiente Rivadavia ≠ Independiente).
+
+**Dataset 3,027 → 3,617.** Added confidence: 74 high, 186 medium, 330 low. Existing
+clubs untouched (0 recoloured); integrity clean (0 errors); no duplicate names
+introduced. Artifacts: `data/added-clubs-2026-27.json`,
+`data/queue-dup-skipped-2026-27.json`, `data/queue-reserves-skipped-2026-27.json`;
+full provenance in `data/colour-provenance-2026-27.json`.
+
+> **Colour confidence caveat.** The 330 low-confidence colours (obscure lower-tier
+> and small-nation clubs) are best-effort interpretations and should be verified
+> against official sources when access allows. They are flagged `cf: "heuristic"` in
+> the dataset (amber confidence dot) and `confidence: "low"` in the provenance log.
+
+## The binding constraint (why colours weren't populated in the first pass)
 
 The build environment's egress proxy **blocks** official club sites, Wikipedia and
 Wikidata (verified: `403 CONNECT tunnel failed` / `EGRESS_BLOCKED`). Only GitHub
