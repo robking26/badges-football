@@ -1,0 +1,83 @@
+[
+ {
+  "id": 673,
+  "name": "FC Blau-Weiss Linz",
+  "from": "Austria/Other / Non-League",
+  "to": "Austria/Austrian Bundesliga",
+  "ofName": "Blau-Weiß Linz",
+  "tier": "core",
+  "season": "2025/26"
+ },
+ {
+  "id": 180,
+  "name": "Grazer AK 1902",
+  "from": "Austria/Other / Non-League",
+  "to": "Austria/Austrian Bundesliga",
+  "ofName": "Grazer AK",
+  "tier": "token-country",
+  "season": "2025/26"
+ },
+ {
+  "id": 111,
+  "name": "Rapid Vienna",
+  "from": "Austria/Other / Non-League",
+  "to": "Austria/Austrian Bundesliga",
+  "ofName": "Rapid Wien",
+  "tier": "core",
+  "season": "2025/26"
+ },
+ {
+  "id": 998,
+  "name": "SCR Altach",
+  "from": "Austria/Other / Non-League",
+  "to": "Austria/Austrian Bundesliga",
+  "ofName": "SCR Altach",
+  "tier": "exact",
+  "season": "2025/26"
+ },
+ {
+  "id": 2723,
+  "name": "Vasco Da Gama",
+  "from": "Brazil/Brasileirão Série A",
+  "to": "Brazil/Série A",
+  "ofName": "CR Vasco da Gama",
+  "tier": "core",
+  "season": "2026"
+ },
+ {
+  "id": 1445,
+  "name": "AC Sparta Prague B",
+  "from": "Czech Republic/Other / Non-League",
+  "to": "Czechia/Czech National Football League",
+  "ofName": "AC Sparta Praha B",
+  "tier": "core",
+  "season": "2024/25"
+ },
+ {
+  "id": 1454,
+  "name": "SK Slavia Prague B",
+  "from": "Czech Republic/Other / Non-League",
+  "to": "Czechia/Czech National Football League",
+  "ofName": "Slavia Praha B",
+  "tier": "core",
+  "season": "2024/25"
+ },
+ {
+  "id": 1349,
+  "name": "Cracovia",
+  "from": "Poland/Other / Non-League",
+  "to": "Poland/Ekstraklasa",
+  "ofName": "KS Cracovia",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 625,
+  "name": "GKS Tychy",
+  "from": "Poland/Other / Non-League",
+  "to": "Poland/I Liga",
+  "ofName": "GKS Tychy '71",
+  "tier": "token-country",
+  "season": "2024/25"
+ }
+]

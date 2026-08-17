@@ -18274,5 +18274,140 @@
   "country": "Armenia",
   "reason": "FC West Armenia — dissolved May 2025",
   "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise",
+  "id": 673,
+  "team": "FC Blau-Weiss Linz",
+  "country": "Austria",
+  "league": "Austrian Bundesliga",
+  "from": {
+   "c": "Austria",
+   "lg": "Other / Non-League"
+  },
+  "membershipSource": "openfootball (2026/27 rosters)",
+  "matchTier": "core",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high"
+ },
+ {
+  "action": "recategorise",
+  "id": 180,
+  "team": "Grazer AK 1902",
+  "country": "Austria",
+  "league": "Austrian Bundesliga",
+  "from": {
+   "c": "Austria",
+   "lg": "Other / Non-League"
+  },
+  "membershipSource": "openfootball (2026/27 rosters)",
+  "matchTier": "token-country",
+  "verifiedAt": "2026-08-17",
+  "confidence": "medium"
+ },
+ {
+  "action": "recategorise",
+  "id": 111,
+  "team": "Rapid Vienna",
+  "country": "Austria",
+  "league": "Austrian Bundesliga",
+  "from": {
+   "c": "Austria",
+   "lg": "Other / Non-League"
+  },
+  "membershipSource": "openfootball (2026/27 rosters)",
+  "matchTier": "core",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high"
+ },
+ {
+  "action": "recategorise",
+  "id": 998,
+  "team": "SCR Altach",
+  "country": "Austria",
+  "league": "Austrian Bundesliga",
+  "from": {
+   "c": "Austria",
+   "lg": "Other / Non-League"
+  },
+  "membershipSource": "openfootball (2026/27 rosters)",
+  "matchTier": "exact",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high"
+ },
+ {
+  "action": "recategorise",
+  "id": 2723,
+  "team": "Vasco Da Gama",
+  "country": "Brazil",
+  "league": "Série A",
+  "from": {
+   "c": "Brazil",
+   "lg": "Brasileirão Série A"
+  },
+  "membershipSource": "openfootball (2026/27 rosters)",
+  "matchTier": "core",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high"
+ },
+ {
+  "action": "recategorise",
+  "id": 1445,
+  "team": "AC Sparta Prague B",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "from": {
+   "c": "Czech Republic",
+   "lg": "Other / Non-League"
+  },
+  "membershipSource": "openfootball (2026/27 rosters)",
+  "matchTier": "core",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high"
+ },
+ {
+  "action": "recategorise",
+  "id": 1454,
+  "team": "SK Slavia Prague B",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "from": {
+   "c": "Czech Republic",
+   "lg": "Other / Non-League"
+  },
+  "membershipSource": "openfootball (2026/27 rosters)",
+  "matchTier": "core",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high"
+ },
+ {
+  "action": "recategorise",
+  "id": 1349,
+  "team": "Cracovia",
+  "country": "Poland",
+  "league": "Ekstraklasa",
+  "from": {
+   "c": "Poland",
+   "lg": "Other / Non-League"
+  },
+  "membershipSource": "openfootball (2026/27 rosters)",
+  "matchTier": "token-country",
+  "verifiedAt": "2026-08-17",
+  "confidence": "medium"
+ },
+ {
+  "action": "recategorise",
+  "id": 625,
+  "team": "GKS Tychy",
+  "country": "Poland",
+  "league": "I Liga",
+  "from": {
+   "c": "Poland",
+   "lg": "Other / Non-League"
+  },
+  "membershipSource": "openfootball (2026/27 rosters)",
+  "matchTier": "token-country",
+  "verifiedAt": "2026-08-17",
+  "confidence": "medium"
  }
 ]

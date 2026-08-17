@@ -1,0 +1,490 @@
+[
+ {
+  "id": 87,
+  "name": "SK Sturm Graz",
+  "from": "Austria/Austrian Bundesliga",
+  "to": "Austria/2. Liga",
+  "tier": "token-country",
+  "season": "2025/26"
+ },
+ {
+  "id": 218,
+  "name": "LASK",
+  "from": "Austria/Austrian Bundesliga",
+  "to": "Austria/Regionalliga Mitte",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 160,
+  "name": "SV Ried",
+  "from": "Austria/Austrian Bundesliga",
+  "to": "Austria/Regionalliga Mitte",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 1182,
+  "name": "Wolfsberger AC",
+  "from": "Austria/Austrian Bundesliga",
+  "to": "Austria/Regionalliga Mitte",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 3546,
+  "name": "Chapecoense",
+  "from": "Brazil/Série B",
+  "to": "Brazil/Série A",
+  "tier": "token-country",
+  "season": "2026"
+ },
+ {
+  "id": 2720,
+  "name": "Athletico Paranaense",
+  "from": "Brazil/Série A",
+  "to": "Brazil/Série B",
+  "tier": "exact",
+  "season": "2025"
+ },
+ {
+  "id": 2978,
+  "name": "Cuiabá",
+  "from": "Brazil/Série A",
+  "to": "Brazil/Série B",
+  "tier": "token-country",
+  "season": "2025"
+ },
+ {
+  "id": 122,
+  "name": "AC Sparta Praha",
+  "from": "Czech Republic/Czech First League",
+  "to": "Czechia/Czech First League",
+  "tier": "exact",
+  "season": "2024/25"
+ },
+ {
+  "id": 403,
+  "name": "FC Viktoria Plzen",
+  "from": "Czech Republic/Czech First League",
+  "to": "Czechia/Czech First League",
+  "tier": "core",
+  "season": "2024/25"
+ },
+ {
+  "id": 3348,
+  "name": "Baník Ostrava",
+  "from": "Czechia/Czech First League",
+  "to": "Czechia/Czech National Football League",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 3032,
+  "name": "FC Copenhagen",
+  "from": "Denmark/Superliga",
+  "to": "Denmark/1st Division",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 93,
+  "name": "FC Barcelona",
+  "from": "Spain/La Liga",
+  "to": "Ecuador/LigaPro Serie A",
+  "tier": "core",
+  "season": "2025"
+ },
+ {
+  "id": 909,
+  "name": "CD Universidad Católica",
+  "from": "Chile/Chilean Primera División",
+  "to": "Ecuador/LigaPro Serie A",
+  "tier": "core",
+  "season": "2025"
+ },
+ {
+  "id": 2757,
+  "name": "Le Mans FC",
+  "from": "France/Ligue 1",
+  "to": "France/Ligue 2",
+  "tier": "exact",
+  "season": "2025/26"
+ },
+ {
+  "id": 27,
+  "name": "FC Schalke 04",
+  "from": "Germany/Bundesliga",
+  "to": "Germany/2. Bundesliga",
+  "tier": "exact",
+  "season": "2025/26"
+ },
+ {
+  "id": 90,
+  "name": "SC Paderborn 07",
+  "from": "Germany/Bundesliga",
+  "to": "Germany/2. Bundesliga",
+  "tier": "exact",
+  "season": "2025/26"
+ },
+ {
+  "id": 2746,
+  "name": "SV Elversberg",
+  "from": "Germany/2. Bundesliga",
+  "to": "Germany/Bundesliga",
+  "tier": "token-country",
+  "season": "2026/27"
+ },
+ {
+  "id": 47,
+  "name": "SpVgg Greuther Fürth",
+  "from": "Germany/2. Bundesliga",
+  "to": "Germany/Regionalliga Bayern",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 28,
+  "name": "FC St. Pauli",
+  "from": "Germany/Bundesliga",
+  "to": "Germany/Regionalliga Nord",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 162,
+  "name": "Holstein Kiel",
+  "from": "Germany/2. Bundesliga",
+  "to": "Germany/Regionalliga Nord",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 244,
+  "name": "TSV Havelse",
+  "from": "Germany/3. Liga",
+  "to": "Germany/Regionalliga Nord",
+  "tier": "exact",
+  "season": "2024/25"
+ },
+ {
+  "id": 61,
+  "name": "SV Werder Bremen",
+  "from": "Germany/Bundesliga",
+  "to": "Germany/Regionalliga Nord",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 36,
+  "name": "Hertha BSC",
+  "from": "Germany/2. Bundesliga",
+  "to": "Germany/Regionalliga Nordost",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 20,
+  "name": "Eintracht Frankfurt",
+  "from": "Germany/Bundesliga",
+  "to": "Germany/Regionalliga Südwest",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 15,
+  "name": "Borussia Mönchengladbach",
+  "from": "Germany/Bundesliga",
+  "to": "Germany/Regionalliga West",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 27,
+  "name": "FC Schalke 04",
+  "from": "Germany/Bundesliga",
+  "to": "Germany/Regionalliga West",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 30,
+  "name": "Fortuna Düsseldorf",
+  "from": "Germany/2. Bundesliga",
+  "to": "Germany/Regionalliga West",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 40,
+  "name": "MSV Duisburg",
+  "from": "Germany/3. Liga",
+  "to": "Germany/Regionalliga West",
+  "tier": "exact",
+  "season": "2024/25"
+ },
+ {
+  "id": 90,
+  "name": "SC Paderborn 07",
+  "from": "Germany/Bundesliga",
+  "to": "Germany/Regionalliga West",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 838,
+  "name": "AC Monza",
+  "from": "Italy/Serie A",
+  "to": "Italy/Serie B",
+  "tier": "exact",
+  "season": "2025/26"
+ },
+ {
+  "id": 1728,
+  "name": "Frosinone Calcio",
+  "from": "Italy/Serie A",
+  "to": "Italy/Serie B",
+  "tier": "exact",
+  "season": "2025/26"
+ },
+ {
+  "id": 295,
+  "name": "Venezia FC",
+  "from": "Italy/Serie A",
+  "to": "Italy/Serie B",
+  "tier": "exact",
+  "season": "2025/26"
+ },
+ {
+  "id": 839,
+  "name": "Delfino Pescara 1936",
+  "from": "Italy/Serie B",
+  "to": "Italy/Serie C Group B",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 2912,
+  "name": "Virtus Entella",
+  "from": "Italy/Serie B",
+  "to": "Italy/Serie C Group B",
+  "tier": "exact",
+  "season": "2024/25"
+ },
+ {
+  "id": 362,
+  "name": "Atalanta BC",
+  "from": "Italy/Serie A",
+  "to": "Italy/Serie C Group A",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 883,
+  "name": "Calcio Padova",
+  "from": "Italy/Serie B",
+  "to": "Italy/Serie C Group A",
+  "tier": "exact",
+  "season": "2024/25"
+ },
+ {
+  "id": 711,
+  "name": "US Avellino 1912",
+  "from": "Italy/Serie B",
+  "to": "Italy/Serie C Group C",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 539,
+  "name": "ADO Den Haag",
+  "from": "Netherlands/Eredivisie",
+  "to": "Netherlands/Eerste Divisie",
+  "tier": "exact",
+  "season": "2024/25"
+ },
+ {
+  "id": 475,
+  "name": "AZ Alkmaar",
+  "from": "Netherlands/Eredivisie",
+  "to": "Netherlands/Eerste Divisie",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 124,
+  "name": "FC Utrecht",
+  "from": "Netherlands/Eredivisie",
+  "to": "Netherlands/Eerste Divisie",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 361,
+  "name": "SBV Excelsior Rotterdam",
+  "from": "Netherlands/Eredivisie",
+  "to": "Netherlands/Eerste Divisie",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 95,
+  "name": "SC Cambuur-Leeuwarden",
+  "from": "Netherlands/Eredivisie",
+  "to": "Netherlands/Eerste Divisie",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 586,
+  "name": "SC Telstar",
+  "from": "Netherlands/Eerste Divisie",
+  "to": "Netherlands/Eredivisie",
+  "tier": "token-country",
+  "season": "2026/27"
+ },
+ {
+  "id": 3104,
+  "name": "KFUM Oslo",
+  "from": "Norway/Eliteserien",
+  "to": "Norway/1. divisjon",
+  "tier": "token-country",
+  "season": "2025"
+ },
+ {
+  "id": 380,
+  "name": "Club Nacional",
+  "from": "Uruguay/Primera División",
+  "to": "Paraguay/Primera División",
+  "tier": "exact",
+  "season": "2025"
+ },
+ {
+  "id": 1595,
+  "name": "Académico Viseu FC",
+  "from": "Portugal/Primeira Liga",
+  "to": "Portugal/Liga Portugal 2",
+  "tier": "core",
+  "season": "2024/25"
+ },
+ {
+  "id": 3308,
+  "name": "CS Marítimo",
+  "from": "Portugal/Primeira Liga",
+  "to": "Portugal/Liga Portugal 2",
+  "tier": "exact",
+  "season": "2024/25"
+ },
+ {
+  "id": 3309,
+  "name": "FC Alverca",
+  "from": "Portugal/Primeira Liga",
+  "to": "Portugal/Liga Portugal 2",
+  "tier": "exact",
+  "season": "2024/25"
+ },
+ {
+  "id": 2749,
+  "name": "Deportivo La Coruña",
+  "from": "Spain/La Liga",
+  "to": "Spain/Segunda División",
+  "tier": "exact",
+  "season": "2025/26"
+ },
+ {
+  "id": 472,
+  "name": "Málaga CF",
+  "from": "Spain/La Liga",
+  "to": "Spain/Segunda División",
+  "tier": "exact",
+  "season": "2025/26"
+ },
+ {
+  "id": 400,
+  "name": "FC Thun",
+  "from": "Switzerland/Swiss Super League",
+  "to": "Switzerland/Challenge League",
+  "tier": "token-country",
+  "season": "2024/25"
+ },
+ {
+  "id": 2952,
+  "name": "Atlanta United FC",
+  "from": "USA/Major League Soccer",
+  "to": "United States/Major League Soccer",
+  "tier": "exact",
+  "season": "2025"
+ },
+ {
+  "id": 2953,
+  "name": "CF Montréal",
+  "from": "USA/Major League Soccer",
+  "to": "United States/Major League Soccer",
+  "tier": "exact",
+  "season": "2025"
+ },
+ {
+  "id": 2954,
+  "name": "Charlotte FC",
+  "from": "USA/Major League Soccer",
+  "to": "United States/Major League Soccer",
+  "tier": "exact",
+  "season": "2025"
+ },
+ {
+  "id": 2956,
+  "name": "Columbus Crew",
+  "from": "USA/Major League Soccer",
+  "to": "United States/Major League Soccer",
+  "tier": "exact",
+  "season": "2025"
+ },
+ {
+  "id": 2955,
+  "name": "FC Cincinnati",
+  "from": "USA/Major League Soccer",
+  "to": "United States/Major League Soccer",
+  "tier": "exact",
+  "season": "2025"
+ },
+ {
+  "id": 2959,
+  "name": "Los Angeles FC",
+  "from": "USA/Major League Soccer",
+  "to": "United States/Major League Soccer",
+  "tier": "exact",
+  "season": "2025"
+ },
+ {
+  "id": 2960,
+  "name": "New York City FC",
+  "from": "USA/Major League Soccer",
+  "to": "United States/Major League Soccer",
+  "tier": "exact",
+  "season": "2025"
+ },
+ {
+  "id": 2962,
+  "name": "Real Salt Lake",
+  "from": "USA/Major League Soccer",
+  "to": "United States/Major League Soccer",
+  "tier": "exact",
+  "season": "2025"
+ },
+ {
+  "id": 2963,
+  "name": "San Diego FC",
+  "from": "USA/Major League Soccer",
+  "to": "United States/Major League Soccer",
+  "tier": "exact",
+  "season": "2025"
+ },
+ {
+  "id": 2964,
+  "name": "St. Louis City SC",
+  "from": "USA/Major League Soccer",
+  "to": "United States/Major League Soccer",
+  "tier": "exact",
+  "season": "2025"
+ }
+]
