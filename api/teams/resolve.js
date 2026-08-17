@@ -10,7 +10,7 @@
    Returns the canonical record incl. providers{} and asset URLs; unmatched
    provider IDs are reported so callers can flag gaps in their coverage. */
 const { baseUrl, authorize, cors } = require('../../lib/badges');
-const { resolveOne, resolveProvider, hasProvider, teamRecord } = require('../../lib/providers');
+const { resolveOneAsync, resolveProviderAny, ownerHasProvider, hasProvider, teamRecord } = require('../../lib/providers');
 
 module.exports = async (req, res) => {
   cors(res);
@@ -20,28 +20,31 @@ module.exports = async (req, res) => {
 
   const q = req.query || {};
   const base = baseUrl(req);
+  const owner = req.apiKey && req.apiKey.owner;
 
   // ---- bulk: provider + team_ids ----
   const bulkRaw = q.team_ids != null ? String(q.team_ids) : '';
   if (bulkRaw) {
     const provider = String(q.provider || '');
     if (!provider) { res.status(400).json({ error: 'bad_request', message: 'team_ids requires provider.' }); return; }
-    if (!hasProvider(provider)) { res.status(400).json({ error: 'unknown_provider', message: 'Unknown provider "' + provider + '". See /v1/providers.' }); return; }
+    if (!hasProvider(provider) && !(await ownerHasProvider(owner, provider))) {
+      res.status(400).json({ error: 'unknown_provider', message: 'Unknown provider "' + provider + '". See /v1/providers, or link it via /v1/mappings/import.' }); return;
+    }
     const ids = bulkRaw.split(',').map(s => s.trim()).filter(Boolean).slice(0, 500);
     const resolved = [], unmatched = [];
     for (const id of ids) {
-      const club = resolveProvider(provider, id);
+      const club = await resolveProviderAny(owner, provider, id);
       if (club) resolved.push(Object.assign({ query: { provider: provider, team_id: id } }, teamRecord(club, base)));
       else unmatched.push(id);
     }
-    res.setHeader('Cache-Control', 'public, max-age=300, s-maxage=3600');
+    res.setHeader('Cache-Control', 'no-store');
     res.status(200).json({ provider: provider, requested: ids.length, matched: resolved.length, unmatched: unmatched, results: resolved });
     return;
   }
 
   // ---- single ----
-  const r = resolveOne(q);
+  const r = await resolveOneAsync(q, owner);
   if (r.error) { res.status(r.error === 'not_found' ? 404 : 400).json({ error: r.error, message: r.message }); return; }
-  res.setHeader('Cache-Control', 'public, max-age=300, s-maxage=3600');
+  res.setHeader('Cache-Control', 'no-store');
   res.status(200).json(Object.assign({ matched: r.matched }, teamRecord(r.club, base)));
 };

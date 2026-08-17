@@ -7,7 +7,7 @@
      size=8..1024, format=svg|png, key=
 */
 const { authorize, cors } = require('../lib/badges');
-const { resolveOne, badgeSVG } = require('../lib/providers');
+const { resolveOneAsync, badgeSVG } = require('../lib/providers');
 
 module.exports = async (req, res) => {
   cors(res);
@@ -15,7 +15,7 @@ module.exports = async (req, res) => {
   if (!(await authorize(req, res))) return;
 
   const q = req.query || {};
-  const r = resolveOne(q);
+  const r = await resolveOneAsync(q, req.apiKey && req.apiKey.owner);
   if (r.error) {
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
     res.status(r.error === 'not_found' ? 404 : 400).json({ error: r.error, message: r.message });
@@ -34,6 +34,8 @@ module.exports = async (req, res) => {
   if (size > 1024) size = 1024;
 
   res.setHeader('Content-Type', 'image/svg+xml; charset=utf-8');
-  res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=604800, immutable');
+  // Provider lookups can be account-specific — don't share them at the CDN.
+  if (q.provider || q.team_id) res.setHeader('Cache-Control', 'private, max-age=3600');
+  else res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=604800, immutable');
   res.status(200).send(badgeSVG(r.club, size));
 };

@@ -480,6 +480,19 @@ button{ font-family:inherit; touch-action:manipulation; }
 .account-email{ font-size:12px; color:var(--md-on-surface-variant,#44483d); white-space:nowrap; }
 .account-key-btn{ border:1px solid var(--md-outline,#75796c); background:transparent; color:var(--md-on-surface-variant,#44483d);
   font:inherit; font-size:13px; font-weight:600; padding:6px 12px; border-radius:999px; cursor:pointer; white-space:nowrap; }
+.login-card.wide{ max-width:560px; }
+.login-card textarea{ width:100%; font-family:'Roboto Mono',monospace; font-size:12.5px; color:var(--md-on-surface,#1a1c17); background:var(--md-surface,#fff);
+  border:1px solid var(--md-outline,#75796c); border-radius:10px; padding:11px 12px; outline:none; resize:vertical; min-height:120px; }
+.login-card textarea:focus{ border-color:var(--md-primary,#0F6B41); box-shadow:0 0 0 1px var(--md-primary,#0F6B41); }
+.conn-hint{ font-size:12px; color:var(--md-on-surface-variant,#44483d); margin:6px 0 0; }
+.conn-report{ margin-top:14px; font-size:13px; border:1px solid var(--md-outline-variant,#c5c7bd); border-radius:10px; padding:12px; display:none; }
+.conn-report.show{ display:block; }
+.conn-report .big{ font-size:15px; font-weight:600; color:var(--md-on-surface,#1a1c17); }
+.conn-report code{ font-family:'Roboto Mono',monospace; background:var(--md-surface-container-high,#e9ebe2); padding:2px 6px; border-radius:6px; word-break:break-all; }
+.conn-list{ margin-top:14px; }
+.conn-list .prov{ display:flex; align-items:center; gap:10px; padding:8px 0; border-top:1px solid var(--md-outline-variant,#c5c7bd); font-size:13px; }
+.conn-list .prov b{ font-family:'Roboto Mono',monospace; }
+.conn-list .prov .rm{ margin-left:auto; border:1px solid var(--md-error,#ba1a1a); color:var(--md-error,#ba1a1a); background:transparent; font:inherit; font-size:12px; font-weight:600; padding:4px 10px; border-radius:999px; cursor:pointer; }
 </style>
 
 <!-- client login gate -->
@@ -521,6 +534,29 @@ button{ font-family:inherit; touch-action:manipulation; }
   </div>
 </div>
 
+<!-- Connect data provider dialog -->
+<div id="connect-gate" class="login-gate hidden">
+  <div class="login-card wide">
+    <div class="login-brand">
+      <svg width="26" height="26" viewBox="0 0 18 18" fill="none"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#0F6B41" stroke="white" stroke-width="1.5"/></svg>
+      Connect your data
+    </div>
+    <p class="login-sub">Paste your provider's team list and we'll map your IDs to Badges assets — live immediately. Then call <code>/v1/badge?provider=…&team_id=…</code>.</p>
+    <form id="connect-form">
+      <label for="conn-provider">Provider name</label>
+      <input id="conn-provider" type="text" placeholder="opta, sportradar, or your own (e.g. inhouse)" required>
+      <label for="conn-csv">Team list (CSV)</label>
+      <textarea id="conn-csv" placeholder="id,name,country,league&#10;123,Blackburn Rovers,England,Championship&#10;456,Arsenal FC,England,Premier League"></textarea>
+      <p class="conn-hint">Header row required. Recognised columns: <code>id</code>, <code>name</code>, and optional <code>country</code>, <code>league</code> (these help matching).</p>
+      <p id="conn-error" class="login-error"></p>
+      <button type="submit" class="primary" id="conn-submit" style="margin-top:14px;">Link provider</button>
+    </form>
+    <div id="conn-report" class="conn-report"></div>
+    <div id="conn-list" class="conn-list"></div>
+    <p class="login-foot"><a href="#" id="connect-close">Close</a></p>
+  </div>
+</div>
+
 <div id="app">
 
   <header class="topbar">
@@ -559,6 +595,7 @@ button{ font-family:inherit; touch-action:manipulation; }
         <span style="width:7px;height:7px;border-radius:50%;background:var(--md-primary);"></span>
         <span id="account-plan-label">Active</span>
       </span>
+      <button id="account-connect" class="account-key-btn" title="Link your data provider">Connect data</button>
       <button id="account-key" class="account-key-btn" title="Show your API key">API key</button>
       <button id="account-signout" title="Sign out" style="border:1px solid var(--md-outline);background:transparent;color:var(--md-on-surface-variant);font:inherit;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;">Sign out</button>
     </div>
@@ -1157,6 +1194,70 @@ window.DATA = [{"i":0,"s":"1.FC Saarbrücken","l":"1.Fußball-Club Saarbrücken 
   function closeKey(e){ if(e) e.preventDefault(); keyGate.classList.add('hidden'); document.body.style.overflow=''; }
   if(keyClose) keyClose.addEventListener('click', closeKey);
   if(keyGate) keyGate.addEventListener('click', function(e){ if(e.target===keyGate) closeKey(); });
+
+  // ---- connect data provider ----
+  var connectBtn = document.getElementById('account-connect');
+  var connGate   = document.getElementById('connect-gate');
+  var connForm   = document.getElementById('connect-form');
+  var connProv   = document.getElementById('conn-provider');
+  var connCsv    = document.getElementById('conn-csv');
+  var connErr    = document.getElementById('conn-error');
+  var connSubmit = document.getElementById('conn-submit');
+  var connReport = document.getElementById('conn-report');
+  var connList   = document.getElementById('conn-list');
+  var connClose  = document.getElementById('connect-close');
+
+  function authHeaders(){ var a=readAccess(); return a && a.key ? { 'x-api-key': a.key } : {}; }
+
+  function loadConnList(){
+    if(!connList) return;
+    fetch('/v1/mappings', { headers: authHeaders() })
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(j){
+        if(!j || !j.providers || !j.providers.length){ connList.innerHTML = '<p class="conn-hint">No providers linked yet.</p>'; return; }
+        connList.innerHTML = '<p class="conn-hint" style="margin-bottom:4px;">Linked providers</p>' + j.providers.map(function(p){
+          return '<div class="prov"><b>'+p.provider+'</b> <span class="conn-hint">'+p.teams+' teams</span><button type="button" class="rm" data-prov="'+p.provider+'">Unlink</button></div>';
+        }).join('');
+      })
+      .catch(function(){});
+  }
+  function openConnect(){
+    if(connGate){ connReport.classList.remove('show'); connReport.innerHTML=''; connErr.classList.remove('show'); connGate.classList.remove('hidden'); document.body.style.overflow='hidden'; loadConnList(); setTimeout(function(){ connProv.focus(); }, 60); }
+  }
+  function closeConnect(e){ if(e) e.preventDefault(); connGate.classList.add('hidden'); document.body.style.overflow=''; }
+  if(connectBtn) connectBtn.addEventListener('click', openConnect);
+  if(connClose) connClose.addEventListener('click', closeConnect);
+  if(connGate) connGate.addEventListener('click', function(e){ if(e.target===connGate) closeConnect(); });
+
+  if(connForm) connForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    connErr.classList.remove('show'); connReport.classList.remove('show');
+    var provider = (connProv.value||'').trim().toLowerCase();
+    var csv = connCsv.value||'';
+    if(!provider || !csv.trim()){ connErr.textContent='Enter a provider name and paste your team list.'; connErr.classList.add('show'); return; }
+    connSubmit.disabled=true; connSubmit.textContent='Linking…';
+    fetch('/v1/mappings/import', { method:'POST', headers: Object.assign({'Content-Type':'application/json'}, authHeaders()), body: JSON.stringify({ provider: provider, csv: csv }) })
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok,j:j}; }); })
+      .then(function(res){
+        if(!res.ok){ connErr.textContent = (res.j && res.j.message) || 'Could not link provider.'; connErr.classList.add('show'); return; }
+        var j = res.j;
+        var html = '<div class="big">Linked '+j.matched+' of '+j.requested+' teams for “'+j.provider+'”.</div>';
+        if(j.unmatched_count) html += '<p class="conn-hint">'+j.unmatched_count+' unmatched'+(j.ambiguous_count?(', '+j.ambiguous_count+' ambiguous'):'')+' — add country/league columns to improve matching.</p>';
+        if(j.example) html += '<p class="conn-hint" style="margin-top:8px;">Try it: <code>'+j.example+'</code></p>';
+        connReport.innerHTML = html; connReport.classList.add('show');
+        connCsv.value=''; loadConnList();
+      })
+      .catch(function(){ connErr.textContent='Request failed — try again.'; connErr.classList.add('show'); })
+      .then(function(){ connSubmit.disabled=false; connSubmit.textContent='Link provider'; });
+  });
+
+  if(connList) connList.addEventListener('click', function(e){
+    var rm = e.target.closest('[data-prov]'); if(!rm) return;
+    var prov = rm.getAttribute('data-prov');
+    if(!confirm('Unlink provider "'+prov+'"? Your product will stop resolving its IDs.')) return;
+    fetch('/v1/mappings?provider='+encodeURIComponent(prov), { method:'DELETE', headers: authHeaders() })
+      .then(function(){ loadConnList(); });
+  });
 
   // ---- sign out ----
   if(signout){ signout.addEventListener('click', function(){ clearAccess(); location.href='index.html'; }); }

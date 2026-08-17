@@ -165,6 +165,12 @@ To let a client call `/v1/badge?provider=opta&team_id=<their id>`, badges.footba
 must hold the mapping from their provider's team IDs to canonical teams. Those
 IDs are the client's own licensed data — we never fabricate them.
 
+**Preferred: self-service, instant.** With Upstash configured, clients link
+their own provider from the library's **Connect data** panel or
+`POST /v1/mappings/import` — mapped to their account, live with no redeploy.
+Full flow: [`docs/PROVIDER-ONBOARDING.md`](PROVIDER-ONBOARDING.md). The operator
+CSV flow below remains for global, all-clients mappings.
+
 1. Ask the client to export a CSV from their feed with a header row and columns
    for the provider **id** and team **name** (optionally **country** and
    **league**, which improve matching):

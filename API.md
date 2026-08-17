@@ -119,11 +119,25 @@ another key. See `GET /v1/providers` for the currently supported set.
 1. **Match to Badges IDs once (no mapping needed).** Look each team up with
    `GET /v1/clubs?q=<name>`, store its `slug`/`badges_id` alongside your team
    record, then render with `/v1/badge/<slug>.svg`. Fastest to go live.
-2. **Use your provider's team IDs.** We load a mapping from your provider's team
-   IDs (from your own licensed feed) to canonical teams, so you call
-   `/v1/badge?provider=opta&team_id=<your id>` directly — no matching in your
-   product. Send us a CSV of `id,name[,country,league]` to onboard (operators:
-   `scripts/import-provider-map.js`).
+2. **Use your provider's team IDs (self-service, instant).** Link your
+   provider's team list to your account once — from the library's **Connect
+   data** panel or `POST /v1/mappings/import` — then call
+   `/v1/badge?provider=opta&team_id=<your id>` directly, no matching in your
+   product and no redeploy. Full walkthrough:
+   [`docs/PROVIDER-ONBOARDING.md`](docs/PROVIDER-ONBOARDING.md).
+
+### `POST /v1/mappings/import` — link a provider's team IDs (self-service)
+Body: `{ "provider": "opta", "rows": [ { "id", "name", "country?", "league?" } ] }`
+(or `{ "provider", "csv" }`). Maps your IDs to canonical teams, stored against
+your account, live immediately. Returns a match report (matched / unmatched /
+ambiguous). Requires the store (Upstash) to be configured.
+
+### `GET /v1/mappings` — your linked providers
+Lists the providers you've linked and how many teams each covers.
+`DELETE /v1/mappings?provider=opta` unlinks one.
+
+Resolution order for `provider`+`team_id`: your account's mappings first, then
+the global (operator-curated) mapping.
 
 ## Endpoints
 
