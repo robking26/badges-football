@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>MatchDay — badges.football live demo</title>
+<meta name="description" content="A sample sportsbook / live-scores product that renders every team badge from the badges.football API using an API key.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z' fill='%230F6B41' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0e1116; --bg2:#161b22; --bg3:#1c232d; --line:#2a323d; --line2:#39434f;
+    --tx:#e6edf3; --tx2:#9aa7b4; --tx3:#6b7683;
+    --grn:#22c55e; --grn2:#16a34a; --acc:#3b82f6; --live:#ef4444; --gold:#d9a441;
+    --r:12px;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; background:var(--bg); color:var(--tx); font-family:'Roboto',system-ui,-apple-system,Segoe UI,sans-serif; font-size:14px; }
+  a{ color:var(--acc); text-decoration:none; }
+  code,.mono{ font-family:'Roboto Mono',ui-monospace,Menlo,monospace; }
+  .wrap{ max-width:1180px; margin:0 auto; padding:0 16px; }
+
+  /* header */
+  header.top{ position:sticky; top:0; z-index:40; background:rgba(14,17,22,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+  .top-in{ display:flex; align-items:center; gap:14px; height:58px; }
+  .brand{ display:flex; align-items:center; gap:9px; font-weight:700; font-size:18px; letter-spacing:-.01em; }
+  .brand .dot{ width:26px; height:26px; border-radius:7px; background:linear-gradient(135deg,var(--grn),var(--grn2)); display:flex; align-items:center; justify-content:center; color:#04140a; font-weight:800; }
+  .brand small{ font-weight:500; font-size:11px; color:var(--tx3); }
+  .powered{ margin-left:6px; font-size:11px; color:var(--tx2); border:1px solid var(--line2); border-radius:999px; padding:4px 10px; white-space:nowrap; }
+  .powered b{ color:var(--tx); font-weight:600; }
+  .spacer{ flex:1; }
+  .acct{ display:flex; align-items:center; gap:10px; }
+  .status-pill{ display:flex; align-items:center; gap:7px; font-size:12px; color:var(--tx2); border:1px solid var(--line2); border-radius:999px; padding:5px 11px; white-space:nowrap; }
+  .status-pill .d{ width:8px; height:8px; border-radius:50%; background:var(--tx3); }
+  .status-pill.ok .d{ background:var(--grn); } .status-pill.bad .d{ background:var(--live); }
+  .btn{ font:inherit; font-size:13px; font-weight:600; cursor:pointer; border:1px solid var(--line2); background:var(--bg3); color:var(--tx); border-radius:8px; padding:7px 12px; }
+  .btn.g{ background:var(--grn); border-color:var(--grn); color:#04140a; }
+  .btn.sm{ padding:5px 9px; font-size:12px; }
+  .btn:hover{ border-color:var(--tx3); }
+
+  /* controls strip */
+  .controls{ background:var(--bg2); border-bottom:1px solid var(--line); }
+  .controls-in{ display:flex; align-items:center; gap:14px; flex-wrap:wrap; padding:10px 0; font-size:12.5px; color:var(--tx2); }
+  .ctrl{ display:flex; align-items:center; gap:7px; }
+  .ctrl label{ color:var(--tx3); }
+  .ctrl input[type=text]{ font:inherit; font-family:'Roboto Mono',monospace; font-size:12px; color:var(--tx); background:var(--bg); border:1px solid var(--line2); border-radius:7px; padding:6px 9px; width:220px; }
+  .ctrl select{ font:inherit; font-size:12px; color:var(--tx); background:var(--bg); border:1px solid var(--line2); border-radius:7px; padding:6px 8px; }
+  .switch{ display:inline-flex; align-items:center; gap:7px; cursor:pointer; user-select:none; }
+  .switch .track{ width:34px; height:19px; border-radius:999px; background:var(--line2); position:relative; transition:background .15s; }
+  .switch .track::after{ content:""; position:absolute; top:2px; left:2px; width:15px; height:15px; border-radius:50%; background:#fff; transition:left .15s; }
+  .switch.on .track{ background:var(--grn); } .switch.on .track::after{ left:17px; }
+
+  /* layout */
+  .grid{ display:grid; grid-template-columns:1fr 340px; gap:18px; padding:20px 0 60px; }
+  @media(max-width:900px){ .grid{ grid-template-columns:1fr; } }
+  .sec{ margin-bottom:22px; }
+  .sec-h{ display:flex; align-items:center; gap:9px; margin:0 0 11px; }
+  .sec-h h2{ font-size:15px; font-weight:700; margin:0; letter-spacing:.02em; text-transform:uppercase; color:var(--tx); }
+  .sec-h .live-dot{ width:8px; height:8px; border-radius:50%; background:var(--live); box-shadow:0 0 0 0 rgba(239,68,68,.6); animation:pulse 1.6s infinite; }
+  @keyframes pulse{ 0%{ box-shadow:0 0 0 0 rgba(239,68,68,.6);} 70%{ box-shadow:0 0 0 7px rgba(239,68,68,0);} 100%{ box-shadow:0 0 0 0 rgba(239,68,68,0);} }
+  .sec-h .count{ font-size:12px; color:var(--tx3); font-weight:500; text-transform:none; }
+
+  /* match cards */
+  .card{ background:var(--bg2); border:1px solid var(--line); border-radius:var(--r); overflow:hidden; }
+  .comp-h{ font-size:12px; font-weight:600; color:var(--tx2); padding:10px 14px; background:var(--bg3); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:8px; }
+  .row{ display:flex; align-items:center; gap:12px; padding:12px 14px; border-bottom:1px solid var(--line); }
+  .row:last-child{ border-bottom:none; }
+  .teams{ flex:1; min-width:0; display:flex; flex-direction:column; gap:8px; }
+  .team{ display:flex; align-items:center; gap:10px; min-width:0; }
+  .team .nm{ font-size:14px; font-weight:500; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .badge{ flex:none; display:block; border-radius:4px; }
+  .badge.miss{ opacity:.25; }
+  .ph{ flex:none; border:1.5px dashed var(--line2); border-radius:5px; opacity:.7; }
+  .score{ font-family:'Roboto Mono',monospace; font-weight:700; font-size:15px; min-width:20px; text-align:center; }
+  .minute{ font-size:11px; color:var(--live); font-weight:700; width:42px; text-align:right; }
+  .kick{ font-size:12px; color:var(--tx3); width:52px; text-align:right; }
+  .odds{ display:flex; gap:6px; }
+  .odd{ background:var(--bg3); border:1px solid var(--line2); border-radius:7px; padding:7px 0; width:52px; text-align:center; cursor:pointer; }
+  .odd .l{ display:block; font-size:10px; color:var(--tx3); } .odd .v{ font-weight:700; font-size:13px; }
+  .odd:hover{ border-color:var(--grn); color:var(--grn); }
+  @media(max-width:560px){ .odds{ display:none; } }
+
+  /* side panel */
+  .panel{ background:var(--bg2); border:1px solid var(--line); border-radius:var(--r); padding:14px; margin-bottom:16px; }
+  .panel h3{ font-size:13px; font-weight:700; margin:0 0 10px; text-transform:uppercase; letter-spacing:.02em; }
+  .panel .hint{ font-size:12px; color:var(--tx3); line-height:1.5; }
+  .field{ margin-top:8px; } .field label{ display:block; font-size:11px; color:var(--tx3); margin-bottom:4px; }
+  .field input{ width:100%; font:inherit; font-family:'Roboto Mono',monospace; font-size:12px; color:var(--tx); background:var(--bg); border:1px solid var(--line2); border-radius:7px; padding:8px 9px; }
+  .resolve-out{ margin-top:10px; display:none; align-items:center; gap:10px; background:var(--bg3); border:1px solid var(--line); border-radius:9px; padding:10px; }
+  .resolve-out.show{ display:flex; }
+  .resolve-out .nm{ font-weight:600; } .resolve-out .sub{ font-size:11px; color:var(--tx3); }
+
+  /* console */
+  .console{ background:#0a0d11; border:1px solid var(--line); border-radius:var(--r); }
+  .console-h{ display:flex; align-items:center; gap:8px; padding:10px 12px; border-bottom:1px solid var(--line); font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.03em; }
+  .console-h .spacer{ flex:1; }
+  .console-b{ font-family:'Roboto Mono',monospace; font-size:11.5px; line-height:1.7; padding:8px 12px; max-height:340px; overflow:auto; }
+  .log{ white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:var(--tx2); }
+  .log .m{ color:var(--gold); } .log .s2{ color:var(--grn); } .log .s4{ color:var(--live); } .log .u{ color:var(--tx); }
+
+  /* coverage */
+  .cov-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(96px,1fr)); gap:10px; }
+  .cov{ background:var(--bg2); border:1px solid var(--line); border-radius:10px; padding:12px 8px; text-align:center; }
+  .cov .nm{ font-size:11px; color:var(--tx2); margin-top:7px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .cov .badge, .cov .ph{ margin:0 auto; }
+
+  /* overlay */
+  .overlay{ position:fixed; inset:0; z-index:60; background:rgba(0,0,0,.6); display:none; align-items:center; justify-content:center; padding:20px; }
+  .overlay.open{ display:flex; }
+  .modal{ background:var(--bg2); border:1px solid var(--line2); border-radius:16px; width:100%; max-width:360px; padding:22px; }
+  .modal h3{ margin:0 0 4px; font-size:18px; } .modal p{ margin:0 0 14px; color:var(--tx2); font-size:13px; }
+  .modal label{ display:block; font-size:12px; color:var(--tx3); margin:10px 0 5px; }
+  .modal input{ width:100%; font:inherit; font-size:14px; color:var(--tx); background:var(--bg); border:1px solid var(--line2); border-radius:8px; padding:10px 11px; }
+  .modal .err{ display:none; color:var(--live); font-size:12px; margin-top:10px; } .modal .err.show{ display:block; }
+  .modal .foot{ margin-top:14px; display:flex; gap:8px; }
+  .note{ font-size:11px; color:var(--tx3); margin-top:12px; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand"><span class="dot">M</span> MatchDay <small>demo</small></div>
+    <span class="powered">Badges by <b>badges.football</b></span>
+    <span class="spacer"></span>
+    <div class="acct">
+      <span class="status-pill" id="status"><span class="d"></span><span id="status-txt">Checking key…</span></span>
+      <button class="btn sm" id="signin-btn">Sign in</button>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap controls-in">
+    <div class="ctrl"><label>API key</label><input type="text" id="key-input" spellcheck="false"></div>
+    <div class="ctrl"><label>Badge size</label>
+      <select id="size-sel"><option value="24">24px</option><option value="32" selected>32px</option><option value="48">48px</option></select>
+    </div>
+    <div class="switch on" id="cov-switch"><span class="track"></span><span>Coverage: Badges fallback</span></div>
+    <div class="switch" id="con-switch"><span class="track"></span><span>Show API calls</span></div>
+    <span class="spacer"></span>
+    <a href="index.html" style="color:var(--tx3);font-size:12px;">← back to badges.football</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="grid">
+    <div>
+      <!-- LIVE -->
+      <div class="sec">
+        <div class="sec-h"><span class="live-dot"></span><h2>Live now</h2><span class="count" id="live-count"></span></div>
+        <div class="card" id="live"></div>
+      </div>
+      <!-- COUPON -->
+      <div class="sec">
+        <div class="sec-h"><h2>Today's football</h2><span class="count" id="coupon-count"></span></div>
+        <div id="coupon"></div>
+      </div>
+      <!-- COVERAGE -->
+      <div class="sec">
+        <div class="sec-h"><h2>Coverage spotlight</h2><span class="count">the long tail — toggle “Badges fallback” above</span></div>
+        <div class="cov-grid" id="coverage"></div>
+      </div>
+    </div>
+
+    <aside>
+      <div class="panel">
+        <h3>Resolve from your feed</h3>
+        <p class="hint">Send the team ID your data provider already uses and the API returns the right team + asset. This one uses the built-in demo mapping.</p>
+        <div class="field"><label>Provider</label><input id="rv-prov" value="opta" spellcheck="false"></div>
+        <div class="field"><label>Team ID</label><input id="rv-id" value="OPTA-DEMO-BLBR" spellcheck="false"></div>
+        <button class="btn g sm" id="rv-go" style="margin-top:10px;width:100%;">Resolve → badge</button>
+        <div class="resolve-out" id="rv-out"></div>
+        <div class="note" id="rv-note"></div>
+      </div>
+
+      <div class="console" id="console" style="display:none;">
+        <div class="console-h">API calls <span class="spacer"></span><button class="btn sm" id="con-clear">Clear</button></div>
+        <div class="console-b" id="console-b"></div>
+      </div>
+
+      <div class="panel">
+        <h3>What you're seeing</h3>
+        <p class="hint">Every crest on this page is fetched live from the badges.football API with the key above — no images are bundled. Change the key or <b>sign in</b> to use your own; the status pill shows your plan and remaining daily quota, updating as you browse.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- sign in -->
+<div class="overlay" id="ov">
+  <div class="modal">
+    <h3>Sign in</h3>
+    <p>Use your badges.football client account to demo with your own key &amp; quota.</p>
+    <form id="login-form">
+      <label for="li-email">Work email</label>
+      <input id="li-email" type="email" placeholder="you@company.com" autocomplete="username">
+      <label for="li-pass">Password</label>
+      <input id="li-pass" type="password" placeholder="Password" autocomplete="current-password">
+      <p class="err" id="li-err"></p>
+      <div class="foot">
+        <button type="submit" class="btn g" id="li-go" style="flex:1;">Sign in</button>
+        <button type="button" class="btn" id="li-cancel">Cancel</button>
+      </div>
+    </form>
+    <p class="note">Or just close this and keep using the public <span class="mono">demo</span> key.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s){ return document.querySelector(s); };
+
+  var state = {
+    key: (function(){ try{ return sessionStorage.getItem('md_key') || 'demo'; }catch(e){ return 'demo'; } })(),
+    base: '',            // same-origin; the /v1/* routes
+    size: 32,
+    fallback: true
+  };
+
+  var T = {
+    'arsenal-fc':'Arsenal','manchester-city':'Man City','liverpool-fc':'Liverpool','chelsea-fc':'Chelsea',
+    'tottenham-hotspur':'Spurs','manchester-united':'Man Utd','newcastle-united':'Newcastle','aston-villa':'Aston Villa',
+    'brighton-hove-albion':'Brighton','leeds-united':'Leeds','sunderland-afc':'Sunderland','west-ham-united':'West Ham',
+    'fc-barcelona':'Barcelona','real-madrid':'Real Madrid','atletico-madrid':'Atlético','sevilla-fc':'Sevilla',
+    'real-sociedad':'Real Sociedad','villarreal-cf':'Villarreal',
+    'inter-milan':'Inter','ac-milan':'AC Milan','juventus-fc':'Juventus','ssc-napoli':'Napoli','as-roma':'Roma','ss-lazio':'Lazio',
+    'bayern-munich':'Bayern','borussia-dortmund':'Dortmund','bayer-04-leverkusen':'Leverkusen','rb-leipzig':'RB Leipzig',
+    'paris-saint-germain':'PSG','olympique-marseille':'Marseille','as-monaco':'Monaco',
+    'celtic-fc':'Celtic','rangers-fc':'Rangers','fc-porto':'Porto','sporting-cp':'Sporting','sl-benfica':'Benfica','ajax-amsterdam':'Ajax'
+  };
+  function nm(slug){ return T[slug] || slug; }
+
+  var LIVE = [
+    { comp:'Premier League', h:'manchester-city', a:'arsenal-fc', hs:2, as:1, min:"67'" },
+    { comp:'La Liga', h:'fc-barcelona', a:'real-madrid', hs:1, as:1, min:"34'" },
+    { comp:'Serie A', h:'inter-milan', a:'ac-milan', hs:0, as:0, min:"12'" },
+    { comp:'Bundesliga', h:'bayern-munich', a:'borussia-dortmund', hs:3, as:2, min:"78'" }
+  ];
+  var COUPON = [
+    { comp:'Premier League', games:[
+      { h:'liverpool-fc', a:'chelsea-fc', k:'17:30', o:[2.10,3.40,3.20] },
+      { h:'tottenham-hotspur', a:'manchester-united', k:'20:00', o:[2.55,3.30,2.70] },
+      { h:'newcastle-united', a:'aston-villa', k:'15:00', o:[2.20,3.40,3.10] },
+      { h:'brighton-hove-albion', a:'west-ham-united', k:'15:00', o:[1.95,3.55,3.90] }
+    ]},
+    { comp:'La Liga', games:[
+      { h:'atletico-madrid', a:'sevilla-fc', k:'21:00', o:[1.80,3.60,4.40] },
+      { h:'real-sociedad', a:'villarreal-cf', k:'18:30', o:[2.35,3.20,3.00] }
+    ]},
+    { comp:'Serie A', games:[
+      { h:'juventus-fc', a:'ssc-napoli', k:'20:45', o:[2.45,3.10,2.95] },
+      { h:'as-roma', a:'ss-lazio', k:'18:00', o:[2.30,3.20,3.10] }
+    ]},
+    { comp:'Ligue 1 · Scotland · Primeira', games:[
+      { h:'paris-saint-germain', a:'olympique-marseille', k:'20:45', o:[1.55,4.20,5.50] },
+      { h:'celtic-fc', a:'rangers-fc', k:'12:30', o:[2.05,3.40,3.60] },
+      { h:'fc-porto', a:'sl-benfica', k:'20:30', o:[2.40,3.10,3.00] }
+    ]}
+  ];
+  var COVERAGE = ['darwen-fc','northampton-town','blackpool-fc','accrington-stanley','fleetwood-town','morecambe-fc','stevenage-fc','harrogate-town','crewe-alexandra','salford-city','barrow','newport-county'];
+  var COV_NAMES = { 'darwen-fc':'Darwen','northampton-town':'Northampton','blackpool-fc':'Blackpool','accrington-stanley':'Accrington','fleetwood-town':'Fleetwood','morecambe-fc':'Morecambe','stevenage-fc':'Stevenage','harrogate-town':'Harrogate','crewe-alexandra':'Crewe','salford-city':'Salford','barrow':'Barrow','newport-county':'Newport' };
+
+  /* ---- API console ---- */
+  var reqlog = [], conOn = false;
+  function log(method, path, status){
+    reqlog.unshift({ m:method, p:path, s:status });
+    if(reqlog.length>80) reqlog.pop();
+    if(conOn) renderConsole();
+  }
+  function renderConsole(){
+    var b = $('#console-b'); if(!b) return;
+    b.innerHTML = reqlog.map(function(r){
+      var sc = r.s==null ? '' : (' <span class="'+(String(r.s)[0]==='2'?'s2':'s4')+'">'+r.s+'</span>');
+      return '<div class="log"><span class="m">'+r.m+'</span> <span class="u">'+r.p+'</span>'+sc+'</div>';
+    }).join('');
+  }
+
+  function badgeURL(slug, size){
+    var p = '/v1/badge/'+slug+'.svg?key='+encodeURIComponent(state.key)+'&size='+(size||state.size);
+    return state.base + p;
+  }
+  // build an <img> that logs its request
+  function badge(slug, size){
+    size = size || state.size;
+    var url = badgeURL(slug, size);
+    log('GET', '/v1/badge/'+slug+'.svg?size='+size);
+    return '<img class="badge" width="'+size+'" height="'+size+'" alt="'+nm(slug)+'" loading="lazy" src="'+url+'" onerror="this.classList.add(\'miss\')">';
+  }
+  function placeholder(size){ size=size||state.size; return '<div class="ph" style="width:'+size+'px;height:'+size+'px;"></div>'; }
+
+  /* ---- renderers ---- */
+  function renderLive(){
+    $('#live-count').textContent = LIVE.length + ' matches';
+    $('#live').innerHTML = LIVE.map(function(m){
+      return '<div class="row">'+
+        '<div class="minute">'+m.min+'</div>'+
+        '<div class="teams">'+
+          '<div class="team">'+badge(m.h)+'<span class="nm">'+nm(m.h)+'</span></div>'+
+          '<div class="team">'+badge(m.a)+'<span class="nm">'+nm(m.a)+'</span></div>'+
+        '</div>'+
+        '<div style="display:flex;flex-direction:column;gap:8px;align-items:center;">'+
+          '<div class="score">'+m.hs+'</div><div class="score">'+m.as+'</div>'+
+        '</div>'+
+      '</div>';
+    }).join('');
+  }
+  function renderCoupon(){
+    var n=0; COUPON.forEach(function(c){ n+=c.games.length; });
+    $('#coupon-count').textContent = n + ' fixtures';
+    $('#coupon').innerHTML = COUPON.map(function(c){
+      return '<div class="card" style="margin-bottom:14px;">'+
+        '<div class="comp-h">'+c.comp+'</div>'+
+        c.games.map(function(g){
+          return '<div class="row">'+
+            '<div class="kick">'+g.k+'</div>'+
+            '<div class="teams">'+
+              '<div class="team">'+badge(g.h)+'<span class="nm">'+nm(g.h)+'</span></div>'+
+              '<div class="team">'+badge(g.a)+'<span class="nm">'+nm(g.a)+'</span></div>'+
+            '</div>'+
+            '<div class="odds">'+
+              '<div class="odd"><span class="l">1</span><span class="v">'+g.o[0].toFixed(2)+'</span></div>'+
+              '<div class="odd"><span class="l">X</span><span class="v">'+g.o[1].toFixed(2)+'</span></div>'+
+              '<div class="odd"><span class="l">2</span><span class="v">'+g.o[2].toFixed(2)+'</span></div>'+
+            '</div>'+
+          '</div>';
+        }).join('')+
+      '</div>';
+    }).join('');
+  }
+  function renderCoverage(){
+    $('#coverage').innerHTML = COVERAGE.map(function(slug){
+      var art = state.fallback ? badge(slug, 40) : placeholder(40);
+      return '<div class="cov">'+art+'<div class="nm">'+(COV_NAMES[slug]||slug)+'</div></div>';
+    }).join('');
+  }
+  function renderAll(){ renderLive(); renderCoupon(); renderCoverage(); if(conOn) renderConsole(); }
+
+  /* ---- account status ---- */
+  function refreshStatus(){
+    var pill = $('#status'), txt = $('#status-txt');
+    pill.className = 'status-pill'; txt.textContent = 'Checking key…';
+    fetch(state.base + '/v1/account?key=' + encodeURIComponent(state.key))
+      .then(function(r){ log('GET','/v1/account', r.status); return r.ok ? r.json() : null; })
+      .then(function(j){
+        if(!j){ pill.className='status-pill bad'; txt.textContent='Invalid key'; return; }
+        var rem = j.usage_today && j.usage_today.remaining;
+        pill.className='status-pill ok';
+        txt.textContent = (j.plan ? j.plan[0].toUpperCase()+j.plan.slice(1) : 'Active') + ' · ' +
+          (typeof rem==='number' ? (rem.toLocaleString()+' left today') : (j.email||'active'));
+      })
+      .catch(function(){ pill.className='status-pill bad'; txt.textContent='API unreachable'; });
+  }
+
+  /* ---- resolve widget ---- */
+  function resolve(){
+    var prov = $('#rv-prov').value.trim(), id = $('#rv-id').value.trim();
+    var out = $('#rv-out'), note = $('#rv-note');
+    if(!prov || !id){ note.textContent='Enter a provider and team ID.'; return; }
+    note.textContent='Resolving…'; out.classList.remove('show');
+    var path='/v1/teams/resolve?provider='+encodeURIComponent(prov)+'&team_id='+encodeURIComponent(id);
+    fetch(state.base + path + '&key=' + encodeURIComponent(state.key))
+      .then(function(r){ log('GET', path, r.status); return r.json().then(function(j){ return {ok:r.ok,j:j}; }); })
+      .then(function(res){
+        if(!res.ok){ note.textContent = (res.j && res.j.message) || 'No match.'; return; }
+        var j = res.j; note.textContent = 'Matched via ' + (j.matched && j.matched.scope || 'provider') + ' mapping.';
+        out.innerHTML = badge(j.slug, 44) + '<div><div class="nm">'+j.name+'</div><div class="sub">'+j.country+' · '+j.league+' · <span class="mono">'+j.badges_id+'</span></div></div>';
+        out.classList.add('show');
+      })
+      .catch(function(){ note.textContent='Request failed.'; });
+  }
+
+  /* ---- controls ---- */
+  var keyInput = $('#key-input'); keyInput.value = state.key;
+  keyInput.addEventListener('change', function(){
+    state.key = keyInput.value.trim() || 'demo';
+    try{ sessionStorage.setItem('md_key', state.key); }catch(e){}
+    refreshStatus(); renderAll();
+  });
+  $('#size-sel').addEventListener('change', function(e){ state.size = parseInt(e.target.value,10)||32; renderAll(); });
+  $('#cov-switch').addEventListener('click', function(){ this.classList.toggle('on'); state.fallback = this.classList.contains('on'); renderCoverage(); });
+  $('#con-switch').addEventListener('click', function(){ this.classList.toggle('on'); conOn = this.classList.contains('on'); $('#console').style.display = conOn ? 'block' : 'none'; if(conOn) renderConsole(); });
+  $('#con-clear').addEventListener('click', function(){ reqlog=[]; renderConsole(); });
+  $('#rv-go').addEventListener('click', resolve);
+
+  /* ---- sign in ---- */
+  var ov = $('#ov');
+  function openLogin(){ ov.classList.add('open'); $('#li-err').classList.remove('show'); setTimeout(function(){ $('#li-email').focus(); }, 50); }
+  function closeLogin(){ ov.classList.remove('open'); }
+  $('#signin-btn').addEventListener('click', openLogin);
+  $('#li-cancel').addEventListener('click', closeLogin);
+  ov.addEventListener('click', function(e){ if(e.target===ov) closeLogin(); });
+  $('#login-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var err=$('#li-err'); err.classList.remove('show');
+    var go=$('#li-go'); go.disabled=true; go.textContent='Signing in…';
+    fetch(state.base + '/v1/login', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ email:$('#li-email').value.trim(), password:$('#li-pass').value }) })
+      .then(function(r){ log('POST','/v1/login', r.status); return r.json().then(function(j){ return {ok:r.ok,j:j}; }); })
+      .then(function(res){
+        if(res.ok && res.j.key){
+          state.key = res.j.key; keyInput.value = res.j.key;
+          try{ sessionStorage.setItem('md_key', state.key); }catch(e){}
+          closeLogin(); refreshStatus(); renderAll();
+        } else { err.textContent = (res.j && res.j.message) || 'Invalid email or password.'; err.classList.add('show'); }
+      })
+      .catch(function(){ err.textContent='Could not sign in.'; err.classList.add('show'); })
+      .then(function(){ go.disabled=false; go.textContent='Sign in'; });
+  });
+
+  /* ---- go ---- */
+  renderAll();
+  refreshStatus();
+})();
+</script>
+</body>
+</html>

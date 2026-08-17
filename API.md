@@ -44,7 +44,7 @@ Plans set default limits; a key can override `rpm`/`daily` individually
 
 | Plan | Requests/min | Requests/day |
 |---|---|---|
-| `demo` | 30 | 5,000 |
+| `demo` | 300 | 10,000 |
 | `coverage` | 120 | 50,000 |
 | `integration` | 600 | 500,000 |
 | `scale` | 2,000 | unlimited |
