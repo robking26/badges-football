@@ -29,6 +29,8 @@ not guessed.
 | `duplicates-merged-2026-27.json` | The 8 duplicate pairs merged (base-slug record kept). |
 | `needs-disambiguation-2026-27.json` | San Marino national-team vs club name clash — needs a manual rename decision. |
 | `colour-reconciliation-2026-27.json` | Second-pass reconciliation of the low-confidence colours: `corroborated` (agreed → medium), `corrected` (pass-2 override), `stillLow` (both candidate colours recorded for manual verification). |
+| `colour-websourced-2026-27.json` | 119 clubs whose colours were sourced via WebSearch, each with the source URL and confidence (`sourceType: web_search` in the provenance log). |
+| `colour-still-unresolved-2026-27.json` | The 52 clubs still low-confidence (search budget exhausted / no reliable source) — keep an interpreted colour, need verification. |
 
 **Colour provenance note:** colours for the added clubs are `sourceType: model_knowledge`
 — interpreted club-identity colours (home kit / crest), not official brand HEX — each

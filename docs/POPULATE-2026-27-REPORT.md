@@ -140,6 +140,31 @@ independent estimation, not an external citation — stated plainly so the audit
 stays truthful. The 171 still-low clubs should be verified against official sources
 when web access allows.
 
+## Update 2026-08-17 (f) — web-search sourcing of the remaining low-confidence clubs
+
+Went back for a real external source for the 171 clubs the 2nd pass left uncertain.
+Page fetches are still egress-blocked, but **WebSearch works** and its result
+summaries state club colours with citable source URLs. Six agents ran ~one search
+per club, extracting colours + the best source (Wikipedia / official site /
+footballkitarchive / rsssf / worldfootball).
+
+- **119 clubs resolved** from web sources (71 high-quality citations, 48 medium),
+  recorded as `sourceType: web_search` with the source URL in the provenance log.
+- Many earlier guesses were **corrected** from real sources — e.g. Hillerød (→orange,
+  official site), KÍ Klaksvík (→blue, Wikipedia), FK Riteriai (→volt-green/navy after
+  2019 rebrand), US Pergolettese (→yellow/blue), CD Mafra (→yellow/green).
+- 3 results citing **grokipedia.com** (AI-generated) were capped at medium and flagged
+  `[AI-source, unverified]` — AI answers are not admissible evidence.
+- **52 clubs remain low** — the shared per-session WebSearch budget (200) was exhausted
+  before every club could be searched. They keep their best interpreted colour and are
+  listed in `data/colour-still-unresolved-2026-27.json` for a follow-up run (raise
+  `CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION` or run in a fresh session).
+
+**Final confidence of the 590 added clubs: high 145 / medium 393 / low 52** (from
+high 74 / medium 186 / low 330 at first add). Sourcing artifacts:
+`data/colour-websourced-2026-27.json` (119 with URLs),
+`data/colour-still-unresolved-2026-27.json` (52).
+
 ## The binding constraint (why colours weren't populated in the first pass)
 
 The build environment's egress proxy **blocks** official club sites, Wikipedia and

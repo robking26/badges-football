@@ -1,0 +1,1073 @@
+[
+ {
+  "id": 3043,
+  "name": "Hillerød GI",
+  "was": "#005BAC/#FFFFFF",
+  "now": "#F26522/#000000",
+  "confidence": "high",
+  "source": "https://www.hilleroedfodbold.dk/",
+  "note": "Modern club Hillerød Fodbold plays all-orange with black shorts; former Hillerød G&IF used blue/yellow"
+ },
+ {
+  "id": 3052,
+  "name": "FC Kuressaare",
+  "was": "#005BAC/#FFD700",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Kuressaare",
+  "note": "Club colours blue and yellow"
+ },
+ {
+  "id": 3053,
+  "name": "Harju JK",
+  "was": "#E30613/#FFFFFF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/harju-jk-2025-home-kit-350137/",
+  "note": "2025 home kit plain red jersey with white accents; away is white with red"
+ },
+ {
+  "id": 3056,
+  "name": "JK Tammeka",
+  "was": "#007A33/#000000",
+  "now": "#008751/#FFFFFF",
+  "confidence": "high",
+  "source": "https://balticfootballnews.com/tartu-jk-tammeka/",
+  "note": "Current Nike home kits (2023, 2025) in green and white; historic blue/white roots noted."
+ },
+ {
+  "id": 3057,
+  "name": "Paide Linnameeskond",
+  "was": "#003399/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Paide_Linnameeskond",
+  "note": "Club colours blue, white and red; blue-dominant home kit"
+ },
+ {
+  "id": 3058,
+  "name": "Pärnu JK Vaprus",
+  "was": "#005BAC/#FFFFFF",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/P%C3%A4rnu_JK_Vaprus",
+  "note": "Home kit yellow and black stripes; nickname The Bears"
+ },
+ {
+  "id": 3060,
+  "name": "B68 Toftir",
+  "was": "#FFD700/#000000",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/B68_Toftir",
+  "note": "Search summaries give club colours red/black (B68 II nicknamed 'Reyðir'/The Reds); some historic association with yellow/blue"
+ },
+ {
+  "id": 3061,
+  "name": "EB/Streymur",
+  "was": "#007A33/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/EB/Streymur",
+  "note": "Traditionally blue and white"
+ },
+ {
+  "id": 3064,
+  "name": "KÍ Klaksvík",
+  "was": "#E30613/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Klaksv%C3%ADkar_%C3%8Dtr%C3%B3ttarfelag",
+  "note": "Club plays in blue and white"
+ },
+ {
+  "id": 3068,
+  "name": "FF Jaro",
+  "was": "#E30613/#FFFFFF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/finland.html",
+  "note": "RSSSF lists Jaro Pietarsaari as all red; white trim."
+ },
+ {
+  "id": 3071,
+  "name": "IF Gnistan",
+  "was": "#F7941E/#000000",
+  "now": "#FFD200/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/IF_Gnistan",
+  "note": "Bright yellow and royal blue; yellow home jersey with blue accents"
+ },
+ {
+  "id": 3079,
+  "name": "IF Vestri",
+  "was": "#E30613/#FFFFFF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Vestri_(men's_football)",
+  "note": "Vestri multisport club colours navy, red, white; football kit red/white inferred"
+ },
+ {
+  "id": 3080,
+  "name": "UMF Afturelding",
+  "was": "#E30613/#FFFFFF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/umf-afturelding-kits/",
+  "note": "Kit archive documents Jako home kit; red/white inferred, colours not explicitly stated"
+ },
+ {
+  "id": 3082,
+  "name": "BFC Daugavpils",
+  "was": "#E30613/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/latvia/bfc_daugavpils/bfc_daugavpils_1.html",
+  "note": "Club colours blue and white"
+ },
+ {
+  "id": 3083,
+  "name": "FK Auda",
+  "was": "#007A33/#FFFFFF",
+  "now": "#007A33/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Auda",
+  "note": "Colours green and black (zaļi-melnie); green shirt with black, white trim"
+ },
+ {
+  "id": 3087,
+  "name": "FK Tukums 2000",
+  "was": "#003399/#FFFFFF",
+  "now": "#009639/#000000",
+  "confidence": "high",
+  "source": "https://footystats.org/clubs/fk-tukums-2000-7051",
+  "note": "Club colours green / black / grey"
+ },
+ {
+  "id": 3088,
+  "name": "FS Jelgava",
+  "was": "#005BAC/#FFFFFF",
+  "now": "#800000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://balticfootballnews.com/fsjelgava/",
+  "note": "Source states club colours maroon/red"
+ },
+ {
+  "id": 3090,
+  "name": "SK Super Nova",
+  "was": "#F7941E/#003399",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/sk-super-nova-kits/",
+  "note": "Club colours blue and yellow"
+ },
+ {
+  "id": 3092,
+  "name": "DFK Dainava",
+  "was": "#005BAC/#FFD700",
+  "now": "#1E5BB8/#E30613",
+  "confidence": "high",
+  "source": "https://globalsportsarchive.com/en/soccer/team/dfk-dainava/15840/overview",
+  "note": "Club colours blue / red"
+ },
+ {
+  "id": 3093,
+  "name": "FA Šiauliai",
+  "was": "#E30613/#FFFFFF",
+  "now": "#FFD200/#000000",
+  "confidence": "medium",
+  "source": "https://grokipedia.com/page/FA_%C5%A0iauliai",
+  "note": "[AI-source, unverified] Home kit stated as traditional yellow and black."
+ },
+ {
+  "id": 3094,
+  "name": "FC Džiugas",
+  "was": "#005BAC/#FFFFFF",
+  "now": "#6F4E37/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://grokipedia.com/page/FC_D%C5%BEiugas_Tel%C5%A1iai",
+  "note": "[AI-source, unverified] Plays in brown uniforms (brown shirts, shorts, socks)"
+ },
+ {
+  "id": 3095,
+  "name": "FC Hegelmann",
+  "was": "#000000/#FFD700",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Hegelmann",
+  "note": "Referred to as blue and whites (Mėlynai balti)"
+ },
+ {
+  "id": 3096,
+  "name": "FK Panevėžys",
+  "was": "#E30613/#000000",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://fk-panevezys.lt/",
+  "note": "Colours not explicitly stated in snippets; red/white inferred from crest (predecessor Sportidus wore green)"
+ },
+ {
+  "id": 3097,
+  "name": "FK Riteriai",
+  "was": "#003399/#FFFFFF",
+  "now": "#CEFF00/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Riteriai",
+  "note": "Volt green and dark blue since 2019 rebrand (formerly yellow/blue)"
+ },
+ {
+  "id": 3101,
+  "name": "Egersunds IK",
+  "was": "#E30613/#000000",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Egersunds_IK",
+  "note": "Colours yellow and black; nicknamed Tigers for striped shirts"
+ },
+ {
+  "id": 3104,
+  "name": "KFUM Oslo",
+  "was": "#6CACE4/#E30613",
+  "now": "#6CACE4/#0A1F44",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/kfum-kameratene-oslo-kits-t8571/",
+  "note": "Kit archive: main shirt colour blue (light/sky blue); logo also red/white."
+ },
+ {
+  "id": 3105,
+  "name": "Kongsvinger IL",
+  "was": "#003399/#FFFFFF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kongsvinger_IL",
+  "note": "Red and white; red home kit with white shorts/socks"
+ },
+ {
+  "id": 3113,
+  "name": "Ängelholms FF",
+  "was": "#E30613/#FFFFFF",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://www.thesportsdb.com/team/134723-%C3%84ngelholm",
+  "note": "Club colours yellow and black"
+ },
+ {
+  "id": 3114,
+  "name": "Ariana FC",
+  "was": "#005BAC/#FFFFFF",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://www.besoccer.com/team/ariana-fc",
+  "note": "BeSoccer states Malmö club colours red, black and green"
+ },
+ {
+  "id": 3117,
+  "name": "Eskilsminne IF",
+  "was": "#005BAC/#FFFFFF",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Eskilsminne_IF",
+  "note": "Yellow and blue striped shirts"
+ },
+ {
+  "id": 3118,
+  "name": "Falkenbergs FF",
+  "was": "#003399/#FFFFFF",
+  "now": "#FFD700/#FFFFFF",
+  "confidence": "high",
+  "source": "https://logotyp.us/logo/falkenberg/",
+  "note": "Traditional colours yellow and white (supporters group Yellow and White Pride)"
+ },
+ {
+  "id": 3120,
+  "name": "FC Trollhättan",
+  "was": "#E30613/#000000",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://commons.wikimedia.org/wiki/File:FC_Trollh%C3%A4ttan_logo.svg",
+  "note": "Logo/crest is red, black and white; inferred from logo."
+ },
+ {
+  "id": 3139,
+  "name": "Lunds BK",
+  "was": "#000000/#FFDD00",
+  "now": "#1E5BB8/#FFDD00",
+  "confidence": "medium",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=3673",
+  "note": "Sources conflict; official Facebook shows blue and yellow (💙💛)"
+ },
+ {
+  "id": 3143,
+  "name": "Oskarshamns AIK",
+  "was": "#E30613/#FFFFFF",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://logotyp.us/logo/oskarshamns/",
+  "note": "Brand colours black and white"
+ },
+ {
+  "id": 3147,
+  "name": "Skövde AIK",
+  "was": "#005BAC/#FFFFFF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.svenskfotboll.se/widget-go-to/?flid=25565",
+  "note": "Swedish FA team page: red shirt/shorts/socks; white reserve"
+ },
+ {
+  "id": 3148,
+  "name": "Torslanda IK",
+  "was": "#E30613/#FFFFFF",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://www.svenskfotboll.se/widget-go-to/?flid=25651",
+  "note": "Primary all-red kit per Swedish FA; black is reserve colour"
+ },
+ {
+  "id": 3151,
+  "name": "Utsiktens BK",
+  "was": "#005BAC/#000000",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Utsiktens_BK",
+  "note": "Recent home kit navy blue with white; some older sources cite red/white"
+ },
+ {
+  "id": 3154,
+  "name": "ASKÖ Oedt",
+  "was": "#009640/#FFFFFF",
+  "now": "#D50032/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/asko-oedt/startseite/verein/24830",
+  "note": "Club colours reported as rot-weiss (red-white)."
+ },
+ {
+  "id": 3155,
+  "name": "Deutschlandsberger SC",
+  "was": "#009640/#FFFFFF",
+  "now": "#003DA5/#FFD200",
+  "confidence": "high",
+  "source": "https://de.wikipedia.org/wiki/Deutschlandsberger_SC",
+  "note": "Vereinsfarben blau-gelb (blue and yellow)"
+ },
+ {
+  "id": 3160,
+  "name": "FCM Traiskirchen",
+  "was": "#009640/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.worldfootball.net/teams/te57974/fcm-traiskirchen/",
+  "note": "Colours blau-weiß (blue and white)"
+ },
+ {
+  "id": 3163,
+  "name": "SC Neusiedl/See 1919",
+  "was": "#005CA9/#FFFFFF",
+  "now": "#007A33/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_Neusiedl_am_See_1919",
+  "note": "Club colours green and black"
+ },
+ {
+  "id": 3164,
+  "name": "SC Retz",
+  "was": "#D50000/#FFFFFF",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://globalsportsarchive.com/en/soccer/team/sc-retz/24691/overview",
+  "note": "Club colours green and white"
+ },
+ {
+  "id": 3165,
+  "name": "SC Weiz",
+  "was": "#009640/#FFFFFF",
+  "now": "#009640/#000000",
+  "confidence": "high",
+  "source": "https://austria-forum.org/af/AustriaWiki/SC_Weiz",
+  "note": "Club colours green and black"
+ },
+ {
+  "id": 3167,
+  "name": "SK Treibach",
+  "was": "#D50000/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://de.wikipedia.org/wiki/SK_Treibach",
+  "note": "Search summary reported club colours as blau-weiss (blue-white); not firmly snippet-confirmed."
+ },
+ {
+  "id": 3170,
+  "name": "SV Gloggnitz",
+  "was": "#009640/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://simple.wikipedia.org/wiki/SV_Gloggnitz",
+  "note": "Club colours blue and white"
+ },
+ {
+  "id": 3171,
+  "name": "SV Oberwart",
+  "was": "#D50000/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://de.wikipedia.org/wiki/SV_Oberwart",
+  "note": "German Wikipedia: 'Die Vereinsfarben sind Blau und Weiß'"
+ },
+ {
+  "id": 3172,
+  "name": "SV Stripfing/Weiden",
+  "was": "#D50000/#000000",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "high",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=6076",
+  "note": "Team colours blue and yellow"
+ },
+ {
+  "id": 3173,
+  "name": "SV Wildon",
+  "was": "#009640/#FFFFFF",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://de.wikipedia.org/wiki/SV_Wildon",
+  "note": "Reported red and black jerseys (ligaportal)"
+ },
+ {
+  "id": 3174,
+  "name": "TWL Elektra",
+  "was": "#003DA5/#FFD200",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://de.wikipedia.org/wiki/TWL_Elektra",
+  "note": "Club colours reported as red-white."
+ },
+ {
+  "id": 3175,
+  "name": "Union Gurten",
+  "was": "#009640/#FFFFFF",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://simple.wikipedia.org/wiki/Union_Gurten",
+  "note": "Vereinsfarben rot und schwarz (red and black)"
+ },
+ {
+  "id": 3177,
+  "name": "WSC Hertha",
+  "was": "#000000/#FFFFFF",
+  "now": "#1E5BB8/#009640",
+  "confidence": "medium",
+  "source": "https://www.wikidata.org/wiki/Q63168427",
+  "note": "WSC Hertha Wels colours blue and green"
+ },
+ {
+  "id": 3179,
+  "name": "DJK Vilzing",
+  "was": "#D50000/#FFFFFF",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://www.djk-vilzing.de/",
+  "note": "BFV/fussball.de registry: club colours yellow and black (gelb/schwarz)"
+ },
+ {
+  "id": 3180,
+  "name": "Eintracht Hohkeppel",
+  "was": "#009640/#FFFFFF",
+  "now": "#000000/#FFD700",
+  "confidence": "high",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=6728",
+  "note": "Club colours black and yellow (schwarz-gelb)"
+ },
+ {
+  "id": 3183,
+  "name": "FC Gießen",
+  "was": "#0033A0/#000000",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.hfv-online.de/artikel/news/der-giessen-loewe-und-die-farben-rot-und-weiss-der-fc-giessen-nimmt-gestalt-an-8421/",
+  "note": "Since 2018 rebrand club colours are red and white"
+ },
+ {
+  "id": 3188,
+  "name": "Greifswalder FC",
+  "was": "#D50000/#FFFFFF",
+  "now": "#D50000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://greifswalder-fc.de/news/alle-neuigkeiten/weiss-rot-gestreift-gfc-praesentiert-neues-heimtrikot.html",
+  "note": "Official site: club colours red-white; home shirt white/red stripes."
+ },
+ {
+  "id": 3191,
+  "name": "SG Barockstadt Fulda-Lehnerz",
+  "was": "#0033A0/#FFD200",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SG_Barockstadt_Fulda-Lehnerz",
+  "note": "Club colours black and white (schwarz-weiß)"
+ },
+ {
+  "id": 3192,
+  "name": "SGV Freiberg",
+  "was": "#D50000/#000000",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://globalsportsarchive.com/team/soccer/sgv-freiberg/25096/",
+  "note": "Source states blue/white (conflicts with earlier red guesses)"
+ },
+ {
+  "id": 3197,
+  "name": "TSV Buchbach",
+  "was": "#D50000/#000000",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.bfv.de/vereine/tsv-buchbach/00ES8GNHPK000017VV0AG08LVUPGND5I",
+  "note": "BFV registry: Vereinsfarben rot-weiss (red and white)"
+ },
+ {
+  "id": 3199,
+  "name": "TSV Steinbach Haiger",
+  "was": "#D50000/#000000",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.fussball.de/verein/tsv-steinbach-hessen/-/id/00ES8GN9K0000034VV0AG08LVUPGND5I",
+  "note": "Official colours rot-weiss (red and white)"
+ },
+ {
+  "id": 3204,
+  "name": "FC Rodange 91",
+  "was": "#0033A0/#FFFFFF",
+  "now": "#7A263A/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/luxembourg.html",
+  "note": "Grenat (garnet/dark red) shirt with white edges, white shorts, black socks"
+ },
+ {
+  "id": 3207,
+  "name": "SC Bettembourg",
+  "was": "#D50000/#000000",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_Bettembourg",
+  "note": "Multiple sources confirm colours blue and white."
+ },
+ {
+  "id": 3208,
+  "name": "UNA Strassen",
+  "was": "#009640/#FFFFFF",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://football.fandom.com/wiki/FC_UNA_Strassen",
+  "note": "Club colours red and black"
+ },
+ {
+  "id": 3209,
+  "name": "Union Titus Pétange",
+  "was": "#D50000/#000000",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Union_Titus_P%C3%A9tange",
+  "note": "Blue and white from CS Pétange, black accents from Titus Lamadelaine"
+ },
+ {
+  "id": 3216,
+  "name": "FC Stade Nyonnais",
+  "was": "#D50000/#000000",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Stade_Nyonnais",
+  "note": "Jaune et noir - yellow and black stripes since 1905"
+ },
+ {
+  "id": 3219,
+  "name": "Atlétic Escaldes",
+  "was": "#1E5BB8/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Atl%C3%A8tic_Club_d%27Escaldes",
+  "note": "Now blue-dominant designs, blue and white; earlier yellow/blue then grana."
+ },
+ {
+  "id": 3228,
+  "name": "UE Santa Coloma",
+  "was": "#1E5BB8/#D0021B",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UE_Santa_Coloma",
+  "note": "Yellow and black (Groc-i-negres); yellow shirts, black shorts"
+ },
+ {
+  "id": 3236,
+  "name": "Karmiotissa Polemidion",
+  "was": "#F7C600/#000000",
+  "now": "#E8730C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Karmiotissa_FC",
+  "note": "Club colours orange and white"
+ },
+ {
+  "id": 3247,
+  "name": "Glacis United FC",
+  "was": "#D0021B/#FFFFFF",
+  "now": "#7A263A/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Glacis_United_F.C.",
+  "note": "Nicknamed The Clarets; claret and blue."
+ },
+ {
+  "id": 3249,
+  "name": "Lions Gibraltar",
+  "was": "#F7C600/#0A2472",
+  "now": "#F7941E/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Lions_Gibraltar_F.C.",
+  "note": "Home shirt described as deep orange with royal blue and white"
+ },
+ {
+  "id": 3250,
+  "name": "Lynx FC",
+  "was": "#000000/#F5A800",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Lynx_F.C.",
+  "note": "Yellow with black accents; nicknamed The Yellows"
+ },
+ {
+  "id": 3252,
+  "name": "Mons Calpe S.C.",
+  "was": "#1E5BB8/#FFFFFF",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://reygadassports.com/?gva_team=mons-calpe-sc-gibraltar",
+  "note": "Sports-group profile: colours red, black and white"
+ },
+ {
+  "id": 3253,
+  "name": "St. Joseph's FC",
+  "was": "#009639/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/St_Joseph's_F.C.",
+  "note": "Blue and white (The Saints); blue shirt with white hoops"
+ },
+ {
+  "id": 3254,
+  "name": "AE Kifisias",
+  "was": "#F7C600/#1E5BB8",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/A.E._Kifisia_F.C.",
+  "note": "Nicknamed The Blue-Whites; blue and white"
+ },
+ {
+  "id": 3266,
+  "name": "Volos NFC",
+  "was": "#0A2472/#D0021B",
+  "now": "#00AEEF/#D0021B",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Volos_F.C.",
+  "note": "Nicknamed Kyanerythroi (Cyan-Reds): cyan/blue and red."
+ },
+ {
+  "id": 3270,
+  "name": "ASD Pineto Calcio",
+  "was": "#F7C600/#0A2472",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_Pineto_Calcio",
+  "note": "Biancazzurri: white and light blue (azzurro)"
+ },
+ {
+  "id": 3273,
+  "name": "Caldiero Terme",
+  "was": "#009639/#FFFFFF",
+  "now": "#FFD700/#009640",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Calcio_Caldiero_Terme",
+  "note": "Gialloverdi - yellow and green"
+ },
+ {
+  "id": 3286,
+  "name": "US Pergolettese",
+  "was": "#808080/#0A2472",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://it.wikipedia.org/wiki/Unione_Sportiva_Pergolettese_1932",
+  "note": "Colori sociali giallo e blu (yellow shirt, blue shorts); Canarini. Both prior passes (grey/navy) were wrong"
+ },
+ {
+  "id": 3287,
+  "name": "US Pianese",
+  "was": "#FFFFFF/#000000",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/US_Pianese",
+  "note": "Bianconeri - white and black"
+ },
+ {
+  "id": 3294,
+  "name": "Gżira United",
+  "was": "#7A263A/#FFFFFF",
+  "now": "#800000/#6CACE4",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/G%C5%BCira_United_F.C.",
+  "note": "Nicknamed Maroons; maroon shirt with sky (light) blue sleeves."
+ },
+ {
+  "id": 3298,
+  "name": "Melita FC",
+  "was": "#1E5BB8/#F7C600",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Melita_F.C.",
+  "note": "Traditional colours red and white; predominantly red home kit"
+ },
+ {
+  "id": 3300,
+  "name": "Naxxar Lions FC",
+  "was": "#F7C600/#000000",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Naxxar_Lions_F.C.",
+  "note": "Summary: team colours traditionally red and white"
+ },
+ {
+  "id": 3305,
+  "name": "CD Mafra",
+  "was": "#D0021B/#FFFFFF",
+  "now": "#FFD700/#009639",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/por/mafra/mafra_1.html",
+  "note": "Yellow and green; primarily bright yellow shirt. Prior passes (red) were wrong"
+ },
+ {
+  "id": 3309,
+  "name": "FC Alverca",
+  "was": "#D0021B/#FFFFFF",
+  "now": "#1E5BB8/#C8102E",
+  "confidence": "high",
+  "source": "https://www.futbolemotion.com/en/buy/jersey/nike/fc-alverca-primera-equipacion-2025-2026-royal-blue-university-red",
+  "note": "Royal blue home shirt with broad red stripe; 2025-26 kit royal blue/university red"
+ },
+ {
+  "id": 3315,
+  "name": "UD Oliveirense",
+  "was": "#1E5BB8/#FFFFFF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/U.D._Oliveirense",
+  "note": "Search summary states colours traditionally red and white (conflicts with some blue references)."
+ },
+ {
+  "id": 3317,
+  "name": "AF Elbasani",
+  "was": "#E30613/#FFFFFF",
+  "now": "#FFD200/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://grokipedia.com/page/AF_Elbasani",
+  "note": "[AI-source, unverified] Primary colours yellow and blue (mirrors predecessor KF Elbasani)"
+ },
+ {
+  "id": 3320,
+  "name": "KF Bylis Ballsh",
+  "was": "#D4001A/#FFFFFF",
+  "now": "#E30613/#FFD700",
+  "confidence": "medium",
+  "source": "https://www.colours-of-football.com/colours03/albania/bylis/bylis_1.html",
+  "note": "Red and yellow stripes with red shorts (some sources red/white)"
+ },
+ {
+  "id": 3326,
+  "name": "HŠK Posušje",
+  "was": "#E30613/#000000",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://liberoguide.com/hsk-posusje/",
+  "note": "Known as Plavo-bijeli (Blue-and-Whites); home kit blue/white, second kit black"
+ },
+ {
+  "id": 3327,
+  "name": "Igman Konjic",
+  "was": "#1E5BB8/#FFFFFF",
+  "now": "#009639/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Igman_Konjic",
+  "note": "Colours not explicitly stated in results; green/white inferred (Igman mountain tradition)"
+ },
+ {
+  "id": 3329,
+  "name": "Radnik Bijeljina",
+  "was": "#E30613/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/fk-radnik-bijeljina-2025-26-home-kit-424969/",
+  "note": "Home kit blue jersey with white edges, blue shorts/socks"
+ },
+ {
+  "id": 3359,
+  "name": "FK Varnsdorf",
+  "was": "#0033A0/#FFFFFF",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "medium",
+  "source": "https://www.footballtransfers.com/en/teams/cz/varnsdorf",
+  "note": "Club colours blue and yellow"
+ },
+ {
+  "id": 3362,
+  "name": "MFK Vyškov",
+  "was": "#E30613/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/MFK_Vy%C5%A1kov",
+  "note": "Summary: club colours blue and white"
+ },
+ {
+  "id": 3364,
+  "name": "SK Líšeň",
+  "was": "#E30613/#FFFFFF",
+  "now": "#1E5BB8/#E30613",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/SK_Lisen",
+  "note": "Wikipedia lists white, blue and red; primary uncertain (now SK Artis Brno)"
+ },
+ {
+  "id": 3375,
+  "name": "KF Dukagjini",
+  "was": "#1E5BB8/#FFFFFF",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KF_Dukagjini",
+  "note": "Traditional colours green and white; green-and-white vertical stripes"
+ },
+ {
+  "id": 3379,
+  "name": "KF Llapi",
+  "was": "#0033A0/#F4C400",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://logotyp.us/logo/llapi/",
+  "note": "Club colours blue and white"
+ },
+ {
+  "id": 3380,
+  "name": "KF Malisheva",
+  "was": "#E30613/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://logotyp.us/logo/malisheva/",
+  "note": "Kits predominantly blue and white"
+ },
+ {
+  "id": 3388,
+  "name": "OFK Petrovac",
+  "was": "#E30613/#0033A0",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/OFK_Petrovac",
+  "note": "Stated red and white; note nickname is Nebesko plavi (Sky-Blues)"
+ },
+ {
+  "id": 3390,
+  "name": "FK AP Brera Strumica",
+  "was": "#0033A0/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_AP_Brera_Strumica",
+  "note": "Home kit blue and white vertical stripes (Strumica colours)"
+ },
+ {
+  "id": 3403,
+  "name": "Puszcza Niepołomice",
+  "was": "#009639/#000000",
+  "now": "#009639/#FFED00",
+  "confidence": "medium",
+  "source": "https://www.laczynaspilka.pl/biblioteka/ppns/artykuly/pko-bp-ekstraklasa-puszcza-niepolomice",
+  "note": "Colours yellow and green (sources vary: yellow-white-green / green-white); crest red/green/yellow"
+ },
+ {
+  "id": 3421,
+  "name": "MFK Skalica",
+  "was": "#000000/#F4C400",
+  "now": "#FFFFFF/#009640",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/MFK_Skalica",
+  "note": "Colours white and green since foundation"
+ },
+ {
+  "id": 3429,
+  "name": "FC Noah",
+  "was": "#1E5BB8/#FFFFFF",
+  "now": "#000000/#009639",
+  "confidence": "medium",
+  "source": "https://noah.am/en",
+  "note": "Post-rebrand black with light green; recent kits keep black-and-white identity"
+ },
+ {
+  "id": 3438,
+  "name": "Səbail FK",
+  "was": "#0A2A66/#6CACE4",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Sabail_FK",
+  "note": "Blue and white symbolising sea and sails (Wikidata lists white/red)"
+ },
+ {
+  "id": 3441,
+  "name": "Zira FK",
+  "was": "#1E5BB8/#FFFFFF",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "high",
+  "source": "https://brandpalettes.com/zira-fk-logo-colors/",
+  "note": "Blue and white, dark imperial blue dominant"
+ },
+ {
+  "id": 3448,
+  "name": "FK Slutsk",
+  "was": "#2E8B57/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/belarus.html",
+  "note": "Blue jersey with white edges, blue shorts and socks"
+ },
+ {
+  "id": 3449,
+  "name": "FK Smorgon",
+  "was": "#D50032/#000000",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/belarus.html",
+  "note": "Home kit red with white edges, red socks"
+ },
+ {
+  "id": 3477,
+  "name": "FK Yelimay",
+  "was": "#D50032/#000000",
+  "now": "#E30613/#009639",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Yelimay",
+  "note": "Primary palette red, green and gold"
+ },
+ {
+  "id": 3492,
+  "name": "Akron Tolyatti",
+  "was": "#1E5BB8/#F5C518",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Akron_Tolyatti",
+  "note": "Primary colours red and black, from Akron Holding corporate identity"
+ },
+ {
+  "id": 3497,
+  "name": "FK Nizhny Novgorod",
+  "was": "#0A2A66/#6CACE4",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Nizhny_Novgorod",
+  "note": "Blue/white (light-blue identity); general knowledge, unverified - web search budget exhausted"
+ },
+ {
+  "id": 3508,
+  "name": "FK Obolon",
+  "was": "#1E5BB8/#F5C518",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/ukr/obolon/obolon_1.html",
+  "note": "Home green shirts, white shorts; away white shirts, green shorts"
+ },
+ {
+  "id": 3513,
+  "name": "NK Veres",
+  "was": "#00843D/#000000",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://www.footyheadlines.com/7853705751/nk-veres-rivne-26-27-home-away-third-kits-released.html",
+  "note": "Primary colours red and black; home kit red with black trim"
+ },
+ {
+  "id": 3519,
+  "name": "Briton Ferry Llansawel AFC",
+  "was": "#00843D/#FFFFFF",
+  "now": "#E30613/#00843D",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Briton_Ferry_Llansawel_A.F.C.",
+  "note": "Home quartered red and green shirt; crest red/green/yellow; primary identity red"
+ },
+ {
+  "id": 3524,
+  "name": "Haverfordwest County",
+  "was": "#0A2A66/#000000",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Haverfordwest_County_A.F.C.",
+  "note": "All-blue kit with white trim; The Bluebirds"
+ },
+ {
+  "id": 3526,
+  "name": "Penybont FC",
+  "was": "#1E5BB8/#F5C518",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/wales/penybont/penybont_1.html",
+  "note": "Home kit royal blue and white"
+ },
+ {
+  "id": 3550,
+  "name": "CR Brasil AL",
+  "was": "#C8102E/#FFFFFF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Clube_de_Regatas_Brasil",
+  "note": "Red and white; general knowledge, unverified - web search budget exhausted"
+ },
+ {
+  "id": 3567,
+  "name": "Wuhan Three Towns",
+  "was": "#C8102E/#D4AF37",
+  "now": "#1E5BB8/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Wuhan_Three_Towns_F.C.",
+  "note": "Recent home kits deep blue / blue-black stripes"
+ },
+ {
+  "id": 3574,
+  "name": "Deportivo Pasto",
+  "was": "#7A263A/#F26522",
+  "now": "#E30613/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Deportivo_Pasto",
+  "note": "Home kit red with a broad blue stripe, blue shorts (Los Volcánicos); sources slightly conflict"
+ },
+ {
+  "id": 3586,
+  "name": "Santos de Guápiles",
+  "was": "#009639/#FFFFFF",
+  "now": "#009640/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Santos_Guapiles",
+  "note": "Green and white"
+ },
+ {
+  "id": 3589,
+  "name": "Mushuc Runa",
+  "was": "#003DA5/#E30613",
+  "now": "#00843D/#E30613",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/mushuc-runa-2021-home-kit-20454/",
+  "note": "Dark green base with red accents on collar and hem"
+ },
+ {
+  "id": 3613,
+  "name": "Tepatitlán",
+  "was": "#007A33/#FFFFFF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.goal.com/es-mx/noticias/donde-tepatitlan-estadio-plantilla-historia/ciw4qlo14uhu1rgs6kx90ozpc",
+  "note": "Home kit blue primary with red and white elements"
+ },
+ {
+  "id": 3616,
+  "name": "Deportivo Recoleta",
+  "was": "#C8102E/#000000",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Recoleta_FC",
+  "note": "Yellow and black; nicknamed Los Canarios (the Canaries)"
+ }
+]

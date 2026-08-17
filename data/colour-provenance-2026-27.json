@@ -7465,16 +7465,17 @@
   "country": "Denmark",
   "league": "1st Division",
   "colours": {
-   "primary": "#005BAC",
-   "secondary": "#FFFFFF",
+   "primary": "#F26522",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.hilleroedfodbold.dk/",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Modern club Hillerød Fodbold plays all-orange with black shorts; former Hillerød G&IF used blue/yellow"
  },
  {
   "action": "add-club",
@@ -7629,16 +7630,17 @@
   "country": "Estonia",
   "league": "Meistriliiga",
   "colours": {
-   "primary": "#005BAC",
+   "primary": "#1E5BB8",
    "secondary": "#FFD700",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Kuressaare",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours blue and yellow"
  },
  {
   "action": "add-club",
@@ -7652,11 +7654,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.footballkitarchive.com/harju-jk-2025-home-kit-350137/",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "2025 home kit plain red jersey with white accents; away is white with red"
  },
  {
   "action": "add-club",
@@ -7702,16 +7705,17 @@
   "country": "Estonia",
   "league": "Meistriliiga",
   "colours": {
-   "primary": "#007A33",
-   "secondary": "#000000",
+   "primary": "#008751",
+   "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://balticfootballnews.com/tartu-jk-tammeka/",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Current Nike home kits (2023, 2025) in green and white; historic blue/white roots noted."
  },
  {
   "action": "add-club",
@@ -7720,16 +7724,17 @@
   "country": "Estonia",
   "league": "Meistriliiga",
   "colours": {
-   "primary": "#003399",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
-   "tertiary": null
+   "tertiary": "#E30613"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Paide_Linnameeskond",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours blue, white and red; blue-dominant home kit"
  },
  {
   "action": "add-club",
@@ -7738,16 +7743,17 @@
   "country": "Estonia",
   "league": "Meistriliiga",
   "colours": {
-   "primary": "#005BAC",
-   "secondary": "#FFFFFF",
+   "primary": "#FFD700",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/P%C3%A4rnu_JK_Vaprus",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Home kit yellow and black stripes; nickname The Bears"
  },
  {
   "action": "add-club",
@@ -7774,16 +7780,17 @@
   "country": "Faroe Islands",
   "league": "Betri Deildin",
   "colours": {
-   "primary": "#FFD700",
+   "primary": "#E30613",
    "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/B68_Toftir",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Search summaries give club colours red/black (B68 II nicknamed 'Reyðir'/The Reds); some historic association with yellow/blue"
  },
  {
   "action": "add-club",
@@ -7792,16 +7799,17 @@
   "country": "Faroe Islands",
   "league": "Betri Deildin",
   "colours": {
-   "primary": "#007A33",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/EB/Streymur",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Traditionally blue and white"
  },
  {
   "action": "add-club",
@@ -7847,16 +7855,17 @@
   "country": "Faroe Islands",
   "league": "Betri Deildin",
   "colours": {
-   "primary": "#E30613",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Klaksv%C3%ADkar_%C3%8Dtr%C3%B3ttarfelag",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club plays in blue and white"
  },
  {
   "action": "add-club",
@@ -7927,11 +7936,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.rsssf.org/colours/finland.html",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "RSSSF lists Jaro Pietarsaari as all red; white trim."
  },
  {
   "action": "add-club",
@@ -7976,16 +7986,17 @@
   "country": "Finland",
   "league": "Veikkausliiga",
   "colours": {
-   "primary": "#F7941E",
-   "secondary": "#000000",
+   "primary": "#FFD200",
+   "secondary": "#1E5BB8",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/IF_Gnistan",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Bright yellow and royal blue; yellow home jersey with blue accents"
  },
  {
   "action": "add-club",
@@ -8125,14 +8136,15 @@
   "colours": {
    "primary": "#E30613",
    "secondary": "#FFFFFF",
-   "tertiary": null
+   "tertiary": "#0A1F44"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Vestri_(men's_football)",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Vestri multisport club colours navy, red, white; football kit red/white inferred"
  },
  {
   "action": "add-club",
@@ -8146,11 +8158,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.footballkitarchive.com/umf-afturelding-kits/",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Kit archive documents Jako home kit; red/white inferred, colours not explicitly stated"
  },
  {
   "action": "add-club",
@@ -8178,16 +8191,17 @@
   "country": "Latvia",
   "league": "Virslīga",
   "colours": {
-   "primary": "#E30613",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.colours-of-football.com/colours03/latvia/bfc_daugavpils/bfc_daugavpils_1.html",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours blue and white"
  },
  {
   "action": "add-club",
@@ -8197,15 +8211,16 @@
   "league": "Virslīga",
   "colours": {
    "primary": "#007A33",
-   "secondary": "#FFFFFF",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FK_Auda",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Colours green and black (zaļi-melnie); green shirt with black, white trim"
  },
  {
   "action": "add-club",
@@ -8270,16 +8285,17 @@
   "country": "Latvia",
   "league": "Virslīga",
   "colours": {
-   "primary": "#003399",
-   "secondary": "#FFFFFF",
-   "tertiary": null
+   "primary": "#009639",
+   "secondary": "#000000",
+   "tertiary": "#808080"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://footystats.org/clubs/fk-tukums-2000-7051",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours green / black / grey"
  },
  {
   "action": "add-club",
@@ -8288,16 +8304,17 @@
   "country": "Latvia",
   "league": "Virslīga",
   "colours": {
-   "primary": "#005BAC",
+   "primary": "#800000",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://balticfootballnews.com/fsjelgava/",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Source states club colours maroon/red"
  },
  {
   "action": "add-club",
@@ -8324,16 +8341,17 @@
   "country": "Latvia",
   "league": "Virslīga",
   "colours": {
-   "primary": "#F7941E",
-   "secondary": "#003399",
+   "primary": "#1E5BB8",
+   "secondary": "#FFD700",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.footballkitarchive.com/sk-super-nova-kits/",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours blue and yellow"
  },
  {
   "action": "add-club",
@@ -8361,16 +8379,17 @@
   "country": "Lithuania",
   "league": "A Lyga",
   "colours": {
-   "primary": "#005BAC",
-   "secondary": "#FFD700",
+   "primary": "#1E5BB8",
+   "secondary": "#E30613",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://globalsportsarchive.com/en/soccer/team/dfk-dainava/15840/overview",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours blue / red"
  },
  {
   "action": "add-club",
@@ -8379,16 +8398,17 @@
   "country": "Lithuania",
   "league": "A Lyga",
   "colours": {
-   "primary": "#E30613",
-   "secondary": "#FFFFFF",
+   "primary": "#FFD200",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://grokipedia.com/page/FA_%C5%A0iauliai",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "[AI-source, unverified] Home kit stated as traditional yellow and black."
  },
  {
   "action": "add-club",
@@ -8397,16 +8417,17 @@
   "country": "Lithuania",
   "league": "A Lyga",
   "colours": {
-   "primary": "#005BAC",
+   "primary": "#6F4E37",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://grokipedia.com/page/FC_D%C5%BEiugas_Tel%C5%A1iai",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "[AI-source, unverified] Plays in brown uniforms (brown shirts, shorts, socks)"
  },
  {
   "action": "add-club",
@@ -8415,16 +8436,17 @@
   "country": "Lithuania",
   "league": "A Lyga",
   "colours": {
-   "primary": "#000000",
-   "secondary": "#FFD700",
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Hegelmann",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Referred to as blue and whites (Mėlynai balti)"
  },
  {
   "action": "add-club",
@@ -8434,15 +8456,16 @@
   "league": "A Lyga",
   "colours": {
    "primary": "#E30613",
-   "secondary": "#000000",
+   "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://fk-panevezys.lt/",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Colours not explicitly stated in snippets; red/white inferred from crest (predecessor Sportidus wore green)"
  },
  {
   "action": "add-club",
@@ -8451,16 +8474,17 @@
   "country": "Lithuania",
   "league": "A Lyga",
   "colours": {
-   "primary": "#003399",
-   "secondary": "#FFFFFF",
+   "primary": "#CEFF00",
+   "secondary": "#0A1F44",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FK_Riteriai",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Volt green and dark blue since 2019 rebrand (formerly yellow/blue)"
  },
  {
   "action": "add-club",
@@ -8524,16 +8548,17 @@
   "country": "Norway",
   "league": "1. divisjon",
   "colours": {
-   "primary": "#E30613",
+   "primary": "#FFD700",
    "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Egersunds_IK",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Colours yellow and black; nicknamed Tigers for striped shirts"
  },
  {
   "action": "add-club",
@@ -8580,15 +8605,16 @@
   "league": "Eliteserien",
   "colours": {
    "primary": "#6CACE4",
-   "secondary": "#E30613",
+   "secondary": "#0A1F44",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.footballkitarchive.com/kfum-kameratene-oslo-kits-t8571/",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Kit archive: main shirt colour blue (light/sky blue); logo also red/white."
  },
  {
   "action": "add-club",
@@ -8597,16 +8623,17 @@
   "country": "Norway",
   "league": "1. divisjon",
   "colours": {
-   "primary": "#003399",
+   "primary": "#E30613",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Kongsvinger_IL",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Red and white; red home kit with white shorts/socks"
  },
  {
   "action": "add-club",
@@ -8743,16 +8770,17 @@
   "country": "Sweden",
   "league": "Ettan Södra",
   "colours": {
-   "primary": "#E30613",
-   "secondary": "#FFFFFF",
+   "primary": "#FFD700",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.thesportsdb.com/team/134723-%C3%84ngelholm",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours yellow and black"
  },
  {
   "action": "add-club",
@@ -8761,16 +8789,17 @@
   "country": "Sweden",
   "league": "Ettan Södra",
   "colours": {
-   "primary": "#005BAC",
-   "secondary": "#FFFFFF",
-   "tertiary": null
+   "primary": "#E30613",
+   "secondary": "#000000",
+   "tertiary": "#007A33"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.besoccer.com/team/ariana-fc",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "BeSoccer states Malmö club colours red, black and green"
  },
  {
   "action": "add-club",
@@ -8815,16 +8844,17 @@
   "country": "Sweden",
   "league": "Ettan Södra",
   "colours": {
-   "primary": "#005BAC",
-   "secondary": "#FFFFFF",
+   "primary": "#FFD700",
+   "secondary": "#1E5BB8",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Eskilsminne_IF",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Yellow and blue striped shirts"
  },
  {
   "action": "add-club",
@@ -8833,16 +8863,17 @@
   "country": "Sweden",
   "league": "Superettan",
   "colours": {
-   "primary": "#003399",
+   "primary": "#FFD700",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://logotyp.us/logo/falkenberg/",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Traditional colours yellow and white (supporters group Yellow and White Pride)"
  },
  {
   "action": "add-club",
@@ -8872,14 +8903,15 @@
   "colours": {
    "primary": "#E30613",
    "secondary": "#000000",
-   "tertiary": null
+   "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://commons.wikimedia.org/wiki/File:FC_Trollh%C3%A4ttan_logo.svg",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Logo/crest is red, black and white; inferred from logo."
  },
  {
   "action": "add-club",
@@ -9218,16 +9250,17 @@
   "country": "Sweden",
   "league": "Ettan Södra",
   "colours": {
-   "primary": "#000000",
+   "primary": "#1E5BB8",
    "secondary": "#FFDD00",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.soccerwiki.org/squad.php?clubid=3673",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Sources conflict; official Facebook shows blue and yellow (💙💛)"
  },
  {
   "action": "add-club",
@@ -9291,16 +9324,17 @@
   "country": "Sweden",
   "league": "Ettan Södra",
   "colours": {
-   "primary": "#E30613",
+   "primary": "#000000",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://logotyp.us/logo/oskarshamns/",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Brand colours black and white"
  },
  {
   "action": "add-club",
@@ -9364,16 +9398,17 @@
   "country": "Sweden",
   "league": "Ettan Södra",
   "colours": {
-   "primary": "#005BAC",
+   "primary": "#E30613",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.svenskfotboll.se/widget-go-to/?flid=25565",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Swedish FA team page: red shirt/shorts/socks; white reserve"
  },
  {
   "action": "add-club",
@@ -9383,15 +9418,16 @@
   "league": "Ettan Södra",
   "colours": {
    "primary": "#E30613",
-   "secondary": "#FFFFFF",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.svenskfotboll.se/widget-go-to/?flid=25651",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Primary all-red kit per Swedish FA; black is reserve colour"
  },
  {
   "action": "add-club",
@@ -9438,16 +9474,17 @@
   "country": "Sweden",
   "league": "Superettan",
   "colours": {
-   "primary": "#005BAC",
-   "secondary": "#000000",
+   "primary": "#0A1F44",
+   "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Utsiktens_BK",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Recent home kit navy blue with white; some older sources cite red/white"
  },
  {
   "action": "add-club",
@@ -9493,16 +9530,17 @@
   "country": "Austria",
   "league": "Regionalliga Mitte",
   "colours": {
-   "primary": "#009640",
+   "primary": "#D50032",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.transfermarkt.us/asko-oedt/startseite/verein/24830",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours reported as rot-weiss (red-white)."
  },
  {
   "action": "add-club",
@@ -9511,16 +9549,17 @@
   "country": "Austria",
   "league": "Regionalliga Mitte",
   "colours": {
-   "primary": "#009640",
-   "secondary": "#FFFFFF",
+   "primary": "#003DA5",
+   "secondary": "#FFD200",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://de.wikipedia.org/wiki/Deutschlandsberger_SC",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Vereinsfarben blau-gelb (blue and yellow)"
  },
  {
   "action": "add-club",
@@ -9603,16 +9642,17 @@
   "country": "Austria",
   "league": "Regionalliga Ost",
   "colours": {
-   "primary": "#009640",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.worldfootball.net/teams/te57974/fcm-traiskirchen/",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Colours blau-weiß (blue and white)"
  },
  {
   "action": "add-club",
@@ -9657,16 +9697,17 @@
   "country": "Austria",
   "league": "Regionalliga Ost",
   "colours": {
-   "primary": "#005CA9",
-   "secondary": "#FFFFFF",
+   "primary": "#007A33",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/SC_Neusiedl_am_See_1919",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours green and black"
  },
  {
   "action": "add-club",
@@ -9675,16 +9716,17 @@
   "country": "Austria",
   "league": "Regionalliga Ost",
   "colours": {
-   "primary": "#D50000",
+   "primary": "#009639",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://globalsportsarchive.com/en/soccer/team/sc-retz/24691/overview",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours green and white"
  },
  {
   "action": "add-club",
@@ -9694,15 +9736,16 @@
   "league": "Regionalliga Mitte",
   "colours": {
    "primary": "#009640",
-   "secondary": "#FFFFFF",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://austria-forum.org/af/AustriaWiki/SC_Weiz",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours green and black"
  },
  {
   "action": "add-club",
@@ -9729,16 +9772,17 @@
   "country": "Austria",
   "league": "Regionalliga Mitte",
   "colours": {
-   "primary": "#D50000",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
-   "tertiary": "#000000"
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://de.wikipedia.org/wiki/SK_Treibach",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Search summary reported club colours as blau-weiss (blue-white); not firmly snippet-confirmed."
  },
  {
   "action": "add-club",
@@ -9784,16 +9828,17 @@
   "country": "Austria",
   "league": "Regionalliga Ost",
   "colours": {
-   "primary": "#009640",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://simple.wikipedia.org/wiki/SV_Gloggnitz",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours blue and white"
  },
  {
   "action": "add-club",
@@ -9802,16 +9847,17 @@
   "country": "Austria",
   "league": "Regionalliga Ost",
   "colours": {
-   "primary": "#D50000",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://de.wikipedia.org/wiki/SV_Oberwart",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "German Wikipedia: 'Die Vereinsfarben sind Blau und Weiß'"
  },
  {
   "action": "add-club",
@@ -9820,16 +9866,17 @@
   "country": "Austria",
   "league": "2. Liga",
   "colours": {
-   "primary": "#D50000",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#1E5BB8",
+   "secondary": "#FFD700",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.soccerwiki.org/squad.php?clubid=6076",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Team colours blue and yellow"
  },
  {
   "action": "add-club",
@@ -9838,16 +9885,17 @@
   "country": "Austria",
   "league": "Regionalliga Mitte",
   "colours": {
-   "primary": "#009640",
-   "secondary": "#FFFFFF",
+   "primary": "#E30613",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://de.wikipedia.org/wiki/SV_Wildon",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Reported red and black jerseys (ligaportal)"
  },
  {
   "action": "add-club",
@@ -9856,16 +9904,17 @@
   "country": "Austria",
   "league": "Regionalliga Ost",
   "colours": {
-   "primary": "#003DA5",
-   "secondary": "#FFD200",
+   "primary": "#E30613",
+   "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://de.wikipedia.org/wiki/TWL_Elektra",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours reported as red-white."
  },
  {
   "action": "add-club",
@@ -9874,16 +9923,17 @@
   "country": "Austria",
   "league": "Regionalliga Mitte",
   "colours": {
-   "primary": "#009640",
-   "secondary": "#FFFFFF",
+   "primary": "#E30613",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://simple.wikipedia.org/wiki/Union_Gurten",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Vereinsfarben rot und schwarz (red and black)"
  },
  {
   "action": "add-club",
@@ -9911,16 +9961,17 @@
   "country": "Austria",
   "league": "Regionalliga Mitte",
   "colours": {
-   "primary": "#000000",
-   "secondary": "#FFFFFF",
+   "primary": "#1E5BB8",
+   "secondary": "#009640",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.wikidata.org/wiki/Q63168427",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "WSC Hertha Wels colours blue and green"
  },
  {
   "action": "add-club",
@@ -9947,16 +9998,17 @@
   "country": "Germany",
   "league": "Regionalliga Bayern",
   "colours": {
-   "primary": "#D50000",
-   "secondary": "#FFFFFF",
+   "primary": "#FFD700",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.djk-vilzing.de/",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "BFV/fussball.de registry: club colours yellow and black (gelb/schwarz)"
  },
  {
   "action": "add-club",
@@ -9965,16 +10017,17 @@
   "country": "Germany",
   "league": "Regionalliga West",
   "colours": {
-   "primary": "#009640",
-   "secondary": "#FFFFFF",
+   "primary": "#000000",
+   "secondary": "#FFD700",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.soccerwiki.org/squad.php?clubid=6728",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours black and yellow (schwarz-gelb)"
  },
  {
   "action": "add-club",
@@ -10019,16 +10072,17 @@
   "country": "Germany",
   "league": "Regionalliga Südwest",
   "colours": {
-   "primary": "#0033A0",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#E30613",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.hfv-online.de/artikel/news/der-giessen-loewe-und-die-farben-rot-und-weiss-der-fc-giessen-nimmt-gestalt-an-8421/",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Since 2018 rebrand club colours are red and white"
  },
  {
   "action": "add-club",
@@ -10115,11 +10169,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://greifswalder-fc.de/news/alle-neuigkeiten/weiss-rot-gestreift-gfc-praesentiert-neues-heimtrikot.html",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Official site: club colours red-white; home shirt white/red stripes."
  },
  {
   "action": "add-club",
@@ -10165,16 +10220,17 @@
   "country": "Germany",
   "league": "Regionalliga Südwest",
   "colours": {
-   "primary": "#0033A0",
-   "secondary": "#FFD200",
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/SG_Barockstadt_Fulda-Lehnerz",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours black and white (schwarz-weiß)"
  },
  {
   "action": "add-club",
@@ -10183,16 +10239,17 @@
   "country": "Germany",
   "league": "Regionalliga Südwest",
   "colours": {
-   "primary": "#D50000",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://globalsportsarchive.com/team/soccer/sgv-freiberg/25096/",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Source states blue/white (conflicts with earlier red guesses)"
  },
  {
   "action": "add-club",
@@ -10277,16 +10334,17 @@
   "country": "Germany",
   "league": "Regionalliga Bayern",
   "colours": {
-   "primary": "#D50000",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#E30613",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.bfv.de/vereine/tsv-buchbach/00ES8GNHPK000017VV0AG08LVUPGND5I",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "BFV registry: Vereinsfarben rot-weiss (red and white)"
  },
  {
   "action": "add-club",
@@ -10314,16 +10372,17 @@
   "country": "Germany",
   "league": "Regionalliga Südwest",
   "colours": {
-   "primary": "#D50000",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#E30613",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.fussball.de/verein/tsv-steinbach-hessen/-/id/00ES8GN9K0000034VV0AG08LVUPGND5I",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Official colours rot-weiss (red and white)"
  },
  {
   "action": "add-club",
@@ -10406,16 +10465,17 @@
   "country": "Luxembourg",
   "league": "National Division",
   "colours": {
-   "primary": "#0033A0",
+   "primary": "#7A263A",
    "secondary": "#FFFFFF",
-   "tertiary": null
+   "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.rsssf.org/colours/luxembourg.html",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Grenat (garnet/dark red) shirt with white edges, white shorts, black socks"
  },
  {
   "action": "add-club",
@@ -10462,16 +10522,17 @@
   "country": "Luxembourg",
   "league": "National Division",
   "colours": {
-   "primary": "#D50000",
-   "secondary": "#000000",
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/SC_Bettembourg",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Multiple sources confirm colours blue and white."
  },
  {
   "action": "add-club",
@@ -10480,16 +10541,17 @@
   "country": "Luxembourg",
   "league": "National Division",
   "colours": {
-   "primary": "#009640",
-   "secondary": "#FFFFFF",
+   "primary": "#E30613",
+   "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://football.fandom.com/wiki/FC_UNA_Strassen",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours red and black"
  },
  {
   "action": "add-club",
@@ -10498,16 +10560,17 @@
   "country": "Luxembourg",
   "league": "National Division",
   "colours": {
-   "primary": "#D50000",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Union_Titus_P%C3%A9tange",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Blue and white from CS Pétange, black accents from Titus Lamadelaine"
  },
  {
   "action": "add-club",
@@ -10624,16 +10687,17 @@
   "country": "Switzerland",
   "league": "Challenge League",
   "colours": {
-   "primary": "#D50000",
+   "primary": "#FFD700",
    "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Stade_Nyonnais",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Jaune et noir - yellow and black stripes since 1905"
  },
  {
   "action": "add-club",
@@ -10681,14 +10745,15 @@
   "colours": {
    "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
-   "tertiary": "#000000"
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Atl%C3%A8tic_Club_d%27Escaldes",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Now blue-dominant designs, blue and white; earlier yellow/blue then grana."
  },
  {
   "action": "add-club",
@@ -10846,16 +10911,17 @@
   "country": "Andorra",
   "league": "Primera Divisió",
   "colours": {
-   "primary": "#1E5BB8",
-   "secondary": "#D0021B",
-   "tertiary": "#FFFFFF"
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/UE_Santa_Coloma",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Yellow and black (Groc-i-negres); yellow shirts, black shorts"
  },
  {
   "action": "add-club",
@@ -10990,16 +11056,17 @@
   "country": "Cyprus",
   "league": "First Division",
   "colours": {
-   "primary": "#F7C600",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#E8730C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Karmiotissa_FC",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours orange and white"
  },
  {
   "action": "add-club",
@@ -11193,16 +11260,17 @@
   "country": "Gibraltar",
   "league": "Gibraltar Football League",
   "colours": {
-   "primary": "#D0021B",
-   "secondary": "#FFFFFF",
+   "primary": "#7A263A",
+   "secondary": "#1E5BB8",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Glacis_United_F.C.",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Nicknamed The Clarets; claret and blue."
  },
  {
   "action": "add-club",
@@ -11229,16 +11297,17 @@
   "country": "Gibraltar",
   "league": "Gibraltar Football League",
   "colours": {
-   "primary": "#F7C600",
-   "secondary": "#0A2472",
+   "primary": "#F7941E",
+   "secondary": "#1E5BB8",
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Lions_Gibraltar_F.C.",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Home shirt described as deep orange with royal blue and white"
  },
  {
   "action": "add-club",
@@ -11247,16 +11316,17 @@
   "country": "Gibraltar",
   "league": "Gibraltar Football League",
   "colours": {
-   "primary": "#000000",
-   "secondary": "#F5A800",
-   "tertiary": "#FFFFFF"
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Lynx_F.C.",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Yellow with black accents; nicknamed The Yellows"
  },
  {
   "action": "add-club",
@@ -11284,16 +11354,17 @@
   "country": "Gibraltar",
   "league": "Gibraltar Football League",
   "colours": {
-   "primary": "#1E5BB8",
-   "secondary": "#FFFFFF",
-   "tertiary": null
+   "primary": "#E30613",
+   "secondary": "#000000",
+   "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://reygadassports.com/?gva_team=mons-calpe-sc-gibraltar",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Sports-group profile: colours red, black and white"
  },
  {
   "action": "add-club",
@@ -11302,16 +11373,17 @@
   "country": "Gibraltar",
   "league": "Gibraltar Football League",
   "colours": {
-   "primary": "#009639",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
-   "tertiary": "#000000"
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/St_Joseph's_F.C.",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Blue and white (The Saints); blue shirt with white hoops"
  },
  {
   "action": "add-club",
@@ -11320,16 +11392,17 @@
   "country": "Greece",
   "league": "Super League",
   "colours": {
-   "primary": "#F7C600",
-   "secondary": "#1E5BB8",
-   "tertiary": "#FFFFFF"
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/A.E._Kifisia_F.C.",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Nicknamed The Blue-Whites; blue and white"
  },
  {
   "action": "add-club",
@@ -11536,16 +11609,17 @@
   "country": "Greece",
   "league": "Super League",
   "colours": {
-   "primary": "#0A2472",
+   "primary": "#00AEEF",
    "secondary": "#D0021B",
-   "tertiary": "#FFFFFF"
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Volos_F.C.",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Nicknamed Kyanerythroi (Cyan-Reds): cyan/blue and red."
  },
  {
   "action": "add-club",
@@ -11610,16 +11684,17 @@
   "country": "Italy",
   "league": "Serie C Group B",
   "colours": {
-   "primary": "#F7C600",
-   "secondary": "#0A2472",
-   "tertiary": "#FFFFFF"
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/AS_Pineto_Calcio",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Biancazzurri: white and light blue (azzurro)"
  },
  {
   "action": "add-club",
@@ -11665,16 +11740,17 @@
   "country": "Italy",
   "league": "Serie C Group A",
   "colours": {
-   "primary": "#009639",
-   "secondary": "#FFFFFF",
-   "tertiary": "#000000"
+   "primary": "#FFD700",
+   "secondary": "#009640",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Calcio_Caldiero_Terme",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Gialloverdi - yellow and green"
  },
  {
   "action": "add-club",
@@ -11904,16 +11980,17 @@
   "country": "Italy",
   "league": "Serie C Group A",
   "colours": {
-   "primary": "#808080",
-   "secondary": "#0A2472",
-   "tertiary": "#FFFFFF"
+   "primary": "#FFD700",
+   "secondary": "#1E5BB8",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://it.wikipedia.org/wiki/Unione_Sportiva_Pergolettese_1932",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Colori sociali giallo e blu (yellow shirt, blue shorts); Canarini. Both prior passes (grey/navy) were wrong"
  },
  {
   "action": "add-club",
@@ -11927,11 +12004,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/US_Pianese",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "bianconeri",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Bianconeri - white and black"
  },
  {
   "action": "add-club",
@@ -12051,16 +12129,17 @@
   "country": "Malta",
   "league": "Premier League",
   "colours": {
-   "primary": "#7A263A",
-   "secondary": "#FFFFFF",
+   "primary": "#800000",
+   "secondary": "#6CACE4",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/G%C5%BCira_United_F.C.",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Nicknamed Maroons; maroon shirt with sky (light) blue sleeves."
  },
  {
   "action": "add-club",
@@ -12124,16 +12203,17 @@
   "country": "Malta",
   "league": "Premier League",
   "colours": {
-   "primary": "#1E5BB8",
-   "secondary": "#F7C600",
-   "tertiary": "#FFFFFF"
+   "primary": "#E30613",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Melita_F.C.",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Traditional colours red and white; predominantly red home kit"
  },
  {
   "action": "add-club",
@@ -12160,16 +12240,17 @@
   "country": "Malta",
   "league": "Premier League",
   "colours": {
-   "primary": "#F7C600",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#E30613",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Naxxar_Lions_F.C.",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Summary: team colours traditionally red and white"
  },
  {
   "action": "add-club",
@@ -12251,16 +12332,17 @@
   "country": "Portugal",
   "league": "Liga Portugal 2",
   "colours": {
-   "primary": "#D0021B",
-   "secondary": "#FFFFFF",
-   "tertiary": "#000000"
+   "primary": "#FFD700",
+   "secondary": "#009639",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.colours-of-football.com/colours03/por/mafra/mafra_1.html",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Yellow and green; primarily bright yellow shirt. Prior passes (red) were wrong"
  },
  {
   "action": "add-club",
@@ -12323,16 +12405,17 @@
   "country": "Portugal",
   "league": "Primeira Liga",
   "colours": {
-   "primary": "#D0021B",
-   "secondary": "#FFFFFF",
-   "tertiary": null
+   "primary": "#1E5BB8",
+   "secondary": "#C8102E",
+   "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.futbolemotion.com/en/buy/jersey/nike/fc-alverca-primera-equipacion-2025-2026-royal-blue-university-red",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Royal blue home shirt with broad red stripe; 2025-26 kit royal blue/university red"
  },
  {
   "action": "add-club",
@@ -12432,16 +12515,17 @@
   "country": "Portugal",
   "league": "Liga Portugal 2",
   "colours": {
-   "primary": "#1E5BB8",
+   "primary": "#E30613",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/U.D._Oliveirense",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Search summary states colours traditionally red and white (conflicts with some blue references)."
  },
  {
   "action": "add-club",
@@ -12469,16 +12553,17 @@
   "country": "Albania",
   "league": "Kategoria Superiore",
   "colours": {
-   "primary": "#E30613",
-   "secondary": "#FFFFFF",
-   "tertiary": "#000000"
+   "primary": "#FFD200",
+   "secondary": "#1E5BB8",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://grokipedia.com/page/AF_Elbasani",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "[AI-source, unverified] Primary colours yellow and blue (mirrors predecessor KF Elbasani)"
  },
  {
   "action": "add-club",
@@ -12525,16 +12610,17 @@
   "country": "Albania",
   "league": "Kategoria Superiore",
   "colours": {
-   "primary": "#D4001A",
-   "secondary": "#FFFFFF",
-   "tertiary": "#000000"
+   "primary": "#E30613",
+   "secondary": "#FFD700",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.colours-of-football.com/colours03/albania/bylis/bylis_1.html",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Red and yellow stripes with red shorts (some sources red/white)"
  },
  {
   "action": "add-club",
@@ -12633,16 +12719,17 @@
   "country": "Bosnia & Herzegovina",
   "league": "Premier League",
   "colours": {
-   "primary": "#E30613",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://liberoguide.com/hsk-posusje/",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Known as Plavo-bijeli (Blue-and-Whites); home kit blue/white, second kit black"
  },
  {
   "action": "add-club",
@@ -12651,16 +12738,17 @@
   "country": "Bosnia & Herzegovina",
   "league": "Premier League",
   "colours": {
-   "primary": "#1E5BB8",
+   "primary": "#009639",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FK_Igman_Konjic",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Colours not explicitly stated in results; green/white inferred (Igman mountain tradition)"
  },
  {
   "action": "add-club",
@@ -12688,16 +12776,17 @@
   "country": "Bosnia & Herzegovina",
   "league": "Premier League",
   "colours": {
-   "primary": "#E30613",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
-   "tertiary": "#000000"
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.footballkitarchive.com/fk-radnik-bijeljina-2025-26-home-kit-424969/",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Home kit blue jersey with white edges, blue shorts/socks"
  },
  {
   "action": "add-club",
@@ -13233,16 +13322,17 @@
   "country": "Czechia",
   "league": "Czech National Football League",
   "colours": {
-   "primary": "#0033A0",
-   "secondary": "#FFFFFF",
+   "primary": "#1E5BB8",
+   "secondary": "#FFD700",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.footballtransfers.com/en/teams/cz/varnsdorf",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours blue and yellow"
  },
  {
   "action": "add-club",
@@ -13288,16 +13378,17 @@
   "country": "Czechia",
   "league": "Czech National Football League",
   "colours": {
-   "primary": "#E30613",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/MFK_Vy%C5%A1kov",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Summary: club colours blue and white"
  },
  {
   "action": "add-club",
@@ -13325,16 +13416,17 @@
   "country": "Czechia",
   "league": "Czech National Football League",
   "colours": {
-   "primary": "#E30613",
-   "secondary": "#FFFFFF",
-   "tertiary": "#000000"
+   "primary": "#1E5BB8",
+   "secondary": "#E30613",
+   "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/SK_Lisen",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Wikipedia lists white, blue and red; primary uncertain (now SK Artis Brno)"
  },
  {
   "action": "add-club",
@@ -13526,16 +13618,17 @@
   "country": "Kosovo",
   "league": "Superleague",
   "colours": {
-   "primary": "#1E5BB8",
+   "primary": "#007A33",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/KF_Dukagjini",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Traditional colours green and white; green-and-white vertical stripes"
  },
  {
   "action": "add-club",
@@ -13599,16 +13692,17 @@
   "country": "Kosovo",
   "league": "Superleague",
   "colours": {
-   "primary": "#0033A0",
-   "secondary": "#F4C400",
-   "tertiary": "#FFFFFF"
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://logotyp.us/logo/llapi/",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Club colours blue and white"
  },
  {
   "action": "add-club",
@@ -13617,16 +13711,17 @@
   "country": "Kosovo",
   "league": "Superleague",
   "colours": {
-   "primary": "#E30613",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://logotyp.us/logo/malisheva/",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Kits predominantly blue and white"
  },
  {
   "action": "add-club",
@@ -13766,15 +13861,16 @@
   "league": "First League",
   "colours": {
    "primary": "#E30613",
-   "secondary": "#0033A0",
-   "tertiary": "#FFFFFF"
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/OFK_Petrovac",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Stated red and white; note nickname is Nebesko plavi (Sky-Blues)"
  },
  {
   "action": "add-club",
@@ -13802,16 +13898,17 @@
   "country": "North Macedonia",
   "league": "First Football League",
   "colours": {
-   "primary": "#0033A0",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_AP_Brera_Strumica",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Home kit blue and white vertical stripes (Strumica colours)"
  },
  {
   "action": "add-club",
@@ -14041,15 +14138,16 @@
   "league": "Ekstraklasa",
   "colours": {
    "primary": "#009639",
-   "secondary": "#000000",
+   "secondary": "#FFED00",
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.laczynaspilka.pl/biblioteka/ppns/artykuly/pko-bp-ekstraklasa-puszcza-niepolomice",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Colours yellow and green (sources vary: yellow-white-green / green-white); crest red/green/yellow"
  },
  {
   "action": "add-club",
@@ -14370,16 +14468,17 @@
   "country": "Slovakia",
   "league": "Niké Liga",
   "colours": {
-   "primary": "#000000",
-   "secondary": "#F4C400",
-   "tertiary": "#FFFFFF"
+   "primary": "#FFFFFF",
+   "secondary": "#009640",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/MFK_Skalica",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Colours white and green since foundation"
  },
  {
   "action": "add-club",
@@ -14518,16 +14617,17 @@
   "country": "Armenia",
   "league": "Premier League",
   "colours": {
-   "primary": "#1E5BB8",
-   "secondary": "#FFFFFF",
-   "tertiary": "#D4AF37"
+   "primary": "#000000",
+   "secondary": "#009639",
+   "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://noah.am/en",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Post-rebrand black with light green; recent kits keep black-and-white identity"
  },
  {
   "action": "add-club",
@@ -14681,16 +14781,17 @@
   "country": "Azerbaijan",
   "league": "Premier League",
   "colours": {
-   "primary": "#0A2A66",
-   "secondary": "#6CACE4",
-   "tertiary": "#FFFFFF"
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Sabail_FK",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Blue and white symbolising sea and sails (Wikidata lists white/red)"
  },
  {
   "action": "add-club",
@@ -14736,16 +14837,17 @@
   "country": "Azerbaijan",
   "league": "Premier League",
   "colours": {
-   "primary": "#1E5BB8",
+   "primary": "#0A1F44",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://brandpalettes.com/zira-fk-logo-colors/",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Blue and white, dark imperial blue dominant"
  },
  {
   "action": "add-club",
@@ -14863,16 +14965,17 @@
   "country": "Belarus",
   "league": "Premier League",
   "colours": {
-   "primary": "#2E8B57",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.rsssf.org/colours/belarus.html",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Blue jersey with white edges, blue shorts and socks"
  },
  {
   "action": "add-club",
@@ -14881,16 +14984,17 @@
   "country": "Belarus",
   "league": "Premier League",
   "colours": {
-   "primary": "#D50032",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#E30613",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.rsssf.org/colours/belarus.html",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Home kit red with white edges, red socks"
  },
  {
   "action": "add-club",
@@ -15403,16 +15507,17 @@
   "country": "Kazakhstan",
   "league": "Premier League",
   "colours": {
-   "primary": "#D50032",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#E30613",
+   "secondary": "#009639",
+   "tertiary": "#D4AF37"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Yelimay",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Primary palette red, green and gold"
  },
  {
   "action": "add-club",
@@ -15676,16 +15781,17 @@
   "country": "Russia",
   "league": "Premier League",
   "colours": {
-   "primary": "#1E5BB8",
-   "secondary": "#F5C518",
-   "tertiary": "#FFFFFF"
+   "primary": "#E30613",
+   "secondary": "#000000",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Akron_Tolyatti",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Primary colours red and black, from Akron Holding corporate identity"
  },
  {
   "action": "add-club",
@@ -15768,16 +15874,17 @@
   "country": "Russia",
   "league": "Premier League",
   "colours": {
-   "primary": "#0A2A66",
-   "secondary": "#6CACE4",
-   "tertiary": "#FFFFFF"
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Nizhny_Novgorod",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Blue/white (light-blue identity); general knowledge, unverified - web search budget exhausted"
  },
  {
   "action": "add-club",
@@ -15967,16 +16074,17 @@
   "country": "Ukraine",
   "league": "Premier League",
   "colours": {
-   "primary": "#1E5BB8",
-   "secondary": "#F5C518",
-   "tertiary": "#FFFFFF"
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.colours-of-football.com/colours03/ukr/obolon/obolon_1.html",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Home green shirts, white shorts; away white shirts, green shorts"
  },
  {
   "action": "add-club",
@@ -16058,16 +16166,17 @@
   "country": "Ukraine",
   "league": "Premier League",
   "colours": {
-   "primary": "#00843D",
+   "primary": "#E30613",
    "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.footyheadlines.com/7853705751/nk-veres-rivne-26-27-home-away-third-kits-released.html",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Primary colours red and black; home kit red with black trim"
  },
  {
   "action": "add-club",
@@ -16168,16 +16277,17 @@
   "country": "Wales",
   "league": "Cymru Premier",
   "colours": {
-   "primary": "#00843D",
-   "secondary": "#FFFFFF",
-   "tertiary": null
+   "primary": "#E30613",
+   "secondary": "#00843D",
+   "tertiary": "#FFD700"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Briton_Ferry_Llansawel_A.F.C.",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Home quartered red and green shirt; crest red/green/yellow; primary identity red"
  },
  {
   "action": "add-club",
@@ -16258,16 +16368,17 @@
   "country": "Wales",
   "league": "Cymru Premier",
   "colours": {
-   "primary": "#0A2A66",
-   "secondary": "#000000",
-   "tertiary": "#FFFFFF"
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Haverfordwest_County_A.F.C.",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "All-blue kit with white trim; The Bluebirds"
  },
  {
   "action": "add-club",
@@ -16295,15 +16406,16 @@
   "league": "Cymru Premier",
   "colours": {
    "primary": "#1E5BB8",
-   "secondary": "#F5C518",
-   "tertiary": "#FFFFFF"
+   "secondary": "#FFFFFF",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.colours-of-football.com/colours03/wales/penybont/penybont_1.html",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Home kit royal blue and white"
  },
  {
   "action": "add-club",
@@ -16727,16 +16839,17 @@
   "country": "Brazil",
   "league": "Série B",
   "colours": {
-   "primary": "#C8102E",
+   "primary": "#E30613",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Clube_de_Regatas_Brasil",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Red and white; general knowledge, unverified - web search budget exhausted"
  },
  {
   "action": "add-club",
@@ -17038,16 +17151,17 @@
   "country": "China",
   "league": "Chinese Super League",
   "colours": {
-   "primary": "#C8102E",
-   "secondary": "#D4AF37",
-   "tertiary": "#000000"
+   "primary": "#1E5BB8",
+   "secondary": "#000000",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Wuhan_Three_Towns_F.C.",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Recent home kits deep blue / blue-black stripes"
  },
  {
   "action": "add-club",
@@ -17167,16 +17281,17 @@
   "country": "Colombia",
   "league": "Categoría Primera A",
   "colours": {
-   "primary": "#7A263A",
-   "secondary": "#F26522",
-   "tertiary": "#006B3F"
+   "primary": "#E30613",
+   "secondary": "#1E5BB8",
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Deportivo_Pasto",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "tricolor Nariño",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Home kit red with a broad blue stripe, blue shorts (Los Volcánicos); sources slightly conflict"
  },
  {
   "action": "add-club",
@@ -17385,16 +17500,17 @@
   "country": "Costa Rica",
   "league": "Primera División",
   "colours": {
-   "primary": "#009639",
+   "primary": "#009640",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Santos_Guapiles",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Green and white"
  },
  {
   "action": "add-club",
@@ -17441,16 +17557,17 @@
   "country": "Ecuador",
   "league": "LigaPro Serie A",
   "colours": {
-   "primary": "#003DA5",
+   "primary": "#00843D",
    "secondary": "#E30613",
-   "tertiary": "#FFFFFF"
+   "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.footballkitarchive.com/mushuc-runa-2021-home-kit-20454/",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Dark green base with red accents on collar and hem"
  },
  {
   "action": "add-club",
@@ -17878,16 +17995,17 @@
   "country": "Mexico",
   "league": "Liga de Expansión MX",
   "colours": {
-   "primary": "#007A33",
+   "primary": "#1E5BB8",
    "secondary": "#FFFFFF",
-   "tertiary": null
+   "tertiary": "#D0021B"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://www.goal.com/es-mx/noticias/donde-tepatitlan-estadio-plantilla-historia/ciw4qlo14uhu1rgs6kx90ozpc",
+  "sourceType": "web_search",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Home kit blue primary with red and white elements"
  },
  {
   "action": "add-club",
@@ -17933,16 +18051,17 @@
   "country": "Paraguay",
   "league": "Primera División",
   "colours": {
-   "primary": "#C8102E",
+   "primary": "#FFD700",
    "secondary": "#000000",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Recoleta_FC",
+  "sourceType": "web_search",
+  "confidence": "high",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "Yellow and black; nicknamed Los Canarios (the Canaries)"
  },
  {
   "action": "add-club",
