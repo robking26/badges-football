@@ -189,8 +189,12 @@ Went back at the 9 clubs left low. Result:
   egress-blocked). They keep a best-effort colour, flagged low, listed in
   `data/colour-still-unresolved-2026-27.json` for later verification.
 
-**Final state — 588 added clubs live: high 176 / medium 406 / low 6.** Only 6 of the
-original 330 low-confidence colours remain unverified (1.0%).
+**Final state — 588 added clubs live: high 176 / medium 406 / fallback 6.** The 6
+unverifiable clubs were given an explicit **neutral fallback palette** (light grey
+`#CCCCCC` / dark grey `#4D4D4D` / black `#000000`) — a deliberate "no colour data"
+styling recorded as `sourceType: fallback`, so they read as placeholders rather than
+fabricated club identities. Every one of the original 330 low-confidence colours is
+now either verified/corroborated or an honest, clearly-flagged fallback (0 fabricated).
 
 ## The binding constraint (why colours weren't populated in the first pass)
 

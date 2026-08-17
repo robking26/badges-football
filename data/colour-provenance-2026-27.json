@@ -9793,16 +9793,17 @@
   "country": "Austria",
   "league": "Regionalliga Ost",
   "colours": {
-   "primary": "#003DA5",
-   "secondary": "#FFFFFF",
-   "tertiary": null
+   "primary": "#CCCCCC",
+   "secondary": "#4D4D4D",
+   "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "neutral fallback palette (no colour data available) — light grey / dark grey / black",
+  "sourceType": "fallback",
+  "confidence": "none",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "placeholder styling, not a claimed club identity"
  },
  {
   "action": "add-club",
@@ -10600,16 +10601,17 @@
   "country": "Luxembourg",
   "league": "National Division",
   "colours": {
-   "primary": "#D50000",
-   "secondary": "#FFFFFF",
-   "tertiary": null
+   "primary": "#CCCCCC",
+   "secondary": "#4D4D4D",
+   "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "neutral fallback palette (no colour data available) — light grey / dark grey / black",
+  "sourceType": "fallback",
+  "confidence": "none",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "placeholder styling, not a claimed club identity"
  },
  {
   "action": "add-club",
@@ -10803,16 +10805,17 @@
   "country": "Andorra",
   "league": "Primera Divisió",
   "colours": {
-   "primary": "#D0021B",
-   "secondary": "#FFFFFF",
-   "tertiary": null
+   "primary": "#CCCCCC",
+   "secondary": "#4D4D4D",
+   "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "neutral fallback palette (no colour data available) — light grey / dark grey / black",
+  "sourceType": "fallback",
+  "confidence": "none",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "placeholder styling, not a claimed club identity"
  },
  {
   "action": "add-club",
@@ -14871,16 +14874,17 @@
   "country": "Belarus",
   "league": "Premier League",
   "colours": {
-   "primary": "#D50032",
-   "secondary": "#FFFFFF",
-   "tertiary": "#0A2A66"
+   "primary": "#CCCCCC",
+   "secondary": "#4D4D4D",
+   "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "neutral fallback palette (no colour data available) — light grey / dark grey / black",
+  "sourceType": "fallback",
+  "confidence": "none",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "placeholder styling, not a claimed club identity"
  },
  {
   "action": "add-club",
@@ -14945,16 +14949,17 @@
   "country": "Belarus",
   "league": "Premier League",
   "colours": {
-   "primary": "#D50032",
-   "secondary": "#FFFFFF",
-   "tertiary": null
+   "primary": "#CCCCCC",
+   "secondary": "#4D4D4D",
+   "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "neutral fallback palette (no colour data available) — light grey / dark grey / black",
+  "sourceType": "fallback",
+  "confidence": "none",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "placeholder styling, not a claimed club identity"
  },
  {
   "action": "add-club",
@@ -15057,16 +15062,17 @@
   "country": "Georgia",
   "league": "Erovnuli Liga",
   "colours": {
-   "primary": "#1E5BB8",
-   "secondary": "#F5A623",
-   "tertiary": "#FFFFFF"
+   "primary": "#CCCCCC",
+   "secondary": "#4D4D4D",
+   "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
-  "sourceType": "model_knowledge",
-  "confidence": "low",
+  "colourSource": "neutral fallback palette (no colour data available) — light grey / dark grey / black",
+  "sourceType": "fallback",
+  "confidence": "none",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "placeholder styling, not a claimed club identity"
  },
  {
   "action": "add-club",
