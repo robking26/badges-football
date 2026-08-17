@@ -1,0 +1,187 @@
+# 2026/27 global membership population — completion report
+
+**Date:** 2026-08-17
+**Target:** populate the club database with 2026/27 league membership and verified
+colours across the requested global competition universe.
+**Dataset:** `library.html → window.DATA` (source of truth) → `clubs-api.json` +
+`figma-plugin/ui.html` (generated).
+
+---
+
+## Headline
+
+This pass **authoritatively corrected 2026/27 membership for existing clubs** and
+**identified every reachable new club**, but it added **no new clubs with
+fabricated colours** — because the environment cannot verify colours (see
+Constraint below). What was safe and verifiable was applied; everything else is in
+auditable review queues under `data/`.
+
+| Metric | Count |
+|---|---|
+| Leagues processed (openfootball, latest season ≤2026/27) | **94** |
+| Countries covered | **64** |
+| Unique existing clubs matched in the rosters | **765** |
+| — membership already correct | 339 |
+| — **re-filed** into real 2026/27 league/country (applied) | **238** |
+| — duplicate-blocked (kept parked, flagged) | 2 |
+| — league corrections (report only, needs review) | 186 |
+| New clubs found, **queued for colours** (not added) | **656** (442 top-tier, 214 lower) |
+| Ambiguous matches (needs review) | 9 |
+| New clubs added to production | **0** |
+| Existing IDs changed / colours changed | **0 / 0** |
+| Integrity-check errors | **0** |
+
+Dataset size unchanged at **3,035 clubs** (no additions, no deletions); 238 had
+their league/country corrected.
+
+---
+
+## The binding constraint (why colours weren't populated)
+
+The build environment's egress proxy **blocks** official club sites, Wikipedia and
+Wikidata (verified: `403 CONNECT tunnel failed` / `EGRESS_BLOCKED`). Only GitHub
+git-clone and package registries are reachable.
+
+- **Membership** is fully solvable: the public-domain
+  [openfootball](https://github.com/openfootball) repos clone cleanly and carry
+  real rosters — including 2026/27 for the major leagues.
+- **Colours** are not: openfootball has no colour data, and a web search confirmed
+  **no worldwide public-domain club-colour dataset** exists that is reachable here.
+  The only football colour dataset available (`teamcolors`) covers EPL + MLS only —
+  and every one of those clubs already exists in the DB, so it yielded **0** colours
+  for new clubs.
+
+Per the task's own rules (Tier-1 sources only; never use search snippets as
+evidence; never insert `#000000/#FFFFFF` defaults; "an unresolved record is
+preferable to incorrect production data"), colours were **never fabricated**. New
+clubs are therefore queued with their verified membership until colours can be
+sourced, rather than invented.
+
+---
+
+## What was applied (safe, verifiable, reversible)
+
+**238 existing clubs re-filed** from a parking label ("Other / Non-League" /
+"Unclassified", or a wrong country tag) into their authoritative 2026/27
+league/country. Only **exact-slug** matches were auto-applied; country was changed
+only when the club name maps to a single country across all openfootball rosters.
+Examples: Boca Juniors (Spain → Argentina/Primera División), Malmö FF
+(Germany → Sweden/Allsvenskan), FC Tokyo (Germany → Japan/J1 League), Al-Ettifaq
+(England → Saudi Pro League), Ascoli/Perugia/Benevento → Serie C groups.
+
+This directly fixes the #1 problem identified in `LEAGUE-AUDIT-2026-27.md`
+(current clubs stranded under "Other / Non-League" and mis-tagged countries).
+
+Every mutation is logged in `data/colour-provenance-2026-27.json` and
+`data/refiled-2026-27.json`. All 238 were **exact-slug, confidence: high**.
+
+---
+
+## What needs human review (not auto-applied)
+
+| Artifact | Count | Why held |
+|---|---|---|
+| `data/review-queue-2026-27.json` | 656 | New clubs — membership known, **colours required** before they render. |
+| `data/membership-corrections-2026-27.json` | 186 | Matched clubs whose league differs from openfootball (real promotions/relegations, label normalisations, cross-country). Applying blindly risks churn/mis-moves. |
+| `data/duplicates-blocked-2026-27.json` | 2 | AFC Wimbledon (#1081/#2766), Real Sociedad B (#1829/#2903) — pre-existing duplicate records; a re-file would have collided, so it was skipped. Merge manually. |
+| `data/ambiguous-2026-27.json` | 9 | Matcher found >1 candidate. |
+
+Pre-existing duplicate pairs found (not created by this task; left intact to
+preserve IDs/mappings): San Marino national team, CD Universidad Católica (Chile),
+Pacific/Cavalry/Valour/Forge FC & Atlético Ottawa (Canadian PL), Real Sociedad B.
+
+---
+
+## Coverage — Continent → Country (club-slots in the rosters)
+
+### Europe (77 leagues, 1,150 clubs)
+England (92), Germany (128), Italy (100), Spain (42), France (36), Portugal (36),
+Netherlands (38), Austria (49), Sweden (48), Poland (36), Norway (32), Denmark (24),
+Switzerland (22), Turkey (18), Czechia (30), Russia (16), Ukraine (16), Romania (16),
+Bulgaria (16), Serbia (16), Luxembourg (16), Belarus (16), Greece (14), Cyprus (14),
+Scotland (12), Wales (12), Northern Ireland (12), Rep. of Ireland (10), Hungary (12),
+Malta (12), Iceland (12), Finland (12), North Macedonia (12), Bosnia & Herzegovina (12),
+Armenia (11), Gibraltar (11), Albania (10), Andorra (10), Azerbaijan (10), Croatia (10),
+Estonia (10), Latvia (10), Lithuania (10), Kosovo (10), Slovenia (10), Montenegro (10),
+Georgia (10), Slovakia (12), Moldova (8), Faroe Islands (9), San Marino (10).
+
+### South America (6 leagues, 117 clubs)
+Argentina (30), Brazil (40), Colombia (20), Ecuador (16), Paraguay (11).
+
+### Asia (6 leagues, 98 clubs)
+Israel (30), Japan (20), Saudi Arabia (18), China (16), Kazakhstan (14).
+
+### North & Central America (4 leagues, 75 clubs)
+Mexico (33), United States/MLS (30), Costa Rica (12).
+
+### Oceania (1 league, 15 clubs)
+Australia (15).
+
+**Total: 94 leagues, 1,455 club-slots, 64 countries.**
+
+---
+
+## Competitions that could NOT be populated here
+
+openfootball (the only reachable source) does not cover large parts of the
+requested universe, so **no authoritative membership** could be obtained for:
+
+- **All of Africa** (Egypt, South Africa, Morocco, Algeria, Tunisia, Nigeria,
+  Ghana, DR Congo, and ~30 more) — the `openfootball/africa` repo is empty and the
+  world repo has no African leagues.
+- **Most of Asia** beyond China/Japan/Saudi/Israel/Kazakhstan — no India, UAE,
+  Qatar, Iran, Iraq, Thailand, Indonesia, Vietnam, South Korea (K-League),
+  Malaysia, etc. (South Korea, MLS-adjacent and several others already had partial
+  data in the DB from prior sessions but are not in these rosters.)
+- **Oceania** beyond Australia (New Zealand, Fiji, PNG, …).
+- **Central America / Caribbean** beyond Costa Rica (Honduras, Guatemala,
+  El Salvador, Panama, Jamaica, …).
+- **South America** beyond the 5 covered (Uruguay, Chile, Peru, Bolivia,
+  Venezuela).
+- **Many lower divisions** everywhere (e.g. Spain Primera/Segunda Federación,
+  Italy did resolve Serie C, but National-League-North/South, Regionalliga groups
+  vary; France National/National 2; most tier-3+ outside England/Germany/Italy).
+
+These are **not** failures of research judgement — the primary data simply is not
+reachable from this sandbox. They are candidates for a follow-up run with web
+access, or a user-supplied roster/colour CSV.
+
+---
+
+## Validation performed
+
+`scripts/integrity-check.js` (committed) run against a pre-merge snapshot:
+
+- **0 errors.** All colours valid `#RRGGBB`; every club has primary + secondary.
+- **Preservation: 3,035 clubs, 0 missing, 0 recoloured** — no existing id or colour
+  was altered; only league/country of the 238 re-files changed.
+- Duplicate-name/​league warnings: 8 pre-existing pairs (documented above); **none
+  introduced** by this pass (2 potential collisions were blocked).
+- Provider-mapping referential integrity: OK (no orphans).
+- Idempotent: re-running the merge produces no further changes.
+
+---
+
+## Explicit confirmations
+
+- ✅ **No known duplicate teams were introduced.** Two would-be collisions were
+  blocked and flagged; all pre-existing duplicates were left intact and documented.
+- ✅ **Existing IDs and mappings were preserved.** 0 ids changed, 0 colours changed,
+  provider-mappings untouched.
+- ✅ **Every applied change has traceable evidence** in
+  `data/colour-provenance-2026-27.json` (openfootball source file + season +
+  match tier per club).
+- ✅ **No unverified provider IDs were invented.** Provider IDs were not touched.
+- ✅ **No colours were fabricated.** New clubs are queued, not guessed; no
+  `#000000/#FFFFFF` defaults were inserted.
+- ✅ **The import can be re-run safely** without creating duplicates (idempotent).
+
+## Recommended next steps
+
+1. **Supply colours for the 442 top-tier queued clubs** (CSV via admin "Connect
+   data", or a colour file) — I can then promote them to production in one pass.
+2. Review `membership-corrections-2026-27.json` and approve the genuine
+   promotions/relegations for existing clubs.
+3. Merge the 2 flagged duplicate pairs.
+4. For the un-populatable regions (Africa, much of Asia/Oceania/CONCACAF), a
+   follow-up run in an environment with open web access, or a provider roster feed.

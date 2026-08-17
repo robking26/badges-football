@@ -1,0 +1,3572 @@
+[
+ {
+  "id": 1333,
+  "name": "Aalesunds FK",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Norway"
+  },
+  "to": {
+   "lg": "1. divisjon",
+   "c": "Norway"
+  },
+  "ofName": "Aalesunds FK",
+  "season": "2025",
+  "source": "of-europe/norway/2025_no2.txt"
+ },
+ {
+  "id": 656,
+  "name": "AC Bellinzona",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Austria"
+  },
+  "to": {
+   "lg": "Challenge League",
+   "c": "Switzerland"
+  },
+  "ofName": "AC Bellinzona",
+  "season": "2024/25",
+  "source": "of-europe/switzerland/2024-25_ch2.txt"
+ },
+ {
+  "id": 373,
+  "name": "AC Perugia Calcio",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group B",
+   "c": "Italy"
+  },
+  "ofName": "AC Perugia Calcio",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_b.txt"
+ },
+ {
+  "id": 481,
+  "name": "ACR Messina",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "ofName": "ACR Messina",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_c.txt"
+ },
+ {
+  "id": 539,
+  "name": "ADO Den Haag",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Eredivisie",
+   "c": "Netherlands"
+  },
+  "ofName": "ADO Den Haag",
+  "season": "2026/27",
+  "source": "of-europe/netherlands/2026-27_nl1.txt"
+ },
+ {
+  "id": 1056,
+  "name": "Akhmat Grozny",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Russia"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Russia"
+  },
+  "ofName": "Akhmat Grozny",
+  "season": "2024/25",
+  "source": "of-europe/russia/2024-25_ru1.txt"
+ },
+ {
+  "id": 1588,
+  "name": "Al-Ettifaq",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "England"
+  },
+  "to": {
+   "lg": "Saudi Pro League",
+   "c": "Saudi Arabia"
+  },
+  "ofName": "Al Ettifaq",
+  "season": "2024/25",
+  "source": "of-world/middle-east/saudi-arabia/2024-25_sa1.txt"
+ },
+ {
+  "id": 1992,
+  "name": "Alanyaspor",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Turkey"
+  },
+  "to": {
+   "lg": "Süper Lig",
+   "c": "Turkey"
+  },
+  "ofName": "Alanyaspor",
+  "season": "2025/26",
+  "source": "of-europe/turkey/2025-26_tr1.txt"
+ },
+ {
+  "id": 1647,
+  "name": "Albirex Niigata",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Japan"
+  },
+  "to": {
+   "lg": "J1 League",
+   "c": "Japan"
+  },
+  "ofName": "Albirex Niigata",
+  "season": "2025",
+  "source": "of-world/asia/japan/2025_jp1.txt"
+ },
+ {
+  "id": 1380,
+  "name": "Arka Gdynia",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Arka Gdynia",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 2293,
+  "name": "Asane Fotball",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "1. divisjon",
+   "c": "Norway"
+  },
+  "ofName": "Åsane Fotball",
+  "season": "2025",
+  "source": "of-europe/norway/2025_no2.txt"
+ },
+ {
+  "id": 215,
+  "name": "Ascoli Calcio",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group B",
+   "c": "Italy"
+  },
+  "ofName": "Ascoli Calcio",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_b.txt"
+ },
+ {
+  "id": 1681,
+  "name": "Atlas Guadalajara",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Mexico"
+  },
+  "to": {
+   "lg": "Liga MX",
+   "c": "Mexico"
+  },
+  "ofName": "Atlas Guadalajara",
+  "season": "2024/25",
+  "source": "of-world/north-america/mexico/2024-25_mx1.txt"
+ },
+ {
+  "id": 1633,
+  "name": "Atlético Nacional",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Categoría Primera A",
+   "c": "Colombia"
+  },
+  "ofName": "Atlético Nacional",
+  "season": "2025",
+  "source": "of-south-america/colombia/2025_co1.txt"
+ },
+ {
+  "id": 1124,
+  "name": "Aurora Pro Patria",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group A",
+   "c": "Italy"
+  },
+  "ofName": "Aurora Pro Patria",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_a.txt"
+ },
+ {
+  "id": 1791,
+  "name": "Avispa Fukuoka",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Japan"
+  },
+  "to": {
+   "lg": "J1 League",
+   "c": "Japan"
+  },
+  "ofName": "Avispa Fukuoka",
+  "season": "2025",
+  "source": "of-world/asia/japan/2025_jp1.txt"
+ },
+ {
+  "id": 507,
+  "name": "Bahlinger SC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Südwest",
+   "c": "Germany"
+  },
+  "ofName": "Bahlinger SC",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-suedwest.txt"
+ },
+ {
+  "id": 1063,
+  "name": "Beitar Jerusalem",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Israel"
+  },
+  "ofName": "Beitar Jerusalem",
+  "season": "2024/25",
+  "source": "of-world/middle-east/israel/2024-25_il1.txt"
+ },
+ {
+  "id": 1132,
+  "name": "Benevento Calcio",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "ofName": "Benevento Calcio",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_c.txt"
+ },
+ {
+  "id": 134,
+  "name": "BFC Dynamo",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "BFC Dynamo",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 1744,
+  "name": "Bnei Yehuda Tel Aviv",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Liga Leumit",
+   "c": "Israel"
+  },
+  "ofName": "Bnei Yehuda Tel Aviv",
+  "season": "2024/25",
+  "source": "of-world/middle-east/israel/2024-25_il2.txt"
+ },
+ {
+  "id": 2683,
+  "name": "Boca Juniors",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Primera División",
+   "c": "Argentina"
+  },
+  "ofName": "Boca Juniors",
+  "season": "2025",
+  "source": "of-south-america/argentina/2025_ar1.txt"
+ },
+ {
+  "id": 754,
+  "name": "Botev Plovdiv",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Bulgaria"
+  },
+  "to": {
+   "lg": "First Professional League",
+   "c": "Bulgaria"
+  },
+  "ofName": "Botev Plovdiv",
+  "season": "2024/25",
+  "source": "of-europe/bulgaria/2024-25_bg1.txt"
+ },
+ {
+  "id": 560,
+  "name": "Bremer SV",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nord",
+   "c": "Germany"
+  },
+  "ofName": "Bremer SV",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nord.txt"
+ },
+ {
+  "id": 1599,
+  "name": "Brisbane Roar",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Australia"
+  },
+  "to": {
+   "lg": "A-League Men",
+   "c": "Australia"
+  },
+  "ofName": "Brisbane Roar",
+  "season": "2024/25",
+  "source": "of-world/pacific/australia/2024-25_au1.txt"
+ },
+ {
+  "id": 2685,
+  "name": "Bröndby IF",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Superliga",
+   "c": "Denmark"
+  },
+  "ofName": "Brøndby IF",
+  "season": "2024/25",
+  "source": "of-europe/denmark/2024-25_dk1.txt"
+ },
+ {
+  "id": 2347,
+  "name": "Bruk-Bet Termalica Nieciecza",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Bruk-Bet Termalica Nieciecza",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 1790,
+  "name": "BSG Chemie Leipzig",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "BSG Chemie Leipzig",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 616,
+  "name": "Calcio Catania",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "ofName": "Calcio Catania",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_c.txt"
+ },
+ {
+  "id": 1317,
+  "name": "Calcio Lecco 1912",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group A",
+   "c": "Italy"
+  },
+  "ofName": "Calcio Lecco 1912",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_a.txt"
+ },
+ {
+  "id": 1694,
+  "name": "Carrick Rangers",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "England"
+  },
+  "to": {
+   "lg": "NIFL Premiership",
+   "c": "Northern Ireland"
+  },
+  "ofName": "Carrick Rangers",
+  "season": "2024/25",
+  "source": "of-europe/northern-ireland/2024-25_nir1.txt"
+ },
+ {
+  "id": 1118,
+  "name": "Casertana FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "ofName": "Casertana FC",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_c.txt"
+ },
+ {
+  "id": 89,
+  "name": "Caykur Rizespor",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Turkey"
+  },
+  "to": {
+   "lg": "Süper Lig",
+   "c": "Turkey"
+  },
+  "ofName": "Çaykur Rizespor",
+  "season": "2025/26",
+  "source": "of-europe/turkey/2025-26_tr1.txt"
+ },
+ {
+  "id": 1546,
+  "name": "CD Tondela",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Liga Portugal 2",
+   "c": "Portugal"
+  },
+  "ofName": "CD Tondela",
+  "season": "2024/25",
+  "source": "of-europe/portugal/2024-25_pt2.txt"
+ },
+ {
+  "id": 1505,
+  "name": "Central Coast Mariners",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Australia"
+  },
+  "to": {
+   "lg": "A-League Men",
+   "c": "Australia"
+  },
+  "ofName": "Central Coast Mariners",
+  "season": "2024/25",
+  "source": "of-world/pacific/australia/2024-25_au1.txt"
+ },
+ {
+  "id": 1025,
+  "name": "CF América",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Liga MX",
+   "c": "Mexico"
+  },
+  "ofName": "CF América",
+  "season": "2024/25",
+  "source": "of-world/north-america/mexico/2024-25_mx1.txt"
+ },
+ {
+  "id": 725,
+  "name": "CF Monterrey",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Liga MX",
+   "c": "Mexico"
+  },
+  "ofName": "CF Monterrey",
+  "season": "2024/25",
+  "source": "of-world/north-america/mexico/2024-25_mx1.txt"
+ },
+ {
+  "id": 1592,
+  "name": "CFR Cluj",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Romania"
+  },
+  "to": {
+   "lg": "Liga I",
+   "c": "Romania"
+  },
+  "ofName": "CFR Cluj",
+  "season": "2024/25",
+  "source": "of-europe/romania/2024-25_ro1.txt"
+ },
+ {
+  "id": 1240,
+  "name": "Changchun Yatai",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "China"
+  },
+  "to": {
+   "lg": "Chinese Super League",
+   "c": "China"
+  },
+  "ofName": "Changchun Yatai",
+  "season": "2025",
+  "source": "of-world/asia/china/2025_cn1.txt"
+ },
+ {
+  "id": 18,
+  "name": "Chemnitzer FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "Chemnitzer FC",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 1654,
+  "name": "Chrobry Glogow",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Chrobry Głogów",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 533,
+  "name": "Cliftonville FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Northern Ireland"
+  },
+  "to": {
+   "lg": "NIFL Premiership",
+   "c": "Northern Ireland"
+  },
+  "ofName": "Cliftonville FC",
+  "season": "2024/25",
+  "source": "of-europe/northern-ireland/2024-25_nir1.txt"
+ },
+ {
+  "id": 492,
+  "name": "Club Necaxa",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Liga MX",
+   "c": "Mexico"
+  },
+  "ofName": "Club Necaxa",
+  "season": "2024/25",
+  "source": "of-world/north-america/mexico/2024-25_mx1.txt"
+ },
+ {
+  "id": 2162,
+  "name": "Club Tijuana",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Liga MX",
+   "c": "Mexico"
+  },
+  "ofName": "Club Tijuana",
+  "season": "2024/25",
+  "source": "of-world/north-america/mexico/2024-25_mx1.txt"
+ },
+ {
+  "id": 1071,
+  "name": "Coleraine FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Northern Ireland"
+  },
+  "to": {
+   "lg": "NIFL Premiership",
+   "c": "Northern Ireland"
+  },
+  "ofName": "Coleraine FC",
+  "season": "2024/25",
+  "source": "of-europe/northern-ireland/2024-25_nir1.txt"
+ },
+ {
+  "id": 531,
+  "name": "Colorado Rapids",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "ofName": "Colorado Rapids",
+  "season": "2025",
+  "source": "of-world/north-america/major-league-soccer/2025_mls.txt"
+ },
+ {
+  "id": 2060,
+  "name": "CS Fola Esch",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "National Division",
+   "c": "Luxembourg"
+  },
+  "ofName": "CS FOLA Esch",
+  "season": "2024/25",
+  "source": "of-europe/luxembourg/2024-25_lu1.txt"
+ },
+ {
+  "id": 780,
+  "name": "CS Herediano",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Primera División",
+   "c": "Costa Rica"
+  },
+  "ofName": "CS Herediano",
+  "season": "2024/25",
+  "source": "of-world/central-america/costa-rica/2024-25_cr1.txt"
+ },
+ {
+  "id": 733,
+  "name": "D.C. United",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "ofName": "D.C. United",
+  "season": "2025",
+  "source": "of-world/north-america/major-league-soccer/2025_mls.txt"
+ },
+ {
+  "id": 59,
+  "name": "Debreceni VSC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Hungary"
+  },
+  "to": {
+   "lg": "NB I",
+   "c": "Hungary"
+  },
+  "ofName": "Debreceni VSC",
+  "season": "2024/25",
+  "source": "of-europe/hungary/2024-25_hu1.txt"
+ },
+ {
+  "id": 2612,
+  "name": "Delfín SC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "LigaPro Serie A",
+   "c": "Ecuador"
+  },
+  "ofName": "Delfín SC",
+  "season": "2025",
+  "source": "of-south-america/ecuador/2025_ec1.txt"
+ },
+ {
+  "id": 1831,
+  "name": "Deportivo Cali",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Categoría Primera A",
+   "c": "Colombia"
+  },
+  "ofName": "Deportivo Cali",
+  "season": "2025",
+  "source": "of-south-america/colombia/2025_co1.txt"
+ },
+ {
+  "id": 1701,
+  "name": "Deportivo Cuenca",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "LigaPro Serie A",
+   "c": "Ecuador"
+  },
+  "ofName": "Deportivo Cuenca",
+  "season": "2025",
+  "source": "of-south-america/ecuador/2025_ec1.txt"
+ },
+ {
+  "id": 1486,
+  "name": "Deportivo Guadalajara",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Liga MX",
+   "c": "Mexico"
+  },
+  "ofName": "Deportivo Guadalajara",
+  "season": "2024/25",
+  "source": "of-world/north-america/mexico/2024-25_mx1.txt"
+ },
+ {
+  "id": 1818,
+  "name": "Deportivo Pereira",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Categoría Primera A",
+   "c": "Colombia"
+  },
+  "ofName": "Deportivo Pereira",
+  "season": "2025",
+  "source": "of-south-america/colombia/2025_co1.txt"
+ },
+ {
+  "id": 1237,
+  "name": "Deportivo Saprissa",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Primera División",
+   "c": "Costa Rica"
+  },
+  "ofName": "Deportivo Saprissa",
+  "season": "2024/25",
+  "source": "of-world/central-america/costa-rica/2024-25_cr1.txt"
+ },
+ {
+  "id": 1765,
+  "name": "Diósgyőri VTK",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "NB I",
+   "c": "Hungary"
+  },
+  "ofName": "Diósgyöri VTK",
+  "season": "2024/25",
+  "source": "of-europe/hungary/2024-25_hu1.txt"
+ },
+ {
+  "id": 450,
+  "name": "Djurgardens IF",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Allsvenskan",
+   "c": "Sweden"
+  },
+  "ofName": "Djurgårdens IF",
+  "season": "2025",
+  "source": "of-europe/sweden/2025_se1.txt"
+ },
+ {
+  "id": 84,
+  "name": "Eintracht Norderstedt",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nord",
+   "c": "Germany"
+  },
+  "ofName": "Eintracht Norderstedt",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nord.txt"
+ },
+ {
+  "id": 1538,
+  "name": "Envigado FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Colombia"
+  },
+  "to": {
+   "lg": "Categoría Primera A",
+   "c": "Colombia"
+  },
+  "ofName": "Envigado FC",
+  "season": "2025",
+  "source": "of-south-america/colombia/2025_co1.txt"
+ },
+ {
+  "id": 1543,
+  "name": "Eyüpspor",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Turkey"
+  },
+  "to": {
+   "lg": "Süper Lig",
+   "c": "Turkey"
+  },
+  "ofName": "Eyüpspor",
+  "season": "2025/26",
+  "source": "of-europe/turkey/2025-26_tr1.txt"
+ },
+ {
+  "id": 83,
+  "name": "FC Aarau",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Switzerland"
+  },
+  "to": {
+   "lg": "Challenge League",
+   "c": "Switzerland"
+  },
+  "ofName": "FC Aarau",
+  "season": "2024/25",
+  "source": "of-europe/switzerland/2024-25_ch2.txt"
+ },
+ {
+  "id": 1379,
+  "name": "FC Ashdod",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Israel"
+  },
+  "ofName": "FC Ashdod",
+  "season": "2024/25",
+  "source": "of-world/middle-east/israel/2024-25_il1.txt"
+ },
+ {
+  "id": 1708,
+  "name": "FC Botosani",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Liga I",
+   "c": "Romania"
+  },
+  "ofName": "FC Botoşani",
+  "season": "2024/25",
+  "source": "of-europe/romania/2024-25_ro1.txt"
+ },
+ {
+  "id": 80,
+  "name": "FC Carl Zeiss Jena",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "FC Carl Zeiss Jena",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 1109,
+  "name": "FC Crotone",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "ofName": "FC Crotone",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_c.txt"
+ },
+ {
+  "id": 2056,
+  "name": "FC Differdange 03",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "National Division",
+   "c": "Luxembourg"
+  },
+  "ofName": "FC Differdange 03",
+  "season": "2024/25",
+  "source": "of-europe/luxembourg/2024-25_lu1.txt"
+ },
+ {
+  "id": 591,
+  "name": "FC Dordrecht",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "ofName": "FC Dordrecht",
+  "season": "2024/25",
+  "source": "of-europe/netherlands/2024-25_nl2.txt"
+ },
+ {
+  "id": 1250,
+  "name": "FC Eilenburg",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "FC Eilenburg",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 1083,
+  "name": "FC Eindhoven",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "ofName": "FC Eindhoven",
+  "season": "2024/25",
+  "source": "of-europe/netherlands/2024-25_nl2.txt"
+ },
+ {
+  "id": 546,
+  "name": "FC Emmen",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "ofName": "FC Emmen",
+  "season": "2024/25",
+  "source": "of-europe/netherlands/2024-25_nl2.txt"
+ },
+ {
+  "id": 923,
+  "name": "FC Famalicão",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Primeira Liga",
+   "c": "Portugal"
+  },
+  "ofName": "FC Famalicão",
+  "season": "2026/27",
+  "source": "of-europe/portugal/2026-27_pt1.txt"
+ },
+ {
+  "id": 620,
+  "name": "FC Felgueiras 1932",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Liga Portugal 2",
+   "c": "Portugal"
+  },
+  "ofName": "FC Felgueiras 1932",
+  "season": "2024/25",
+  "source": "of-europe/portugal/2024-25_pt2.txt"
+ },
+ {
+  "id": 1457,
+  "name": "FC Gleisdorf 09",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Mitte",
+   "c": "Austria"
+  },
+  "ofName": "FC Gleisdorf 09",
+  "season": "2024/25",
+  "source": "of-austria/2024-25/3-regionalliga-mitte.txt"
+ },
+ {
+  "id": 640,
+  "name": "FC Hradec Králové",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Czech First League",
+   "c": "Czechia"
+  },
+  "ofName": "FC Hradec Králové",
+  "season": "2024/25",
+  "source": "of-europe/czech-republic/2024-25_cz1.txt"
+ },
+ {
+  "id": 230,
+  "name": "FC Koper",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Slovenia"
+  },
+  "to": {
+   "lg": "PrvaLiga",
+   "c": "Slovenia"
+  },
+  "ofName": "FC Koper",
+  "season": "2024/25",
+  "source": "of-europe/slovenia/2024-25_si1.txt"
+ },
+ {
+  "id": 265,
+  "name": "FC Lausanne-Sport",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Switzerland"
+  },
+  "to": {
+   "lg": "Swiss Super League",
+   "c": "Switzerland"
+  },
+  "ofName": "FC Lausanne-Sport",
+  "season": "2024/25",
+  "source": "of-europe/switzerland/2024-25_ch1.txt"
+ },
+ {
+  "id": 1117,
+  "name": "FC Lumezzane",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group A",
+   "c": "Italy"
+  },
+  "ofName": "FC Lumezzane",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_a.txt"
+ },
+ {
+  "id": 2635,
+  "name": "FC Marchfeld Donauauen",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Ost",
+   "c": "Austria"
+  },
+  "ofName": "FC Marchfeld Donauauen",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/3-regionalliga-ost.txt"
+ },
+ {
+  "id": 922,
+  "name": "FC Penafiel",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Liga Portugal 2",
+   "c": "Portugal"
+  },
+  "ofName": "FC Penafiel",
+  "season": "2024/25",
+  "source": "of-europe/portugal/2024-25_pt2.txt"
+ },
+ {
+  "id": 1867,
+  "name": "FC Porto B",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Portugal"
+  },
+  "to": {
+   "lg": "Liga Portugal 2",
+   "c": "Portugal"
+  },
+  "ofName": "FC Porto B",
+  "season": "2024/25",
+  "source": "of-europe/portugal/2024-25_pt2.txt"
+ },
+ {
+  "id": 642,
+  "name": "FC Prishtina",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Superleague",
+   "c": "Kosovo"
+  },
+  "ofName": "FC Prishtina",
+  "season": "2024/25",
+  "source": "of-europe/kosovo/2024-25_kos1.txt"
+ },
+ {
+  "id": 543,
+  "name": "FC Schaffhausen",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Switzerland"
+  },
+  "to": {
+   "lg": "Challenge League",
+   "c": "Switzerland"
+  },
+  "ofName": "FC Schaffhausen",
+  "season": "2024/25",
+  "source": "of-europe/switzerland/2024-25_ch2.txt"
+ },
+ {
+  "id": 1475,
+  "name": "FC Tokyo",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "J1 League",
+   "c": "Japan"
+  },
+  "ofName": "FC Tokyo",
+  "season": "2025",
+  "source": "of-world/asia/japan/2025_jp1.txt"
+ },
+ {
+  "id": 1504,
+  "name": "FC Vizela",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Liga Portugal 2",
+   "c": "Portugal"
+  },
+  "ofName": "FC Vizela",
+  "season": "2024/25",
+  "source": "of-europe/portugal/2024-25_pt2.txt"
+ },
+ {
+  "id": 1086,
+  "name": "FC Wiltz 71",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "National Division",
+   "c": "Luxembourg"
+  },
+  "ofName": "FC Wiltz 71",
+  "season": "2024/25",
+  "source": "of-europe/luxembourg/2024-25_lu1.txt"
+ },
+ {
+  "id": 1359,
+  "name": "FCI Levadia",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Meistriliiga",
+   "c": "Estonia"
+  },
+  "ofName": "FCI Levadia",
+  "season": "2025",
+  "source": "of-europe/estonia/2025_ee1.txt"
+ },
+ {
+  "id": 1773,
+  "name": "Feralpisalò",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Serie C Group A",
+   "c": "Italy"
+  },
+  "ofName": "Feralpisalò",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_a.txt"
+ },
+ {
+  "id": 716,
+  "name": "First Vienna FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "2. Liga",
+   "c": "Austria"
+  },
+  "ofName": "First Vienna FC",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/2-liga2.txt"
+ },
+ {
+  "id": 1854,
+  "name": "FK Aktobe",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Kazakhstan"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Kazakhstan"
+  },
+  "ofName": "FK Aktobe",
+  "season": "2025",
+  "source": "of-world/asia/kazakhstan/2025_kz1.txt"
+ },
+ {
+  "id": 2372,
+  "name": "FK Atyrau",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Kazakhstan"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Kazakhstan"
+  },
+  "ofName": "FK Atyrau",
+  "season": "2025",
+  "source": "of-world/asia/kazakhstan/2025_kz1.txt"
+ },
+ {
+  "id": 1472,
+  "name": "FK Cukaricki",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Serbia"
+  },
+  "to": {
+   "lg": "SuperLiga",
+   "c": "Serbia"
+  },
+  "ofName": "FK Čukarički",
+  "season": "2024/25",
+  "source": "of-europe/serbia/2024-25_rs1.txt"
+ },
+ {
+  "id": 1966,
+  "name": "FK Decic Tuzi",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "First League",
+   "c": "Montenegro"
+  },
+  "ofName": "FK Dečić Tuzi",
+  "season": "2024/25",
+  "source": "of-europe/montenegro/2024-25_me1.txt"
+ },
+ {
+  "id": 1916,
+  "name": "FK Gomel",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Belarus"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Belarus"
+  },
+  "ofName": "FK Gomel",
+  "season": "2025",
+  "source": "of-europe/belarus/2025_by1.txt"
+ },
+ {
+  "id": 1054,
+  "name": "FK Khimki",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Russia"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Russia"
+  },
+  "ofName": "FK Khimki",
+  "season": "2024/25",
+  "source": "of-europe/russia/2024-25_ru1.txt"
+ },
+ {
+  "id": 2417,
+  "name": "FK Krasnodar",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Russia"
+  },
+  "ofName": "FK Krasnodar",
+  "season": "2024/25",
+  "source": "of-europe/russia/2024-25_ru1.txt"
+ },
+ {
+  "id": 2517,
+  "name": "FK Oleksandriya",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Ukraine"
+  },
+  "ofName": "FK Oleksandriya",
+  "season": "2024/25",
+  "source": "of-europe/ukraine/2024-25_ua1.txt"
+ },
+ {
+  "id": 2267,
+  "name": "FK Orenburg",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Russia"
+  },
+  "ofName": "FK Orenburg",
+  "season": "2024/25",
+  "source": "of-europe/russia/2024-25_ru1.txt"
+ },
+ {
+  "id": 2486,
+  "name": "FK Vitebsk",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Belarus"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Belarus"
+  },
+  "ofName": "FK Vitebsk",
+  "season": "2025",
+  "source": "of-europe/belarus/2025_by1.txt"
+ },
+ {
+  "id": 1567,
+  "name": "Floridsdorfer AC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "2. Liga",
+   "c": "Austria"
+  },
+  "ofName": "Floridsdorfer AC",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/2-liga2.txt"
+ },
+ {
+  "id": 1073,
+  "name": "Fredrikstad FK",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Norway"
+  },
+  "to": {
+   "lg": "Eliteserien",
+   "c": "Norway"
+  },
+  "ofName": "Fredrikstad FK",
+  "season": "2025",
+  "source": "of-europe/norway/2025_no1.txt"
+ },
+ {
+  "id": 1358,
+  "name": "FSV 63 Luckenwalde",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "FSV 63 Luckenwalde",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 172,
+  "name": "FSV Frankfurt",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Südwest",
+   "c": "Germany"
+  },
+  "ofName": "FSV Frankfurt",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-suedwest.txt"
+ },
+ {
+  "id": 165,
+  "name": "FSV Zwickau",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "FSV Zwickau",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 594,
+  "name": "FV Illertissen",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Bayern",
+   "c": "Germany"
+  },
+  "ofName": "FV Illertissen",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-bayern.txt"
+ },
+ {
+  "id": 920,
+  "name": "GD Chaves",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Liga Portugal 2",
+   "c": "Portugal"
+  },
+  "ofName": "GD Chaves",
+  "season": "2024/25",
+  "source": "of-europe/portugal/2024-25_pt2.txt"
+ },
+ {
+  "id": 1441,
+  "name": "GKS Katowice",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "Ekstraklasa",
+   "c": "Poland"
+  },
+  "ofName": "GKS Katowice",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl1.txt"
+ },
+ {
+  "id": 972,
+  "name": "Glenavon FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Northern Ireland"
+  },
+  "to": {
+   "lg": "NIFL Premiership",
+   "c": "Northern Ireland"
+  },
+  "ofName": "Glenavon FC",
+  "season": "2024/25",
+  "source": "of-europe/northern-ireland/2024-25_nir1.txt"
+ },
+ {
+  "id": 1736,
+  "name": "Glentoran FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Northern Ireland"
+  },
+  "to": {
+   "lg": "NIFL Premiership",
+   "c": "Northern Ireland"
+  },
+  "ofName": "Glentoran FC",
+  "season": "2024/25",
+  "source": "of-europe/northern-ireland/2024-25_nir1.txt"
+ },
+ {
+  "id": 913,
+  "name": "Gornik Leczna",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Górnik Łęczna",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 226,
+  "name": "Górnik Zabrze",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "Ekstraklasa",
+   "c": "Poland"
+  },
+  "ofName": "Górnik Zabrze",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl1.txt"
+ },
+ {
+  "id": 593,
+  "name": "Göztepe",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Turkey"
+  },
+  "to": {
+   "lg": "Süper Lig",
+   "c": "Turkey"
+  },
+  "ofName": "Göztepe",
+  "season": "2025/26",
+  "source": "of-europe/turkey/2025-26_tr1.txt"
+ },
+ {
+  "id": 256,
+  "name": "Grasshopper Club Zurich",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Switzerland"
+  },
+  "to": {
+   "lg": "Swiss Super League",
+   "c": "Switzerland"
+  },
+  "ofName": "Grasshopper Club Zürich",
+  "season": "2024/25",
+  "source": "of-europe/switzerland/2024-25_ch1.txt"
+ },
+ {
+  "id": 232,
+  "name": "Hallescher FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "Hallescher FC",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 458,
+  "name": "Hammarby IF",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Allsvenskan",
+   "c": "Sweden"
+  },
+  "ofName": "Hammarby IF",
+  "season": "2025",
+  "source": "of-europe/sweden/2025_se1.txt"
+ },
+ {
+  "id": 1576,
+  "name": "Hapoel Kfar Saba",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Liga Leumit",
+   "c": "Israel"
+  },
+  "ofName": "Hapoel Kfar Saba",
+  "season": "2024/25",
+  "source": "of-world/middle-east/israel/2024-25_il2.txt"
+ },
+ {
+  "id": 1513,
+  "name": "Hapoel Nof HaGalil",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Liga Leumit",
+   "c": "Israel"
+  },
+  "ofName": "Hapoel Nof HaGalil",
+  "season": "2024/25",
+  "source": "of-world/middle-east/israel/2024-25_il2.txt"
+ },
+ {
+  "id": 254,
+  "name": "Helmond Sport",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "ofName": "Helmond Sport",
+  "season": "2024/25",
+  "source": "of-europe/netherlands/2024-25_nl2.txt"
+ },
+ {
+  "id": 135,
+  "name": "HNK Sibenik",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Croatia"
+  },
+  "to": {
+   "lg": "HNL",
+   "c": "Croatia"
+  },
+  "ofName": "HNK Šibenik",
+  "season": "2024/25",
+  "source": "of-europe/croatia/2024-25_hr1.txt"
+ },
+ {
+  "id": 1756,
+  "name": "Houston Dynamo",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "ofName": "Houston Dynamo",
+  "season": "2025",
+  "source": "of-world/north-america/major-league-soccer/2025_mls.txt"
+ },
+ {
+  "id": 1614,
+  "name": "ÍBV Vestmannaeyjar",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Besta deild",
+   "c": "Iceland"
+  },
+  "ofName": "ÍBV Vestmannaeyjar",
+  "season": "2025",
+  "source": "of-europe/iceland/2025_is1.txt"
+ },
+ {
+  "id": 477,
+  "name": "IF Brommapojkarna",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Allsvenskan",
+   "c": "Sweden"
+  },
+  "ofName": "IF Brommapojkarna",
+  "season": "2025",
+  "source": "of-europe/sweden/2025_se1.txt"
+ },
+ {
+  "id": 896,
+  "name": "Ilves Tampere",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Veikkausliiga",
+   "c": "Finland"
+  },
+  "ofName": "Ilves Tampere",
+  "season": "2025",
+  "source": "of-europe/finland/2025_fi1.txt"
+ },
+ {
+  "id": 2613,
+  "name": "Independiente del Valle",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "LigaPro Serie A",
+   "c": "Ecuador"
+  },
+  "ofName": "Independiente del Valle",
+  "season": "2025",
+  "source": "of-south-america/ecuador/2025_ec1.txt"
+ },
+ {
+  "id": 1366,
+  "name": "Ironi Kiryat Shmona",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Israel"
+  },
+  "ofName": "Ironi Kiryat Shmona",
+  "season": "2024/25",
+  "source": "of-world/middle-east/israel/2024-25_il1.txt"
+ },
+ {
+  "id": 536,
+  "name": "Jeunesse Esch",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "National Division",
+   "c": "Luxembourg"
+  },
+  "ofName": "Jeunesse Esch",
+  "season": "2024/25",
+  "source": "of-europe/luxembourg/2024-25_lu1.txt"
+ },
+ {
+  "id": 636,
+  "name": "KA Akureyri",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Besta deild",
+   "c": "Iceland"
+  },
+  "ofName": "KA Akureyri",
+  "season": "2025",
+  "source": "of-europe/iceland/2025_is1.txt"
+ },
+ {
+  "id": 746,
+  "name": "Karpaty Lviv",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Ukraine"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Ukraine"
+  },
+  "ofName": "Karpaty Lviv",
+  "season": "2024/25",
+  "source": "of-europe/ukraine/2024-25_ua1.txt"
+ },
+ {
+  "id": 689,
+  "name": "Kashima Antlers",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "J1 League",
+   "c": "Japan"
+  },
+  "ofName": "Kashima Antlers",
+  "season": "2025",
+  "source": "of-world/asia/japan/2025_jp1.txt"
+ },
+ {
+  "id": 1476,
+  "name": "Kashiwa Reysol",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "J1 League",
+   "c": "Japan"
+  },
+  "ofName": "Kashiwa Reysol",
+  "season": "2025",
+  "source": "of-world/asia/japan/2025_jp1.txt"
+ },
+ {
+  "id": 1792,
+  "name": "Kawasaki Frontale",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Japan"
+  },
+  "to": {
+   "lg": "J1 League",
+   "c": "Japan"
+  },
+  "ofName": "Kawasaki Frontale",
+  "season": "2025",
+  "source": "of-world/asia/japan/2025_jp1.txt"
+ },
+ {
+  "id": 2609,
+  "name": "Kaysar Kyzylorda",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Kazakhstan"
+  },
+  "ofName": "Kaysar Kyzylorda",
+  "season": "2025",
+  "source": "of-world/asia/kazakhstan/2025_kz1.txt"
+ },
+ {
+  "id": 68,
+  "name": "KFC Uerdingen 05",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga West",
+   "c": "Germany"
+  },
+  "ofName": "KFC Uerdingen 05",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-west.txt"
+ },
+ {
+  "id": 97,
+  "name": "Kickers Emden",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nord",
+   "c": "Germany"
+  },
+  "ofName": "Kickers Emden",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nord.txt"
+ },
+ {
+  "id": 75,
+  "name": "Kickers Offenbach",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Regionalliga Südwest",
+   "c": "Germany"
+  },
+  "ofName": "Kickers Offenbach",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-suedwest.txt"
+ },
+ {
+  "id": 2083,
+  "name": "Kolding IF",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "1st Division",
+   "c": "Denmark"
+  },
+  "ofName": "Kolding IF",
+  "season": "2024/25",
+  "source": "of-europe/denmark/2024-25_dk2.txt"
+ },
+ {
+  "id": 1382,
+  "name": "Korona Kielce",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "Ekstraklasa",
+   "c": "Poland"
+  },
+  "ofName": "Korona Kielce",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl1.txt"
+ },
+ {
+  "id": 1590,
+  "name": "Kotwica Kolobrzeg",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Kotwica Kołobrzeg",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 1444,
+  "name": "LD Alajuelense",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Primera División",
+   "c": "Costa Rica"
+  },
+  "ofName": "LD Alajuelense",
+  "season": "2024/25",
+  "source": "of-world/central-america/costa-rica/2024-25_cr1.txt"
+ },
+ {
+  "id": 1827,
+  "name": "LDU Quito",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Ecuador"
+  },
+  "to": {
+   "lg": "LigaPro Serie A",
+   "c": "Ecuador"
+  },
+  "ofName": "LDU Quito",
+  "season": "2025",
+  "source": "of-south-america/ecuador/2025_ec1.txt"
+ },
+ {
+  "id": 1094,
+  "name": "Lechia Gdansk",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "Ekstraklasa",
+   "c": "Poland"
+  },
+  "ofName": "Lechia Gdańsk",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl1.txt"
+ },
+ {
+  "id": 925,
+  "name": "Leixões SC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Liga Portugal 2",
+   "c": "Portugal"
+  },
+  "ofName": "Leixões SC",
+  "season": "2024/25",
+  "source": "of-europe/portugal/2024-25_pt2.txt"
+ },
+ {
+  "id": 194,
+  "name": "Lillestrøm SK",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "1. divisjon",
+   "c": "Norway"
+  },
+  "ofName": "Lillestrøm SK",
+  "season": "2025",
+  "source": "of-europe/norway/2025_no2.txt"
+ },
+ {
+  "id": 976,
+  "name": "Linfield FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Northern Ireland"
+  },
+  "to": {
+   "lg": "NIFL Premiership",
+   "c": "Northern Ireland"
+  },
+  "ofName": "Linfield FC",
+  "season": "2024/25",
+  "source": "of-europe/northern-ireland/2024-25_nir1.txt"
+ },
+ {
+  "id": 154,
+  "name": "LKS Lodz",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "ŁKS Łódź",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 694,
+  "name": "Lokomotiv Plovdiv",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Bulgaria"
+  },
+  "to": {
+   "lg": "First Professional League",
+   "c": "Bulgaria"
+  },
+  "ofName": "Lokomotiv Plovdiv",
+  "season": "2024/25",
+  "source": "of-europe/bulgaria/2024-25_bg1.txt"
+ },
+ {
+  "id": 1284,
+  "name": "Maccabi Netanya",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Israel"
+  },
+  "ofName": "Maccabi Netanya",
+  "season": "2024/25",
+  "source": "of-world/middle-east/israel/2024-25_il1.txt"
+ },
+ {
+  "id": 250,
+  "name": "Malmö FF",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Allsvenskan",
+   "c": "Sweden"
+  },
+  "ofName": "Malmö FF",
+  "season": "2025",
+  "source": "of-europe/sweden/2025_se1.txt"
+ },
+ {
+  "id": 1529,
+  "name": "MFK Ruzomberok",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Slovakia"
+  },
+  "to": {
+   "lg": "Niké Liga",
+   "c": "Slovakia"
+  },
+  "ofName": "MFK Ružomberok",
+  "season": "2024/25",
+  "source": "of-europe/slovakia/2024-25_sk1.txt"
+ },
+ {
+  "id": 1724,
+  "name": "Miedz Legnica",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Miedź Legnica",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 792,
+  "name": "Mjällby AIF",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Allsvenskan",
+   "c": "Sweden"
+  },
+  "ofName": "Mjällby AIF",
+  "season": "2025",
+  "source": "of-europe/sweden/2025_se1.txt"
+ },
+ {
+  "id": 851,
+  "name": "Moss FK",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Norway"
+  },
+  "to": {
+   "lg": "1. divisjon",
+   "c": "Norway"
+  },
+  "ofName": "Moss FK",
+  "season": "2025",
+  "source": "of-europe/norway/2025_no2.txt"
+ },
+ {
+  "id": 994,
+  "name": "Motor Lublin",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "Ekstraklasa",
+   "c": "Poland"
+  },
+  "ofName": "Motor Lublin",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl1.txt"
+ },
+ {
+  "id": 588,
+  "name": "MSK Zilina",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Slovakia"
+  },
+  "to": {
+   "lg": "Niké Liga",
+   "c": "Slovakia"
+  },
+  "ofName": "MŠK Žilina",
+  "season": "2024/25",
+  "source": "of-europe/slovakia/2024-25_sk1.txt"
+ },
+ {
+  "id": 1678,
+  "name": "Naftan Novopolotsk",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Belarus"
+  },
+  "ofName": "Naftan Novopolotsk",
+  "season": "2025",
+  "source": "of-europe/belarus/2025_by1.txt"
+ },
+ {
+  "id": 2232,
+  "name": "Neman Grodno",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Belarus"
+  },
+  "ofName": "Neman Grodno",
+  "season": "2025",
+  "source": "of-europe/belarus/2025_by1.txt"
+ },
+ {
+  "id": 1741,
+  "name": "Neuchâtel Xamax FCS",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Challenge League",
+   "c": "Switzerland"
+  },
+  "ofName": "Neuchâtel Xamax FCS",
+  "season": "2024/25",
+  "source": "of-europe/switzerland/2024-25_ch2.txt"
+ },
+ {
+  "id": 333,
+  "name": "NK Celje",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Slovenia"
+  },
+  "to": {
+   "lg": "PrvaLiga",
+   "c": "Slovenia"
+  },
+  "ofName": "NK Celje",
+  "season": "2024/25",
+  "source": "of-europe/slovenia/2024-25_si1.txt"
+ },
+ {
+  "id": 1407,
+  "name": "NK Domzale",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Slovenia"
+  },
+  "to": {
+   "lg": "PrvaLiga",
+   "c": "Slovenia"
+  },
+  "ofName": "NK Domžale",
+  "season": "2024/25",
+  "source": "of-europe/slovenia/2024-25_si1.txt"
+ },
+ {
+  "id": 360,
+  "name": "NK Maribor",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Slovenia"
+  },
+  "to": {
+   "lg": "PrvaLiga",
+   "c": "Slovenia"
+  },
+  "ofName": "NK Maribor",
+  "season": "2024/25",
+  "source": "of-europe/slovenia/2024-25_si1.txt"
+ },
+ {
+  "id": 185,
+  "name": "NK Osijek",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Croatia"
+  },
+  "to": {
+   "lg": "HNL",
+   "c": "Croatia"
+  },
+  "ofName": "NK Osijek",
+  "season": "2024/25",
+  "source": "of-europe/croatia/2024-25_hr1.txt"
+ },
+ {
+  "id": 290,
+  "name": "NK Varazdin",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "HNL",
+   "c": "Croatia"
+  },
+  "ofName": "NK Varaždin",
+  "season": "2024/25",
+  "source": "of-europe/croatia/2024-25_hr1.txt"
+ },
+ {
+  "id": 1103,
+  "name": "NS Mura",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Slovenia"
+  },
+  "to": {
+   "lg": "PrvaLiga",
+   "c": "Slovenia"
+  },
+  "ofName": "NŠ Mura",
+  "season": "2024/25",
+  "source": "of-europe/slovenia/2024-25_si1.txt"
+ },
+ {
+  "id": 1372,
+  "name": "Nyíregyháza Spartacus",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "NB I",
+   "c": "Hungary"
+  },
+  "ofName": "Nyíregyháza Spartacus",
+  "season": "2024/25",
+  "source": "of-europe/hungary/2024-25_hu1.txt"
+ },
+ {
+  "id": 1352,
+  "name": "Odra Opole",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Odra Opole",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 540,
+  "name": "PEC Zwolle",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Eredivisie",
+   "c": "Netherlands"
+  },
+  "ofName": "PEC Zwolle",
+  "season": "2026/27",
+  "source": "of-europe/netherlands/2026-27_nl1.txt"
+ },
+ {
+  "id": 1774,
+  "name": "Petrolul Ploiesti",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Liga I",
+   "c": "Romania"
+  },
+  "ofName": "Petrolul Ploieşti",
+  "season": "2024/25",
+  "source": "of-europe/romania/2024-25_ro1.txt"
+ },
+ {
+  "id": 1383,
+  "name": "Piast Gliwice",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "Ekstraklasa",
+   "c": "Poland"
+  },
+  "ofName": "Piast Gliwice",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl1.txt"
+ },
+ {
+  "id": 1263,
+  "name": "Pogon Siedlce",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Pogoń Siedlce",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 184,
+  "name": "Pogon Szczecin",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Ekstraklasa",
+   "c": "Poland"
+  },
+  "ofName": "Pogoń Szczecin",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl1.txt"
+ },
+ {
+  "id": 1564,
+  "name": "Portimonense SC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Liga Portugal 2",
+   "c": "Portugal"
+  },
+  "ofName": "Portimonense SC",
+  "season": "2024/25",
+  "source": "of-europe/portugal/2024-25_pt2.txt"
+ },
+ {
+  "id": 1149,
+  "name": "Portland Timbers",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "ofName": "Portland Timbers",
+  "season": "2025",
+  "source": "of-world/north-america/major-league-soccer/2025_mls.txt"
+ },
+ {
+  "id": 1342,
+  "name": "Puebla FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Liga MX",
+   "c": "Mexico"
+  },
+  "ofName": "Puebla FC",
+  "season": "2024/25",
+  "source": "of-world/north-america/mexico/2024-25_mx1.txt"
+ },
+ {
+  "id": 1817,
+  "name": "Puntarenas FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Costa Rica"
+  },
+  "to": {
+   "lg": "Primera División",
+   "c": "Costa Rica"
+  },
+  "ofName": "Puntarenas FC",
+  "season": "2024/25",
+  "source": "of-world/central-america/costa-rica/2024-25_cr1.txt"
+ },
+ {
+  "id": 1542,
+  "name": "Radomiak Radom",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "Ekstraklasa",
+   "c": "Poland"
+  },
+  "ofName": "Radomiak Radom",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl1.txt"
+ },
+ {
+  "id": 1794,
+  "name": "Rakow Czestochowa",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "Ekstraklasa",
+   "c": "Poland"
+  },
+  "ofName": "Raków Częstochowa",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl1.txt"
+ },
+ {
+  "id": 1038,
+  "name": "Raufoss IL",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Norway"
+  },
+  "to": {
+   "lg": "1. divisjon",
+   "c": "Norway"
+  },
+  "ofName": "Raufoss IL",
+  "season": "2025",
+  "source": "of-europe/norway/2025_no2.txt"
+ },
+ {
+  "id": 120,
+  "name": "Roda JC Kerkrade",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "ofName": "Roda JC Kerkrade",
+  "season": "2024/25",
+  "source": "of-europe/netherlands/2024-25_nl2.txt"
+ },
+ {
+  "id": 79,
+  "name": "Rot-Weiß Erfurt",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "Rot-Weiß Erfurt",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 43,
+  "name": "Rot-Weiß Oberhausen",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga West",
+   "c": "Germany"
+  },
+  "ofName": "Rot-Weiß Oberhausen",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-west.txt"
+ },
+ {
+  "id": 785,
+  "name": "Rubin Kazan",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Russia"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Russia"
+  },
+  "ofName": "Rubin Kazan",
+  "season": "2024/25",
+  "source": "of-europe/russia/2024-25_ru1.txt"
+ },
+ {
+  "id": 182,
+  "name": "Ruch Chorzow",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Ruch Chorzów",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 784,
+  "name": "Sanfrecce Hiroshima",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "J1 League",
+   "c": "Japan"
+  },
+  "ofName": "Sanfrecce Hiroshima",
+  "season": "2025",
+  "source": "of-world/asia/japan/2025_jp1.txt"
+ },
+ {
+  "id": 95,
+  "name": "SC Cambuur-Leeuwarden",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Eredivisie",
+   "c": "Netherlands"
+  },
+  "ofName": "SC Cambuur-Leeuwarden",
+  "season": "2026/27",
+  "source": "of-europe/netherlands/2026-27_nl1.txt"
+ },
+ {
+  "id": 2537,
+  "name": "SC Wiener Viktoria",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Austria"
+  },
+  "to": {
+   "lg": "Regionalliga Ost",
+   "c": "Austria"
+  },
+  "ofName": "SC Wiener Viktoria",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/3-regionalliga-ost.txt"
+ },
+ {
+  "id": 1154,
+  "name": "SC/ESV Parndorf",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Ost",
+   "c": "Austria"
+  },
+  "ofName": "SC/ESV Parndorf",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/3-regionalliga-ost.txt"
+ },
+ {
+  "id": 398,
+  "name": "Schwarz-Weiß Bregenz",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Austria"
+  },
+  "to": {
+   "lg": "2. Liga",
+   "c": "Austria"
+  },
+  "ofName": "Schwarz-Weiß Bregenz",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/2-liga2.txt"
+ },
+ {
+  "id": 693,
+  "name": "SEF Torres 1903",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Serie C Group B",
+   "c": "Italy"
+  },
+  "ofName": "SEF Torres 1903",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_b.txt"
+ },
+ {
+  "id": 1662,
+  "name": "Shonan Bellmare",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Japan"
+  },
+  "to": {
+   "lg": "J1 League",
+   "c": "Japan"
+  },
+  "ofName": "Shonan Bellmare",
+  "season": "2025",
+  "source": "of-world/asia/japan/2025_jp1.txt"
+ },
+ {
+  "id": 479,
+  "name": "SK Brann",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Eliteserien",
+   "c": "Norway"
+  },
+  "ofName": "SK Brann",
+  "season": "2025",
+  "source": "of-europe/norway/2025_no1.txt"
+ },
+ {
+  "id": 777,
+  "name": "SKN St. Pölten",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "2. Liga",
+   "c": "Austria"
+  },
+  "ofName": "SKN St. Pölten",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/2-liga2.txt"
+ },
+ {
+  "id": 2080,
+  "name": "SKU Amstetten",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Austria"
+  },
+  "to": {
+   "lg": "2. Liga",
+   "c": "Austria"
+  },
+  "ofName": "SKU Amstetten",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/2-liga2.txt"
+ },
+ {
+  "id": 1866,
+  "name": "SL Benfica B",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Portugal"
+  },
+  "to": {
+   "lg": "Liga Portugal 2",
+   "c": "Portugal"
+  },
+  "ofName": "SL Benfica B",
+  "season": "2024/25",
+  "source": "of-europe/portugal/2024-25_pt2.txt"
+ },
+ {
+  "id": 349,
+  "name": "Slask Wroclaw",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "Ekstraklasa",
+   "c": "Poland"
+  },
+  "ofName": "Śląsk Wrocław",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl1.txt"
+ },
+ {
+  "id": 653,
+  "name": "Sogndal IL",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "1. divisjon",
+   "c": "Norway"
+  },
+  "ofName": "Sogndal IL",
+  "season": "2025",
+  "source": "of-europe/norway/2025_no2.txt"
+ },
+ {
+  "id": 320,
+  "name": "Sportfreunde Lotte",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Regionalliga West",
+   "c": "Germany"
+  },
+  "ofName": "Sportfreunde Lotte",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-west.txt"
+ },
+ {
+  "id": 1146,
+  "name": "Sporting Kansas City",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "ofName": "Sporting Kansas City",
+  "season": "2025",
+  "source": "of-world/north-america/major-league-soccer/2025_mls.txt"
+ },
+ {
+  "id": 348,
+  "name": "SpVgg Bayreuth",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Scotland"
+  },
+  "to": {
+   "lg": "Regionalliga Bayern",
+   "c": "Germany"
+  },
+  "ofName": "SpVgg Bayreuth",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-bayern.txt"
+ },
+ {
+  "id": 836,
+  "name": "SR Donaufeld",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Regionalliga Ost",
+   "c": "Austria"
+  },
+  "ofName": "SR Donaufeld",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/3-regionalliga-ost.txt"
+ },
+ {
+  "id": 1783,
+  "name": "Stal Rzeszow",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Stal Rzeszow",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 1684,
+  "name": "Stal Stalowa Wola",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Stal Stalowa Wola",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 824,
+  "name": "Strømsgodset IF",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Norway"
+  },
+  "to": {
+   "lg": "Eliteserien",
+   "c": "Norway"
+  },
+  "ofName": "Strømsgodset IF",
+  "season": "2025",
+  "source": "of-europe/norway/2025_no1.txt"
+ },
+ {
+  "id": 50,
+  "name": "Stuttgarter Kickers",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Südwest",
+   "c": "Germany"
+  },
+  "ofName": "Stuttgarter Kickers",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-suedwest.txt"
+ },
+ {
+  "id": 64,
+  "name": "SV Babelsberg 03",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "SV Babelsberg 03",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 1860,
+  "name": "SV Drochtersen/Assel",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nord",
+   "c": "Germany"
+  },
+  "ofName": "SV Drochtersen/Assel",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nord.txt"
+ },
+ {
+  "id": 1841,
+  "name": "SV Horn",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Austria"
+  },
+  "to": {
+   "lg": "Regionalliga Ost",
+   "c": "Austria"
+  },
+  "ofName": "SV Horn",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/3-regionalliga-ost.txt"
+ },
+ {
+  "id": 1851,
+  "name": "SV Leobendorf",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Ost",
+   "c": "Austria"
+  },
+  "ofName": "SV Leobendorf",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/3-regionalliga-ost.txt"
+ },
+ {
+  "id": 147,
+  "name": "SV Meppen",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nord",
+   "c": "Germany"
+  },
+  "ofName": "SV Meppen",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nord.txt"
+ },
+ {
+  "id": 1519,
+  "name": "SV Todesfelde",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nord",
+   "c": "Germany"
+  },
+  "ofName": "SV Todesfelde",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nord.txt"
+ },
+ {
+  "id": 685,
+  "name": "SV Wallern",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Mitte",
+   "c": "Austria"
+  },
+  "ofName": "SV Wallern",
+  "season": "2024/25",
+  "source": "of-austria/2024-25/3-regionalliga-mitte.txt"
+ },
+ {
+  "id": 1768,
+  "name": "Swift Hesperange",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Luxembourg"
+  },
+  "to": {
+   "lg": "National Division",
+   "c": "Luxembourg"
+  },
+  "ofName": "Swift Hesperange",
+  "season": "2024/25",
+  "source": "of-europe/luxembourg/2024-25_lu1.txt"
+ },
+ {
+  "id": 2595,
+  "name": "Técnico Universitario",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "LigaPro Serie A",
+   "c": "Ecuador"
+  },
+  "ofName": "Técnico Universitario",
+  "season": "2025",
+  "source": "of-south-america/ecuador/2025_ec1.txt"
+ },
+ {
+  "id": 480,
+  "name": "Ternana Calcio",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group B",
+   "c": "Italy"
+  },
+  "ofName": "Ternana Calcio",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_b.txt"
+ },
+ {
+  "id": 1059,
+  "name": "Tokyo Verdy",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Japan"
+  },
+  "to": {
+   "lg": "J1 League",
+   "c": "Japan"
+  },
+  "ofName": "Tokyo Verdy",
+  "season": "2025",
+  "source": "of-world/asia/japan/2025_jp1.txt"
+ },
+ {
+  "id": 1980,
+  "name": "Toronto FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "ofName": "Toronto FC",
+  "season": "2025",
+  "source": "of-world/north-america/major-league-soccer/2025_mls.txt"
+ },
+ {
+  "id": 1159,
+  "name": "Trapani Calcio",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "ofName": "Trapani Calcio",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_c.txt"
+ },
+ {
+  "id": 549,
+  "name": "Tromsø IL",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Norway"
+  },
+  "to": {
+   "lg": "Eliteserien",
+   "c": "Norway"
+  },
+  "ofName": "Tromsø IL",
+  "season": "2025",
+  "source": "of-europe/norway/2025_no1.txt"
+ },
+ {
+  "id": 2111,
+  "name": "Türkgücü München",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Bayern",
+   "c": "Germany"
+  },
+  "ofName": "Türkgücü München",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-bayern.txt"
+ },
+ {
+  "id": 1201,
+  "name": "UC AlbinoLeffe",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group A",
+   "c": "Italy"
+  },
+  "ofName": "UC AlbinoLeffe",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_a.txt"
+ },
+ {
+  "id": 353,
+  "name": "Union Vöcklamarkt",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Mitte",
+   "c": "Austria"
+  },
+  "ofName": "Union Vöcklamarkt",
+  "season": "2024/25",
+  "source": "of-austria/2024-25/3-regionalliga-mitte.txt"
+ },
+ {
+  "id": 1143,
+  "name": "US Triestina",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group A",
+   "c": "Italy"
+  },
+  "ofName": "US Triestina",
+  "season": "2024/25",
+  "source": "of-italy/2024-25/3-seriec_a.txt"
+ },
+ {
+  "id": 2646,
+  "name": "Vendsyssel FF",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "1st Division",
+   "c": "Denmark"
+  },
+  "ofName": "Vendsyssel FF",
+  "season": "2024/25",
+  "source": "of-europe/denmark/2024-25_dk2.txt"
+ },
+ {
+  "id": 53,
+  "name": "VfB Lübeck",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nord",
+   "c": "Germany"
+  },
+  "ofName": "VfB Lübeck",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nord.txt"
+ },
+ {
+  "id": 107,
+  "name": "VfB Oldenburg",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nord",
+   "c": "Germany"
+  },
+  "ofName": "VfB Oldenburg",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nord.txt"
+ },
+ {
+  "id": 210,
+  "name": "VFC Plauen",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "VFC Plauen",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 1360,
+  "name": "Víkingur Reykjavík",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Iceland"
+  },
+  "to": {
+   "lg": "Besta deild",
+   "c": "Iceland"
+  },
+  "ofName": "Víkingur Reykjavík",
+  "season": "2025",
+  "source": "of-europe/iceland/2025_is1.txt"
+ },
+ {
+  "id": 1092,
+  "name": "Vissel Kobe",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Japan"
+  },
+  "to": {
+   "lg": "J1 League",
+   "c": "Japan"
+  },
+  "ofName": "Vissel Kobe",
+  "season": "2025",
+  "source": "of-world/asia/japan/2025_jp1.txt"
+ },
+ {
+  "id": 2480,
+  "name": "VSG Altglienicke",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "VSG Altglienicke",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 584,
+  "name": "VVV-Venlo",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Netherlands"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "ofName": "VVV-Venlo",
+  "season": "2024/25",
+  "source": "of-europe/netherlands/2024-25_nl2.txt"
+ },
+ {
+  "id": 1540,
+  "name": "Warta Poznan",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Warta Poznań",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 324,
+  "name": "Wiener Sport-Club",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Austria"
+  },
+  "to": {
+   "lg": "Regionalliga Ost",
+   "c": "Austria"
+  },
+  "ofName": "Wiener Sport-Club",
+  "season": "2025/26",
+  "source": "of-austria/2025-26/3-regionalliga-ost.txt"
+ },
+ {
+  "id": 667,
+  "name": "Wisla Plock",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Wisła Płock",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 611,
+  "name": "Würzburger Kickers",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Bayern",
+   "c": "Germany"
+  },
+  "ofName": "Würzburger Kickers",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-bayern.txt"
+ },
+ {
+  "id": 1069,
+  "name": "Yokohama F. Marinos",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Japan"
+  },
+  "to": {
+   "lg": "J1 League",
+   "c": "Japan"
+  },
+  "ofName": "Yokohama F. Marinos",
+  "season": "2025",
+  "source": "of-world/asia/japan/2025_jp1.txt"
+ },
+ {
+  "id": 773,
+  "name": "ZFC Meuselwitz",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "ofName": "ZFC Meuselwitz",
+  "season": "2024/25",
+  "source": "of-deutschland/2024-25/4-regionalliga-nordost.txt"
+ },
+ {
+  "id": 2318,
+  "name": "Zhetysu Taldykorgan",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Kazakhstan"
+  },
+  "ofName": "Zhetysu Taldykorgan",
+  "season": "2025",
+  "source": "of-world/asia/kazakhstan/2025_kz1.txt"
+ },
+ {
+  "id": 1750,
+  "name": "Znicz Pruszkow",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "ofName": "Znicz Pruszków",
+  "season": "2024/25",
+  "source": "of-europe/poland/2024-25_pl2.txt"
+ },
+ {
+  "id": 1915,
+  "name": "Zorya Lugansk",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Ukraine"
+  },
+  "ofName": "Zorya Lugansk",
+  "season": "2024/25",
+  "source": "of-europe/ukraine/2024-25_ua1.txt"
+ }
+]

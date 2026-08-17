@@ -1,0 +1,7874 @@
+[
+ {
+  "name": "AF Elbasani",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/albania/2024-25_al1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Egnatia Rrogozhine",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/albania/2024-25_al1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Dinamo City",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/albania/2024-25_al1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Bylis Ballsh",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/albania/2024-25_al1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Laçi",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/albania/2024-25_al1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Skënderbeu",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/albania/2024-25_al1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Teuta Durrës",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/albania/2024-25_al1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Tiranë",
+  "country": "Albania",
+  "league": "Kategoria Superiore",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/albania/2024-25_al1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Atlétic Escaldes",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/andorra/2024-25_ad1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CF Esperança d'Andorra",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/andorra/2024-25_ad1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Ordino",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/andorra/2024-25_ad1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Pas de la Casa",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/andorra/2024-25_ad1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Rànger's",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/andorra/2024-25_ad1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Santa Coloma",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/andorra/2024-25_ad1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FS La Massana",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/andorra/2024-25_ad1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Inter Club d'Escaldes",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/andorra/2024-25_ad1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Penya Encarnada",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/andorra/2024-25_ad1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "UE Santa Coloma",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/andorra/2024-25_ad1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Barracas Central",
+  "country": "Argentina",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/argentina/2025_ar1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Belgrano de Córdoba",
+  "country": "Argentina",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/argentina/2025_ar1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Central Córdoba SdE",
+  "country": "Argentina",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/argentina/2025_ar1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Deportivo Riestra",
+  "country": "Argentina",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/argentina/2025_ar1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Independiente Rivadavia",
+  "country": "Argentina",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/argentina/2025_ar1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Instituto de Córdoba",
+  "country": "Argentina",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/argentina/2025_ar1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "San Martín de San Juan",
+  "country": "Argentina",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/argentina/2025_ar1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sarmiento de Junín",
+  "country": "Argentina",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/argentina/2025_ar1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Talleres de Córdoba",
+  "country": "Argentina",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/argentina/2025_ar1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "BKMA Yerevan",
+  "country": "Armenia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/armenia/2024-25_am1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Alashkert",
+  "country": "Armenia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/armenia/2024-25_am1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Ararat-Armenia",
+  "country": "Armenia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/armenia/2024-25_am1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Noah",
+  "country": "Armenia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/armenia/2024-25_am1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC West Armenia",
+  "country": "Armenia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/armenia/2024-25_am1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Van",
+  "country": "Armenia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/armenia/2024-25_am1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Gandzasar Kapan",
+  "country": "Armenia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/armenia/2024-25_am1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Adelaide United",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/pacific/australia/2024-25_au1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Macarthur FC",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/pacific/australia/2024-25_au1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Melbourne City FC",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/pacific/australia/2024-25_au1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Melbourne Victory",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/pacific/australia/2024-25_au1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "N.N.",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/pacific/australia/2024-25_au1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Newcastle United Jets",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/pacific/australia/2024-25_au1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sieger EF",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/pacific/australia/2024-25_au1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sydney FC",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/pacific/australia/2024-25_au1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Wellington Phoenix",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/pacific/australia/2024-25_au1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Western Sydney Wanderers",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/pacific/australia/2024-25_au1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Western United",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/pacific/australia/2024-25_au1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "ASKÖ Oedt",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Austria Wien II",
+  "country": "Austria",
+  "league": "2. Liga",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/2-liga2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Deutschlandsberger SC",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "DSV Leoben",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Favoritner AC",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/3-regionalliga-ost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Hertha Wels",
+  "country": "Austria",
+  "league": "2. Liga",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/2-liga2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Liefering",
+  "country": "Austria",
+  "league": "2. Liga",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/2-liga2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FCM Traiskirchen",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/3-regionalliga-ost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kapfenberger SV 1919",
+  "country": "Austria",
+  "league": "2. Liga",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/2-liga2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kremser SC",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/3-regionalliga-ost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "LASK Amateure OÖ",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Rapid Wien II",
+  "country": "Austria",
+  "league": "2. Liga",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/2-liga2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SC Neusiedl/See 1919",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/3-regionalliga-ost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SC Retz",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/3-regionalliga-ost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SC Weiz",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SK Austria Klagenfurt",
+  "country": "Austria",
+  "league": "2. Liga",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/2-liga2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SK Treibach",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sportunion Mauer",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/3-regionalliga-ost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sturm Graz II",
+  "country": "Austria",
+  "league": "2. Liga",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/2-liga2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SV Donau Wien",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/3-regionalliga-ost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SV Gloggnitz",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/3-regionalliga-ost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SV Oberwart",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/3-regionalliga-ost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SV Ried II",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SV Stripfing/Weiden",
+  "country": "Austria",
+  "league": "2. Liga",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/2-liga2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SV Wildon",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "TWL Elektra",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2025-26/3-regionalliga-ost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Union Gurten",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "USV St. Anna",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Wolfsberger AC II",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "WSC Hertha",
+  "country": "Austria",
+  "league": "Regionalliga Mitte",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-austria/2024-25/3-regionalliga-mitte.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Araz-Naxçıvan PFK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/azerbaijan/2024-25_az1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kapaz PFK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/azerbaijan/2024-25_az1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Neftçi PFK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/azerbaijan/2024-25_az1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sabah FK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/azerbaijan/2024-25_az1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Şamaxı FK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/azerbaijan/2024-25_az1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Səbail FK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/azerbaijan/2024-25_az1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sumgayıt FK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/azerbaijan/2024-25_az1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Turan Tovuz",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/azerbaijan/2024-25_az1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Zira FK",
+  "country": "Azerbaijan",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/azerbaijan/2024-25_az1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Arsenal Dzerzhinsk",
+  "country": "Belarus",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/belarus/2025_by1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Dinamo Brest",
+  "country": "Belarus",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/belarus/2025_by1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Isloch Minsk",
+  "country": "Belarus",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/belarus/2025_by1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Maxline Vitebsk",
+  "country": "Belarus",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/belarus/2025_by1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Molodechno",
+  "country": "Belarus",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/belarus/2025_by1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Slaviya Mozyr",
+  "country": "Belarus",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/belarus/2025_by1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Slutsk",
+  "country": "Belarus",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/belarus/2025_by1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Smorgon",
+  "country": "Belarus",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/belarus/2025_by1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Borac Banja Luka",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bosnia-herzegovina/2024-25_ba1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "HŠK Posušje",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bosnia-herzegovina/2024-25_ba1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Igman Konjic",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bosnia-herzegovina/2024-25_ba1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "NK GOŠK Gabela",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bosnia-herzegovina/2024-25_ba1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Radnik Bijeljina",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bosnia-herzegovina/2024-25_ba1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Široki Brijeg",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bosnia-herzegovina/2024-25_ba1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sloboda Tuzla",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bosnia-herzegovina/2024-25_ba1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sloga Doboj",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bosnia-herzegovina/2024-25_ba1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Željezničar Sarajevo",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bosnia-herzegovina/2024-25_ba1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Zrinjski Mostar",
+  "country": "Bosnia & Herzegovina",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bosnia-herzegovina/2024-25_ba1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Amazonas FC AM",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "América MG",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Avaí SC",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Botafogo FR",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Botafogo SP",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Chapecoense",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Chapecoense AF",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Clube do Remo",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Coritiba FBC",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Coritiba PR",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CR Brasil AL",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CR Flamengo",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CR Vasco da Gama",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Cruzeiro EC",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Cuiabá MT",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "EC Bahia",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "EC Vitória",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Ferroviária SP",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Goiás GO",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Grêmio FBPA",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Grêmio Novorizontino SP",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Mirassol FC",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Operário Ferroviário PR",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Paysandu PA",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Remo PA",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SE Palmeiras",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/brazil/2026_br1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Volta Redonda RJ",
+  "country": "Brazil",
+  "league": "Série B",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-south-america/brazil/2025_br2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Arda Kardzhali",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bulgaria/2024-25_bg1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Botev Vratsa",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bulgaria/2024-25_bg1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CSKA 1948 Sofia",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bulgaria/2024-25_bg1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Krumovgrad",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bulgaria/2024-25_bg1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hebar Pazardzhik",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bulgaria/2024-25_bg1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "PFC Ludogorets Razgrad",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bulgaria/2024-25_bg1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Septemvri Sofia",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bulgaria/2024-25_bg1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Spartak Varna",
+  "country": "Bulgaria",
+  "league": "First Professional League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/bulgaria/2024-25_bg1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Chengdu Rongcheng",
+  "country": "China",
+  "league": "Chinese Super League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/china/2025_cn1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Dalian Yingbo",
+  "country": "China",
+  "league": "Chinese Super League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/china/2025_cn1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Meizhou Hakka",
+  "country": "China",
+  "league": "Chinese Super League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/china/2025_cn1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Qingdao Hainiu",
+  "country": "China",
+  "league": "Chinese Super League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/china/2025_cn1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Qingdao West Coast",
+  "country": "China",
+  "league": "Chinese Super League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/china/2025_cn1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Shanghai Port FC",
+  "country": "China",
+  "league": "Chinese Super League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/china/2025_cn1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Shenzhen Peng City",
+  "country": "China",
+  "league": "Chinese Super League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/china/2025_cn1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Tianjin Jinmen Tiger",
+  "country": "China",
+  "league": "Chinese Super League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/china/2025_cn1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Wuhan Three Towns",
+  "country": "China",
+  "league": "Chinese Super League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/china/2025_cn1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Yunnan Yukun",
+  "country": "China",
+  "league": "Chinese Super League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/china/2025_cn1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Zhejiang Professional",
+  "country": "China",
+  "league": "Chinese Super League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/china/2025_cn1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Águilas Doradas",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/colombia/2025_co1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Atlético Bucaramanga",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/colombia/2025_co1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Atlético Junior",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/colombia/2025_co1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Boyacá Chicó",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/colombia/2025_co1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Deportes Tolima",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/colombia/2025_co1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Deportivo Pasto",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/colombia/2025_co1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Independiente Medellín",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/colombia/2025_co1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "La Equidad",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/colombia/2025_co1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Llaneros FC",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/colombia/2025_co1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Millonarios",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/colombia/2025_co1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Once Caldas",
+  "country": "Colombia",
+  "league": "Categoría Primera A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/colombia/2025_co1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AD Guanacasteca",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/central-america/costa-rica/2024-25_cr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AD San Carlos",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/central-america/costa-rica/2024-25_cr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CS Cartaginés",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/central-america/costa-rica/2024-25_cr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Municipal Liberia",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/central-america/costa-rica/2024-25_cr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Municipal Pérez Zeledón",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/central-america/costa-rica/2024-25_cr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Santa Ana",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/central-america/costa-rica/2024-25_cr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Santos de Guápiles",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/central-america/costa-rica/2024-25_cr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hajduk Split",
+  "country": "Croatia",
+  "league": "HNL",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/croatia/2024-25_hr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "HNK Gorica",
+  "country": "Croatia",
+  "league": "HNL",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/croatia/2024-25_hr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "HNK Rijeka",
+  "country": "Croatia",
+  "league": "HNL",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/croatia/2024-25_hr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Lokomotiva Zagreb",
+  "country": "Croatia",
+  "league": "HNL",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/croatia/2024-25_hr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "NK Istra 1961",
+  "country": "Croatia",
+  "league": "HNL",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/croatia/2024-25_hr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AEK Larnaca",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Anorthosis Famagusta",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "APOEL Nikosia",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Apollon Limassol",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Aris Limassol",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Enosis Neon Paralimni",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Ethnikos Achna",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Karmiotissa Polemidion",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Nea Salamina",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Omonia 29is Maiou",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Omonia Aradippou",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Omonia Nikosia",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Paphos FC",
+  "country": "Cyprus",
+  "league": "First Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/cyprus/2024-25_cy1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AC Sparta Praha B",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Baník Ostrava",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Baník Ostrava B",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Bohemians Praha 1905",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Dynamo České Budějovice",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Sellier & Bellot Vlašim",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Zlín",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Dukla Praha",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Jablonec",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK MAS Táborsko",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Mladá Boleslav",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Pardubice",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Teplice",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Varnsdorf",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "MFK Chrudim",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "MFK Karviná",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "MFK Vyškov",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SFC Opava",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SK Líšeň",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Slavia Praha",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Slavia Praha B",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Slovan Liberec",
+  "country": "Czechia",
+  "league": "Czech First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Viktoria Žižkov",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Vysočina Jihlava",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Zbrojovka Brno",
+  "country": "Czechia",
+  "league": "Czech National Football League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/czech-republic/2024-25_cz2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Aalborg BK",
+  "country": "Denmark",
+  "league": "Superliga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Aarhus GF",
+  "country": "Denmark",
+  "league": "Superliga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AC Horsens",
+  "country": "Denmark",
+  "league": "1st Division",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "B.93 København",
+  "country": "Denmark",
+  "league": "1st Division",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Esbjerg fB",
+  "country": "Denmark",
+  "league": "1st Division",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Fredericia",
+  "country": "Denmark",
+  "league": "1st Division",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Nordsjælland",
+  "country": "Denmark",
+  "league": "Superliga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Roskilde",
+  "country": "Denmark",
+  "league": "1st Division",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "HB Køge",
+  "country": "Denmark",
+  "league": "1st Division",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hillerød GI",
+  "country": "Denmark",
+  "league": "1st Division",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hobro IK",
+  "country": "Denmark",
+  "league": "1st Division",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hvidovre IF",
+  "country": "Denmark",
+  "league": "1st Division",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Lyngby BK",
+  "country": "Denmark",
+  "league": "Superliga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Odense BK",
+  "country": "Denmark",
+  "league": "1st Division",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Randers FC",
+  "country": "Denmark",
+  "league": "Superliga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Silkeborg IF",
+  "country": "Denmark",
+  "league": "Superliga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SønderjyskE",
+  "country": "Denmark",
+  "league": "Superliga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Viborg FF",
+  "country": "Denmark",
+  "league": "Superliga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/denmark/2024-25_dk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Libertad de Loja",
+  "country": "Ecuador",
+  "league": "LigaPro Serie A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/ecuador/2025_ec1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Manta",
+  "country": "Ecuador",
+  "league": "LigaPro Serie A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/ecuador/2025_ec1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Mushuc Runa",
+  "country": "Ecuador",
+  "league": "LigaPro Serie A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/ecuador/2025_ec1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Orense SC",
+  "country": "Ecuador",
+  "league": "LigaPro Serie A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/ecuador/2025_ec1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Vinotinto",
+  "country": "Ecuador",
+  "league": "LigaPro Serie A",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/ecuador/2025_ec1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Kuressaare",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/estonia/2025_ee1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Harju JK",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/estonia/2025_ee1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "JK Nõmme Kalju",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/estonia/2025_ee1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "JK Tallinna Kalev",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/estonia/2025_ee1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "JK Tammeka",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/estonia/2025_ee1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Paide Linnameeskond",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/estonia/2025_ee1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Pärnu JK Vaprus",
+  "country": "Estonia",
+  "league": "Meistriliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/estonia/2025_ee1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "B36 Tórshavn",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/faroe-islands/2025_fo1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "B68 Toftir",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/faroe-islands/2025_fo1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "EB/Streymur",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/faroe-islands/2025_fo1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Suðuroy",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/faroe-islands/2025_fo1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "HB Tórshavn",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/faroe-islands/2025_fo1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KÍ Klaksvík",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/faroe-islands/2025_fo1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "NSÍ Runavík",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/faroe-islands/2025_fo1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "TB Tvøroyri",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/faroe-islands/2025_fo1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AC Oulu",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/finland/2025_fi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FF Jaro",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/finland/2025_fi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Haka Valkeakoski",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/finland/2025_fi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "HJK Helsinki",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/finland/2025_fi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IF Gnistan",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/finland/2025_fi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IFK Mariehamn",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/finland/2025_fi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Inter Turku",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/finland/2025_fi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KTP",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/finland/2025_fi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kuopion PS",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/finland/2025_fi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SJK Seinäjoki",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/finland/2025_fi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Vaasan PS",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/finland/2025_fi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "ESTAC Troyes",
+  "country": "France",
+  "league": "Ligue 2",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/france/2025-26_fr2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Lille OSC",
+  "country": "France",
+  "league": "Ligue 1",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/france/2026-27_fr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Racing Club de Lens",
+  "country": "France",
+  "league": "Ligue 1",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/france/2026-27_fr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Stade Rennais FC 1901",
+  "country": "France",
+  "league": "Ligue 1",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/france/2026-27_fr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Dila Gori",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/georgia/2025_ge1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Gagra",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/georgia/2025_ge1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Gareji Sagarejo",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/georgia/2025_ge1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Iberia 1999",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/georgia/2025_ge1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Telavi",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/georgia/2025_ge1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kolkheti Poti",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/georgia/2025_ge1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Samgurali Tskhaltubo",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/georgia/2025_ge1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Bayern München II",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-bayern.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Blau-Weiß Lohne",
+  "country": "Germany",
+  "league": "Regionalliga Nord",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-nord.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Bor. Mönchengladbach II",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-west.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "DJK Vilzing",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-bayern.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Eintracht Frankfurt II",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-suedwest.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Eintracht Hohkeppel",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-west.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC 08 Homburg",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-suedwest.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC 08 Villingen",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-suedwest.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Augsburg II",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-bayern.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Gießen",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-suedwest.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Gütersloh",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-west.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Schalke 04 II",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-west.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC St. Pauli II",
+  "country": "Germany",
+  "league": "Regionalliga Nord",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-nord.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Viktoria 1889 Berlin",
+  "country": "Germany",
+  "league": "Regionalliga Nordost",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-nordost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC-Astoria Walldorf",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-suedwest.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Fortuna Düsseldorf II",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-west.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Göppinger SV",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-suedwest.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Greifswalder FC",
+  "country": "Germany",
+  "league": "Regionalliga Nordost",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-nordost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hamburger SV II",
+  "country": "Germany",
+  "league": "Regionalliga Nord",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-nord.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hertha BSC II",
+  "country": "Germany",
+  "league": "Regionalliga Nordost",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-nordost.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hessen Kassel",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-suedwest.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Holstein Kiel II",
+  "country": "Germany",
+  "league": "Regionalliga Nord",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-nord.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SC Freiburg II",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-suedwest.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SC Paderborn 07 II",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-west.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SC Wiedenbrück",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-west.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SG Barockstadt Fulda-Lehnerz",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-suedwest.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SGV Freiberg",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-suedwest.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SpVgg Ansbach",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-bayern.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SpVgg Greuther Fürth II",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-bayern.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SpVgg Hankofen-Hailing",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-bayern.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SSV Jeddeloh II",
+  "country": "Germany",
+  "league": "Regionalliga Nord",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-nord.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SV 07 Elversberg",
+  "country": "Germany",
+  "league": "2. Bundesliga",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2025-26/2-bundesliga2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SV Rödinghausen",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-west.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "TSV Aubstadt",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-bayern.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "TSV Buchbach",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-bayern.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "TSV Schwaben Augsburg",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-bayern.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "TSV Steinbach Haiger",
+  "country": "Germany",
+  "league": "Regionalliga Südwest",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-suedwest.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Türkspor Dortmund",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-west.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Viktoria Aschaffenburg",
+  "country": "Germany",
+  "league": "Regionalliga Bayern",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-bayern.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Werder Bremen II",
+  "country": "Germany",
+  "league": "Regionalliga Nord",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-nord.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Wuppertaler SV",
+  "country": "Germany",
+  "league": "Regionalliga West",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-deutschland/2024-25/4-regionalliga-west.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "College 1975 FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/gibraltar/2024-25_gi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Europa FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/gibraltar/2024-25_gi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Europa Point FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/gibraltar/2024-25_gi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FCB Magpies",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/gibraltar/2024-25_gi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Glacis United FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/gibraltar/2024-25_gi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Lincoln Red Imps",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/gibraltar/2024-25_gi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Lions Gibraltar",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/gibraltar/2024-25_gi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Lynx FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/gibraltar/2024-25_gi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Manchester 62 FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/gibraltar/2024-25_gi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Mons Calpe S.C.",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/gibraltar/2024-25_gi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "St. Joseph's FC",
+  "country": "Gibraltar",
+  "league": "Gibraltar Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/gibraltar/2024-25_gi1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AE Kifisias",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AE Lárissa",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AEK Athen",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Aris Saloniki",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Asteras Tripolis",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Atromitos",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Levadiakos",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "OFI Heraklion",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Olympiakos Piraeus",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Panetolikos",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Panserraikos",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "PAOK Saloniki",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Volos NFC",
+  "country": "Greece",
+  "league": "Super League",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/greece/2025-26_gr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Győri ETO FC",
+  "country": "Hungary",
+  "league": "NB I",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/hungary/2024-25_hu1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Paksi SE",
+  "country": "Hungary",
+  "league": "NB I",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/hungary/2024-25_hu1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Fram Reykjavík",
+  "country": "Iceland",
+  "league": "Besta deild",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/iceland/2025_is1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IF Vestri",
+  "country": "Iceland",
+  "league": "Besta deild",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/iceland/2025_is1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "UMF Afturelding",
+  "country": "Iceland",
+  "league": "Besta deild",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/iceland/2025_is1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "UMF Stjarnan",
+  "country": "Iceland",
+  "league": "Besta deild",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/iceland/2025_is1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Bnei Sachnin FC",
+  "country": "Israel",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hapoel Afula",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hapoel Be'er Sheva",
+  "country": "Israel",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hapoel Hadera",
+  "country": "Israel",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hapoel Jerusalem",
+  "country": "Israel",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hapoel Kfar Shalem",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hapoel Nir Ramat HaSharon",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hapoel Petach-Tikva",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hapoel Ra'anana",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hapoel Ramat Gan",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hapoel Umm al-Fahm",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Ironi Tiberias",
+  "country": "Israel",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Maccabi Bnei Raina",
+  "country": "Israel",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Maccabi Herzliya",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Maccabi Kabilio Jaffa",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Maccabi Petach-Tikva",
+  "country": "Israel",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "MS Kafr Qasim",
+  "country": "Israel",
+  "league": "Liga Leumit",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/middle-east/israel/2024-25_il2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AC Milan II",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_b.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AC Renate",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Arzignano Valchiampo",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "ASC Alcione",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "ASD Pineto Calcio",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_b.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Atalanta II",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Audace Cerignola",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_c.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AZ Picerno",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_c.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Caldiero Terme",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Clodiense SSD",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Internazionale Milano",
+  "country": "Italy",
+  "league": "Serie A",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-italy/2026-27/1-seriea.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Legnago Salus",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_b.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Giana Erminio",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Giugliano",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_c.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Juventus II",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_c.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "L.R. Vicenza",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Latina Calcio",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_c.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Mantova 1911 SSD",
+  "country": "Italy",
+  "league": "Serie B",
+  "season": "2025/26",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2025-26/2-serieb.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Pro Vercelli",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SPAL 2013 Ferrara",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_b.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SS Monopoli 1966",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_c.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Team Altamura",
+  "country": "Italy",
+  "league": "Serie C Group C",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_c.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Trento Calcio 1921",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "US Pergolettese",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "US Pianese",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_b.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "US Pontedera",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_b.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "USD Sestri Levante",
+  "country": "Italy",
+  "league": "Serie C Group B",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_b.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Virtus Verona",
+  "country": "Italy",
+  "league": "Serie C Group A",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-italy/2024-25/3-seriec_a.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Fagiano Okayama",
+  "country": "Japan",
+  "league": "J1 League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/japan/2025_jp1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Kyzylzhar",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/kazakhstan/2025_kz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Okzhetpes",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/kazakhstan/2025_kz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Ulytau",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/kazakhstan/2025_kz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Yelimay",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/kazakhstan/2025_kz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Zhenis",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/kazakhstan/2025_kz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Tobyl Kostanay",
+  "country": "Kazakhstan",
+  "league": "Premier League",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/asia/kazakhstan/2025_kz1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Drita Gjilan",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/kosovo/2024-25_kos1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Suhareka",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/kosovo/2024-25_kos1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Ballkani",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/kosovo/2024-25_kos1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Dukagjini",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/kosovo/2024-25_kos1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Ferizaj",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/kosovo/2024-25_kos1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Feronikeli",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/kosovo/2024-25_kos1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Gjilani",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/kosovo/2024-25_kos1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Llapi",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/kosovo/2024-25_kos1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Malisheva",
+  "country": "Kosovo",
+  "league": "Superleague",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/kosovo/2024-25_kos1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "BFC Daugavpils",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/latvia/2025_lv1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Auda",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/latvia/2025_lv1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Liepāja",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/latvia/2025_lv1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Metta",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/latvia/2025_lv1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK RFS",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/latvia/2025_lv1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Tukums 2000",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/latvia/2025_lv1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FS Jelgava",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/latvia/2025_lv1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Grobiņas SC",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/latvia/2025_lv1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SK Super Nova",
+  "country": "Latvia",
+  "league": "Virslīga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/latvia/2025_lv1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Banga Gargždai",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/lithuania/2025_lt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "DFK Dainava",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/lithuania/2025_lt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FA Šiauliai",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/lithuania/2025_lt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Džiugas",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/lithuania/2025_lt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Hegelmann",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/lithuania/2025_lt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Panevėžys",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/lithuania/2025_lt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Riteriai",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/lithuania/2025_lt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Žalgiris",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/lithuania/2025_lt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kauno Žalgiris",
+  "country": "Lithuania",
+  "league": "A Lyga",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/lithuania/2025_lt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Mondercange",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/luxembourg/2024-25_lu1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Rodange 91",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/luxembourg/2024-25_lu1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Progrès Niedercorn",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/luxembourg/2024-25_lu1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "RFCU Luxemburg",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/luxembourg/2024-25_lu1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "SC Bettembourg",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/luxembourg/2024-25_lu1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "UNA Strassen",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/luxembourg/2024-25_lu1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Union Titus Pétange",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/luxembourg/2024-25_lu1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "US Hostert",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/luxembourg/2024-25_lu1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "US Mondorf",
+  "country": "Luxembourg",
+  "league": "National Division",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/luxembourg/2024-25_lu1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Balzan FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Birkirkara FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Floriana FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Gżira United",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hamrun Spartans",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hibernians FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Marsaxlokk FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Melita FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Mosta FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Naxxar Lions FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sliema Wanderers",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "St. Patrick FC",
+  "country": "Malta",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/malta/2024-25_mt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Alebrijes de Oaxaca",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Atlante",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Atlético La Paz",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Atlético Morelia",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Atlético San Luis",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Cancún FC",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CF Pachuca",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Club Celaya",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Correcaminos UAT",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Coyotes de Tlaxcala",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Deportivo Toluca",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Dorados de Sinaloa",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Juárez",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Gallos Blancos",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Leones Negros",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Mazatlán FC",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Mineros de Zacatecas",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Santos Laguna",
+  "country": "Mexico",
+  "league": "Liga MX",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Tampico Madero",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Tapatío",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Tepatitlán",
+  "country": "Mexico",
+  "league": "Liga de Expansión MX",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-world/north-america/mexico/2024-25_mx2expansion.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CS Petrocub",
+  "country": "Moldova",
+  "league": "Super Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/moldova/2024-25_md1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Dacia Buiucani",
+  "country": "Moldova",
+  "league": "Super Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/moldova/2024-25_md1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Bălţi",
+  "country": "Moldova",
+  "league": "Super Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/moldova/2024-25_md1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Floreşti",
+  "country": "Moldova",
+  "league": "Super Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/moldova/2024-25_md1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Milsami",
+  "country": "Moldova",
+  "league": "Super Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/moldova/2024-25_md1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Spartanii Sportul",
+  "country": "Moldova",
+  "league": "Super Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/moldova/2024-25_md1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Bokelj",
+  "country": "Montenegro",
+  "league": "First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/montenegro/2024-25_me1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Budućnost Podgorica",
+  "country": "Montenegro",
+  "league": "First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/montenegro/2024-25_me1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Jezero",
+  "country": "Montenegro",
+  "league": "First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/montenegro/2024-25_me1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Mornar",
+  "country": "Montenegro",
+  "league": "First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/montenegro/2024-25_me1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Otrant",
+  "country": "Montenegro",
+  "league": "First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/montenegro/2024-25_me1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Sutjeska",
+  "country": "Montenegro",
+  "league": "First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/montenegro/2024-25_me1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Jedinstvo Bijelo Polje",
+  "country": "Montenegro",
+  "league": "First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/montenegro/2024-25_me1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "OFK Petrovac",
+  "country": "Montenegro",
+  "league": "First League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/montenegro/2024-25_me1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AZ Alkmaar J",
+  "country": "Netherlands",
+  "league": "Eerste Divisie",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/netherlands/2024-25_nl2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Twente '65",
+  "country": "Netherlands",
+  "league": "Eredivisie",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/netherlands/2026-27_nl1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Utrecht J",
+  "country": "Netherlands",
+  "league": "Eerste Divisie",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/netherlands/2024-25_nl2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Jong Ajax",
+  "country": "Netherlands",
+  "league": "Eerste Divisie",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/netherlands/2024-25_nl2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Jong PSV",
+  "country": "Netherlands",
+  "league": "Eerste Divisie",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/netherlands/2024-25_nl2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Telstar 1963",
+  "country": "Netherlands",
+  "league": "Eredivisie",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/netherlands/2026-27_nl1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Willem II Tilburg",
+  "country": "Netherlands",
+  "league": "Eredivisie",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/netherlands/2026-27_nl1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Struga",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK AP Brera Strumica",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Pelister",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Rabotnički",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Voska Sport",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "GFK Tikvesh",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Besa Dobërdoll",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Gostivari",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Shkëndija 79",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KF Shkupi",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sileks Kratovo",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Vardar Skopje",
+  "country": "North Macedonia",
+  "league": "First Football League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/north-macedonia/2024-25_mk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Ballymena United",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/northern-ireland/2024-25_nir1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Crusaders FC",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/northern-ireland/2024-25_nir1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Dungannon Swifts",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/northern-ireland/2024-25_nir1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Larne FC",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/northern-ireland/2024-25_nir1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Loughgall FC",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/northern-ireland/2024-25_nir1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Portadown FC",
+  "country": "Northern Ireland",
+  "league": "NIFL Premiership",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/northern-ireland/2024-25_nir1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Bryne FK",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/norway/2025_no1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Egersunds IK",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/norway/2025_no2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hamarkameratene",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/norway/2025_no1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IL Hødd",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/norway/2025_no2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KFUM Oslo",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/norway/2025_no1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kongsvinger IL",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/norway/2025_no2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kristiansund BK",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/norway/2025_no1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Lyn Oslo",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/norway/2025_no2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Mjøndalen IF",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/norway/2025_no2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Ranheim IL",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/norway/2025_no2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sandefjord Fotball",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/norway/2025_no1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sarpsborg 08",
+  "country": "Norway",
+  "league": "Eliteserien",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/norway/2025_no1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Skeid Fotball",
+  "country": "Norway",
+  "league": "1. divisjon",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/norway/2025_no2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Atlético Tembetary",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/paraguay/2025_py1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Cerro Porteño",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/paraguay/2025_py1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Deportivo Recoleta",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/paraguay/2025_py1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "General Caballero DJLM",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/paraguay/2025_py1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Guaraní",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/paraguay/2025_py1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Libertad",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/paraguay/2025_py1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sportivo Ameliano",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/paraguay/2025_py1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sportivo Luqueño",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/paraguay/2025_py1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sportivo Trinidense",
+  "country": "Paraguay",
+  "league": "Primera División",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-south-america/paraguay/2025_py1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FKS Stal Mielec",
+  "country": "Poland",
+  "league": "Ekstraklasa",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/poland/2024-25_pl1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "GKS Tychy '71",
+  "country": "Poland",
+  "league": "I Liga",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/poland/2024-25_pl2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KS Cracovia",
+  "country": "Poland",
+  "league": "Ekstraklasa",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/poland/2024-25_pl1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Polonia Warszawa",
+  "country": "Poland",
+  "league": "I Liga",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/poland/2024-25_pl2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Puszcza Niepołomice",
+  "country": "Poland",
+  "league": "Ekstraklasa",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/poland/2024-25_pl1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Casa Pia AC",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CD Feirense",
+  "country": "Portugal",
+  "league": "Liga Portugal 2",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/portugal/2024-25_pt2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CD Mafra",
+  "country": "Portugal",
+  "league": "Liga Portugal 2",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/portugal/2024-25_pt2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CD Santa Clara",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CF Estrela da Amadora",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CS Marítimo",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Alverca",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Arouca",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "GD Estoril Praia",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Gil Vicente FC",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Moreirense FC",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Rio Ave FC",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sport Lisboa e Benfica",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sporting Clube de Braga",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sporting Clube de Portugal",
+  "country": "Portugal",
+  "league": "Primeira Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/portugal/2026-27_pt1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "UD Oliveirense",
+  "country": "Portugal",
+  "league": "Liga Portugal 2",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/portugal/2024-25_pt2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "União Torreense",
+  "country": "Portugal",
+  "league": "Liga Portugal 2",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/portugal/2024-25_pt2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "St Patrick's Athletic",
+  "country": "Republic of Ireland",
+  "league": "League of Ireland Premier Division",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ireland/2025_ie1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CS Universitatea Craiova",
+  "country": "Romania",
+  "league": "Liga I",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/romania/2024-25_ro1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Dinamo Bucureşti",
+  "country": "Romania",
+  "league": "Liga I",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/romania/2024-25_ro1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Hermannstadt",
+  "country": "Romania",
+  "league": "Liga I",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/romania/2024-25_ro1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Politehnica Iași",
+  "country": "Romania",
+  "league": "Liga I",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/romania/2024-25_ro1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Rapid Bucureşti",
+  "country": "Romania",
+  "league": "Liga I",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/romania/2024-25_ro1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sepsi OSK",
+  "country": "Romania",
+  "league": "Liga I",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/romania/2024-25_ro1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Unirea Slobozia",
+  "country": "Romania",
+  "league": "Liga I",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/romania/2024-25_ro1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Akron Tolyatti",
+  "country": "Russia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/russia/2024-25_ru1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "CSKA Moskva",
+  "country": "Russia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/russia/2024-25_ru1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Dinamo Moskva",
+  "country": "Russia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/russia/2024-25_ru1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Fakel Voronezh",
+  "country": "Russia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/russia/2024-25_ru1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Dinamo Makhachkala",
+  "country": "Russia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/russia/2024-25_ru1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Nizhny Novgorod",
+  "country": "Russia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/russia/2024-25_ru1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Krylia Sovetov",
+  "country": "Russia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/russia/2024-25_ru1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Lokomotiv Moskva",
+  "country": "Russia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/russia/2024-25_ru1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Spartak Moskva",
+  "country": "Russia",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/russia/2024-25_ru1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Al Ahli SFC",
+  "country": "Saudi Arabia",
+  "league": "Saudi Pro League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/middle-east/saudi-arabia/2024-25_sa1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Al Ra'ed",
+  "country": "Saudi Arabia",
+  "league": "Saudi Pro League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/middle-east/saudi-arabia/2024-25_sa1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Crvena Zvezda",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/serbia/2024-25_rs1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Radnički 1923",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/serbia/2024-25_rs1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IMT Beograd",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/serbia/2024-25_rs1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Jedinstvo Ub",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/serbia/2024-25_rs1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Tekstilac Odžaci",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/serbia/2024-25_rs1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Železničar Pančevo",
+  "country": "Serbia",
+  "league": "SuperLiga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/serbia/2024-25_rs1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Dukla Banská Bystrica",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/slovakia/2024-25_sk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC DAC 1904",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/slovakia/2024-25_sk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Železiarne Podbrezová",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/slovakia/2024-25_sk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "KFC Komárno",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/slovakia/2024-25_sk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "MFK Skalica",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/slovakia/2024-25_sk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "MFK Zemplín Michalovce",
+  "country": "Slovakia",
+  "league": "Niké Liga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/slovakia/2024-25_sk1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "ND Primorje",
+  "country": "Slovenia",
+  "league": "PrvaLiga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/slovenia/2024-25_si1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "NK Bravo",
+  "country": "Slovenia",
+  "league": "PrvaLiga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/slovenia/2024-25_si1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "NK Radomlje",
+  "country": "Slovenia",
+  "league": "PrvaLiga",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/slovenia/2024-25_si1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Rayo Vallecano de Madrid",
+  "country": "Spain",
+  "league": "La Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-espana/2026-27/1-liga.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "RCD Espanyol de Barcelona",
+  "country": "Spain",
+  "league": "La Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-espana/2026-27/1-liga.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Real Racing Club de Santander",
+  "country": "Spain",
+  "league": "La Liga",
+  "season": "2026/27",
+  "tier": "top",
+  "membershipSource": "openfootball:of-espana/2026-27/1-liga.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "AIK Solna",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Ängelholms FF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Ariana FC",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "BK Häcken",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Degerfors IF",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Eskilsminne IF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Falkenbergs FF",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Rosengård 1917",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Trollhättan",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "GAIS Göteborg",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "GIF Sundsvall",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Halmstads BK",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Hässleholms IF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Helsingborgs IF",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Husqvarna FF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IF Elfsborg",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IFK Göteborg",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IFK Norrköping",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IFK Skövde",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IFK Värnamo",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IK Brage",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IK Oddevold",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "IK Sirius",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Jönköpings Södra IF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kalmar FF",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Landskrona BoIS",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Ljungskile SK",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Lunds BK",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Norrby IF",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Örebro SK",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Örgryte IS",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Oskarshamns AIK",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Östers IF",
+  "country": "Sweden",
+  "league": "Allsvenskan",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Östersunds FK",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Sandvikens IF",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Skövde AIK",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Torslanda IK",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se3s.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Trelleborgs FF",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Umeå FC",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Utsiktens BK",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Varbergs BoIS",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Västerås SK",
+  "country": "Sweden",
+  "league": "Superettan",
+  "season": "2025",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/sweden/2025_se2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Etoile Carouge FC",
+  "country": "Switzerland",
+  "league": "Challenge League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/switzerland/2024-25_ch2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Stade Nyonnais",
+  "country": "Switzerland",
+  "league": "Challenge League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/switzerland/2024-25_ch2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC Thun Berner Oberland",
+  "country": "Switzerland",
+  "league": "Challenge League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/switzerland/2024-25_ch2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Stade Lausanne-Ouchy",
+  "country": "Switzerland",
+  "league": "Challenge League",
+  "season": "2024/25",
+  "tier": "lower",
+  "membershipSource": "openfootball:of-europe/switzerland/2024-25_ch2.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Yverdon Sport FC",
+  "country": "Switzerland",
+  "league": "Swiss Super League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/switzerland/2024-25_ch1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Fatih Karagümrük",
+  "country": "Turkey",
+  "league": "Süper Lig",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/turkey/2025-26_tr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kasımpaşa SK",
+  "country": "Turkey",
+  "league": "Süper Lig",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/turkey/2025-26_tr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kayserispor",
+  "country": "Turkey",
+  "league": "Süper Lig",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/turkey/2025-26_tr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kocaelispor",
+  "country": "Turkey",
+  "league": "Süper Lig",
+  "season": "2025/26",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/turkey/2025-26_tr1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Chernomorets Odessa",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ukraine/2024-25_ua1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Dinamo Kiev",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ukraine/2024-25_ua1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FC LNZ Cherkasy",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ukraine/2024-25_ua1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "FK Obolon",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ukraine/2024-25_ua1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Inhulets Petrove",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ukraine/2024-25_ua1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kolos Kovalivka",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ukraine/2024-25_ua1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Kryvbas Kryvyi Rih",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ukraine/2024-25_ua1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Livyi Bereh",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ukraine/2024-25_ua1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "NK Veres",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ukraine/2024-25_ua1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Polissya Zhytomyr",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ukraine/2024-25_ua1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Rukh Lviv",
+  "country": "Ukraine",
+  "league": "Premier League",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/ukraine/2024-25_ua1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "New York RB",
+  "country": "United States",
+  "league": "Major League Soccer",
+  "season": "2025",
+  "tier": "top",
+  "membershipSource": "openfootball:of-world/north-america/major-league-soccer/2025_mls.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Aberystwyth Town",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Bala Town",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Barry Town United",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Briton Ferry Llansawel AFC",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Caernarfon Town",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Cardiff Metropolitan",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Connah's Quay Nomads",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Flint Town United",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Haverfordwest County",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Newtown AFC",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "Penybont FC",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ },
+ {
+  "name": "The New Saints",
+  "country": "Wales",
+  "league": "Cymru Premier",
+  "season": "2024/25",
+  "tier": "top",
+  "membershipSource": "openfootball:of-europe/wales/2024-25_wal1.txt",
+  "missing": [
+   "db-record",
+   "colours"
+  ]
+ }
+]

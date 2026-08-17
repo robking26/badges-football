@@ -1,0 +1,95 @@
+[
+ {
+  "name": "Auckland FC",
+  "country": "Australia",
+  "league": "A-League Men",
+  "season": "2024/25",
+  "options": [
+   "auckland-city-fc",
+   "west-auckland-town"
+  ]
+ },
+ {
+  "name": "FK Minsk",
+  "country": "Belarus",
+  "league": "Premier League",
+  "season": "2025",
+  "options": [
+   "dinamo-minsk",
+   "skvich-minsk"
+  ]
+ },
+ {
+  "name": "SC Corinthians Paulista",
+  "country": "Brazil",
+  "league": "Série A",
+  "season": "2026",
+  "options": [
+   "sport-club-corinthians-paulista",
+   "sport-club-corinthians-paulista-b"
+  ]
+ },
+ {
+  "name": "Sporting FC",
+  "country": "Costa Rica",
+  "league": "Primera División",
+  "season": "2024/25",
+  "options": [
+   "sporting-cp",
+   "sporting-club-de-toulon",
+   "ceara-sporting-club",
+   "sporting-gijon",
+   "defensor-sporting-club"
+  ]
+ },
+ {
+  "name": "Vejle BK",
+  "country": "Denmark",
+  "league": "Superliga",
+  "season": "2024/25",
+  "options": [
+   "vejle-boldklub",
+   "vejle-boldklub-youth"
+  ]
+ },
+ {
+  "name": "Universidad Catolica",
+  "country": "Ecuador",
+  "league": "LigaPro Serie A",
+  "season": "2025",
+  "options": [
+   "cd-universidad-catolica",
+   "cd-universidad-catolica-2"
+  ]
+ },
+ {
+  "name": "Víkingur",
+  "country": "Faroe Islands",
+  "league": "Betri Deildin",
+  "season": "2025",
+  "options": [
+   "vikingur-reykjavik",
+   "umf-vikingur-olafsvik"
+  ]
+ },
+ {
+  "name": "FK Arsenal",
+  "country": "Montenegro",
+  "league": "First League",
+  "season": "2024/25",
+  "options": [
+   "arsenal-fc",
+   "arsenal-futbol-club"
+  ]
+ },
+ {
+  "name": "BK Olympic",
+  "country": "Sweden",
+  "league": "Ettan Södra",
+  "season": "2025",
+  "options": [
+   "olympic-real-de-bangui",
+   "rushall-olympic"
+  ]
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "id": 1081,
+  "name": "AFC Wimbledon",
+  "keptAs": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "wouldBe": {
+   "lg": "League One",
+   "c": "England"
+  },
+  "reason": "another club already exists as this name+country (likely duplicate record — merge manually)",
+  "season": "2025/26"
+ },
+ {
+  "id": 1829,
+  "name": "Real Sociedad B",
+  "keptAs": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "wouldBe": {
+   "lg": "Segunda División",
+   "c": "Spain"
+  },
+  "reason": "another club already exists as this name+country (likely duplicate record — merge manually)",
+  "season": "2025/26"
+ }
+]
