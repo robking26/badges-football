@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Integration guide — badges.football</title>
+<meta name="description" content="Step-by-step guide to replace your team images with the badges.football API, keyed by the team IDs you already use.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z' fill='%230F6B41' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{ --bg:#f5f6f8; --bg2:#fff; --bg3:#eef1f4; --line:#e4e7ec; --line2:#d3d8df; --tx:#121417; --tx2:#5b6472; --tx3:#8a93a0; --grn:#0F6B41; --grn2:#0c5836; --acc:#1d64d8; --code:#0d1117; --r:14px; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--tx); font-family:'Roboto',system-ui,-apple-system,Segoe UI,sans-serif; font-size:14.5px; line-height:1.6; }
+  code,.mono{ font-family:'Roboto Mono',ui-monospace,Menlo,monospace; }
+  a{ color:var(--acc); text-decoration:none; } a:hover{ text-decoration:underline; }
+  .wrap{ max-width:840px; margin:0 auto; padding:0 18px; }
+  header.top{ border-bottom:1px solid var(--line); background:var(--bg2); position:sticky; top:0; z-index:10; }
+  .top-in{ display:flex; align-items:center; gap:10px; height:58px; }
+  .brand{ display:flex; align-items:center; gap:9px; font-weight:700; font-size:17px; }
+  .brand .dot{ width:26px; height:26px; border-radius:7px; background:linear-gradient(135deg,var(--grn),var(--grn2)); display:flex; align-items:center; justify-content:center; }
+  .spacer{ flex:1; }
+  .navlink{ font-size:13px; color:var(--tx2); font-weight:600; }
+  h1{ font-size:28px; font-weight:700; margin:26px 0 6px; letter-spacing:-.01em; }
+  .lead{ color:var(--tx2); margin:0 0 22px; }
+  .keybar{ position:sticky; top:58px; z-index:9; background:var(--bg3); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:26px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .keybar label{ font-size:12px; font-weight:600; color:var(--tx2); }
+  .keybar input{ flex:1; min-width:200px; font-family:'Roboto Mono',monospace; font-size:13px; color:var(--tx); background:var(--bg2); border:1px solid var(--line2); border-radius:8px; padding:8px 11px; }
+  .keybar .prev{ display:flex; align-items:center; gap:8px; font-size:12px; color:var(--tx3); }
+  .keybar .prev img{ width:28px; height:28px; border-radius:5px; }
+  .step{ display:flex; gap:14px; margin-bottom:26px; }
+  .num{ flex:none; width:30px; height:30px; border-radius:50%; background:var(--grn); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; font-size:14px; }
+  .step .body{ flex:1; min-width:0; }
+  .step h2{ font-size:18px; font-weight:700; margin:3px 0 8px; }
+  .step p{ margin:0 0 12px; color:var(--tx2); }
+  .codewrap{ position:relative; margin:0 0 12px; }
+  pre{ margin:0; background:var(--code); color:#e6edf3; border-radius:10px; padding:14px 15px; overflow-x:auto; font-family:'Roboto Mono',monospace; font-size:12.5px; line-height:1.65; }
+  pre .k{ color:#7ee787; } pre .s{ color:#a5d6ff; } pre .c{ color:#8b949e; } pre .p{ color:#ffa657; }
+  .copy{ position:absolute; top:8px; right:8px; font:inherit; font-size:11px; font-weight:600; cursor:pointer; border:1px solid #30363d; background:#21262d; color:#c9d1d9; border-radius:6px; padding:4px 9px; }
+  .copy:hover{ border-color:#8b949e; }
+  .note{ background:var(--bg3); border-left:3px solid var(--grn); border-radius:0 8px 8px 0; padding:10px 13px; font-size:13px; color:var(--tx2); margin:0 0 12px; }
+  .tag{ display:inline-block; font-size:11px; font-weight:600; color:var(--tx3); border:1px solid var(--line2); border-radius:999px; padding:2px 8px; margin-left:6px; }
+  table{ width:100%; border-collapse:collapse; margin:0 0 12px; font-size:13px; }
+  th,td{ text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); } th{ color:var(--tx3); font-size:12px; }
+  footer{ border-top:1px solid var(--line); margin-top:20px; padding:22px 0 50px; color:var(--tx3); font-size:13px; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><span class="dot"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#fff"/></svg></span> badges.football</a>
+    <span class="spacer"></span>
+    <a class="navlink" href="coverage.html">Coverage check</a> &nbsp;
+    <a class="navlink" href="demo.html">Live demo</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <h1>Integration guide</h1>
+  <p class="lead">Replace your team images with Badges in a few steps — keyed by the team IDs you already use, so you don't re-key anything. Every asset is an SVG that scales to any size.</p>
+
+  <div class="keybar">
+    <label for="key">Your API key</label>
+    <input id="key" value="demo" spellcheck="false">
+    <span class="prev"><img id="prev-img" src="/v1/badge?slug=arsenal-fc&key=demo&size=28" alt=""> live preview</span>
+  </div>
+
+  <div class="step">
+    <div class="num">1</div>
+    <div class="body">
+      <h2>Get your API key</h2>
+      <p>Each customer gets their own key (its own plan, rate limit and quota). Use <code>demo</code> to try things now; swap in your key above and every snippet below updates. Check your plan &amp; remaining quota:</p>
+      <div class="codewrap"><pre data-snip="account"></pre><button class="copy">Copy</button></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">2</div>
+    <div class="body">
+      <h2>Try one team <span class="tag">no setup</span></h2>
+      <p>If you already know a team's Badges slug, request its crest as an <code>&lt;img&gt;</code>. Find slugs with <code>/v1/clubs?q=</code>.</p>
+      <div class="codewrap"><pre data-snip="img"></pre><button class="copy">Copy</button></div>
+      <div class="note">Not sure which teams are covered? Run your list through the <a href="coverage.html">coverage check</a> first.</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">3</div>
+    <div class="body">
+      <h2>Link your data <span class="tag">the seamless bit</span></h2>
+      <p>So you can render by <em>your own</em> team IDs, upload your team dictionary once — from the <a href="library.html">library's <b>Connect data</b> panel</a>, or via the API. Provider can be <code>opta</code>, <code>genius</code>, <code>sportradar</code>, or your own label like <code>internal</code>.</p>
+      <div class="codewrap"><pre data-snip="import"></pre><button class="copy">Copy</button></div>
+      <p>You get a match report (matched / unmatched / ambiguous). It's live immediately — no redeploy.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">4</div>
+    <div class="body">
+      <h2>Swap your image source</h2>
+      <p>Wherever you render a team image today, point it at the API using the ID you already hold. It's a one-line change.</p>
+      <div class="codewrap"><pre data-snip="swap"></pre><button class="copy">Copy</button></div>
+      <p>React / JSX:</p>
+      <div class="codewrap"><pre data-snip="react"></pre><button class="copy">Copy</button></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">5</div>
+    <div class="body">
+      <h2>Keep your assets where you have them <span class="tag">fallback</span></h2>
+      <p>Don't rip anything out — use Badges only where you have a gap, so users never see an empty crest.</p>
+      <div class="codewrap"><pre data-snip="fallback"></pre><button class="copy">Copy</button></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">6</div>
+    <div class="body">
+      <h2>Resolve in bulk &amp; cache</h2>
+      <p>Map your whole catalogue in one call, store the result, and serve from your own CDN. The <code>unmatched</code> list tells you exactly where to keep your existing asset.</p>
+      <div class="codewrap"><pre data-snip="bulk"></pre><button class="copy">Copy</button></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">7</div>
+    <div class="body">
+      <h2>Sizes, theming &amp; limits</h2>
+      <p>SVG scales losslessly — set <code>&amp;size=</code> (8–1024). Need team colours for your own UI? <code>/v1/club/{slug}</code> returns them. Responses carry <code>X-RateLimit-*</code> headers; over-limit returns <code>429</code>.</p>
+      <table>
+        <tr><th>Endpoint</th><th>Use</th></tr>
+        <tr><td class="mono">/v1/badge?slug=…</td><td>crest by slug</td></tr>
+        <tr><td class="mono">/v1/badge?provider=…&amp;team_id=…</td><td>crest by your provider ID</td></tr>
+        <tr><td class="mono">/v1/teams/resolve</td><td>canonical record (id, colours, asset URLs)</td></tr>
+        <tr><td class="mono">/v1/clubs?q=…</td><td>search for slugs</td></tr>
+        <tr><td class="mono">/v1/account</td><td>your plan &amp; remaining quota</td></tr>
+      </table>
+      <div class="note">Badges are independently created identifiers, not official club crests — great as your standalone identity or as the fallback beneath licensed artwork.</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">Full API reference: <a href="/v1">/v1</a> · <a href="coverage.html">Coverage check</a> · <a href="demo.html">Live demo</a> · <a href="index.html#top">Talk to us</a></div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s);};
+  var BASE='https://badges.football';
+  function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+  var SNIPPETS = {
+    account: function(k){ return 'curl "'+BASE+'/v1/account?key='+k+'"'; },
+    img: function(k){ return '<img src="'+BASE+'/v1/badge?slug=arsenal-fc&key='+k+'&size=48"\n     alt="Arsenal" width="48" height="48">'; },
+    import: function(k){ return 'curl -X POST "'+BASE+'/v1/mappings/import" \\\n  -H "x-api-key: '+k+'" -H "Content-Type: application/json" \\\n  -d \'{\n        "provider": "opta",\n        "rows": [\n          { "id": "1024", "name": "Manchester City", "country": "England" },\n          { "id": "2087", "name": "Blackburn Rovers", "country": "England" }\n        ]\n      }\''; },
+    swap: function(k){ return '// before — your existing team image\n<img src={teamImg(team.optaId)} />\n\n// after — Badges, keyed by the SAME id\n<img src={`'+BASE+'/v1/badge?provider=opta&team_id=${team.optaId}&key='+k+'&size=48`} />'; },
+    react: function(k){ return 'function TeamBadge({ providerId, size = 48 }) {\n  return (\n    <img\n      width={size} height={size}\n      alt=""\n      src={`'+BASE+'/v1/badge?provider=opta&team_id=${providerId}&key='+k+'&size=${size}`}\n    />\n  );\n}'; },
+    fallback: function(k){ return 'const src =\n  licensedAssets[team.id]                       // keep what you already have\n  ?? `'+BASE+'/v1/badge?provider=opta&team_id=${team.optaId}&key='+k+'&size=48`;'; },
+    bulk: function(k){ return 'const ids = teams.map(t => t.optaId).join(",");\nconst r = await fetch(\n  `'+BASE+'/v1/teams/resolve?provider=opta&team_ids=${ids}&key='+k+'`\n);\nconst { results, unmatched } = await r.json();\n// results[i].assets.svg  -> cache these; unmatched[] -> keep your own asset'; }
+  };
+
+  function highlight(code){
+    // light, safe highlighting on already-escaped text
+    return code
+      .replace(/(&quot;[^&]*?&quot;|"[^"]*"|`[^`]*`|'[^']*')/g, '<span class="s">$1</span>')
+      .replace(/(\/\/[^\n]*)/g, '<span class="c">$1</span>')
+      .replace(/\b(curl|const|function|return|await)\b/g, '<span class="k">$1</span>');
+  }
+  function render(){
+    var k = ($('#key').value || 'demo').trim() || 'demo';
+    document.querySelectorAll('pre[data-snip]').forEach(function(pre){
+      var raw = SNIPPETS[pre.getAttribute('data-snip')](k);
+      pre.setAttribute('data-raw', raw);
+      pre.innerHTML = highlight(esc(raw));
+    });
+    $('#prev-img').src = '/v1/badge?slug=arsenal-fc&key=' + encodeURIComponent(k) + '&size=28';
+  }
+  $('#key').addEventListener('input', render);
+
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pre = btn.previousElementSibling;
+      try{ navigator.clipboard.writeText(pre.getAttribute('data-raw')||pre.textContent); btn.textContent='Copied'; setTimeout(function(){ btn.textContent='Copy'; },1400); }catch(e){}
+    });
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

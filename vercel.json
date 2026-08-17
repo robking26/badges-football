@@ -12,6 +12,7 @@
     { "source": "/v1/badge/:slug", "destination": "/api/main?ep=badge&slug=:slug" },
     { "source": "/v1/club/:slug", "destination": "/api/main?ep=club&slug=:slug" },
     { "source": "/v1/teams/resolve", "destination": "/api/main?ep=teams-resolve" },
+    { "source": "/v1/coverage", "destination": "/api/main?ep=coverage" },
     { "source": "/v1/mappings", "destination": "/api/main?ep=mappings" },
     { "source": "/v1/mappings/import", "destination": "/api/main?ep=mappings-import" },
     { "source": "/v1/admin/login", "destination": "/api/main?ep=admin-login" },

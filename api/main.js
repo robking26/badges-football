@@ -15,6 +15,7 @@ const clubSlug       = require('../lib/routes/club-slug.js');
 const teamsResolve   = require('../lib/routes/teams-resolve.js');
 const mappingsImport = require('../lib/routes/mappings-import.js');
 const mappingsIndex  = require('../lib/routes/mappings-index.js');
+const coverage       = require('../lib/routes/coverage.js');
 const adminLogin     = require('../lib/routes/admin-login.js');
 const adminAccounts  = require('../lib/routes/admin-accounts.js');
 const adminUsage     = require('../lib/routes/admin-usage.js');
@@ -34,6 +35,7 @@ module.exports = (req, res) => {
     case 'badge':           return hasSlug ? badgeSlug(req, res) : badge(req, res);
     case 'club':            return clubSlug(req, res);
     case 'teams-resolve':   return teamsResolve(req, res);
+    case 'coverage':        return coverage(req, res);
     case 'mappings':        return mappingsIndex(req, res);
     case 'mappings-import': return mappingsImport(req, res);
     case 'admin-login':     return adminLogin(req, res);

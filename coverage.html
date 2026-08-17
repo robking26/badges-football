@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coverage check — badges.football</title>
+<meta name="description" content="Paste your team list and see how much of it maps to a Badges asset, plus the exact teams not yet covered.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z' fill='%230F6B41' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{ --bg:#f5f6f8; --bg2:#fff; --bg3:#eef1f4; --line:#e4e7ec; --line2:#d3d8df; --tx:#121417; --tx2:#5b6472; --tx3:#8a93a0; --grn:#0F6B41; --grn2:#0c5836; --acc:#1d64d8; --amber:#8A6412; --red:#c02636; --r:14px; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--tx); font-family:'Roboto',system-ui,-apple-system,Segoe UI,sans-serif; font-size:14px; line-height:1.55; }
+  code,.mono{ font-family:'Roboto Mono',ui-monospace,Menlo,monospace; }
+  a{ color:var(--acc); text-decoration:none; }
+  .wrap{ max-width:920px; margin:0 auto; padding:0 18px; }
+  header.top{ border-bottom:1px solid var(--line); background:var(--bg2); }
+  .top-in{ display:flex; align-items:center; gap:10px; height:58px; }
+  .brand{ display:flex; align-items:center; gap:9px; font-weight:700; font-size:17px; }
+  .brand .dot{ width:26px; height:26px; border-radius:7px; background:linear-gradient(135deg,var(--grn),var(--grn2)); display:flex; align-items:center; justify-content:center; }
+  .spacer{ flex:1; }
+  .navlink{ font-size:13px; color:var(--tx2); font-weight:600; }
+  h1{ font-size:26px; font-weight:700; margin:26px 0 6px; letter-spacing:-.01em; }
+  .lead{ color:var(--tx2); margin:0 0 20px; max-width:640px; }
+  .panel{ background:var(--bg2); border:1px solid var(--line); border-radius:var(--r); padding:18px; margin-bottom:18px; }
+  label{ display:block; font-size:12px; font-weight:600; color:var(--tx3); margin-bottom:6px; }
+  textarea{ width:100%; min-height:150px; font-family:'Roboto Mono',monospace; font-size:12.5px; color:var(--tx); background:var(--bg); border:1px solid var(--line2); border-radius:10px; padding:12px; outline:none; resize:vertical; }
+  textarea:focus{ border-color:var(--grn); box-shadow:0 0 0 1px var(--grn); }
+  .row{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:12px; }
+  .btn{ font:inherit; font-size:14px; font-weight:600; cursor:pointer; border:1px solid var(--line2); background:var(--bg3); color:var(--tx); border-radius:9px; padding:10px 16px; }
+  .btn.g{ background:var(--grn); border-color:var(--grn); color:#fff; }
+  .btn:disabled{ opacity:.6; cursor:default; }
+  .hint{ font-size:12px; color:var(--tx3); }
+  .err{ display:none; color:var(--red); font-size:13px; margin-top:10px; } .err.show{ display:block; }
+
+  /* results */
+  #results{ display:none; }
+  #results.show{ display:block; }
+  .summary{ display:flex; gap:22px; align-items:center; flex-wrap:wrap; }
+  .ring{ width:132px; height:132px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex:none;
+    background:conic-gradient(var(--grn) calc(var(--p,0)*1%), var(--bg3) 0); }
+  .ring .inner{ width:104px; height:104px; border-radius:50%; background:var(--bg2); display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  .ring .pct{ font-size:28px; font-weight:700; } .ring .cap{ font-size:11px; color:var(--tx3); }
+  .stats{ display:flex; gap:26px; flex-wrap:wrap; }
+  .stat .n{ font-size:22px; font-weight:700; } .stat .l{ font-size:12px; color:var(--tx3); }
+  .stat.matched .n{ color:var(--grn); } .stat.amb .n{ color:var(--amber); } .stat.unm .n{ color:var(--red); }
+  .subh{ font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:.03em; color:var(--tx2); margin:22px 0 10px; }
+  .chips{ display:flex; flex-wrap:wrap; gap:8px; }
+  .mchip{ display:flex; align-items:center; gap:7px; background:var(--bg3); border:1px solid var(--line); border-radius:999px; padding:4px 11px 4px 5px; font-size:12.5px; }
+  .mchip img{ width:22px; height:22px; border-radius:4px; }
+  .listbox{ max-height:260px; overflow:auto; background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-family:'Roboto Mono',monospace; font-size:12.5px; color:var(--tx2); }
+  .listbox div{ padding:2px 0; }
+  .cta{ margin-top:22px; padding:16px; background:var(--bg3); border:1px solid var(--line); border-radius:12px; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><span class="dot"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#fff"/></svg></span> badges.football</a>
+    <span class="spacer"></span>
+    <a class="navlink" href="integrate.html">Integration guide</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <h1>Coverage check</h1>
+  <p class="lead">Paste your team list — names, one per line, or a CSV with a <code>name</code> column (optionally <code>country</code>, <code>league</code> to disambiguate). We'll show how many map to a Badges asset and list exactly which teams aren't covered yet. Nothing is stored.</p>
+
+  <div class="panel">
+    <label for="inp">Your teams</label>
+    <textarea id="inp" spellcheck="false" placeholder="Manchester City
+Blackburn Rovers
+Real Madrid
+…or paste CSV:
+name,country,league
+Arsenal FC,England,Premier League"></textarea>
+    <div class="row">
+      <button class="btn g" id="go">Check coverage</button>
+      <button class="btn" id="sample">Load sample</button>
+      <span class="hint" id="count"></span>
+    </div>
+    <p class="err" id="err"></p>
+  </div>
+
+  <div class="panel" id="results">
+    <div class="summary">
+      <div class="ring" id="ring"><div class="inner"><span class="pct" id="pct">0%</span><span class="cap">covered</span></div></div>
+      <div class="stats">
+        <div class="stat"><div class="n" id="s-total">0</div><div class="l">teams checked</div></div>
+        <div class="stat matched"><div class="n" id="s-matched">0</div><div class="l">matched</div></div>
+        <div class="stat amb"><div class="n" id="s-amb">0</div><div class="l">ambiguous</div></div>
+        <div class="stat unm"><div class="n" id="s-unm">0</div><div class="l">not covered</div></div>
+      </div>
+    </div>
+
+    <div id="matched-wrap">
+      <div class="subh">Matched examples</div>
+      <div class="chips" id="matched-chips"></div>
+    </div>
+
+    <div id="amb-wrap">
+      <div class="subh">Ambiguous — add country/league to resolve</div>
+      <div class="listbox" id="amb-list"></div>
+    </div>
+
+    <div id="unm-wrap">
+      <div class="subh">Not covered <button class="btn" id="dl" style="float:right;padding:5px 11px;font-size:12px;">Download CSV</button></div>
+      <div class="listbox" id="unm-list"></div>
+    </div>
+
+    <div class="cta">
+      <b>Want these live in your product?</b> Matched teams work today via the API keyed by your own IDs. See the <a href="integrate.html">integration guide</a>, or <a href="index.html#top">talk to us</a> about covering the gaps.
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s);};
+  var LAST=null;
+
+  $('#sample').addEventListener('click', function(){
+    $('#inp').value = ['Manchester City','Arsenal FC','Real Madrid','FC Barcelona','Inter Milan','Juventus','Bayern Munich','Blackburn Rovers','Celtic','Rangers','Wrexham AFC','Some Tiny Non-League Club','FC Made Up United'].join('\n');
+  });
+
+  $('#go').addEventListener('click', function(){
+    var text=$('#inp').value.trim();
+    var err=$('#err'); err.classList.remove('show');
+    if(!text){ err.textContent='Paste a team list first.'; err.classList.add('show'); return; }
+    var btn=$('#go'); btn.disabled=true; btn.textContent='Checking…';
+    fetch('/v1/coverage', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ csv: text }) })
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok,j:j}; }); })
+      .then(function(res){
+        if(!res.ok){ err.textContent=(res.j&&res.j.message)||'Check failed.'; err.classList.add('show'); return; }
+        render(res.j);
+      })
+      .catch(function(){ err.textContent='Request failed — try again.'; err.classList.add('show'); })
+      .then(function(){ btn.disabled=false; btn.textContent='Check coverage'; });
+  });
+
+  function esc(s){ return String(s).replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function render(j){
+    LAST=j;
+    $('#results').classList.add('show');
+    var ring=$('#ring'); ring.style.setProperty('--p', j.coverage_pct);
+    $('#pct').textContent = j.coverage_pct + '%';
+    $('#s-total').textContent = j.total.toLocaleString();
+    $('#s-matched').textContent = j.matched.toLocaleString();
+    $('#s-amb').textContent = j.ambiguous.toLocaleString();
+    $('#s-unm').textContent = j.unmatched.toLocaleString();
+
+    // matched chips with live badges
+    $('#matched-wrap').style.display = j.matched_sample.length ? '' : 'none';
+    $('#matched-chips').innerHTML = j.matched_sample.map(function(m){
+      return '<span class="mchip"><img src="/v1/badge?slug='+encodeURIComponent(m.badges_id)+'&key=demo&size=32" alt=""><span>'+esc(m.team)+'</span></span>';
+    }).join('');
+
+    // ambiguous
+    $('#amb-wrap').style.display = j.ambiguous ? '' : 'none';
+    $('#amb-list').innerHTML = (j.ambiguous_sample||[]).map(function(a){ return '<div>'+esc(a.name)+' → '+esc(a.options.join(', '))+'</div>'; }).join('') || '<div>—</div>';
+
+    // unmatched
+    $('#unm-wrap').style.display = j.unmatched ? '' : 'none';
+    var list=(j.unmatched_list||[]).map(function(n){ return '<div>'+esc(n)+'</div>'; }).join('');
+    if(j.unmatched_truncated) list += '<div style="color:var(--tx3)">…and more</div>';
+    $('#unm-list').innerHTML = list || '<div>—</div>';
+    $('#results').scrollIntoView({ behavior:'smooth', block:'start' });
+  }
+
+  $('#dl').addEventListener('click', function(){
+    if(!LAST) return;
+    var csv = 'unmatched_team\n' + (LAST.unmatched_list||[]).map(function(n){ return /[",\n]/.test(n)?('"'+n.replace(/"/g,'""')+'"'):n; }).join('\n') + '\n';
+    var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'})); a.download='badges-unmatched.csv';
+    document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },100);
+  });
+
+  $('#inp').addEventListener('input', function(){
+    var n=$('#inp').value.split('\n').filter(function(l){return l.trim();}).length;
+    $('#count').textContent = n ? (n+' lines') : '';
+  });
+})();
+</script>
+</body>
+</html>
