@@ -104,7 +104,7 @@ their account — the same key powers the API. One credential, all three surface
 ### Create an account
 
 ```bash
-node scripts/gen-account.js --email buyer@acme.com --label "Acme Sportsbook" --plan integration
+node scripts/gen-account.js --email buyer@acme.com --label "Acme Sportsbook"
 ```
 
 This prints:
@@ -130,11 +130,12 @@ Instead of the CLI, you can create and manage client accounts from a web UI at
 
 1. Set **`FBA_ADMIN_PASSWORD`** in Vercel (and optionally `FBA_ADMIN_SECRET`);
    redeploy. Sign in at `/admin.html` with that password.
-2. **Create account** — enter email, company and plan. The UI shows the
-   generated password and API key to copy and send to the client.
-3. **Manage** — change a client's plan, activate/deactivate (deactivating
-   instantly revokes their key across API, library and plugin), reset their
-   password, copy their key, or delete the account.
+2. **Create account** — enter the client's email and company. The UI shows the
+   generated password and API key to copy and send to the client (all clients
+   are on the single **Standard** plan for now).
+3. **Manage** — activate/deactivate (deactivating instantly revokes their key
+   across API, library and plugin), reset their password, copy their key, or
+   delete the account.
 4. **Usage** — the admin's Usage panel shows each client's requests today vs
    their quota, remaining quota, period total, average/day and a 7/14/30-day
    trend sparkline (busiest first). Click **Providers** on a row for a
@@ -162,7 +163,7 @@ If a customer only needs the API (no library/plugin login), mint a bare key
 instead and add it to `FBA_KEYS_JSON`:
 
 ```bash
-node scripts/gen-key.js --label "Acme" --owner acme --plan integration
+node scripts/gen-key.js --label "Acme" --owner acme
 ```
 
 Full API details in [`API.md`](../API.md).

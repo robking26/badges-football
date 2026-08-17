@@ -44,10 +44,8 @@ Plans set default limits; a key can override `rpm`/`daily` individually
 
 | Plan | Requests/min | Requests/day |
 |---|---|---|
-| `demo` | 300 | 10,000 |
-| `coverage` | 120 | 50,000 |
-| `integration` | 600 | 500,000 |
-| `scale` | 2,000 | unlimited |
+| `demo` (public) | 300 | 10,000 |
+| `standard` (clients) | 3,000 | unlimited |
 
 Every response carries rate-limit headers:
 
@@ -71,7 +69,7 @@ revoking it cuts off all three.
 
 ```
 POST /v1/login   { "email": "buyer@acme.com", "password": "…" }
-->  { "ok": true, "email": "buyer@acme.com", "key": "bf_live_…", "plan": "integration", "label": "Acme Sportsbook" }
+->  { "ok": true, "email": "buyer@acme.com", "key": "bf_live_…", "plan": "standard", "label": "Acme Sportsbook" }
 ```
 
 Wrong credentials return `401`; too many attempts return `429`.
@@ -79,10 +77,10 @@ Wrong credentials return `401`; too many attempts return `429`.
 ### Issuing & revoking keys (operators)
 
 - Create a client account (email/password + key): `node scripts/gen-account.js
-  --email buyer@acme.com --label "Acme" --plan integration` — prints the
+  --email buyer@acme.com --label "Acme"` — prints the
   credentials and an `FBA_ACCOUNTS_JSON` entry. This also provisions the key.
-- API-only key (no login): `node scripts/gen-key.js --label "Acme" --plan
-  integration` — add to `FBA_KEYS_JSON`.
+- API-only key (no login): `node scripts/gen-key.js --label "Acme"` — add to
+  `FBA_KEYS_JSON`.
 - Revoke by removing the entry or setting `"active": false`.
 - Set `UPSTASH_REDIS_REST_URL` + `UPSTASH_REDIS_REST_TOKEN` to enforce limits
   and count usage globally across serverless instances (see `.env.example`).

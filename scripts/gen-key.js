@@ -2,10 +2,10 @@
 /* Mint a per-customer API key and print an FBA_KEYS_JSON snippet.
 
    Usage:
-     node scripts/gen-key.js --label "Acme Sportsbook" --owner acme --plan integration
+     node scripts/gen-key.js --label "Acme Sportsbook" --owner acme
      node scripts/gen-key.js -l "Acme" -o acme -p scale --rpm 3000 --daily 0
 
-   Plans: demo | coverage | integration | scale | internal
+   Plans: demo | standard  (default: standard; clients use standard)
    Add the printed entry to the FBA_KEYS_JSON env var in the Vercel project
    (merge with any existing keys). Revoke by removing it or setting "active":false. */
 
@@ -19,11 +19,11 @@ function arg(names, def) {
   return def;
 }
 
-const PLANS = { demo: 1, coverage: 1, integration: 1, scale: 1, internal: 1 };
+const PLANS = { demo: 1, standard: 1 };
 
 const label = arg(['--label', '-l'], 'API key');
 const owner = arg(['--owner', '-o'], (label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '') || 'customer'));
-const plan = arg(['--plan', '-p'], 'coverage');
+const plan = arg(['--plan', '-p'], 'standard');
 if (!PLANS[plan]) { console.error('Unknown plan "' + plan + '". Use: ' + Object.keys(PLANS).join(', ')); process.exit(1); }
 
 const rpm = arg(['--rpm'], null);

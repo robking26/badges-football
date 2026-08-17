@@ -2,10 +2,10 @@
 /* Create a client account (email + password) and its assigned API key.
 
    Usage:
-     node scripts/gen-account.js --email buyer@acme.com --label "Acme Sportsbook" --plan integration
+     node scripts/gen-account.js --email buyer@acme.com --label "Acme Sportsbook"
      node scripts/gen-account.js -e buyer@acme.com -l "Acme" -p scale --password "chosen-pass"
 
-   Plans: demo | coverage | integration | scale | internal
+   Plans: demo | standard  (default: standard; clients use standard)
    Prints the credentials to give the client and the FBA_ACCOUNTS_JSON entry to
    add in Vercel. The account carries its own API key, so adding it also
    provisions API access — no separate FBA_KEYS_JSON entry needed. */
@@ -18,12 +18,12 @@ function arg(names, def) {
   return def;
 }
 
-const PLANS = { demo: 1, coverage: 1, integration: 1, scale: 1, internal: 1 };
+const PLANS = { demo: 1, standard: 1 };
 
 const email = String(arg(['--email', '-e'], '')).trim().toLowerCase();
 if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { console.error('A valid --email is required.'); process.exit(1); }
 const label = arg(['--label', '-l'], email);
-const plan = arg(['--plan', '-p'], 'coverage');
+const plan = arg(['--plan', '-p'], 'standard');
 if (!PLANS[plan]) { console.error('Unknown plan "' + plan + '". Use: ' + Object.keys(PLANS).join(', ')); process.exit(1); }
 const owner = arg(['--owner', '-o'], (label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '') || email.split('@')[0]));
 

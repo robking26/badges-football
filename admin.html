@@ -108,15 +108,6 @@
         <div class="row">
           <div class="f"><label for="c-email">Client email</label><input id="c-email" type="email" placeholder="buyer@company.com" required></div>
           <div class="f"><label for="c-label">Company / label</label><input id="c-label" type="text" placeholder="Acme Sportsbook"></div>
-          <div class="f"><label for="c-plan">Plan</label>
-            <select id="c-plan">
-              <option value="coverage">Coverage</option>
-              <option value="integration" selected>Integration</option>
-              <option value="scale">Scale</option>
-              <option value="demo">Demo</option>
-              <option value="internal">Internal</option>
-            </select>
-          </div>
           <div class="f" style="flex:0 0 auto;"><label>&nbsp;</label><button type="submit" class="btn" id="create-btn">Create account</button></div>
         </div>
         <p id="create-error" class="err"></p>
@@ -173,7 +164,7 @@
   var TOKEN = null;
   try{ TOKEN = sessionStorage.getItem('fba_admin_token'); }catch(e){}
 
-  var PLAN_NAMES = { demo:'Demo', coverage:'Coverage', integration:'Integration', scale:'Scale', internal:'Internal' };
+  var PLAN_NAMES = { demo:'Demo', standard:'Standard' };
 
   function toast(msg){ var t=$('#toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toast._t); toast._t=setTimeout(function(){ t.classList.remove('show'); }, 1600); }
   function mask(k){ if(!k) return '—'; return k.length>14 ? k.slice(0,10)+'…'+k.slice(-4) : k; }
@@ -234,10 +225,7 @@
     list.forEach(function(a){
       var tr=document.createElement('tr');
       var isEnv = a.source==='env';
-      var planCell = isEnv
-        ? '<span class="pill">'+(PLAN_NAMES[a.plan]||a.plan||'—')+'</span>'
-        : '<select data-email="'+a.email+'" class="plan-sel" style="padding:6px 8px;font-size:12px;width:auto;">'+
-            ['coverage','integration','scale','demo','internal'].map(function(p){ return '<option value="'+p+'"'+(p===a.plan?' selected':'')+'>'+PLAN_NAMES[p]+'</option>'; }).join('')+'</select>';
+      var planCell = '<span class="pill">'+(PLAN_NAMES[a.plan]||a.plan||'—')+'</span>';
       var statusCell = isEnv
         ? '<span class="pill env">env</span>'
         : '<span class="pill '+(a.active?'on':'off')+'">'+(a.active?'active':'inactive')+'</span>';
@@ -361,11 +349,11 @@
     e.preventDefault();
     var err=$('#create-error'); err.classList.remove('show');
     var btn=$('#create-btn'); btn.disabled=true; btn.textContent='Creating…';
-    var payload={ email: $('#c-email').value.trim().toLowerCase(), label: $('#c-label').value.trim(), plan: $('#c-plan').value };
+    var payload={ email: $('#c-email').value.trim().toLowerCase(), label: $('#c-label').value.trim(), plan: 'standard' };
     api('POST', payload).then(function(res){
       if(!res.ok){ err.textContent=res.j.message||'Could not create account.'; err.classList.add('show'); return; }
       showResult(res.j);
-      $('#create-form').reset(); $('#c-plan').value='integration';
+      $('#create-form').reset();
       load();
     }).catch(function(){ err.textContent='Request failed.'; err.classList.add('show'); })
       .then(function(){ btn.disabled=false; btn.textContent='Create account'; });
@@ -392,10 +380,6 @@
     if(act==='toggle'){ var to = b.getAttribute('data-active')==='1' ? false : true; api('PATCH',{email:email,active:to}).then(function(r){ toast(r.ok?'Updated':(r.j.message||'Failed')); load(); }); return; }
     if(act==='resetpw'){ if(!confirm('Reset password for '+email+'?')) return; api('PATCH',{email:email,resetPassword:true}).then(function(r){ if(r.ok){ prompt('New password for '+email+' (copy & share):', r.j.password); } else toast(r.j.message||'Failed'); }); return; }
     if(act==='delete'){ if(!confirm('Delete account '+email+'? This revokes their key.')) return; api('DELETE',{email:email}).then(function(r){ toast(r.ok?'Deleted':(r.j.message||'Failed')); load(); }); return; }
-  });
-  document.addEventListener('change', function(e){
-    var sel=e.target.closest('.plan-sel'); if(!sel) return;
-    api('PATCH',{ email: sel.getAttribute('data-email'), plan: sel.value }).then(function(r){ toast(r.ok?'Plan updated':(r.j.message||'Failed')); });
   });
   document.addEventListener('click', function(e){
     var c=e.target.closest('[data-copy]'); if(!c) return; copy(c.getAttribute('data-copy'));
