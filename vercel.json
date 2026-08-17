@@ -10,6 +10,7 @@
     { "source": "/v1/login", "destination": "/api/login" },
     { "source": "/v1/admin/login", "destination": "/api/admin/login" },
     { "source": "/v1/admin/accounts", "destination": "/api/admin/accounts" },
+    { "source": "/v1/admin/usage", "destination": "/api/admin/usage" },
     { "source": "/v1/teams/resolve", "destination": "/api/teams/resolve" },
     { "source": "/v1/badge", "destination": "/api/badge" },
     { "source": "/v1/club/:slug", "destination": "/api/club/:slug" },

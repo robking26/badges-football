@@ -136,6 +136,30 @@
         </table>
       </div>
     </div>
+
+    <!-- usage -->
+    <div class="panel">
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+        <h2 style="margin:0;">Usage</h2>
+        <span id="usage-summary" class="muted" style="font-size:13px;"></span>
+        <span class="spacer" style="flex:1;"></span>
+        <label for="usage-days" style="margin:0;">Window</label>
+        <select id="usage-days" style="width:auto;padding:6px 8px;font-size:13px;">
+          <option value="7" selected>Last 7 days</option>
+          <option value="14">Last 14 days</option>
+          <option value="30">Last 30 days</option>
+        </select>
+      </div>
+      <div id="usage-note" class="banner warn hidden" style="margin-bottom:12px;"></div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr>
+            <th>Client</th><th>Plan</th><th>Today</th><th class="hide-sm">Remaining</th><th>Total</th><th class="hide-sm">Avg/day</th><th>Trend</th>
+          </tr></thead>
+          <tbody id="usage-rows"><tr><td colspan="7" class="muted">Loading…</td></tr></tbody>
+        </table>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -163,7 +187,8 @@
   }
 
   /* ---- login ---- */
-  function showApp(){ $('#login').classList.add('hidden'); $('#app').classList.remove('hidden'); load(); }
+  function showApp(){ $('#login').classList.add('hidden'); $('#app').classList.remove('hidden'); load(); loadUsage(); }
+  function refreshAll(){ load(); loadUsage(); }
   function showLogin(){ $('#app').classList.add('hidden'); $('#login').classList.remove('hidden'); setTimeout(function(){ $('#admin-pw').focus(); }, 50); }
   function signout(){ TOKEN=null; try{ sessionStorage.removeItem('fba_admin_token'); }catch(e){} showLogin(); }
 
@@ -181,7 +206,8 @@
       .then(function(){ btn.disabled=false; btn.textContent='Sign in'; });
   });
   $('#admin-signout').addEventListener('click', signout);
-  $('#admin-refresh').addEventListener('click', load);
+  $('#admin-refresh').addEventListener('click', refreshAll);
+  $('#usage-days').addEventListener('change', loadUsage);
 
   /* ---- store banner ---- */
   function banner(storeEnabled){
@@ -227,6 +253,54 @@
         '<td>'+statusCell+'</td>'+
         '<td class="hide-sm"><div class="keycell"><code>'+mask(a.key)+'</code>'+(a.key?'<button class="btn ghost sm" data-act="copykey" data-key="'+a.key+'">Copy</button>':'')+'</div></td>'+
         '<td>'+actions+'</td>';
+      tb.appendChild(tr);
+    });
+  }
+
+  /* ---- usage ---- */
+  function sparkline(series){
+    if(!series || !series.length) return '';
+    var max = Math.max.apply(null, series.map(function(s){ return s.used; }).concat([1]));
+    var bw=6, gap=2, h=22;
+    var bars = series.map(function(s,i){
+      var bh = Math.max(1, Math.round((s.used/max)*(h-2)));
+      return '<rect x="'+(i*(bw+gap))+'" y="'+(h-bh)+'" width="'+bw+'" height="'+bh+'" rx="1" fill="var(--p)" opacity="'+(s.used?0.85:0.22)+'"><title>'+s.date+': '+s.used+'</title></rect>';
+    }).join('');
+    var w = series.length*(bw+gap);
+    return '<svg width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" aria-hidden="true">'+bars+'</svg>';
+  }
+  function num(n){ try{ return Number(n).toLocaleString(); }catch(e){ return String(n); } }
+
+  function loadUsage(){
+    var days = $('#usage-days').value || '7';
+    fetch('/v1/admin/usage?days='+days, { headers:{ 'Authorization':'Bearer '+TOKEN } })
+      .then(function(r){ if(r.status===401){ signout(); throw new Error('exp'); } return r.json(); })
+      .then(function(j){
+        if(!j.accounts){ return; }
+        $('#usage-summary').textContent = num(j.requests_total)+' requests · '+j.accounts_total+' accounts · '+days+'d';
+        var note=$('#usage-note');
+        if(j.backend!=='upstash'){ note.classList.remove('hidden'); note.innerHTML='Metering is in-memory — usage reflects only the current instance with no history. Configure Upstash for accurate analytics.'; }
+        else { note.classList.add('hidden'); }
+        renderUsage(j.accounts);
+      })
+      .catch(function(){});
+  }
+  function renderUsage(list){
+    var tb=$('#usage-rows');
+    if(!list.length){ tb.innerHTML='<tr><td colspan="7" class="muted">No accounts.</td></tr>'; return; }
+    tb.innerHTML='';
+    list.forEach(function(a){
+      var limit = a.daily_limit>0 ? num(a.daily_limit) : '∞';
+      var rem = a.remaining_today<0 ? '∞' : num(a.remaining_today);
+      var tr=document.createElement('tr');
+      tr.innerHTML =
+        '<td class="mono">'+a.email+(a.source==='env'?' <span class="pill env">env</span>':'')+'</td>'+
+        '<td><span class="pill">'+(PLAN_NAMES[a.plan]||a.plan)+'</span></td>'+
+        '<td>'+num(a.today)+' <span class="muted">/ '+limit+'</span></td>'+
+        '<td class="hide-sm">'+rem+'</td>'+
+        '<td>'+num(a.total)+'</td>'+
+        '<td class="hide-sm">'+num(a.avg)+'</td>'+
+        '<td>'+sparkline(a.series)+'</td>';
       tb.appendChild(tr);
     });
   }
