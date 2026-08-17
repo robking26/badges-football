@@ -1069,5 +1069,349 @@
   "confidence": "high",
   "source": "https://en.wikipedia.org/wiki/Recoleta_FC",
   "note": "Yellow and black; nicknamed Los Canarios (the Canaries)"
+ },
+ {
+  "id": 3433,
+  "name": "Araz-Naxçıvan PFK",
+  "now": "#C8102E/#008080",
+  "confidence": "medium",
+  "source": "https://whatthelogo.com/logo/fk-araz-naxcivan/266175",
+  "note": "Nickname 'Red Wolves'; logo colours red, teal, silver"
+ },
+ {
+  "id": 3561,
+  "name": "Meizhou Hakka",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Meizhou_Hakka_F.C.",
+  "note": "Primary club colours red and white"
+ },
+ {
+  "id": 3583,
+  "name": "Municipal Liberia",
+  "now": "#D4AF37/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Municipal_Liberia",
+  "note": "Aurum (gold) yellow and obsidian black since founding"
+ },
+ {
+  "id": 3355,
+  "name": "FK MAS Táborsko",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Silon_T%C3%A1borsko",
+  "note": "Club colours blue and white (now FC Silon Táborsko)"
+ },
+ {
+  "id": 3453,
+  "name": "FC Iberia 1999",
+  "now": "#FFFFFF/#C8102E",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Iberia_1999",
+  "note": "'Red Eagles'; white home base with red accents"
+ },
+ {
+  "id": 3464,
+  "name": "Hapoel Petach-Tikva",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/israel.html",
+  "note": "White jersey with blue sleeves, blue shorts and socks"
+ },
+ {
+  "id": 3479,
+  "name": "Tobyl Kostanay",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/kazakhstan/Tobol_Kostanay/tobol_kostanay_2.html",
+  "note": "Traditional colours green and white"
+ },
+ {
+  "id": 3089,
+  "name": "Grobiņas SC",
+  "now": "#1E5BB8/#000000",
+  "confidence": "medium",
+  "source": "https://balticfootballnews.com/grobina/",
+  "note": "Club branding blue and black"
+ },
+ {
+  "id": 3299,
+  "name": "Mosta FC",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/malta.html",
+  "note": "Club colours blue (with white)"
+ },
+ {
+  "id": 3609,
+  "name": "Mineros de Zacatecas",
+  "now": "#C8102E/#007A33",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/mineros-de-zacatecas-kits-t3082/",
+  "note": "Nickname 'Los Rojiverdes' (red and green)"
+ },
+ {
+  "id": 3383,
+  "name": "FK Jezero",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Jezero",
+  "note": "Team colours blue and white"
+ },
+ {
+  "id": 3620,
+  "name": "Sportivo Ameliano",
+  "now": "#004C8A/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.thesportsdb.com/team/140626-sportivo-ameliano",
+  "note": "'La V azulada'; blue #004C8A and white, red third kit"
+ },
+ {
+  "id": 3512,
+  "name": "Livyi Bereh",
+  "now": "#FFDD00/#FF7F00",
+  "confidence": "high",
+  "source": "https://www.footyheadlines.com/2293227497/livyi-bereh-26-27-home-away-kits-released.html",
+  "note": "'Storks'; traditional yellow with orange accents"
+ },
+ {
+  "id": 3523,
+  "name": "Flint Town United",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/wales/flint_town_united/flint_town_united_1.html",
+  "note": "'Silkmen'; black and white vertical stripes, black shorts"
+ },
+ {
+  "id": 3431,
+  "name": "FK Van",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=5726",
+  "note": "FC Van Charentsavan; described as traditionally blue and white"
+ },
+ {
+  "id": 3437,
+  "name": "Şamaxı FK",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/%C5%9Eamax%C4%B1_FK",
+  "note": "Official colours blue and white"
+ },
+ {
+  "id": 3444,
+  "name": "FK Isloch Minsk",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Isloch_Minsk_Raion",
+  "note": "Jersey white with black edges"
+ },
+ {
+  "id": 3553,
+  "name": "Grêmio Novorizontino SP",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Gr%C3%AAmio_Novorizontino",
+  "note": "Club colours yellow and black"
+ },
+ {
+  "id": 3580,
+  "name": "AD Guanacasteca",
+  "now": "#CE1126/#008751",
+  "confidence": "high",
+  "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportiva_Guanacasteca",
+  "note": "Traditional red and green (guanacaste tree crest)"
+ },
+ {
+  "id": 3584,
+  "name": "Municipal Pérez Zeledón",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/municipal-perez-zeledon-kits-t1209/",
+  "note": "Colours light blue and white (hellblau-weiss)"
+ },
+ {
+  "id": 3590,
+  "name": "Orense SC",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/ecuador/orense/orense_1.html",
+  "note": "Green home kit ('El Vendaval Verde')"
+ },
+ {
+  "id": 3455,
+  "name": "Kolkheti Poti",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Kolkheti-1913_Poti",
+  "note": "Described as the black-and-white side of Georgia"
+ },
+ {
+  "id": 3274,
+  "name": "Clodiense SSD",
+  "now": "#7A263A/#7A263A",
+  "confidence": "high",
+  "source": "https://it.wikipedia.org/wiki/Union_Clodiense_Chioggia_Football_Club",
+  "note": "Plays in granata (garnet/claret) shirts"
+ },
+ {
+  "id": 3378,
+  "name": "KF Gjilani",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_Gjilani",
+  "note": "Club colours red and white"
+ },
+ {
+  "id": 3210,
+  "name": "US Hostert",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/luxembourg/hostert/hostert_1.html",
+  "note": "Green shirts with white edges"
+ },
+ {
+  "id": 3593,
+  "name": "Alebrijes de Oaxaca",
+  "now": "#008000/#000000",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/alebrijes-de-oaxaca-kits-t1194/",
+  "note": "Home kit green, away black"
+ },
+ {
+  "id": 3480,
+  "name": "CS Petrocub",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://football.fandom.com/wiki/FC_Petrocub_H%C3%AEnce%C8%99ti",
+  "note": "Official colours black and white (alb-negru)"
+ },
+ {
+  "id": 3396,
+  "name": "KF Gostivari",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KF_Gostivari",
+  "note": "Crest and colours primarily blue and white"
+ },
+ {
+  "id": 3509,
+  "name": "Inhulets Petrove",
+  "now": "#FFD700/#CE1126",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Inhulets_Petrove",
+  "note": "Club colours yellow and red"
+ },
+ {
+  "id": 3514,
+  "name": "Polissya Zhytomyr",
+  "now": "#7A263A/#000000",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/polissya-zhytomyr-kits/",
+  "note": "Home kit dark red/garnet with black (inferred from kit archive)"
+ },
+ {
+  "id": 3440,
+  "name": "Turan Tovuz",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Turan_Tovuz",
+  "note": "Commonly white/blue; not explicitly stated in sources"
+ },
+ {
+  "id": 3445,
+  "name": "FK Maxline Vitebsk",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk",
+  "note": "Blue and white per club/logo description"
+ },
+ {
+  "id": 3558,
+  "name": "Volta Redonda RJ",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Volta_Redonda_FC",
+  "note": "Yellow, black, white - municipality colours"
+ },
+ {
+  "id": 3581,
+  "name": "AD San Carlos",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/A.D._San_Carlos",
+  "note": "Red and white; Toros del Norte"
+ },
+ {
+  "id": 3351,
+  "name": "FC Sellier & Bellot Vlašim",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Sellier_%26_Bellot_Vla%C5%A1im",
+  "note": "Blue and white club colours"
+ },
+ {
+  "id": 3460,
+  "name": "Hapoel Hadera",
+  "now": "#009639/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Hapoel_Hadera_F.C.",
+  "note": "Green (and black) per club identity/logo; not explicitly confirmed"
+ },
+ {
+  "id": 3478,
+  "name": "FK Zhenis",
+  "now": "#FFD700/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Zhenis",
+  "note": "Yellow and black from logo (yellow/olive/white/black)"
+ },
+ {
+  "id": 3085,
+  "name": "FK Metta",
+  "now": "#009639/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Metta",
+  "note": "Green-white (zaļi-baltais) per club references"
+ },
+ {
+  "id": 3595,
+  "name": "Atlético La Paz",
+  "now": "#000000/#F47920",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_La_Paz",
+  "note": "Black and orange (aurinegro)"
+ },
+ {
+  "id": 3483,
+  "name": "FC Milsami",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Milsami_Orhei",
+  "note": "Yellow and blue; not explicitly stated in snippets"
+ },
+ {
+  "id": 3617,
+  "name": "General Caballero DJLM",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://es.wikipedia.org/wiki/Club_General_Caballero_JLM",
+  "note": "Red - 'los rojos' / Rojo de Mallorquin; white secondary inferred"
+ },
+ {
+  "id": 3511,
+  "name": "Kryvbas Kryvyi Rih",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_Kryvbas",
+  "note": "Red dominant with white; reflects mining/steel heritage"
+ },
+ {
+  "id": 3521,
+  "name": "Cardiff Metropolitan",
+  "now": "#800000/#D4AF37",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Cardiff_Met_F.C.",
+  "note": "Maroon and gold; The Archers"
  }
 ]

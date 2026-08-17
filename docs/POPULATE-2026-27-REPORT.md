@@ -160,10 +160,19 @@ footballkitarchive / rsssf / worldfootball).
   listed in `data/colour-still-unresolved-2026-27.json` for a follow-up run (raise
   `CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION` or run in a fresh session).
 
-**Final confidence of the 590 added clubs: high 145 / medium 393 / low 52** (from
-high 74 / medium 186 / low 330 at first add). Sourcing artifacts:
-`data/colour-websourced-2026-27.json` (119 with URLs),
-`data/colour-still-unresolved-2026-27.json` (52).
+After raising `CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION` (committed in
+`.claude/settings.json`), a follow-up pass researched the 52 the budget had blocked:
+**43 more resolved** (30 high-quality citations). **Only 9 clubs now remain low** —
+genuinely obscure amateur/dissolved sides with no admissible source (CF Esperança
+d'Andorra, FC Pas de la Casa, FS La Massana, FC West Armenia, Arsenal Dzerzhinsk,
+FK Molodechno, Sportunion Mauer, FC Gareji Sagarejo, US Mondorf) — they keep an
+interpreted colour and are listed for verification.
+
+**Final confidence of the 590 added clubs: high 175 / medium 406 / low 9** (from
+high 74 / medium 186 / low 330 at first add). **162 web-search-sourced** (with URLs),
+428 model-knowledge (many corroborated by the independent 2nd pass). Sourcing
+artifacts: `data/colour-websourced-2026-27.json` (162 with URLs),
+`data/colour-still-unresolved-2026-27.json` (9).
 
 ## The binding constraint (why colours weren't populated in the first pass)
 

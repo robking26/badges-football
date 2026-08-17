@@ -1,283 +1,11 @@
 [
  {
-  "id": 3220,
-  "name": "CF Esperança d'Andorra",
-  "country": "Andorra",
-  "league": "Primera Divisió",
-  "currentColour": "#009639/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3222,
-  "name": "FC Pas de la Casa",
-  "country": "Andorra",
-  "league": "Primera Divisió",
-  "currentColour": "#D0021B/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3225,
-  "name": "FS La Massana",
-  "country": "Andorra",
-  "league": "Primera Divisió",
-  "currentColour": "#D0021B/#1E5BB8",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3430,
-  "name": "FC West Armenia",
-  "country": "Armenia",
-  "league": "Premier League",
-  "currentColour": "#C8102E/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3431,
-  "name": "FK Van",
-  "country": "Armenia",
-  "league": "Premier League",
-  "currentColour": "#E8730C/#000000",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
   "id": 3168,
   "name": "Sportunion Mauer",
   "country": "Austria",
   "league": "Regionalliga Ost",
   "currentColour": "#003DA5/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3433,
-  "name": "Araz-Naxçıvan PFK",
-  "country": "Azerbaijan",
-  "league": "Premier League",
-  "currentColour": "#D50032/#0A2A66",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3437,
-  "name": "Şamaxı FK",
-  "country": "Azerbaijan",
-  "league": "Premier League",
-  "currentColour": "#1E5BB8/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3440,
-  "name": "Turan Tovuz",
-  "country": "Azerbaijan",
-  "league": "Premier League",
-  "currentColour": "#D50032/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3442,
-  "name": "Arsenal Dzerzhinsk",
-  "country": "Belarus",
-  "league": "Premier League",
-  "currentColour": "#D50032/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3444,
-  "name": "FK Isloch Minsk",
-  "country": "Belarus",
-  "league": "Premier League",
-  "currentColour": "#1E5BB8/#F5A623",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3445,
-  "name": "FK Maxline Vitebsk",
-  "country": "Belarus",
-  "league": "Premier League",
-  "currentColour": "#F5A623/#1E5BB8",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3446,
-  "name": "FK Molodechno",
-  "country": "Belarus",
-  "league": "Premier League",
-  "currentColour": "#D50032/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3553,
-  "name": "Grêmio Novorizontino SP",
-  "country": "Brazil",
-  "league": "Série B",
-  "currentColour": "#F26522/#000000",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3558,
-  "name": "Volta Redonda RJ",
-  "country": "Brazil",
-  "league": "Série B",
-  "currentColour": "#F26522/#000000",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3561,
-  "name": "Meizhou Hakka",
-  "country": "China",
-  "league": "Chinese Super League",
-  "currentColour": "#FFC72C/#003DA5",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3580,
-  "name": "AD Guanacasteca",
-  "country": "Costa Rica",
-  "league": "Primera División",
-  "currentColour": "#F26522/#000000",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3581,
-  "name": "AD San Carlos",
-  "country": "Costa Rica",
-  "league": "Primera División",
-  "currentColour": "#003DA5/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3583,
-  "name": "Municipal Liberia",
-  "country": "Costa Rica",
-  "league": "Primera División",
-  "currentColour": "#FFD200/#E30613",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3584,
-  "name": "Municipal Pérez Zeledón",
-  "country": "Costa Rica",
-  "league": "Primera División",
-  "currentColour": "#003DA5/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3351,
-  "name": "FC Sellier & Bellot Vlašim",
-  "country": "Czechia",
-  "league": "Czech National Football League",
-  "currentColour": "#E30613/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3355,
-  "name": "FK MAS Táborsko",
-  "country": "Czechia",
-  "league": "Czech National Football League",
-  "currentColour": "#0033A0/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3590,
-  "name": "Orense SC",
-  "country": "Ecuador",
-  "league": "LigaPro Serie A",
-  "currentColour": "#003DA5/#FFD200",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3452,
-  "name": "FC Gareji Sagarejo",
-  "country": "Georgia",
-  "league": "Erovnuli Liga",
-  "currentColour": "#1E5BB8/#F5A623",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3453,
-  "name": "FC Iberia 1999",
-  "country": "Georgia",
-  "league": "Erovnuli Liga",
-  "currentColour": "#7A263A/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3455,
-  "name": "Kolkheti Poti",
-  "country": "Georgia",
-  "league": "Erovnuli Liga",
-  "currentColour": "#2E8B57/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3460,
-  "name": "Hapoel Hadera",
-  "country": "Israel",
-  "league": "Premier League",
-  "currentColour": "#D50032/#000000",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3464,
-  "name": "Hapoel Petach-Tikva",
-  "country": "Israel",
-  "league": "Liga Leumit",
-  "currentColour": "#D50032/#0A2A66",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3274,
-  "name": "Clodiense SSD",
-  "country": "Italy",
-  "league": "Serie C Group A",
-  "currentColour": "#6CACE4/#D0021B",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3478,
-  "name": "FK Zhenis",
-  "country": "Kazakhstan",
-  "league": "Premier League",
-  "currentColour": "#0A2A66/#F5C518",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3479,
-  "name": "Tobyl Kostanay",
-  "country": "Kazakhstan",
-  "league": "Premier League",
-  "currentColour": "#1E5BB8/#F5C518",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3378,
-  "name": "KF Gjilani",
-  "country": "Kosovo",
-  "league": "Superleague",
-  "currentColour": "#E30613/#000000",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3085,
-  "name": "FK Metta",
-  "country": "Latvia",
-  "league": "Virslīga",
-  "currentColour": "#005BAC/#FFD700",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3089,
-  "name": "Grobiņas SC",
-  "country": "Latvia",
-  "league": "Virslīga",
-  "currentColour": "#007A33/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3210,
-  "name": "US Hostert",
-  "country": "Luxembourg",
-  "league": "National Division",
-  "currentColour": "#0033A0/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
+  "reason": "no reliable source found — needs verification"
  },
  {
   "id": 3211,
@@ -285,134 +13,62 @@
   "country": "Luxembourg",
   "league": "National Division",
   "currentColour": "#D50000/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
+  "reason": "no reliable source found — needs verification"
  },
  {
-  "id": 3299,
-  "name": "Mosta FC",
-  "country": "Malta",
-  "league": "Premier League",
-  "currentColour": "#D0021B/#1E5BB8",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3593,
-  "name": "Alebrijes de Oaxaca",
-  "country": "Mexico",
-  "league": "Liga de Expansión MX",
-  "currentColour": "#007A33/#E30613",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3595,
-  "name": "Atlético La Paz",
-  "country": "Mexico",
-  "league": "Liga de Expansión MX",
-  "currentColour": "#1C1C1C/#C0C0C0",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3609,
-  "name": "Mineros de Zacatecas",
-  "country": "Mexico",
-  "league": "Liga de Expansión MX",
-  "currentColour": "#E30613/#C0C0C0",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3480,
-  "name": "CS Petrocub",
-  "country": "Moldova",
-  "league": "Super Liga",
-  "currentColour": "#1E5BB8/#D50032",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3483,
-  "name": "FC Milsami",
-  "country": "Moldova",
-  "league": "Super Liga",
-  "currentColour": "#2E8B57/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3383,
-  "name": "FK Jezero",
-  "country": "Montenegro",
-  "league": "First League",
+  "id": 3220,
+  "name": "CF Esperança d'Andorra",
+  "country": "Andorra",
+  "league": "Primera Divisió",
   "currentColour": "#009639/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
+  "reason": "no reliable source found — needs verification"
  },
  {
-  "id": 3396,
-  "name": "KF Gostivari",
-  "country": "North Macedonia",
-  "league": "First Football League",
-  "currentColour": "#0033A0/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
+  "id": 3222,
+  "name": "FC Pas de la Casa",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "currentColour": "#D0021B/#FFFFFF",
+  "reason": "no reliable source found — needs verification"
  },
  {
-  "id": 3617,
-  "name": "General Caballero DJLM",
-  "country": "Paraguay",
-  "league": "Primera División",
-  "currentColour": "#003DA5/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
+  "id": 3225,
+  "name": "FS La Massana",
+  "country": "Andorra",
+  "league": "Primera Divisió",
+  "currentColour": "#D0021B/#1E5BB8",
+  "reason": "no reliable source found — needs verification"
  },
  {
-  "id": 3620,
-  "name": "Sportivo Ameliano",
-  "country": "Paraguay",
-  "league": "Primera División",
+  "id": 3430,
+  "name": "FC West Armenia",
+  "country": "Armenia",
+  "league": "Premier League",
   "currentColour": "#C8102E/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
+  "reason": "no reliable source found — needs verification"
  },
  {
-  "id": 3509,
-  "name": "Inhulets Petrove",
-  "country": "Ukraine",
+  "id": 3442,
+  "name": "Arsenal Dzerzhinsk",
+  "country": "Belarus",
   "league": "Premier League",
-  "currentColour": "#00843D/#F5C518",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
+  "currentColour": "#D50032/#FFFFFF",
+  "reason": "no reliable source found — needs verification"
  },
  {
-  "id": 3511,
-  "name": "Kryvbas Kryvyi Rih",
-  "country": "Ukraine",
+  "id": 3446,
+  "name": "FK Molodechno",
+  "country": "Belarus",
   "league": "Premier League",
-  "currentColour": "#D50032/#000000",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
+  "currentColour": "#D50032/#FFFFFF",
+  "reason": "no reliable source found — needs verification"
  },
  {
-  "id": 3512,
-  "name": "Livyi Bereh",
-  "country": "Ukraine",
-  "league": "Premier League",
-  "currentColour": "#0A2A66/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3514,
-  "name": "Polissya Zhytomyr",
-  "country": "Ukraine",
-  "league": "Premier League",
-  "currentColour": "#1E5BB8/#F5C518",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3521,
-  "name": "Cardiff Metropolitan",
-  "country": "Wales",
-  "league": "Cymru Premier",
-  "currentColour": "#00843D/#000000",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
- },
- {
-  "id": 3523,
-  "name": "Flint Town United",
-  "country": "Wales",
-  "league": "Cymru Premier",
-  "currentColour": "#1E5BB8/#FFFFFF",
-  "reason": "no reliable source found / web-search budget exhausted — needs verification"
+  "id": 3452,
+  "name": "FC Gareji Sagarejo",
+  "country": "Georgia",
+  "league": "Erovnuli Liga",
+  "currentColour": "#1E5BB8/#F5A623",
+  "reason": "no reliable source found — needs verification"
  }
 ]
