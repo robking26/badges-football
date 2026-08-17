@@ -24,7 +24,8 @@ auditable review queues under `data/`.
 | — membership already correct | 339 |
 | — **re-filed** into real 2026/27 league/country (applied) | **238** |
 | — duplicate-blocked (kept parked, flagged) | 2 |
-| — league corrections (report only, needs review) | 186 |
+| — **league corrections applied** (user-approved) | **182** |
+| — corrections blocked (verified false matches) | 4 |
 | New clubs found, **queued for colours** (not added) | **656** (442 top-tier, 214 lower) |
 | Ambiguous matches (needs review) | 9 |
 | New clubs added to production | **0** |
@@ -35,6 +36,18 @@ Dataset size unchanged at **3,035 clubs** (no additions, no deletions); 238 had
 their league/country corrected.
 
 ---
+
+## Update 2026-08-17 — membership corrections applied
+
+The 186 corrections were reviewed and applied. **182 applied**; **4 blocked** as
+verified false matches (different clubs sharing a name): Club Nacional (Uruguay) ≠
+CD Nacional (Portugal), Fortaleza EC (Brazil) ≠ Fortaleza FC (Colombia), Alianza
+Lima (Peru) ≠ Alianza FC (Colombia), Villa Nova AC (MG) ≠ Athletic MG. This
+rescued a further **92 clubs** from parking labels (parked clubs 1,840 → 1,748) and
+normalised leagues/countries for the rest (e.g. Cruz Azul → Mexico/Liga MX, AC
+Monza → Serie A, Ireland → Republic of Ireland). 0 ids changed, 0 colours changed,
+0 integrity errors. Details: `data/corrections-applied-2026-27.json` (182) and
+`data/corrections-skipped-2026-27.json` (4).
 
 ## The binding constraint (why colours weren't populated)
 

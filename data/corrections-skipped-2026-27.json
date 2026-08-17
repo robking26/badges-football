@@ -1,0 +1,58 @@
+[
+ {
+  "id": 117,
+  "name": "Club Alianza Lima",
+  "ourCountry": "Unclassified",
+  "ourLeague": "Other / Non-League",
+  "ofCountry": "Colombia",
+  "ofLeague": "Categoría Primera A",
+  "ofName": "Alianza FC",
+  "season": "2025",
+  "matchTier": "fuzzy",
+  "currentlyParked": true,
+  "source": "of-south-america/colombia/2025_co1.txt",
+  "skipReason": "blocklist: Alianza Lima (Peru) != Alianza FC (Colombia)"
+ },
+ {
+  "id": 380,
+  "name": "Club Nacional",
+  "ourCountry": "Uruguay",
+  "ourLeague": "Primera División",
+  "ofCountry": "Portugal",
+  "ofLeague": "Primeira Liga",
+  "ofName": "CD Nacional",
+  "season": "2026/27",
+  "matchTier": "fuzzy",
+  "currentlyParked": false,
+  "source": "of-europe/portugal/2026-27_pt1.txt",
+  "skipReason": "blocklist: Club Nacional (Uruguay) != CD Nacional (Portugal)"
+ },
+ {
+  "id": 2976,
+  "name": "Fortaleza",
+  "ourCountry": "Brazil",
+  "ourLeague": "Série A",
+  "ofCountry": "Colombia",
+  "ofLeague": "Categoría Primera A",
+  "ofName": "Fortaleza FC",
+  "season": "2025",
+  "matchTier": "fuzzy",
+  "currentlyParked": false,
+  "source": "of-south-america/colombia/2025_co1.txt",
+  "skipReason": "blocklist: Fortaleza EC (Brazil) != Fortaleza FC (Colombia)"
+ },
+ {
+  "id": 1283,
+  "name": "Villa Nova Atlético Clube (MG)",
+  "ourCountry": "Spain",
+  "ourLeague": "Other / Non-League",
+  "ofCountry": "Brazil",
+  "ofLeague": "Série B",
+  "ofName": "Athletic MG",
+  "season": "2025",
+  "matchTier": "fuzzy",
+  "currentlyParked": true,
+  "source": "of-south-america/brazil/2025_br2.txt",
+  "skipReason": "blocklist: Villa Nova AC (MG) != Athletic MG"
+ }
+]

@@ -1,0 +1,2550 @@
+[
+ {
+  "id": 2366,
+  "name": "1.FC Novi Pazar 95",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "SuperLiga",
+   "c": "Serbia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 2310,
+  "name": "1922 Konyaspor",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Turkey"
+  },
+  "to": {
+   "lg": "Süper Lig",
+   "c": "Turkey"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025/26"
+ },
+ {
+  "id": 838,
+  "name": "AC Monza",
+  "from": {
+   "lg": "Serie B",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie A",
+   "c": "Italy"
+  },
+  "matchTier": "exact-slug",
+  "season": "2026/27"
+ },
+ {
+  "id": 1595,
+  "name": "Académico Viseu FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Primeira Liga",
+   "c": "Portugal"
+  },
+  "matchTier": "fuzzy",
+  "season": "2026/27"
+ },
+ {
+  "id": 2274,
+  "name": "AD Union Magdalena",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Categoría Primera A",
+   "c": "Colombia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 357,
+  "name": "AEL Limassol",
+  "from": {
+   "lg": "Cypriot First Division",
+   "c": "Cyprus"
+  },
+  "to": {
+   "lg": "First Division",
+   "c": "Cyprus"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 296,
+  "name": "Ajax Amsterdam",
+  "from": {
+   "lg": "Eredivisie / Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "to": {
+   "lg": "Eredivisie",
+   "c": "Netherlands"
+  },
+  "matchTier": "fuzzy",
+  "season": "2026/27"
+ },
+ {
+  "id": 1157,
+  "name": "AS Gubbio 1910",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Serie C Group B",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1603,
+  "name": "AS Trencin",
+  "from": {
+   "lg": "Slovak Super Liga",
+   "c": "Slovakia"
+  },
+  "to": {
+   "lg": "Niké Liga",
+   "c": "Slovakia"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 2720,
+  "name": "Athletico Paranaense",
+  "from": {
+   "lg": "Brasileirão Série A",
+   "c": "Brazil"
+  },
+  "to": {
+   "lg": "Série A",
+   "c": "Brazil"
+  },
+  "matchTier": "fuzzy",
+  "season": "2026"
+ },
+ {
+  "id": 2721,
+  "name": "Atlético Goianiense",
+  "from": {
+   "lg": "Brasileirão Série A",
+   "c": "Brazil"
+  },
+  "to": {
+   "lg": "Série B",
+   "c": "Brazil"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 2740,
+  "name": "Austin FC",
+  "from": {
+   "lg": "MLS",
+   "c": "United States"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 335,
+  "name": "BATE Borisov",
+  "from": {
+   "lg": "Belarusian Premier League",
+   "c": "Belarus"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Belarus"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 892,
+  "name": "Beijing Sinobo Guoan",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "China"
+  },
+  "to": {
+   "lg": "Chinese Super League",
+   "c": "China"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 1760,
+  "name": "Bohemian Football Club Dublin",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Ireland"
+  },
+  "to": {
+   "lg": "League of Ireland Premier Division",
+   "c": "Republic of Ireland"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 2758,
+  "name": "Bolton Wanderers",
+  "from": {
+   "lg": "Championship",
+   "c": "England"
+  },
+  "to": {
+   "lg": "League One",
+   "c": "England"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025/26"
+ },
+ {
+  "id": 2789,
+  "name": "Brackley Town",
+  "from": {
+   "lg": "National League North",
+   "c": "England"
+  },
+  "to": {
+   "lg": "National League",
+   "c": "England"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025/26"
+ },
+ {
+  "id": 1060,
+  "name": "Breidablik Kópavogur",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Besta deild",
+   "c": "Iceland"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 739,
+  "name": "Bristol Rovers",
+  "from": {
+   "lg": "League One",
+   "c": "England"
+  },
+  "to": {
+   "lg": "League Two",
+   "c": "England"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025/26"
+ },
+ {
+  "id": 329,
+  "name": "Calcio Foggia 1920",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 292,
+  "name": "Cardiff City",
+  "from": {
+   "lg": "Championship",
+   "c": "England"
+  },
+  "to": {
+   "lg": "League One",
+   "c": "England"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025/26"
+ },
+ {
+  "id": 518,
+  "name": "Carlisle United",
+  "from": {
+   "lg": "League Two",
+   "c": "England"
+  },
+  "to": {
+   "lg": "National League",
+   "c": "England"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025/26"
+ },
+ {
+  "id": 1116,
+  "name": "Carpi FC 1909",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group B",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1412,
+  "name": "Cavese 1919",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 714,
+  "name": "CD América de Cali",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Categoría Primera A",
+   "c": "Colombia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 1048,
+  "name": "CD Cruz Azul",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Liga MX",
+   "c": "Mexico"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 490,
+  "name": "CD El Nacional",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "LigaPro Serie A",
+   "c": "Ecuador"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 2451,
+  "name": "CD Macará",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "LigaPro Serie A",
+   "c": "Ecuador"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 409,
+  "name": "Cherno More Varna",
+  "from": {
+   "lg": "Bulgarian First League",
+   "c": "Bulgaria"
+  },
+  "to": {
+   "lg": "First Professional League",
+   "c": "Bulgaria"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 229,
+  "name": "Chicago Fire FC",
+  "from": {
+   "lg": "MLS / historic",
+   "c": "United States"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 2087,
+  "name": "Club Atlético Aldosivi",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "Primera División",
+   "c": "Argentina"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 2736,
+  "name": "Cork City F.C.",
+  "from": {
+   "lg": "League of Ireland",
+   "c": "Ireland"
+  },
+  "to": {
+   "lg": "League of Ireland Premier Division",
+   "c": "Republic of Ireland"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 996,
+  "name": "Crawley Town",
+  "from": {
+   "lg": "League One",
+   "c": "England"
+  },
+  "to": {
+   "lg": "League Two",
+   "c": "England"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025/26"
+ },
+ {
+  "id": 2980,
+  "name": "Criciúma",
+  "from": {
+   "lg": "Série A",
+   "c": "Brazil"
+  },
+  "to": {
+   "lg": "Série B",
+   "c": "Brazil"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 1209,
+  "name": "CS Emelec",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "LigaPro Serie A",
+   "c": "Ecuador"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 127,
+  "name": "CSKA Sofia",
+  "from": {
+   "lg": "Bulgarian First League",
+   "c": "Bulgaria"
+  },
+  "to": {
+   "lg": "First Professional League",
+   "c": "Bulgaria"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 2099,
+  "name": "Darica Genclerbirligi",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Turkey"
+  },
+  "to": {
+   "lg": "Süper Lig",
+   "c": "Turkey"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025/26"
+ },
+ {
+  "id": 309,
+  "name": "De Graafschap Doetinchem",
+  "from": {
+   "lg": "Eredivisie / Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 2749,
+  "name": "Deportivo La Coruña",
+  "from": {
+   "lg": "Segunda División",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "La Liga",
+   "c": "Spain"
+  },
+  "matchTier": "fuzzy",
+  "season": "2026/27"
+ },
+ {
+  "id": 2735,
+  "name": "Derry City F.C.",
+  "from": {
+   "lg": "League of Ireland",
+   "c": "Ireland"
+  },
+  "to": {
+   "lg": "League of Ireland Premier Division",
+   "c": "Republic of Ireland"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 500,
+  "name": "Dinamo Minsk",
+  "from": {
+   "lg": "Belarusian Premier League",
+   "c": "Belarus"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Belarus"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 1145,
+  "name": "Drogheda United FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Ireland"
+  },
+  "to": {
+   "lg": "League of Ireland Premier Division",
+   "c": "Republic of Ireland"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 2756,
+  "name": "ES Troyes AC",
+  "from": {
+   "lg": "Ligue 2",
+   "c": "France"
+  },
+  "to": {
+   "lg": "Ligue 1",
+   "c": "France"
+  },
+  "matchTier": "exact-slug",
+  "season": "2026/27"
+ },
+ {
+  "id": 376,
+  "name": "F91 Dudelange",
+  "from": {
+   "lg": "Luxembourg National Division",
+   "c": "Luxembourg"
+  },
+  "to": {
+   "lg": "National Division",
+   "c": "Luxembourg"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 1287,
+  "name": "Farul Constanta (ext.)",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Romania"
+  },
+  "to": {
+   "lg": "Liga I",
+   "c": "Romania"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 255,
+  "name": "FC Admira Wacker Mödling",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "2. Liga",
+   "c": "Austria"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025/26"
+ },
+ {
+  "id": 2055,
+  "name": "FC Ararat Yerevan",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Armenia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 2583,
+  "name": "FC Bayern München Youth",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Bundesliga",
+   "c": "Germany"
+  },
+  "matchTier": "fuzzy",
+  "season": "2026/27"
+ },
+ {
+  "id": 1707,
+  "name": "FC Dallas",
+  "from": {
+   "lg": "MLS",
+   "c": "United States"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 213,
+  "name": "FC Den Bosch",
+  "from": {
+   "lg": "Eredivisie / Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 619,
+  "name": "FC Eintracht Bamberg",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Bayern",
+   "c": "Germany"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 427,
+  "name": "FC Flora Tallinn",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Meistriliiga",
+   "c": "Estonia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 125,
+  "name": "FC Groningen",
+  "from": {
+   "lg": "Eredivisie / Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "to": {
+   "lg": "Eredivisie",
+   "c": "Netherlands"
+  },
+  "matchTier": "exact-slug",
+  "season": "2026/27"
+ },
+ {
+  "id": 846,
+  "name": "FC Hertha 03 Zehlendorf",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nordost",
+   "c": "Germany"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 859,
+  "name": "FC Paços de Ferreira",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Liga Portugal 2",
+   "c": "Portugal"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1864,
+  "name": "FC Pyunik Yerevan",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Armenia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 27,
+  "name": "FC Schalke 04",
+  "from": {
+   "lg": "2. Bundesliga",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Bundesliga",
+   "c": "Germany"
+  },
+  "matchTier": "exact-slug",
+  "season": "2026/27"
+ },
+ {
+  "id": 1248,
+  "name": "FC Shirak Gyumri",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Armenia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 2248,
+  "name": "FC Teutonia 05 Ottensen",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nord",
+   "c": "Germany"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1437,
+  "name": "FC Universitatea Cluj",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Liga I",
+   "c": "Romania"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 2010,
+  "name": "FC Urartu Yerevan",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Armenia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 106,
+  "name": "FC Vaduz",
+  "from": {
+   "lg": "Swiss Super League",
+   "c": "Switzerland"
+  },
+  "to": {
+   "lg": "Challenge League",
+   "c": "Switzerland"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 776,
+  "name": "FC Victoria Rosport",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "National Division",
+   "c": "Luxembourg"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 340,
+  "name": "FC Volendam",
+  "from": {
+   "lg": "Eredivisie / Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 375,
+  "name": "FC Wil 1900",
+  "from": {
+   "lg": "Swiss Super League / historic",
+   "c": "Switzerland"
+  },
+  "to": {
+   "lg": "Challenge League",
+   "c": "Switzerland"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 791,
+  "name": "FC Zimbru Chisinau",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Super Liga",
+   "c": "Moldova"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 503,
+  "name": "FH Hafnarfjördur",
+  "from": {
+   "lg": "Besta deild karla",
+   "c": "Iceland"
+  },
+  "to": {
+   "lg": "Besta deild",
+   "c": "Iceland"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 2066,
+  "name": "FK Astana 1964",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Kazakhstan"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 1393,
+  "name": "FK Daugava Riga",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Virslīga",
+   "c": "Latvia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 1473,
+  "name": "FK Mladost Lucani",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "SuperLiga",
+   "c": "Serbia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 358,
+  "name": "FK Napredak Krusevac",
+  "from": {
+   "lg": "Serbian SuperLiga",
+   "c": "Serbia"
+  },
+  "to": {
+   "lg": "SuperLiga",
+   "c": "Serbia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 321,
+  "name": "FK Partizan Belgrade",
+  "from": {
+   "lg": "Serbian SuperLiga",
+   "c": "Serbia"
+  },
+  "to": {
+   "lg": "SuperLiga",
+   "c": "Serbia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1100,
+  "name": "FK Partizani",
+  "from": {
+   "lg": "Albanian Superliga",
+   "c": "Albania"
+  },
+  "to": {
+   "lg": "Kategoria Superiore",
+   "c": "Albania"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 1581,
+  "name": "FK Radnicki Nis",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "SuperLiga",
+   "c": "Serbia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 471,
+  "name": "FK Rostov",
+  "from": {
+   "lg": "Russian Premier League / historic",
+   "c": "Russia"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Russia"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 170,
+  "name": "FK Sarajevo",
+  "from": {
+   "lg": "Bosnian Premier League",
+   "c": "Bosnia and Herzegovina"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Bosnia & Herzegovina"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 2315,
+  "name": "FK Spartak Subotica",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "SuperLiga",
+   "c": "Serbia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 890,
+  "name": "FK TSC Backa Topola",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "SuperLiga",
+   "c": "Serbia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 302,
+  "name": "FK Velez Mostar",
+  "from": {
+   "lg": "Bosnian Premier League",
+   "c": "Bosnia and Herzegovina"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Bosnia & Herzegovina"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 234,
+  "name": "FK Vojvodina Novi Sad",
+  "from": {
+   "lg": "Serbian SuperLiga",
+   "c": "Serbia"
+  },
+  "to": {
+   "lg": "SuperLiga",
+   "c": "Serbia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1728,
+  "name": "Frosinone Calcio",
+  "from": {
+   "lg": "Serie B",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie A",
+   "c": "Italy"
+  },
+  "matchTier": "exact-slug",
+  "season": "2026/27"
+ },
+ {
+  "id": 2731,
+  "name": "Galway United F.C.",
+  "from": {
+   "lg": "League of Ireland",
+   "c": "Ireland"
+  },
+  "to": {
+   "lg": "League of Ireland Premier Division",
+   "c": "Republic of Ireland"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 222,
+  "name": "GNK Dinamo Zagreb",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Croatia"
+  },
+  "to": {
+   "lg": "HNL",
+   "c": "Croatia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 587,
+  "name": "Go Ahead Eagles Deventer",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Eredivisie",
+   "c": "Netherlands"
+  },
+  "matchTier": "fuzzy",
+  "season": "2026/27"
+ },
+ {
+  "id": 1365,
+  "name": "Hapoel Acre",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Liga Leumit",
+   "c": "Israel"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 364,
+  "name": "Hapoel Haifa",
+  "from": {
+   "lg": "Israeli Premier League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Israel"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 276,
+  "name": "Hapoel Rishon leZion",
+  "from": {
+   "lg": "Israeli Premier League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Liga Leumit",
+   "c": "Israel"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 433,
+  "name": "Hapoel Tel Aviv",
+  "from": {
+   "lg": "Israeli Premier League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Liga Leumit",
+   "c": "Israel"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 1834,
+  "name": "Henan Jianye",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "China"
+  },
+  "to": {
+   "lg": "Chinese Super League",
+   "c": "China"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 523,
+  "name": "ÍA Akranes",
+  "from": {
+   "lg": "Besta deild karla",
+   "c": "Iceland"
+  },
+  "to": {
+   "lg": "Besta deild",
+   "c": "Iceland"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 161,
+  "name": "IK Start",
+  "from": {
+   "lg": "Eliteserien",
+   "c": "Norway"
+  },
+  "to": {
+   "lg": "1. divisjon",
+   "c": "Norway"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 2710,
+  "name": "Inter Miami CF",
+  "from": {
+   "lg": "MLS",
+   "c": "United States"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 1537,
+  "name": "JK Trans Narva",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Estonia"
+  },
+  "to": {
+   "lg": "Meistriliiga",
+   "c": "Estonia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 1882,
+  "name": "Kairat Almaty",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Kazakhstan"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 1687,
+  "name": "KF Vllaznia",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Albania"
+  },
+  "to": {
+   "lg": "Kategoria Superiore",
+   "c": "Albania"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 903,
+  "name": "KR Reykjavík",
+  "from": {
+   "lg": "Besta deild karla",
+   "c": "Iceland"
+  },
+  "to": {
+   "lg": "Besta deild",
+   "c": "Iceland"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 2757,
+  "name": "Le Mans FC",
+  "from": {
+   "lg": "Ligue 2",
+   "c": "France"
+  },
+  "to": {
+   "lg": "Ligue 1",
+   "c": "France"
+  },
+  "matchTier": "exact-slug",
+  "season": "2026/27"
+ },
+ {
+  "id": 102,
+  "name": "Levski Sofia",
+  "from": {
+   "lg": "Bulgarian First League",
+   "c": "Bulgaria"
+  },
+  "to": {
+   "lg": "First Professional League",
+   "c": "Bulgaria"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 510,
+  "name": "Lincoln City",
+  "from": {
+   "lg": "Championship",
+   "c": "England"
+  },
+  "to": {
+   "lg": "League One",
+   "c": "England"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025/26"
+ },
+ {
+  "id": 528,
+  "name": "Livingston FC",
+  "from": {
+   "lg": "Scottish Championship / League One / Two",
+   "c": "Scotland"
+  },
+  "to": {
+   "lg": "Scottish Premiership",
+   "c": "Scotland"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025/26"
+ },
+ {
+  "id": 342,
+  "name": "Lokomotiv Sofia",
+  "from": {
+   "lg": "Bulgarian First League",
+   "c": "Bulgaria"
+  },
+  "to": {
+   "lg": "First Professional League",
+   "c": "Bulgaria"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 1226,
+  "name": "Lokomotiva Kosice",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Slovakia"
+  },
+  "to": {
+   "lg": "Niké Liga",
+   "c": "Slovakia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 460,
+  "name": "Los Angeles Galaxy",
+  "from": {
+   "lg": "MLS / historic",
+   "c": "United States"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 535,
+  "name": "Lucchese 1905",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Serie C Group B",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 462,
+  "name": "Maccabi Haifa",
+  "from": {
+   "lg": "Israeli Premier League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Israel"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 85,
+  "name": "Maccabi Tel Aviv",
+  "from": {
+   "lg": "Israeli Premier League",
+   "c": "Israel"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Israel"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 472,
+  "name": "Málaga CF",
+  "from": {
+   "lg": "Segunda División",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "La Liga",
+   "c": "Spain"
+  },
+  "matchTier": "exact-slug",
+  "season": "2026/27"
+ },
+ {
+  "id": 2711,
+  "name": "Minnesota United FC",
+  "from": {
+   "lg": "MLS",
+   "c": "United States"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 1971,
+  "name": "MOL Fehérvár FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "NB I",
+   "c": "Hungary"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1040,
+  "name": "Morecambe FC",
+  "from": {
+   "lg": "League Two",
+   "c": "England"
+  },
+  "to": {
+   "lg": "National League",
+   "c": "England"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025/26"
+ },
+ {
+  "id": 208,
+  "name": "MVV Maastricht",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Netherlands"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 2712,
+  "name": "Nashville SC",
+  "from": {
+   "lg": "MLS",
+   "c": "United States"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 301,
+  "name": "New England Revolution",
+  "from": {
+   "lg": "MLS",
+   "c": "United States"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 1764,
+  "name": "NK Nafta 1903",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "PrvaLiga",
+   "c": "Slovenia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1242,
+  "name": "NK Olimpija Ljubljana",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Slovenia"
+  },
+  "to": {
+   "lg": "PrvaLiga",
+   "c": "Slovenia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1483,
+  "name": "Novara Calcio 1908",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group A",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 457,
+  "name": "Odds BK",
+  "from": {
+   "lg": "Eliteserien",
+   "c": "Norway"
+  },
+  "to": {
+   "lg": "1. divisjon",
+   "c": "Norway"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 41,
+  "name": "OFK Beograd",
+  "from": {
+   "lg": "Serbian SuperLiga",
+   "c": "Serbia"
+  },
+  "to": {
+   "lg": "SuperLiga",
+   "c": "Serbia"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 303,
+  "name": "Olimpia Asunción",
+  "from": {
+   "lg": "División Profesional",
+   "c": "Paraguay"
+  },
+  "to": {
+   "lg": "Primera División",
+   "c": "Paraguay"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 2422,
+  "name": "Ordabasy Shymkent",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Kazakhstan"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 2714,
+  "name": "Orlando City",
+  "from": {
+   "lg": "MLS",
+   "c": "United States"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 159,
+  "name": "Panathinaikos Athens",
+  "from": {
+   "lg": "Super League Greece",
+   "c": "Greece"
+  },
+  "to": {
+   "lg": "Super League",
+   "c": "Greece"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025/26"
+ },
+ {
+  "id": 411,
+  "name": "Perth Glory",
+  "from": {
+   "lg": "A-League",
+   "c": "Australia"
+  },
+  "to": {
+   "lg": "A-League Men",
+   "c": "Australia"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 1492,
+  "name": "PFC Beroe Stara Zagora",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "First Professional League",
+   "c": "Bulgaria"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 2715,
+  "name": "Philadelphia Union",
+  "from": {
+   "lg": "MLS",
+   "c": "United States"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 1548,
+  "name": "Potenza Calcio",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 2687,
+  "name": "Puskás Akadémia FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "NB I",
+   "c": "Hungary"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1906,
+  "name": "Qarabağ Ağdam",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Azerbaijan"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1119,
+  "name": "Rimini FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group B",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 132,
+  "name": "San Jose Earthquakes",
+  "from": {
+   "lg": "MLS / historic",
+   "c": "United States"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 133,
+  "name": "Santos FC",
+  "from": {
+   "lg": "Brasileirão",
+   "c": "Brazil"
+  },
+  "to": {
+   "lg": "Série A",
+   "c": "Brazil"
+  },
+  "matchTier": "exact-slug",
+  "season": "2026"
+ },
+ {
+  "id": 361,
+  "name": "SBV Excelsior Rotterdam",
+  "from": {
+   "lg": "Eredivisie / Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "to": {
+   "lg": "Eredivisie",
+   "c": "Netherlands"
+  },
+  "matchTier": "fuzzy",
+  "season": "2026/27"
+ },
+ {
+  "id": 271,
+  "name": "SC Austria Lustenau",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Austria"
+  },
+  "to": {
+   "lg": "2. Liga",
+   "c": "Austria"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025/26"
+ },
+ {
+  "id": 66,
+  "name": "SC Fortuna Köln",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga West",
+   "c": "Germany"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1265,
+  "name": "SC Otelul Galati",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Liga I",
+   "c": "Romania"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 90,
+  "name": "SC Paderborn 07",
+  "from": {
+   "lg": "2. Bundesliga",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Bundesliga",
+   "c": "Germany"
+  },
+  "matchTier": "exact-slug",
+  "season": "2026/27"
+ },
+ {
+  "id": 586,
+  "name": "SC Telstar",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1863,
+  "name": "SC Weiche Flensburg 08",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Nord",
+   "c": "Germany"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1427,
+  "name": "SD Aucas",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Spain"
+  },
+  "to": {
+   "lg": "LigaPro Serie A",
+   "c": "Ecuador"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 1793,
+  "name": "Seattle Sounders FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 316,
+  "name": "Shakhtar Donetsk",
+  "from": {
+   "lg": "Ukrainian Premier League",
+   "c": "Ukraine"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Ukraine"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 904,
+  "name": "Shamrock Rovers",
+  "from": {
+   "lg": "League of Ireland",
+   "c": "Ireland"
+  },
+  "to": {
+   "lg": "League of Ireland Premier Division",
+   "c": "Republic of Ireland"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 893,
+  "name": "Shandong Luneng Taishan",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "England"
+  },
+  "to": {
+   "lg": "Chinese Super League",
+   "c": "China"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 894,
+  "name": "Shanghai Greenland Shenhua",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "England"
+  },
+  "to": {
+   "lg": "Chinese Super League",
+   "c": "China"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 1087,
+  "name": "Shelbourne FC",
+  "from": {
+   "lg": "League of Ireland",
+   "c": "Ireland"
+  },
+  "to": {
+   "lg": "League of Ireland Premier Division",
+   "c": "Republic of Ireland"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 747,
+  "name": "Sheriff Tiraspol",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Super Liga",
+   "c": "Moldova"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 706,
+  "name": "SK Sigma Olomouc",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Czech First League",
+   "c": "Czechia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1367,
+  "name": "SK Sigma Olomouc B",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Czech National Football League",
+   "c": "Czechia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 604,
+  "name": "SK Vorwärts Steyr",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Austria"
+  },
+  "to": {
+   "lg": "Regionalliga Mitte",
+   "c": "Austria"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 715,
+  "name": "Slaven Belupo Koprivnica",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "HNL",
+   "c": "Croatia"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 323,
+  "name": "Slavia Sofia",
+  "from": {
+   "lg": "Bulgarian First League",
+   "c": "Bulgaria"
+  },
+  "to": {
+   "lg": "First Professional League",
+   "c": "Bulgaria"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 1700,
+  "name": "Sligo Rovers",
+  "from": {
+   "lg": "League of Ireland",
+   "c": "Ireland"
+  },
+  "to": {
+   "lg": "League of Ireland Premier Division",
+   "c": "Republic of Ireland"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 270,
+  "name": "Slovan Bratislava",
+  "from": {
+   "lg": "Slovak Super Liga",
+   "c": "Slovakia"
+  },
+  "to": {
+   "lg": "Niké Liga",
+   "c": "Slovakia"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 1844,
+  "name": "Sorrento 1945",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 198,
+  "name": "Spartak Trnava",
+  "from": {
+   "lg": "Slovak Super Liga",
+   "c": "Slovakia"
+  },
+  "to": {
+   "lg": "Niké Liga",
+   "c": "Slovakia"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 1142,
+  "name": "SS Arezzo",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group B",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1114,
+  "name": "SS Turris Calcio",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 2559,
+  "name": "SSD Città di Campobasso",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group B",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 542,
+  "name": "Stabæk Fotball",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "1. divisjon",
+   "c": "Norway"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 1615,
+  "name": "Suduva Marijampole",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Lithuania"
+  },
+  "to": {
+   "lg": "A Lyga",
+   "c": "Lithuania"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 2046,
+  "name": "SV Austria Salzburg",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Austria"
+  },
+  "to": {
+   "lg": "2. Liga",
+   "c": "Austria"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025/26"
+ },
+ {
+  "id": 72,
+  "name": "SV Eintracht Trier 05",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Südwest",
+   "c": "Germany"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 78,
+  "name": "SV Wacker Burghausen",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Germany"
+  },
+  "to": {
+   "lg": "Regionalliga Bayern",
+   "c": "Germany"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 1113,
+  "name": "Taranto FC 1927",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie C Group C",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 521,
+  "name": "TOP Oss",
+  "from": {
+   "lg": "Eredivisie / Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 1604,
+  "name": "Torpedo-BelAZ Zhodino",
+  "from": {
+   "lg": "Belarusian Premier League",
+   "c": "Belarus"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Belarus"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 2822,
+  "name": "Truro City",
+  "from": {
+   "lg": "National League South",
+   "c": "England"
+  },
+  "to": {
+   "lg": "National League",
+   "c": "England"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025/26"
+ },
+ {
+  "id": 1353,
+  "name": "Turan Spor",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Turkey"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Kazakhstan"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 772,
+  "name": "União de Leiria",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Liga Portugal 2",
+   "c": "Portugal"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 443,
+  "name": "Valur Reykjavík",
+  "from": {
+   "lg": "Besta deild karla",
+   "c": "Iceland"
+  },
+  "to": {
+   "lg": "Besta deild",
+   "c": "Iceland"
+  },
+  "matchTier": "exact-slug",
+  "season": "2025"
+ },
+ {
+  "id": 1415,
+  "name": "Vancouver Whitecaps FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Major League Soccer",
+   "c": "United States"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 2563,
+  "name": "Venados FC Yucatán",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Liga de Expansión MX",
+   "c": "Mexico"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 295,
+  "name": "Venezia FC",
+  "from": {
+   "lg": "Serie B",
+   "c": "Italy"
+  },
+  "to": {
+   "lg": "Serie A",
+   "c": "Italy"
+  },
+  "matchTier": "exact-slug",
+  "season": "2026/27"
+ },
+ {
+  "id": 1347,
+  "name": "Vila Nova Futebol Clube (GO)",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Série B",
+   "c": "Brazil"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 1520,
+  "name": "Vis Pesaro dal 1898",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Serie C Group B",
+   "c": "Italy"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 253,
+  "name": "Vitesse Arnhem",
+  "from": {
+   "lg": "Eredivisie",
+   "c": "Netherlands"
+  },
+  "to": {
+   "lg": "Eerste Divisie",
+   "c": "Netherlands"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 731,
+  "name": "Vitória Guimarães SC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "Unclassified"
+  },
+  "to": {
+   "lg": "Primeira Liga",
+   "c": "Portugal"
+  },
+  "matchTier": "fuzzy",
+  "season": "2026/27"
+ },
+ {
+  "id": 801,
+  "name": "Vorskla Poltava",
+  "from": {
+   "lg": "Ukrainian Premier League",
+   "c": "Ukraine"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Ukraine"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 2734,
+  "name": "Waterford F.C.",
+  "from": {
+   "lg": "League of Ireland",
+   "c": "Ireland"
+  },
+  "to": {
+   "lg": "League of Ireland Premier Division",
+   "c": "Republic of Ireland"
+  },
+  "matchTier": "fuzzy",
+  "season": "2025"
+ },
+ {
+  "id": 223,
+  "name": "Wisla Kraków",
+  "from": {
+   "lg": "Ekstraklasa",
+   "c": "Poland"
+  },
+  "to": {
+   "lg": "I Liga",
+   "c": "Poland"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ },
+ {
+  "id": 574,
+  "name": "Zalaegerszegi TE FC",
+  "from": {
+   "lg": "Other / Non-League",
+   "c": "England"
+  },
+  "to": {
+   "lg": "NB I",
+   "c": "Hungary"
+  },
+  "matchTier": "fuzzy",
+  "season": "2024/25"
+ },
+ {
+  "id": 407,
+  "name": "Zenit St. Petersburg",
+  "from": {
+   "lg": "Russian Premier League / historic",
+   "c": "Russia"
+  },
+  "to": {
+   "lg": "Premier League",
+   "c": "Russia"
+  },
+  "matchTier": "exact-slug",
+  "season": "2024/25"
+ }
+]
