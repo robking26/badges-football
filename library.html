@@ -545,12 +545,14 @@ button{ font-family:inherit; touch-action:manipulation; }
     <form id="connect-form">
       <label for="conn-provider">Provider name</label>
       <input id="conn-provider" type="text" placeholder="opta, sportradar, or your own (e.g. inhouse)" required>
-      <div style="display:flex;align-items:baseline;gap:10px;">
+      <div style="display:flex;align-items:baseline;gap:12px;">
         <label for="conn-csv" style="flex:1;">Team list (CSV)</label>
+        <a href="#" id="conn-upload" class="conn-hint" style="font-weight:600;color:var(--md-primary,#0F6B41);">Upload CSV</a>
         <a href="#" id="conn-template" class="conn-hint" style="font-weight:600;color:var(--md-primary,#0F6B41);">Download template</a>
       </div>
-      <textarea id="conn-csv" placeholder="id,name,country,league&#10;123,Blackburn Rovers,England,Championship&#10;456,Arsenal FC,England,Premier League"></textarea>
-      <p class="conn-hint">Header row required. Recognised columns: <code>id</code>, <code>name</code>, and optional <code>country</code>, <code>league</code> (these help matching).</p>
+      <input type="file" id="conn-file" accept=".csv,text/csv,text/plain" style="display:none;">
+      <textarea id="conn-csv" placeholder="Upload a CSV, or paste here:&#10;id,name,country,league&#10;123,Blackburn Rovers,England,Championship&#10;456,Arsenal FC,England,Premier League"></textarea>
+      <p class="conn-hint"><span id="conn-filename"></span>Header row required. Recognised columns: <code>id</code>, <code>name</code>, and optional <code>country</code>, <code>league</code> (these help matching).</p>
       <p id="conn-error" class="login-error"></p>
       <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
         <button type="button" class="primary" id="conn-preview" style="flex:1;background:transparent;color:var(--md-primary,#0F6B41);border:1px solid var(--md-primary,#0F6B41);">Preview matches</button>
@@ -1237,6 +1239,29 @@ window.DATA = [{"i":0,"s":"1.FC Saarbrücken","l":"1.Fußball-Club Saarbrücken 
 
   var connPreview  = document.getElementById('conn-preview');
   var connTemplate = document.getElementById('conn-template');
+  var connUpload   = document.getElementById('conn-upload');
+  var connFile     = document.getElementById('conn-file');
+  var connFilename = document.getElementById('conn-filename');
+
+  // Upload a CSV file straight into the textarea (then Preview → Save as normal)
+  if(connUpload && connFile){
+    connUpload.addEventListener('click', function(e){ e.preventDefault(); connFile.click(); });
+    connFile.addEventListener('change', function(){
+      var f = connFile.files && connFile.files[0]; if(!f) return;
+      if(f.size > 8*1024*1024){ connErr.textContent='File too large (max 8 MB).'; connErr.classList.add('show'); connFile.value=''; return; }
+      var reader = new FileReader();
+      reader.onload = function(){
+        connCsv.value = String(reader.result||'');
+        connErr.classList.remove('show');
+        if(connFilename) connFilename.innerHTML = '<b style="color:var(--md-primary,#0F6B41)">'+f.name.replace(/</g,'&lt;')+'</b> loaded — ';
+        var s=document.getElementById('conn-submit'); if(s) s.disabled=true;   // require a preview first
+        var prov=document.getElementById('conn-provider'); if(prov && !prov.value.trim()) prov.focus();
+      };
+      reader.onerror = function(){ connErr.textContent='Could not read that file.'; connErr.classList.add('show'); };
+      reader.readAsText(f);
+      connFile.value = ''; // allow re-selecting the same file
+    });
+  }
 
   function esc(s){ return String(s).replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function renderReport(j, saved){
