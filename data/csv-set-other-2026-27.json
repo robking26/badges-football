@@ -1,0 +1,2887 @@
+[
+ {
+  "id": 5,
+  "name": "Adanaspor",
+  "from": "Turkey/Süper Lig"
+ },
+ {
+  "id": 30,
+  "name": "Fortuna Düsseldorf",
+  "from": "Germany/2. Bundesliga"
+ },
+ {
+  "id": 40,
+  "name": "MSV Duisburg",
+  "from": "Germany/3. Liga"
+ },
+ {
+  "id": 49,
+  "name": "SSV Ulm 1846",
+  "from": "Germany/3. Liga"
+ },
+ {
+  "id": 68,
+  "name": "KFC Uerdingen 05",
+  "from": "Germany/Regionalliga West"
+ },
+ {
+  "id": 69,
+  "name": "Dresdner SC",
+  "from": "Germany/Landesklasse Sachsen"
+ },
+ {
+  "id": 71,
+  "name": "1.FC Schweinfurt 05",
+  "from": "Germany/3. Liga"
+ },
+ {
+  "id": 77,
+  "name": "SSV Jahn Regensburg",
+  "from": "Germany/3. Liga"
+ },
+ {
+  "id": 104,
+  "name": "Red Star Belgrade",
+  "from": "Serbia/Serbian SuperLiga"
+ },
+ {
+  "id": 106,
+  "name": "FC Vaduz",
+  "from": "Switzerland/Challenge League"
+ },
+ {
+  "id": 115,
+  "name": "Amica Wronki",
+  "from": "Poland/Ekstraklasa"
+ },
+ {
+  "id": 129,
+  "name": "Vác FC",
+  "from": "Hungary/NB I"
+ },
+ {
+  "id": 135,
+  "name": "HNK Sibenik",
+  "from": "Croatia/HNL"
+ },
+ {
+  "id": 144,
+  "name": "FC Winterthur",
+  "from": "Switzerland/Swiss Super League"
+ },
+ {
+  "id": 156,
+  "name": "FC Wettingen",
+  "from": "Switzerland/Swiss Super League / historic"
+ },
+ {
+  "id": 163,
+  "name": "FC Litex Lovetch",
+  "from": "Bulgaria/Bulgarian First League"
+ },
+ {
+  "id": 164,
+  "name": "Stade Rennais FC",
+  "from": "France/Ligue 1"
+ },
+ {
+  "id": 167,
+  "name": "Ferencvárosi TC",
+  "from": "Hungary/NB I"
+ },
+ {
+  "id": 177,
+  "name": "Paraná Clube",
+  "from": "Brazil/Brasileirão"
+ },
+ {
+  "id": 190,
+  "name": "Dnipro Dnipropetrovsk",
+  "from": "Ukraine/Ukrainian Premier League"
+ },
+ {
+  "id": 197,
+  "name": "Germania Halberstadt",
+  "from": "Germany/NOFV-Oberliga Süd"
+ },
+ {
+  "id": 207,
+  "name": "PSV Eindhoven",
+  "from": "Netherlands/Eredivisie"
+ },
+ {
+  "id": 210,
+  "name": "VFC Plauen",
+  "from": "Germany/Regionalliga Nordost"
+ },
+ {
+  "id": 224,
+  "name": "Calgary Dinos (University of Calgary)",
+  "from": "United States/College / University"
+ },
+ {
+  "id": 233,
+  "name": "Vejle Boldklub",
+  "from": "Denmark/Danish Superliga"
+ },
+ {
+  "id": 246,
+  "name": "BSG Wismut Gera",
+  "from": "Germany/NOFV-Oberliga Süd"
+ },
+ {
+  "id": 271,
+  "name": "SC Austria Lustenau",
+  "from": "Austria/2. Liga"
+ },
+ {
+  "id": 283,
+  "name": "Club Sportif Sfaxien",
+  "from": "Tunisia/Ligue Professionnelle 1"
+ },
+ {
+  "id": 285,
+  "name": "Berliner AK 07",
+  "from": "Germany/NOFV-Oberliga Nord"
+ },
+ {
+  "id": 287,
+  "name": "Antalyaspor",
+  "from": "Turkey/Süper Lig"
+ },
+ {
+  "id": 296,
+  "name": "Ajax Amsterdam",
+  "from": "Netherlands/Eredivisie"
+ },
+ {
+  "id": 310,
+  "name": "HFC Haarlem (liq.)",
+  "from": "Netherlands/Eredivisie / Eerste Divisie"
+ },
+ {
+  "id": 311,
+  "name": "Tampa Bay Mutiny",
+  "from": "United States/MLS / historic"
+ },
+ {
+  "id": 313,
+  "name": "Szombathelyi Haladás",
+  "from": "Hungary/NB I"
+ },
+ {
+  "id": 335,
+  "name": "BATE Borisov",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 353,
+  "name": "Union Vöcklamarkt",
+  "from": "Austria/Regionalliga Mitte"
+ },
+ {
+  "id": 354,
+  "name": "FC VSS Kosice",
+  "from": "Czech Republic/Czech First League"
+ },
+ {
+  "id": 366,
+  "name": "Columbus Crew SC",
+  "from": "United States/MLS / historic"
+ },
+ {
+  "id": 386,
+  "name": "FK Rad",
+  "from": "Serbia/Serbian SuperLiga"
+ },
+ {
+  "id": 398,
+  "name": "Schwarz-Weiß Bregenz",
+  "from": "Austria/2. Liga"
+ },
+ {
+  "id": 407,
+  "name": "Zenit St. Petersburg",
+  "from": "Russia/Premier League"
+ },
+ {
+  "id": 430,
+  "name": "FC U Craiova 1948",
+  "from": "Romania/Liga I"
+ },
+ {
+  "id": 457,
+  "name": "Odds BK",
+  "from": "Norway/1. divisjon"
+ },
+ {
+  "id": 460,
+  "name": "Los Angeles Galaxy",
+  "from": "United States/Major League Soccer"
+ },
+ {
+  "id": 467,
+  "name": "Esteghlal FC",
+  "from": "Iran/Persian Gulf Pro League"
+ },
+ {
+  "id": 469,
+  "name": "CS Sedan-Ardennes",
+  "from": "France/Régional 2"
+ },
+ {
+  "id": 475,
+  "name": "AZ Alkmaar",
+  "from": "Netherlands/Eredivisie"
+ },
+ {
+  "id": 480,
+  "name": "Ternana Calcio",
+  "from": "Italy/Serie C Group B"
+ },
+ {
+  "id": 481,
+  "name": "ACR Messina",
+  "from": "Italy/Serie C Group C"
+ },
+ {
+  "id": 486,
+  "name": "Al-Hilal Riyadh",
+  "from": "Saudi Arabia/Saudi Pro League"
+ },
+ {
+  "id": 497,
+  "name": "Sportfreunde Hamborn 07",
+  "from": "Germany/Landesliga Niederrhein"
+ },
+ {
+  "id": 500,
+  "name": "Dinamo Minsk",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 503,
+  "name": "FH Hafnarfjördur",
+  "from": "Iceland/Besta deild"
+ },
+ {
+  "id": 507,
+  "name": "Bahlinger SC",
+  "from": "Germany/Regionalliga Südwest"
+ },
+ {
+  "id": 513,
+  "name": "Sportfreunde Eisbachtal",
+  "from": "Germany/Oberliga Rheinland-Pfalz/Saar"
+ },
+ {
+  "id": 520,
+  "name": "RBC Roosendaal",
+  "from": "Netherlands/Eredivisie / Eerste Divisie"
+ },
+ {
+  "id": 523,
+  "name": "ÍA Akranes",
+  "from": "Iceland/Besta deild"
+ },
+ {
+  "id": 535,
+  "name": "Lucchese 1905",
+  "from": "Italy/Serie C Group B"
+ },
+ {
+  "id": 542,
+  "name": "Stabæk Fotball",
+  "from": "Norway/1. divisjon"
+ },
+ {
+  "id": 556,
+  "name": "US Pistoiese 1921",
+  "from": "Italy/Serie D"
+ },
+ {
+  "id": 569,
+  "name": "Reggina 1914",
+  "from": "Italy/Serie D"
+ },
+ {
+  "id": 570,
+  "name": "ACN Siena 1904",
+  "from": "Italy/Serie D"
+ },
+ {
+  "id": 571,
+  "name": "US Anconitana",
+  "from": "Italy/Eccellenza Marche"
+ },
+ {
+  "id": 575,
+  "name": "SuS Stadtlohn",
+  "from": "Germany/Westfalenliga"
+ },
+ {
+  "id": 601,
+  "name": "Kardemir Karabükspor",
+  "from": "Turkey/Süper Lig"
+ },
+ {
+  "id": 604,
+  "name": "SK Vorwärts Steyr",
+  "from": "Austria/Regionalliga Mitte"
+ },
+ {
+  "id": 618,
+  "name": "RKS Radomsko",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 619,
+  "name": "FC Eintracht Bamberg",
+  "from": "Germany/Regionalliga Bayern"
+ },
+ {
+  "id": 624,
+  "name": "USV Elinkwijk",
+  "from": "Netherlands/Tweede Klasse"
+ },
+ {
+  "id": 625,
+  "name": "GKS Tychy",
+  "from": "Poland/I Liga"
+ },
+ {
+  "id": 626,
+  "name": "Górnik Konin",
+  "from": "Poland/IV liga (Greater Poland)"
+ },
+ {
+  "id": 628,
+  "name": "Oscherslebener SC",
+  "from": "Germany/Landesliga Sachsen-Anhalt"
+ },
+ {
+  "id": 636,
+  "name": "KA Akureyri",
+  "from": "Iceland/Besta deild"
+ },
+ {
+  "id": 639,
+  "name": "Okocimski KS Brzesko",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 643,
+  "name": "RSV Meinerzhagen",
+  "from": "Germany/Westfalenliga"
+ },
+ {
+  "id": 647,
+  "name": "KSZO Ostrowiec Swietokrzyski",
+  "from": "Poland/III liga"
+ },
+ {
+  "id": 648,
+  "name": "Sport União Sintrense",
+  "from": "Portugal/Campeonato de Portugal"
+ },
+ {
+  "id": 656,
+  "name": "AC Bellinzona",
+  "from": "Switzerland/Challenge League"
+ },
+ {
+  "id": 657,
+  "name": "Zug 94",
+  "from": "Switzerland/1. Liga Classic"
+ },
+ {
+  "id": 664,
+  "name": "US Créteil-Lusitanos",
+  "from": "France/Championnat National 2"
+ },
+ {
+  "id": 673,
+  "name": "FC Blau-Weiss Linz",
+  "from": "Austria/Austrian Bundesliga"
+ },
+ {
+  "id": 676,
+  "name": "Victoria Clarholz",
+  "from": "Germany/Oberliga Westfalen"
+ },
+ {
+  "id": 678,
+  "name": "Westfalia Kinderhaus",
+  "from": "Germany/Westfalenliga"
+ },
+ {
+  "id": 683,
+  "name": "CS Grevenmacher",
+  "from": "Luxembourg/1. Division"
+ },
+ {
+  "id": 696,
+  "name": "Eintracht Bad Kreuznach",
+  "from": "Germany/Verbandsliga Südwest"
+ },
+ {
+  "id": 697,
+  "name": "Turun Palloseura",
+  "from": "Finland/Veikkausliiga"
+ },
+ {
+  "id": 721,
+  "name": "NK Zagorje",
+  "from": "Slovenia/Ljubljana Regional League"
+ },
+ {
+  "id": 744,
+  "name": "Union Perg",
+  "from": "Austria/Landesliga (OÖ Liga)"
+ },
+ {
+  "id": 751,
+  "name": "Boavista FC",
+  "from": "Portugal/Primeira Liga"
+ },
+ {
+  "id": 771,
+  "name": "Bramfelder SV",
+  "from": "Germany/Landesliga Hamburg"
+ },
+ {
+  "id": 773,
+  "name": "ZFC Meuselwitz",
+  "from": "Germany/Regionalliga Nordost"
+ },
+ {
+  "id": 778,
+  "name": "Union Sandersdorf",
+  "from": "Germany/NOFV-Oberliga Süd"
+ },
+ {
+  "id": 787,
+  "name": "Spartak Vladikavkaz",
+  "from": "Russia/Russian Second League"
+ },
+ {
+  "id": 788,
+  "name": "Lada Togliatti",
+  "from": "Russia/Russian Second League"
+ },
+ {
+  "id": 789,
+  "name": "ASC De Volewijckers",
+  "from": "Netherlands/Vierde Klasse"
+ },
+ {
+  "id": 794,
+  "name": "SPAL",
+  "from": "Italy/Serie C"
+ },
+ {
+  "id": 795,
+  "name": "Santiago Wanderers",
+  "from": "Chile/Primera B"
+ },
+ {
+  "id": 798,
+  "name": "Oud-Heverlee Leuven",
+  "from": "Belgium/Belgian Pro League"
+ },
+ {
+  "id": 800,
+  "name": "Saturn Ramenskoe",
+  "from": "Russia/Russian Premier League / historic"
+ },
+ {
+  "id": 835,
+  "name": "Be Quick 1887",
+  "from": "Netherlands/Vierde Divisie"
+ },
+ {
+  "id": 844,
+  "name": "Wollongong Wolves FC",
+  "from": "Australia/National Premier Leagues NSW"
+ },
+ {
+  "id": 846,
+  "name": "FC Hertha 03 Zehlendorf",
+  "from": "Germany/Regionalliga Nordost"
+ },
+ {
+  "id": 848,
+  "name": "OJC Rosmalen",
+  "from": "Netherlands/Vierde Divisie"
+ },
+ {
+  "id": 856,
+  "name": "US Lusitanos Saint-Maur",
+  "from": "France/Championnat National 2"
+ },
+ {
+  "id": 857,
+  "name": "Gleniffer Thistle",
+  "from": "Scotland/SMAFA Premier Division"
+ },
+ {
+  "id": 859,
+  "name": "FC Paços de Ferreira",
+  "from": "Portugal/Liga Portugal 2"
+ },
+ {
+  "id": 886,
+  "name": "Dyce Juniors",
+  "from": "Scotland/North of Scotland Football League"
+ },
+ {
+  "id": 889,
+  "name": "KM Torhout",
+  "from": "Belgium/Belgian Division 2"
+ },
+ {
+  "id": 902,
+  "name": "Pécsi MFC",
+  "from": "Hungary/NB I"
+ },
+ {
+  "id": 903,
+  "name": "KR Reykjavík",
+  "from": "Iceland/Besta deild"
+ },
+ {
+  "id": 906,
+  "name": "Leça FC",
+  "from": "Portugal/Campeonato de Portugal"
+ },
+ {
+  "id": 907,
+  "name": "CSD Câmara de Lobos",
+  "from": "Portugal/AF Madeira Divisão de Honra"
+ },
+ {
+  "id": 908,
+  "name": "Lusitano Évora GC",
+  "from": "Portugal/Liga 3"
+ },
+ {
+  "id": 911,
+  "name": "SKS Szczytno",
+  "from": "Poland/Klasa Okręgowa"
+ },
+ {
+  "id": 912,
+  "name": "Korona Klewki",
+  "from": "Poland/Klasa A"
+ },
+ {
+  "id": 913,
+  "name": "Gornik Leczna",
+  "from": "Poland/I Liga"
+ },
+ {
+  "id": 914,
+  "name": "Pogon Zdunska Wola",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 928,
+  "name": "El Mokawloon SC",
+  "from": "Egypt/Egyptian Premier League"
+ },
+ {
+  "id": 941,
+  "name": "Tatabányai SC",
+  "from": "Hungary/Nemzeti Bajnokság III"
+ },
+ {
+  "id": 942,
+  "name": "TSB Flensburg",
+  "from": "Germany/Oberliga Schleswig-Holstein"
+ },
+ {
+  "id": 999,
+  "name": "BFC Siófok",
+  "from": "Hungary/Nemzeti Bajnokság III"
+ },
+ {
+  "id": 1008,
+  "name": "DVS '33 Ermelo",
+  "from": "Netherlands/Derde Divisie"
+ },
+ {
+  "id": 1045,
+  "name": "Doxa Dramas",
+  "from": "Greece/Gamma Ethniki"
+ },
+ {
+  "id": 1054,
+  "name": "FK Khimki",
+  "from": "Russia/Premier League"
+ },
+ {
+  "id": 1089,
+  "name": "Nuneaton Borough",
+  "from": "England/Non-League — Step 3"
+ },
+ {
+  "id": 1106,
+  "name": "Viktoria Heiden",
+  "from": "Germany/Landesliga Westfalen"
+ },
+ {
+  "id": 1113,
+  "name": "Taranto FC 1927",
+  "from": "Italy/Serie C Group C"
+ },
+ {
+  "id": 1114,
+  "name": "SS Turris Calcio",
+  "from": "Italy/Serie C Group C"
+ },
+ {
+  "id": 1119,
+  "name": "Rimini FC",
+  "from": "Italy/Serie C Group B"
+ },
+ {
+  "id": 1120,
+  "name": "US Massese 1919",
+  "from": "Italy/Eccellenza"
+ },
+ {
+  "id": 1124,
+  "name": "Aurora Pro Patria",
+  "from": "Italy/Serie C Group A"
+ },
+ {
+  "id": 1143,
+  "name": "US Triestina",
+  "from": "Italy/Serie C Group A"
+ },
+ {
+  "id": 1155,
+  "name": "Unión Española",
+  "from": "Chile/Chilean Primera División"
+ },
+ {
+  "id": 1159,
+  "name": "Trapani Calcio",
+  "from": "Italy/Serie C Group C"
+ },
+ {
+  "id": 1166,
+  "name": "Arniston Rangers FC",
+  "from": "South Africa/South African Premiership"
+ },
+ {
+  "id": 1183,
+  "name": "SK St. Johann",
+  "from": "Austria/Landesliga Tirol"
+ },
+ {
+  "id": 1195,
+  "name": "US Poggibonsi",
+  "from": "Italy/Serie D"
+ },
+ {
+  "id": 1199,
+  "name": "Kolejarz Stroze",
+  "from": "Poland/V liga"
+ },
+ {
+  "id": 1200,
+  "name": "CS Chênois",
+  "from": "Switzerland/1. Liga Classic"
+ },
+ {
+  "id": 1211,
+  "name": "Tecos FC",
+  "from": "Mexico/Liga MX"
+ },
+ {
+  "id": 1212,
+  "name": "Olympiakos Volou",
+  "from": "Greece/Thessaly FCA First Division"
+ },
+ {
+  "id": 1215,
+  "name": "Anagennisi Artas",
+  "from": "Greece/Gamma Ethniki"
+ },
+ {
+  "id": 1219,
+  "name": "OFK Backa",
+  "from": "Serbia/Serbian League Vojvodina"
+ },
+ {
+  "id": 1225,
+  "name": "Csepel FC",
+  "from": "Hungary/Nemzeti Bajnokság III"
+ },
+ {
+  "id": 1248,
+  "name": "FC Shirak Gyumri",
+  "from": "Armenia/Premier League"
+ },
+ {
+  "id": 1250,
+  "name": "FC Eilenburg",
+  "from": "Germany/Regionalliga Nordost"
+ },
+ {
+  "id": 1253,
+  "name": "SuS Bad Westernkotten",
+  "from": "Germany/Landesliga Westfalen"
+ },
+ {
+  "id": 1255,
+  "name": "Gwardia Koszalin",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 1256,
+  "name": "Stal Gorzyce",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 1262,
+  "name": "Wisloka Debica",
+  "from": "Poland/III liga"
+ },
+ {
+  "id": 1271,
+  "name": "University AFC",
+  "from": "United States/College / University"
+ },
+ {
+  "id": 1279,
+  "name": "Brindisi FC",
+  "from": "Italy/Serie D"
+ },
+ {
+  "id": 1289,
+  "name": "Chernomorets Novorossijsk",
+  "from": "Russia/Russian Second League Division A"
+ },
+ {
+  "id": 1292,
+  "name": "Werderaner FC Viktoria 1920",
+  "from": "Germany/Brandenburg-Liga"
+ },
+ {
+  "id": 1308,
+  "name": "USK Anif",
+  "from": "Austria/Regionalliga West"
+ },
+ {
+  "id": 1333,
+  "name": "Aalesunds FK",
+  "from": "Norway/1. divisjon"
+ },
+ {
+  "id": 1343,
+  "name": "Union Ostermiething",
+  "from": "Austria/OÖ Liga"
+ },
+ {
+  "id": 1353,
+  "name": "Turan Spor",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 1359,
+  "name": "FCI Levadia",
+  "from": "Estonia/Meistriliiga"
+ },
+ {
+  "id": 1364,
+  "name": "IK Frej",
+  "from": "Sweden/Division 3"
+ },
+ {
+  "id": 1371,
+  "name": "Kaposvári Rákóczi FC",
+  "from": "Hungary/Nemzeti Bajnokság III"
+ },
+ {
+  "id": 1381,
+  "name": "Hetman Zamosc",
+  "from": "Poland/IV liga Lublin"
+ },
+ {
+  "id": 1384,
+  "name": "Olimpia Elblag",
+  "from": "Poland/II liga"
+ },
+ {
+  "id": 1386,
+  "name": "Dynamo Brest",
+  "from": "Belarus/Belarusian Premier League"
+ },
+ {
+  "id": 1388,
+  "name": "USC Paloma Hamburg",
+  "from": "Germany/Oberliga Hamburg"
+ },
+ {
+  "id": 1391,
+  "name": "FK Senica",
+  "from": "Slovakia/Slovak sixth tier (regional)"
+ },
+ {
+  "id": 1393,
+  "name": "FK Daugava Riga",
+  "from": "Latvia/Virslīga"
+ },
+ {
+  "id": 1396,
+  "name": "Swit Nowy Dwor Mazowiecki",
+  "from": "Poland/III liga"
+ },
+ {
+  "id": 1413,
+  "name": "Al-Gharafa SC",
+  "from": "Qatar/Qatar Stars League"
+ },
+ {
+  "id": 1433,
+  "name": "Lada Dimitrovgrad",
+  "from": "Russia/Russian Second League Division B"
+ },
+ {
+  "id": 1436,
+  "name": "Slavia Mozyr",
+  "from": "Belarus/Belarusian Premier League"
+ },
+ {
+  "id": 1443,
+  "name": "1.HFK Olomouc",
+  "from": "Czech Republic/Divize E"
+ },
+ {
+  "id": 1459,
+  "name": "Jeziorak Ilawa",
+  "from": "Poland/IV liga Warmia-Masuria"
+ },
+ {
+  "id": 1460,
+  "name": "Pelikan Lowicz",
+  "from": "Poland/III liga"
+ },
+ {
+  "id": 1479,
+  "name": "Berry Vikings (Berry College)",
+  "from": "United States/NCAA Division III"
+ },
+ {
+  "id": 1480,
+  "name": "Salyut Belgorod",
+  "from": "Russia/Russian Second League Division B"
+ },
+ {
+  "id": 1487,
+  "name": "DJK Ammerthal",
+  "from": "Germany/Landesliga Bayern"
+ },
+ {
+  "id": 1492,
+  "name": "PFC Beroe Stara Zagora",
+  "from": "Bulgaria/First Professional League"
+ },
+ {
+  "id": 1497,
+  "name": "FK Rudar Ugljevik",
+  "from": "Bosnia and Herzegovina/First League of the Republika Srpska"
+ },
+ {
+  "id": 1501,
+  "name": "Szombierki Bytom",
+  "from": "Poland/Ekstraklasa"
+ },
+ {
+  "id": 1520,
+  "name": "Vis Pesaro dal 1898",
+  "from": "Italy/Serie C Group B"
+ },
+ {
+  "id": 1539,
+  "name": "SuS Neuenkirchen",
+  "from": "Germany/Westfalenliga"
+ },
+ {
+  "id": 1540,
+  "name": "Warta Poznan",
+  "from": "Poland/I Liga"
+ },
+ {
+  "id": 1541,
+  "name": "Zawisza Bydgoszcz",
+  "from": "Poland/III liga"
+ },
+ {
+  "id": 1557,
+  "name": "Union Klosterfelde",
+  "from": "Germany/NOFV-Oberliga Nord"
+ },
+ {
+  "id": 1579,
+  "name": "HSV De Zuidvogels",
+  "from": "Netherlands/Eerste Klasse"
+ },
+ {
+  "id": 1584,
+  "name": "Eintracht Mahlsdorf",
+  "from": "Germany/Oberliga Nordost"
+ },
+ {
+  "id": 1586,
+  "name": "Sportfreunde Seligenstadt",
+  "from": "Germany/Verbandsliga Hessen-Süd"
+ },
+ {
+  "id": 1587,
+  "name": "Pápai Perutz FC",
+  "from": "Hungary/Nemzeti Bajnokság III"
+ },
+ {
+  "id": 1589,
+  "name": "Al-Qadsia SC",
+  "from": "Kuwait/Kuwait Premier League"
+ },
+ {
+  "id": 1590,
+  "name": "Kotwica Kolobrzeg",
+  "from": "Poland/I Liga"
+ },
+ {
+  "id": 1602,
+  "name": "Friska Viljor FC",
+  "from": "Sweden/Division 2 Norrland"
+ },
+ {
+  "id": 1604,
+  "name": "Torpedo-BelAZ Zhodino",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 1617,
+  "name": "Drweca Nowe Miasto Lubawskie",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 1629,
+  "name": "Bognor Regis Town FC",
+  "from": "England/National League South"
+ },
+ {
+  "id": 1649,
+  "name": "Mieszko Gniezno",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 1675,
+  "name": "USM Blida",
+  "from": "Algeria/Inter-Régions Division"
+ },
+ {
+  "id": 1678,
+  "name": "Naftan Novopolotsk",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 1681,
+  "name": "Atlas Guadalajara",
+  "from": "Mexico/Liga MX"
+ },
+ {
+  "id": 1683,
+  "name": "Bloemfontein Celtic",
+  "from": "South Africa/South African Premiership"
+ },
+ {
+  "id": 1686,
+  "name": "Radunia Stezyca",
+  "from": "Poland/II liga"
+ },
+ {
+  "id": 1687,
+  "name": "KF Vllaznia",
+  "from": "Albania/Kategoria Superiore"
+ },
+ {
+  "id": 1688,
+  "name": "LKS Lomza",
+  "from": "Poland/III liga"
+ },
+ {
+  "id": 1689,
+  "name": "Iskierka Smierdnica",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 1702,
+  "name": "Sokol Aleksandrow Lodzki",
+  "from": "Poland/Ekstraklasa"
+ },
+ {
+  "id": 1710,
+  "name": "Spartak Nalchik",
+  "from": "Russia/Russian Second League Division B"
+ },
+ {
+  "id": 1714,
+  "name": "Goslarer SC",
+  "from": "Germany/Landesliga Braunschweig"
+ },
+ {
+  "id": 1723,
+  "name": "USI Lupo-Martini Wolfsburg",
+  "from": "Germany/Oberliga Niedersachsen"
+ },
+ {
+  "id": 1727,
+  "name": "Keshla FK",
+  "from": "Azerbaijan/Azerbaijan Premier League"
+ },
+ {
+  "id": 1729,
+  "name": "YEG Hassel",
+  "from": "Germany/Westfalenliga"
+ },
+ {
+  "id": 1740,
+  "name": "Stomil Olsztyn",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 1742,
+  "name": "Baladeya Mahalla",
+  "from": "Egypt/Egyptian Premier League"
+ },
+ {
+  "id": 1743,
+  "name": "El Masry SC",
+  "from": "Egypt/Egyptian Premier League"
+ },
+ {
+  "id": 1747,
+  "name": "BKS Stal Bielsko-Biala",
+  "from": "Poland/V liga Silesia"
+ },
+ {
+  "id": 1750,
+  "name": "Znicz Pruszkow",
+  "from": "Poland/I Liga"
+ },
+ {
+  "id": 1760,
+  "name": "Bohemian Football Club Dublin",
+  "from": "Republic of Ireland/League of Ireland Premier Division"
+ },
+ {
+  "id": 1763,
+  "name": "Mlawianka Mlawa",
+  "from": "Poland/III liga"
+ },
+ {
+  "id": 1765,
+  "name": "Diósgyőri VTK",
+  "from": "Hungary/NB I"
+ },
+ {
+  "id": 1771,
+  "name": "Free State Stars",
+  "from": "South Africa/South African Premiership"
+ },
+ {
+  "id": 1773,
+  "name": "Feralpisalò",
+  "from": "Italy/Serie C Group A"
+ },
+ {
+  "id": 1777,
+  "name": "OSC Bremerhaven",
+  "from": "Germany/Bremen-Liga"
+ },
+ {
+  "id": 1779,
+  "name": "Gornik Wieliczka",
+  "from": "Poland/Klasa okręgowa (regional league Kraków)"
+ },
+ {
+  "id": 1781,
+  "name": "Podlasie Biala Podlaska",
+  "from": "Poland/III liga"
+ },
+ {
+  "id": 1787,
+  "name": "ADO '20 Heemskerk",
+  "from": "Netherlands/Derde Divisie"
+ },
+ {
+  "id": 1795,
+  "name": "Wierna Malogoszcz",
+  "from": "Poland/IV liga Świętokrzyskie"
+ },
+ {
+  "id": 1796,
+  "name": "Pogon Lebork",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 1797,
+  "name": "Excelsior '31 Rijssen",
+  "from": "Netherlands/Derde Divisie"
+ },
+ {
+  "id": 1806,
+  "name": "Fort Lauderdale Strikers",
+  "from": "United States/MLS"
+ },
+ {
+  "id": 1808,
+  "name": "Drexel Dragons (Drexel University)",
+  "from": "United States/College / University"
+ },
+ {
+  "id": 1809,
+  "name": "Long Island Rough Riders",
+  "from": "United States/USL League Two"
+ },
+ {
+  "id": 1810,
+  "name": "Stanford Cardinal (Stanford University)",
+  "from": "United States/College / University"
+ },
+ {
+  "id": 1812,
+  "name": "Albany Great Danes (University at Albany)",
+  "from": "United States/College / University"
+ },
+ {
+  "id": 1813,
+  "name": "Memphis Tigers (University of Memphis)",
+  "from": "United States/College / University"
+ },
+ {
+  "id": 1814,
+  "name": "North Carolina Tar Heels (University of NC)",
+  "from": "United States/College / University"
+ },
+ {
+  "id": 1815,
+  "name": "Demon Deacons (Wake Forest University)",
+  "from": "United States/College / University"
+ },
+ {
+  "id": 1833,
+  "name": "SDC Putten",
+  "from": "Netherlands/Hoofdklasse"
+ },
+ {
+  "id": 1846,
+  "name": "Flota Swinoujscie",
+  "from": "Poland/III liga"
+ },
+ {
+  "id": 1854,
+  "name": "FK Aktobe",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 1857,
+  "name": "ASC 09 Dortmund",
+  "from": "Germany/Oberliga Westfalen"
+ },
+ {
+  "id": 1864,
+  "name": "FC Pyunik Yerevan",
+  "from": "Armenia/Premier League"
+ },
+ {
+  "id": 1869,
+  "name": "BTS Neustadt",
+  "from": "Germany/Bremen-Liga"
+ },
+ {
+  "id": 1877,
+  "name": "Wigry Suwalki",
+  "from": "Poland/III liga"
+ },
+ {
+  "id": 1880,
+  "name": "Shakhter Karaganda",
+  "from": "Kazakhstan/Kazakhstan First League"
+ },
+ {
+  "id": 1881,
+  "name": "Tobol Kostanay",
+  "from": "Kazakhstan/Kazakhstan Premier League"
+ },
+ {
+  "id": 1882,
+  "name": "Kairat Almaty",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 1888,
+  "name": "Irtysh Pavlodar",
+  "from": "Kazakhstan/Kazakhstan First League"
+ },
+ {
+  "id": 1891,
+  "name": "AC Vallemaggia",
+  "from": "Switzerland/2. Liga"
+ },
+ {
+  "id": 1892,
+  "name": "VF Colligiana",
+  "from": "Italy/Eccellenza Toscana"
+ },
+ {
+  "id": 1909,
+  "name": "AC Bellaria Igea Marina",
+  "from": "Italy/Serie D"
+ },
+ {
+  "id": 1911,
+  "name": "AS Melfi",
+  "from": "Italy/Eccellenza Lucana"
+ },
+ {
+  "id": 1912,
+  "name": "Marcianise",
+  "from": "Italy/Serie D"
+ },
+ {
+  "id": 1915,
+  "name": "Zorya Lugansk",
+  "from": "Ukraine/Premier League"
+ },
+ {
+  "id": 1916,
+  "name": "FK Gomel",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 1922,
+  "name": "Al Merreikh Omdurman",
+  "from": "Sudan/Sudan Premier League"
+ },
+ {
+  "id": 1924,
+  "name": "US Castelnuovo Garfagnana",
+  "from": "Italy/Eccellenza"
+ },
+ {
+  "id": 1925,
+  "name": "BECAMEX Binh Duong FC",
+  "from": "Vietnam/V.League 1"
+ },
+ {
+  "id": 1926,
+  "name": "Lewart Lubartów",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 1928,
+  "name": "Avia Swidnik",
+  "from": "Poland/II liga"
+ },
+ {
+  "id": 1934,
+  "name": "AS Béziers",
+  "from": "France/Régional 1 (Occitanie)"
+ },
+ {
+  "id": 1957,
+  "name": "NK Nedelisce",
+  "from": "Croatia/Treća NL"
+ },
+ {
+  "id": 1959,
+  "name": "FK Indjija",
+  "from": "Serbia/Srpska Liga Vojvodina"
+ },
+ {
+  "id": 1960,
+  "name": "FK Radnicki Pirot",
+  "from": "Serbia/Serbian League East"
+ },
+ {
+  "id": 1967,
+  "name": "FK Sloboda Uzice",
+  "from": "Serbia/Serbian League West"
+ },
+ {
+  "id": 1974,
+  "name": "Dinamo Bryansk",
+  "from": "Russia/Russian Second League"
+ },
+ {
+  "id": 1979,
+  "name": "ATSV Stadl-Paura",
+  "from": "Austria/Oberösterreich Liga"
+ },
+ {
+  "id": 1981,
+  "name": "CSM Ramnicu Valcea",
+  "from": "Romania/Liga II"
+ },
+ {
+  "id": 1986,
+  "name": "North Carolina FC",
+  "from": "United States/USL Championship"
+ },
+ {
+  "id": 1990,
+  "name": "Minaur Baia Mare",
+  "from": "Romania/Liga III"
+ },
+ {
+  "id": 1994,
+  "name": "CSO Amneville",
+  "from": "France/Régional 1 (Grand Est)"
+ },
+ {
+  "id": 1996,
+  "name": "ATV Irdning",
+  "from": "Austria/Landesliga"
+ },
+ {
+  "id": 2001,
+  "name": "CSM Roman",
+  "from": "Romania/Liga I"
+ },
+ {
+  "id": 2002,
+  "name": "Dacia Unirea Braila",
+  "from": "Romania/Liga I"
+ },
+ {
+  "id": 2003,
+  "name": "Dunarea Galati",
+  "from": "Romania/Liga I"
+ },
+ {
+  "id": 2005,
+  "name": "SCM Gloria Buzau",
+  "from": "Romania/Liga I"
+ },
+ {
+  "id": 2006,
+  "name": "CS Mioveni",
+  "from": "Romania/Liga I"
+ },
+ {
+  "id": 2010,
+  "name": "FC Urartu Yerevan",
+  "from": "Armenia/Premier League"
+ },
+ {
+  "id": 2014,
+  "name": "Gwarek Ornontowice",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 2024,
+  "name": "B71 Sandoy",
+  "from": "Faroe Islands/1. deild"
+ },
+ {
+  "id": 2025,
+  "name": "Stal Sanok",
+  "from": "Poland/IV liga (Subcarpathia)"
+ },
+ {
+  "id": 2036,
+  "name": "Orleta Radzyn Podlaski",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 2045,
+  "name": "Rozwój Katowice",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 2049,
+  "name": "Baltyk Gdynia",
+  "from": "Poland/regional league"
+ },
+ {
+  "id": 2054,
+  "name": "UE Sant Julia",
+  "from": "Andorra/Segona Divisió"
+ },
+ {
+  "id": 2055,
+  "name": "FC Ararat Yerevan",
+  "from": "Armenia/Premier League"
+ },
+ {
+  "id": 2060,
+  "name": "CS Fola Esch",
+  "from": "Luxembourg/National Division"
+ },
+ {
+  "id": 2066,
+  "name": "FK Astana 1964",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 2068,
+  "name": "Dinamo Stavropol",
+  "from": "Russia/Russian Second League"
+ },
+ {
+  "id": 2070,
+  "name": "Torpedo Vladimir",
+  "from": "Russia/Russian Second League Division B"
+ },
+ {
+  "id": 2073,
+  "name": "NK Junak Sinj",
+  "from": "Croatia/Treća NL (Croatian Third Football League)"
+ },
+ {
+  "id": 2075,
+  "name": "FK Metalac Gornji Milanovac",
+  "from": "Serbia/Serbian League West"
+ },
+ {
+  "id": 2096,
+  "name": "SK Brederis",
+  "from": "Austria/Landesliga Vorarlberg"
+ },
+ {
+  "id": 2103,
+  "name": "Kecskeméti TE",
+  "from": "Hungary/NB I"
+ },
+ {
+  "id": 2105,
+  "name": "Volga Nizhniy Novgorod",
+  "from": "Russia/Russian Premier League / historic"
+ },
+ {
+  "id": 2106,
+  "name": "Volga Uljanovsk",
+  "from": "Russia/Russian Premier League / historic"
+ },
+ {
+  "id": 2107,
+  "name": "Znamya Truda Orekhovo-Zuevo",
+  "from": "Russia/Russian Premier League / historic"
+ },
+ {
+  "id": 2111,
+  "name": "Türkgücü München",
+  "from": "Germany/Regionalliga Bayern"
+ },
+ {
+  "id": 2113,
+  "name": "Polonia-Stal Swidnica",
+  "from": "Poland/IV liga"
+ },
+ {
+  "id": 2131,
+  "name": "UCI Anteaters (University of California, Irvine)",
+  "from": "United States/College / University"
+ },
+ {
+  "id": 2147,
+  "name": "Tractor FC",
+  "from": "Iran/Persian Gulf Pro League"
+ },
+ {
+  "id": 2165,
+  "name": "WA Tlemcen",
+  "from": "Algeria/Ligue 2"
+ },
+ {
+  "id": 2166,
+  "name": "Concordia Knurow",
+  "from": "Poland/V liga"
+ },
+ {
+  "id": 2178,
+  "name": "AC Gozzano",
+  "from": "Italy/Serie D"
+ },
+ {
+  "id": 2181,
+  "name": "Eintracht Miersdorf/Zeuthen",
+  "from": "Germany/Landesliga Brandenburg"
+ },
+ {
+  "id": 2183,
+  "name": "Astra Giurgiu",
+  "from": "Romania/Liga III"
+ },
+ {
+  "id": 2194,
+  "name": "FK Dordoi Bishkek",
+  "from": "Kyrgyzstan/Kyrgyz Premier League"
+ },
+ {
+  "id": 2201,
+  "name": "Mash'al Mubarek",
+  "from": "Uzbekistan/Uzbekistan Super League"
+ },
+ {
+  "id": 2208,
+  "name": "Tishreen Sports Club",
+  "from": "Syria/Syrian Premier League"
+ },
+ {
+  "id": 2225,
+  "name": "Saint George SA",
+  "from": "Ethiopia/Ethiopian Premier League"
+ },
+ {
+  "id": 2226,
+  "name": "ASV Schrems",
+  "from": "Austria/1. Landesliga"
+ },
+ {
+  "id": 2232,
+  "name": "Neman Grodno",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 2237,
+  "name": "CS Romontois",
+  "from": "Switzerland/2. Liga Interregional"
+ },
+ {
+  "id": 2248,
+  "name": "FC Teutonia 05 Ottensen",
+  "from": "Germany/Regionalliga Nord"
+ },
+ {
+  "id": 2268,
+  "name": "Rampla Juniors FC",
+  "from": "Uruguay/Segunda División"
+ },
+ {
+  "id": 2293,
+  "name": "Asane Fotball",
+  "from": "Norway/1. divisjon"
+ },
+ {
+  "id": 2318,
+  "name": "Zhetysu Taldykorgan",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 2319,
+  "name": "Dinamo Samarqand",
+  "from": "Uzbekistan/Uzbekistan Super League"
+ },
+ {
+  "id": 2346,
+  "name": "Rodlo Kwidzyn",
+  "from": "Poland/Klasa Okręgowa"
+ },
+ {
+  "id": 2349,
+  "name": "Unión San Felipe",
+  "from": "Chile/Primera B"
+ },
+ {
+  "id": 2350,
+  "name": "Bears FC",
+  "from": "Bahamas/BFA Senior League"
+ },
+ {
+  "id": 2359,
+  "name": "National Taiwan University of PE & Sports",
+  "from": "United States/College / University"
+ },
+ {
+  "id": 2371,
+  "name": "UE Cornellà",
+  "from": "Spain/Tercera Federación"
+ },
+ {
+  "id": 2374,
+  "name": "Desna Chernigiv",
+  "from": "Ukraine/Chernihiv Oblast Championship"
+ },
+ {
+  "id": 2375,
+  "name": "FK Sevastopol",
+  "from": "Russia (Crimea)/Russian Second League Division B"
+ },
+ {
+  "id": 2378,
+  "name": "JSM Bejaia",
+  "from": "Algeria/Inter-Régions Division"
+ },
+ {
+  "id": 2390,
+  "name": "Barbados Defence Force SC",
+  "from": "Barbados/Barbados Premier League"
+ },
+ {
+  "id": 2408,
+  "name": "Céltiga FC",
+  "from": "Spain/Tercera Federación"
+ },
+ {
+  "id": 2409,
+  "name": "Club Rápido de Bouzas",
+  "from": "Spain/Primera Futgal"
+ },
+ {
+  "id": 2410,
+  "name": "ASA Tirgu Mures",
+  "from": "Romania/Liga II"
+ },
+ {
+  "id": 2430,
+  "name": "Flint City Bucks",
+  "from": "United States/USL League Two"
+ },
+ {
+  "id": 2460,
+  "name": "JS Kairouanaise",
+  "from": "Tunisia/Ligue Professionnelle 1"
+ },
+ {
+  "id": 2468,
+  "name": "Heriot Watt University",
+  "from": "United States/College / University"
+ },
+ {
+  "id": 2474,
+  "name": "ASV Pegnitz",
+  "from": "Germany/Kreisklasse"
+ },
+ {
+  "id": 2482,
+  "name": "UFC Fehring",
+  "from": "Austria/Oberliga Süd Ost"
+ },
+ {
+  "id": 2486,
+  "name": "FK Vitebsk",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 2502,
+  "name": "Rocha FC",
+  "from": "Uruguay/Segunda División"
+ },
+ {
+  "id": 2510,
+  "name": "Achilles '29",
+  "from": "Netherlands/Tweede Klasse"
+ },
+ {
+  "id": 2513,
+  "name": "El Shorta",
+  "from": "Egypt/Egyptian Third Division"
+ },
+ {
+  "id": 2516,
+  "name": "ASV Siegendorf",
+  "from": "Austria/Regionalliga Ost"
+ },
+ {
+  "id": 2530,
+  "name": "USV Scheiblingkirchen-Warth",
+  "from": "Austria/Regionalliga Ost"
+ },
+ {
+  "id": 2542,
+  "name": "Lechia Zielona Góra",
+  "from": "Poland/II liga"
+ },
+ {
+  "id": 2556,
+  "name": "SK Meiningen",
+  "from": "Austria/Landesliga"
+ },
+ {
+  "id": 2570,
+  "name": "Kampala City Council",
+  "from": "Uganda/Uganda Premier League"
+ },
+ {
+  "id": 2579,
+  "name": "SFC Stern 1900",
+  "from": "Germany/Berlin-Liga"
+ },
+ {
+  "id": 2586,
+  "name": "ATSV Stockelsdorf",
+  "from": "Germany/Schleswig-Holstein-Liga"
+ },
+ {
+  "id": 2588,
+  "name": "FK Mohelnice",
+  "from": "Czech Republic/Krajský přebor"
+ },
+ {
+  "id": 2589,
+  "name": "Partizan Bardejov",
+  "from": "Slovakia/4. liga"
+ },
+ {
+  "id": 2598,
+  "name": "Città di Gragnano",
+  "from": "Italy/Promozione (Campania)"
+ },
+ {
+  "id": 2609,
+  "name": "Kaysar Kyzylorda",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 2626,
+  "name": "SSC Hagen Ahrensburg",
+  "from": "Germany/Oberliga Schleswig-Holstein"
+ },
+ {
+  "id": 2636,
+  "name": "Al-Kharaitiyat SC",
+  "from": "Qatar/Qatari Second Division"
+ },
+ {
+  "id": 2640,
+  "name": "FK Ventspils Academy",
+  "from": "Latvia/Latvian First League"
+ },
+ {
+  "id": 2643,
+  "name": "Eléctrico FC",
+  "from": "Portugal/Campeonato de Portugal"
+ },
+ {
+  "id": 2645,
+  "name": "Naval de Talcahuano",
+  "from": "Chile/Tercera División"
+ },
+ {
+  "id": 2663,
+  "name": "9 de Julio de Morteros",
+  "from": "Argentina/Torneo Federal A"
+ },
+ {
+  "id": 2677,
+  "name": "Poggibonsi Youth",
+  "from": "Italy/Serie D"
+ },
+ {
+  "id": 2680,
+  "name": "Valour FC",
+  "from": "Canada/Canadian Premier League"
+ },
+ {
+  "id": 2689,
+  "name": "Budafoki MTE",
+  "from": "Hungary/Nemzeti Bajnokság II"
+ },
+ {
+  "id": 2691,
+  "name": "Houston Dash",
+  "from": "United States/National Women's Soccer League"
+ },
+ {
+  "id": 2692,
+  "name": "Washington Spirit",
+  "from": "United States/NWSL"
+ },
+ {
+  "id": 2693,
+  "name": "Sky Blue FC",
+  "from": "United States/National Women's Soccer League"
+ },
+ {
+  "id": 2694,
+  "name": "Chicago Red Stars",
+  "from": "United States/NWSL"
+ },
+ {
+  "id": 2695,
+  "name": "North Carolina Courage",
+  "from": "United States/NWSL"
+ },
+ {
+  "id": 2696,
+  "name": "Utah Royals FC",
+  "from": "United States/NWSL"
+ },
+ {
+  "id": 2697,
+  "name": "Orlando Pride",
+  "from": "United States/NWSL"
+ },
+ {
+  "id": 2698,
+  "name": "OL Reign",
+  "from": "United States/NWSL"
+ },
+ {
+  "id": 2700,
+  "name": "FC Edmonton",
+  "from": "Canada/Canadian Premier League"
+ },
+ {
+  "id": 2704,
+  "name": "York9 FC",
+  "from": "Canada/Canadian Premier League"
+ },
+ {
+  "id": 2708,
+  "name": "FC Cincinatti",
+  "from": "United States/MLS"
+ },
+ {
+  "id": 2709,
+  "name": "LAFC",
+  "from": "United States/MLS"
+ },
+ {
+  "id": 2711,
+  "name": "Minnesota United FC",
+  "from": "United States/Major League Soccer"
+ },
+ {
+  "id": 2713,
+  "name": "NYCFC",
+  "from": "United States/MLS"
+ },
+ {
+  "id": 2727,
+  "name": "Cabinteely",
+  "from": "Ireland/League of Ireland"
+ },
+ {
+  "id": 2729,
+  "name": "St Pats",
+  "from": "Ireland/League of Ireland"
+ },
+ {
+  "id": 2751,
+  "name": "Stade Brestois 29",
+  "from": "France/Ligue 1"
+ },
+ {
+  "id": 2788,
+  "name": "Blyth Spartans",
+  "from": "England/National League North"
+ },
+ {
+  "id": 2830,
+  "name": "Weymouth",
+  "from": "England/National League South"
+ },
+ {
+  "id": 2838,
+  "name": "Matlock Town",
+  "from": "England/Non-League — Step 3"
+ },
+ {
+  "id": 2839,
+  "name": "Morpeth Town",
+  "from": "England/Non-League — Step 3"
+ },
+ {
+  "id": 2840,
+  "name": "Nantwich Town",
+  "from": "England/Non-League — Step 3"
+ },
+ {
+  "id": 2841,
+  "name": "Stafford Rangers",
+  "from": "England/Non-League — Step 3"
+ },
+ {
+  "id": 2842,
+  "name": "Stalybridge Celtic",
+  "from": "England/Non-League — Step 3"
+ },
+ {
+  "id": 2846,
+  "name": "Hendon",
+  "from": "England/Non-League — Step 3"
+ },
+ {
+  "id": 2847,
+  "name": "Basford United",
+  "from": "England/Non-League — Step 3"
+ },
+ {
+  "id": 2849,
+  "name": "Mickleover",
+  "from": "England/Non-League — Step 3"
+ },
+ {
+  "id": 2853,
+  "name": "Atherton Collieries",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2854,
+  "name": "Brighouse Town",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2856,
+  "name": "Dunston UTS",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2858,
+  "name": "Frickley Athletic",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2859,
+  "name": "Golcar United",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2861,
+  "name": "Liversedge",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2862,
+  "name": "Long Eaton United",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2863,
+  "name": "Marske United",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2864,
+  "name": "Newcastle Benfield",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2865,
+  "name": "Pontefract Collieries",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2866,
+  "name": "Sheffield FC",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2867,
+  "name": "Shildon",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2868,
+  "name": "Tadcaster Albion",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2869,
+  "name": "Barking",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2871,
+  "name": "Faversham Town",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2872,
+  "name": "Herne Bay",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2873,
+  "name": "Sittingbourne",
+  "from": "England/Non-League — Step 4"
+ },
+ {
+  "id": 2876,
+  "name": "Armthorpe Welfare",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2877,
+  "name": "Barton Town",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2878,
+  "name": "Brigg Town",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2879,
+  "name": "Clipstone",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2880,
+  "name": "Grimsby Borough",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2881,
+  "name": "Harworth Colliery",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2882,
+  "name": "Hemsworth MW",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2883,
+  "name": "Maltby Main",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2884,
+  "name": "Nostell MW",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2885,
+  "name": "Parkgate",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2886,
+  "name": "Penistone Church",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2887,
+  "name": "Rossington Main",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2888,
+  "name": "Selby Town",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2889,
+  "name": "Staveley MW",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2890,
+  "name": "Swallownest",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2891,
+  "name": "Thackley",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2892,
+  "name": "Winterton Rangers",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2894,
+  "name": "Yorkshire Amateur",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2895,
+  "name": "Eccleshill United",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2896,
+  "name": "Glasshoughton Welfare",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2897,
+  "name": "Hallam FC",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2898,
+  "name": "Handsworth",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2910,
+  "name": "TSV 1860 München",
+  "from": "Germany/3. Liga"
+ },
+ {
+  "id": 2923,
+  "name": "Stade Lavallois",
+  "from": "France/Ligue 2"
+ },
+ {
+  "id": 2925,
+  "name": "Billingham Synthonia",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2926,
+  "name": "Billingham Town",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2927,
+  "name": "Birtley Town",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2928,
+  "name": "Boldon CA",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2929,
+  "name": "Brandon United",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2931,
+  "name": "Crook Town",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2932,
+  "name": "Easington Colliery",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2933,
+  "name": "Esh Winning",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2934,
+  "name": "Heaton Stannington",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2935,
+  "name": "Jarrow",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2936,
+  "name": "Northallerton Town",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2938,
+  "name": "Ryhope Colliery Welfare",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2939,
+  "name": "Seaham Red Star",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2940,
+  "name": "Stockton West End",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2942,
+  "name": "Thornaby",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2943,
+  "name": "Tow Law Town",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2944,
+  "name": "Washington",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2945,
+  "name": "West Auckland Town",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2946,
+  "name": "Whickham",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2947,
+  "name": "Whitley Bay",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2948,
+  "name": "Willington",
+  "from": "England/Non-League — Step 6"
+ },
+ {
+  "id": 2949,
+  "name": "Darwen FC",
+  "from": "England/Non-League — Step 5"
+ },
+ {
+  "id": 2952,
+  "name": "Atlanta United FC",
+  "from": "USA/Major League Soccer"
+ },
+ {
+  "id": 2957,
+  "name": "Houston Dynamo FC",
+  "from": "USA/Major League Soccer"
+ },
+ {
+  "id": 2977,
+  "name": "RB Bragantino",
+  "from": "Brazil/Série A"
+ },
+ {
+  "id": 2986,
+  "name": "Estudiantes de La Plata",
+  "from": "Argentina/Primera División"
+ },
+ {
+  "id": 2996,
+  "name": "Gimnasia La Plata",
+  "from": "Argentina/Primera División"
+ },
+ {
+  "id": 3003,
+  "name": "Sarmiento",
+  "from": "Argentina/Primera División"
+ },
+ {
+  "id": 3020,
+  "name": "Al Qadsiah",
+  "from": "Saudi Arabia/Saudi Pro League"
+ },
+ {
+  "id": 3021,
+  "name": "Al Najma",
+  "from": "Saudi Arabia/Saudi Pro League"
+ },
+ {
+  "id": 3025,
+  "name": "Ulsan HD",
+  "from": "South Korea/K League 1"
+ },
+ {
+  "id": 3036,
+  "name": "Aarhus GF",
+  "from": "Denmark/Superliga"
+ },
+ {
+  "id": 3039,
+  "name": "FC Fredericia",
+  "from": "Denmark/1st Division"
+ },
+ {
+  "id": 3041,
+  "name": "FC Roskilde",
+  "from": "Denmark/1st Division"
+ },
+ {
+  "id": 3047,
+  "name": "Odense BK",
+  "from": "Denmark/1st Division"
+ },
+ {
+  "id": 3053,
+  "name": "Harju JK",
+  "from": "Estonia/Meistriliiga"
+ },
+ {
+  "id": 3056,
+  "name": "JK Tammeka",
+  "from": "Estonia/Meistriliiga"
+ },
+ {
+  "id": 3075,
+  "name": "Kuopion PS",
+  "from": "Finland/Veikkausliiga"
+ },
+ {
+  "id": 3077,
+  "name": "Vaasan PS",
+  "from": "Finland/Veikkausliiga"
+ },
+ {
+  "id": 3086,
+  "name": "FK RFS",
+  "from": "Latvia/Virslīga"
+ },
+ {
+  "id": 3087,
+  "name": "FK Tukums 2000",
+  "from": "Latvia/Virslīga"
+ },
+ {
+  "id": 3092,
+  "name": "DFK Dainava",
+  "from": "Lithuania/A Lyga"
+ },
+ {
+  "id": 3095,
+  "name": "FC Hegelmann",
+  "from": "Lithuania/A Lyga"
+ },
+ {
+  "id": 3098,
+  "name": "FK Žalgiris",
+  "from": "Lithuania/A Lyga"
+ },
+ {
+  "id": 3102,
+  "name": "Hamarkameratene",
+  "from": "Norway/Eliteserien"
+ },
+ {
+  "id": 3103,
+  "name": "IL Hødd",
+  "from": "Norway/1. divisjon"
+ },
+ {
+  "id": 3126,
+  "name": "Husqvarna FF",
+  "from": "Sweden/Ettan Södra"
+ },
+ {
+  "id": 3130,
+  "name": "IFK Skövde",
+  "from": "Sweden/Ettan Södra"
+ },
+ {
+  "id": 3148,
+  "name": "Torslanda IK",
+  "from": "Sweden/Ettan Södra"
+ },
+ {
+  "id": 3156,
+  "name": "DSV Leoben",
+  "from": "Austria/Regionalliga Mitte"
+ },
+ {
+  "id": 3168,
+  "name": "Sportunion Mauer",
+  "from": "Austria/Regionalliga Ost"
+ },
+ {
+  "id": 3173,
+  "name": "SV Wildon",
+  "from": "Austria/Regionalliga Mitte"
+ },
+ {
+  "id": 3174,
+  "name": "TWL Elektra",
+  "from": "Austria/Regionalliga Ost"
+ },
+ {
+  "id": 3176,
+  "name": "USV St. Anna",
+  "from": "Austria/Regionalliga Mitte"
+ },
+ {
+  "id": 3177,
+  "name": "WSC Hertha",
+  "from": "Austria/Regionalliga Mitte"
+ },
+ {
+  "id": 3178,
+  "name": "Blau-Weiß Lohne",
+  "from": "Germany/Regionalliga Nord"
+ },
+ {
+  "id": 3180,
+  "name": "Eintracht Hohkeppel",
+  "from": "Germany/Regionalliga West"
+ },
+ {
+  "id": 3182,
+  "name": "FC 08 Villingen",
+  "from": "Germany/Regionalliga Südwest"
+ },
+ {
+  "id": 3183,
+  "name": "FC Gießen",
+  "from": "Germany/Regionalliga Südwest"
+ },
+ {
+  "id": 3185,
+  "name": "FC Viktoria 1889 Berlin",
+  "from": "Germany/Regionalliga Nordost"
+ },
+ {
+  "id": 3187,
+  "name": "Göppinger SV",
+  "from": "Germany/Regionalliga Südwest"
+ },
+ {
+  "id": 3194,
+  "name": "SpVgg Hankofen-Hailing",
+  "from": "Germany/Regionalliga Bayern"
+ },
+ {
+  "id": 3200,
+  "name": "Türkspor Dortmund",
+  "from": "Germany/Regionalliga West"
+ },
+ {
+  "id": 3201,
+  "name": "Viktoria Aschaffenburg",
+  "from": "Germany/Regionalliga Bayern"
+ },
+ {
+  "id": 3202,
+  "name": "Wuppertaler SV",
+  "from": "Germany/Regionalliga West"
+ },
+ {
+  "id": 3203,
+  "name": "FC Mondercange",
+  "from": "Luxembourg/National Division"
+ },
+ {
+  "id": 3205,
+  "name": "Progrès Niedercorn",
+  "from": "Luxembourg/National Division"
+ },
+ {
+  "id": 3206,
+  "name": "RFCU Luxemburg",
+  "from": "Luxembourg/National Division"
+ },
+ {
+  "id": 3207,
+  "name": "SC Bettembourg",
+  "from": "Luxembourg/National Division"
+ },
+ {
+  "id": 3234,
+  "name": "Enosis Neon Paralimni",
+  "from": "Cyprus/First Division"
+ },
+ {
+  "id": 3237,
+  "name": "Nea Salamina",
+  "from": "Cyprus/First Division"
+ },
+ {
+  "id": 3241,
+  "name": "Paphos FC",
+  "from": "Cyprus/First Division"
+ },
+ {
+  "id": 3246,
+  "name": "FCB Magpies",
+  "from": "Gibraltar/Gibraltar Football League"
+ },
+ {
+  "id": 3255,
+  "name": "AE Lárissa",
+  "from": "Greece/Super League"
+ },
+ {
+  "id": 3256,
+  "name": "AEK Athen",
+  "from": "Greece/Super League"
+ },
+ {
+  "id": 3257,
+  "name": "Aris Saloniki",
+  "from": "Greece/Super League"
+ },
+ {
+  "id": 3261,
+  "name": "OFI Heraklion",
+  "from": "Greece/Super League"
+ },
+ {
+  "id": 3262,
+  "name": "Olympiakos Piraeus",
+  "from": "Greece/Super League"
+ },
+ {
+  "id": 3269,
+  "name": "ASC Alcione",
+  "from": "Italy/Serie C Group A"
+ },
+ {
+  "id": 3273,
+  "name": "Caldiero Terme",
+  "from": "Italy/Serie C Group A"
+ },
+ {
+  "id": 3274,
+  "name": "Clodiense SSD",
+  "from": "Italy/Serie C Group A"
+ },
+ {
+  "id": 3276,
+  "name": "FC Legnago Salus",
+  "from": "Italy/Serie C Group B"
+ },
+ {
+  "id": 3282,
+  "name": "SPAL 2013 Ferrara",
+  "from": "Italy/Serie C Group B"
+ },
+ {
+  "id": 3288,
+  "name": "US Pontedera",
+  "from": "Italy/Serie C Group B"
+ },
+ {
+  "id": 3289,
+  "name": "USD Sestri Levante",
+  "from": "Italy/Serie C Group B"
+ },
+ {
+  "id": 3290,
+  "name": "Virtus Verona",
+  "from": "Italy/Serie C Group A"
+ },
+ {
+  "id": 3305,
+  "name": "CD Mafra",
+  "from": "Portugal/Liga Portugal 2"
+ },
+ {
+  "id": 3315,
+  "name": "UD Oliveirense",
+  "from": "Portugal/Liga Portugal 2"
+ },
+ {
+  "id": 3316,
+  "name": "União Torreense",
+  "from": "Portugal/Liga Portugal 2"
+ },
+ {
+  "id": 3320,
+  "name": "KF Bylis Ballsh",
+  "from": "Albania/Kategoria Superiore"
+ },
+ {
+  "id": 3322,
+  "name": "KF Skënderbeu",
+  "from": "Albania/Kategoria Superiore"
+ },
+ {
+  "id": 3359,
+  "name": "FK Varnsdorf",
+  "from": "Czechia/Czech National Football League"
+ },
+ {
+  "id": 3362,
+  "name": "MFK Vyškov",
+  "from": "Czechia/Czech National Football League"
+ },
+ {
+  "id": 3364,
+  "name": "SK Líšeň",
+  "from": "Czechia/Czech National Football League"
+ },
+ {
+  "id": 3370,
+  "name": "Győri ETO FC",
+  "from": "Hungary/NB I"
+ },
+ {
+  "id": 3373,
+  "name": "FC Suhareka",
+  "from": "Kosovo/Superleague"
+ },
+ {
+  "id": 3389,
+  "name": "FC Struga",
+  "from": "North Macedonia/First Football League"
+ },
+ {
+  "id": 3394,
+  "name": "GFK Tikvesh",
+  "from": "North Macedonia/First Football League"
+ },
+ {
+  "id": 3396,
+  "name": "KF Gostivari",
+  "from": "North Macedonia/First Football League"
+ },
+ {
+  "id": 3397,
+  "name": "KF Shkëndija 79",
+  "from": "North Macedonia/First Football League"
+ },
+ {
+  "id": 3406,
+  "name": "FC Hermannstadt",
+  "from": "Romania/Liga I"
+ },
+ {
+  "id": 3410,
+  "name": "Unirea Slobozia",
+  "from": "Romania/Liga I"
+ },
+ {
+  "id": 3412,
+  "name": "FK Radnički 1923",
+  "from": "Serbia/SuperLiga"
+ },
+ {
+  "id": 3415,
+  "name": "Tekstilac Odžaci",
+  "from": "Serbia/SuperLiga"
+ },
+ {
+  "id": 3417,
+  "name": "Dukla Banská Bystrica",
+  "from": "Slovakia/Niké Liga"
+ },
+ {
+  "id": 3428,
+  "name": "FC Ararat-Armenia",
+  "from": "Armenia/Premier League"
+ },
+ {
+  "id": 3429,
+  "name": "FC Noah",
+  "from": "Armenia/Premier League"
+ },
+ {
+  "id": 3437,
+  "name": "Şamaxı FK",
+  "from": "Azerbaijan/Premier League"
+ },
+ {
+  "id": 3438,
+  "name": "Səbail FK",
+  "from": "Azerbaijan/Premier League"
+ },
+ {
+  "id": 3442,
+  "name": "Arsenal Dzerzhinsk",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 3443,
+  "name": "Dinamo Brest",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 3444,
+  "name": "FK Isloch Minsk",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 3445,
+  "name": "FK Maxline Vitebsk",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 3446,
+  "name": "FK Molodechno",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 3447,
+  "name": "FK Slaviya Mozyr",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 3449,
+  "name": "FK Smorgon",
+  "from": "Belarus/Premier League"
+ },
+ {
+  "id": 3457,
+  "name": "Bnei Sachnin FC",
+  "from": "Israel/Premier League"
+ },
+ {
+  "id": 3463,
+  "name": "Hapoel Nir Ramat HaSharon",
+  "from": "Israel/Liga Leumit"
+ },
+ {
+  "id": 3464,
+  "name": "Hapoel Petach-Tikva",
+  "from": "Israel/Liga Leumit"
+ },
+ {
+  "id": 3467,
+  "name": "Hapoel Umm al-Fahm",
+  "from": "Israel/Liga Leumit"
+ },
+ {
+  "id": 3469,
+  "name": "Maccabi Bnei Raina",
+  "from": "Israel/Premier League"
+ },
+ {
+  "id": 3472,
+  "name": "Maccabi Petach-Tikva",
+  "from": "Israel/Premier League"
+ },
+ {
+  "id": 3474,
+  "name": "FK Kyzylzhar",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 3475,
+  "name": "FK Okzhetpes",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 3476,
+  "name": "FK Ulytau",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 3477,
+  "name": "FK Yelimay",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 3478,
+  "name": "FK Zhenis",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 3479,
+  "name": "Tobyl Kostanay",
+  "from": "Kazakhstan/Premier League"
+ },
+ {
+  "id": 3480,
+  "name": "CS Petrocub",
+  "from": "Moldova/Super Liga"
+ },
+ {
+  "id": 3482,
+  "name": "FC Floreşti",
+  "from": "Moldova/Super Liga"
+ },
+ {
+  "id": 3484,
+  "name": "Spartanii Sportul",
+  "from": "Moldova/Super Liga"
+ },
+ {
+  "id": 3494,
+  "name": "Dinamo Moskva",
+  "from": "Russia/Premier League"
+ },
+ {
+  "id": 3496,
+  "name": "FK Dinamo Makhachkala",
+  "from": "Russia/Premier League"
+ },
+ {
+  "id": 3498,
+  "name": "Krylia Sovetov",
+  "from": "Russia/Premier League"
+ },
+ {
+  "id": 3501,
+  "name": "Fatih Karagümrük",
+  "from": "Turkey/Süper Lig"
+ },
+ {
+  "id": 3503,
+  "name": "Kayserispor",
+  "from": "Turkey/Süper Lig"
+ },
+ {
+  "id": 3505,
+  "name": "Chernomorets Odessa",
+  "from": "Ukraine/Premier League"
+ },
+ {
+  "id": 3506,
+  "name": "Dinamo Kiev",
+  "from": "Ukraine/Premier League"
+ },
+ {
+  "id": 3532,
+  "name": "San Martín de San Juan",
+  "from": "Argentina/Primera División"
+ },
+ {
+  "id": 3541,
+  "name": "Western United",
+  "from": "Australia/A-League Men"
+ },
+ {
+  "id": 3543,
+  "name": "América MG",
+  "from": "Brazil/Série B"
+ },
+ {
+  "id": 3550,
+  "name": "CR Brasil AL",
+  "from": "Brazil/Série B"
+ },
+ {
+  "id": 3553,
+  "name": "Grêmio Novorizontino SP",
+  "from": "Brazil/Série B"
+ },
+ {
+  "id": 3576,
+  "name": "La Equidad",
+  "from": "Colombia/Categoría Primera A"
+ },
+ {
+  "id": 3580,
+  "name": "AD Guanacasteca",
+  "from": "Costa Rica/Primera División"
+ },
+ {
+  "id": 3585,
+  "name": "Santa Ana",
+  "from": "Costa Rica/Primera División"
+ },
+ {
+  "id": 3595,
+  "name": "Atlético La Paz",
+  "from": "Mexico/Liga de Expansión MX"
+ },
+ {
+  "id": 3606,
+  "name": "Gallos Blancos",
+  "from": "Mexico/Liga MX"
+ },
+ {
+  "id": 3611,
+  "name": "Tampico Madero",
+  "from": "Mexico/Liga de Expansión MX"
+ },
+ {
+  "id": 3617,
+  "name": "General Caballero DJLM",
+  "from": "Paraguay/Primera División"
+ },
+ {
+  "id": 3623,
+  "name": "Al Ra'ed",
+  "from": "Saudi Arabia/Saudi Pro League"
+ },
+ {
+  "id": 3624,
+  "name": "New York RB",
+  "from": "United States/Major League Soccer"
+ }
+]
