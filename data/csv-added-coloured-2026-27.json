@@ -1,0 +1,2501 @@
+[
+ {
+  "id": 3625,
+  "name": "ASO Chlef",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ASO_Chlef"
+ },
+ {
+  "id": 3702,
+  "name": "Espoir Savalou",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.les-sports.info/football-espoir-fc-de-savalou-resultats-identite-equ91393.html"
+ },
+ {
+  "id": 3713,
+  "name": "Extension Gunners",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Extension_Gunners_FC"
+ },
+ {
+  "id": 3772,
+  "name": "Denguelé",
+  "now": "#7F00FF/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/ivorycoast.html"
+ },
+ {
+  "id": 3835,
+  "name": "Al Masry",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Masry_SC"
+ },
+ {
+  "id": 3846,
+  "name": "Smouha",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Smouha_SC"
+ },
+ {
+  "id": 3875,
+  "name": "Fasil City Gonder",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Fasil_Kenema_SC"
+ },
+ {
+  "id": 4015,
+  "name": "Al Ittihad",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Al-Ittihad_SC_(Tripoli)"
+ },
+ {
+  "id": 4026,
+  "name": "Olympic Azzaweya",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Olympic_Azzaweya_SC"
+ },
+ {
+  "id": 4053,
+  "name": "MAFCO",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Malawi_Armed_Forces_College_FC"
+ },
+ {
+  "id": 4106,
+  "name": "IR Tanger",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/IR_Tangier"
+ },
+ {
+  "id": 4214,
+  "name": "Mukura Victory Sports",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Mukura_Victory_Sports_F.C."
+ },
+ {
+  "id": 4225,
+  "name": "Casa Sports Ziguinchor",
+  "now": "#FFFFFF/#009639",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/senegal.html"
+ },
+ {
+  "id": 4288,
+  "name": "Al Ahli Khartoum",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/sudan.html"
+ },
+ {
+  "id": 4403,
+  "name": "SC Villa Kampala",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.national-football-teams.com/club/2616/2023/Sc_Villa_Kampala.html"
+ },
+ {
+  "id": 4425,
+  "name": "Muza",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://globalsportsarchive.com/team/soccer/muza-fc/39378/"
+ },
+ {
+  "id": 4604,
+  "name": "Hong Kong FC",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Hong_Kong_Football_Club"
+ },
+ {
+  "id": 4655,
+  "name": "Malut United",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Malut_United_F.C."
+ },
+ {
+  "id": 4789,
+  "name": "Al-Arabi",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Arabi_SC_(Kuwait)"
+ },
+ {
+  "id": 4901,
+  "name": "Al-Shamal SC",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://es.wikipedia.org/wiki/Al-Shamal_Sports_Club"
+ },
+ {
+  "id": 4959,
+  "name": "Al-Ittihad Ahli Aleppo",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/syria.html"
+ },
+ {
+  "id": 4970,
+  "name": "Omayya Idlib",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/syria.html"
+ },
+ {
+  "id": 5199,
+  "name": "Sabail",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://footystats.org/clubs/sabail-fk-1057"
+ },
+ {
+  "id": 5457,
+  "name": "FC Lahti",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Lahti"
+ },
+ {
+  "id": 5643,
+  "name": "Þór Akureyri",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/%C3%9E%C3%B3r_Akureyri_(men's_football)"
+ },
+ {
+  "id": 5869,
+  "name": "Wieczysta Kraków",
+  "now": "#000000/#FFD700",
+  "confidence": "medium",
+  "source": "https://soccer.everythingforfootball.com/club/wieczysta-krakow/"
+ },
+ {
+  "id": 6169,
+  "name": "Erzurumspor",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Erzurumspor_F.K."
+ },
+ {
+  "id": 6258,
+  "name": "Luis Ángel Firpo Usulután",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/elsalvador.html"
+ },
+ {
+  "id": 6289,
+  "name": "Iztapa",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Deportivo_Iztapa"
+ },
+ {
+  "id": 6469,
+  "name": "Ba",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/fiji.html"
+ },
+ {
+  "id": 6566,
+  "name": "AS Jeunes Tahitiens",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/tahiti.html"
+ },
+ {
+  "id": 6824,
+  "name": "Ñublense",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/%C3%91ublense"
+ },
+ {
+  "id": 6885,
+  "name": "Nacional",
+  "now": "#FFFFFF/#E30613",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Club_Nacional"
+ },
+ {
+  "id": 6896,
+  "name": "FC Cajamarca",
+  "now": "#1E5BB8/#D4AF37",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Cajamarca"
+ },
+ {
+  "id": 6925,
+  "name": "Cerro",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/uruguay.html"
+ },
+ {
+  "id": 3626,
+  "name": "CS Constantine",
+  "now": "#008000/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CS_Constantine"
+ },
+ {
+  "id": 3692,
+  "name": "ASPAC",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ASPAC_FC"
+ },
+ {
+  "id": 3714,
+  "name": "Gaborone United",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/gaborone-united-kits/"
+ },
+ {
+  "id": 3736,
+  "name": "SONABEL",
+  "now": "#8B00FF/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_SONABEL"
+ },
+ {
+  "id": 3836,
+  "name": "Al Mokawloon Al Arab",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Al_Mokawloon_Al_Arab_SC"
+ },
+ {
+  "id": 3876,
+  "name": "Hadiya Hossana FC",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Hadiya_Hossana_FC"
+ },
+ {
+  "id": 3954,
+  "name": "Ashanti GB",
+  "now": "#000000/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_Ashanti_Golden_Boys"
+ },
+ {
+  "id": 4054,
+  "name": "Mighty Tigers",
+  "now": "#FF0000/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Mighty_Tigers_FC"
+ },
+ {
+  "id": 4080,
+  "name": "GRSE Wanderers",
+  "now": "#FF7F00/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Grande_Rivi%C3%A8re_Sud-Est_Wanderers_SC"
+ },
+ {
+  "id": 4107,
+  "name": "Maghreb AS Fès",
+  "now": "#FFD700/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Maghreb_of_Fez"
+ },
+ {
+  "id": 4204,
+  "name": "APR",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/APR_F.C."
+ },
+ {
+  "id": 4226,
+  "name": "Dakar Sacré-Cœur",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_Dakar_Sacr%C3%A9-C%C5%93ur"
+ },
+ {
+  "id": 4289,
+  "name": "Al Ahli Shendi",
+  "now": "#6CACE4/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Ahly_Shendi_Club"
+ },
+ {
+  "id": 4300,
+  "name": "Hilal El Fasher",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Hilal_ESC_(Al-Fasher)"
+ },
+ {
+  "id": 4426,
+  "name": "Napsa Stars",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://globalsportsarchive.com/team/soccer/napsa-stars-fc/13325/"
+ },
+ {
+  "id": 4790,
+  "name": "Al-Fahaheel",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Fahaheel_SC"
+ },
+ {
+  "id": 4842,
+  "name": "Kelantan The Real Warriors",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kelantan_F.C."
+ },
+ {
+  "id": 4960,
+  "name": "Al-Jaish Damascus",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Jaish_SC_(Syria)"
+ },
+ {
+  "id": 4971,
+  "name": "Tishreen Latakia",
+  "now": "#FFD700/#FF0000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Tishreen_SC"
+ },
+ {
+  "id": 5200,
+  "name": "Shamakhi",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Shamakhi_FK"
+ },
+ {
+  "id": 5458,
+  "name": "KuPS",
+  "now": "#000000/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kuopion_Palloseura"
+ },
+ {
+  "id": 5898,
+  "name": "Benfica",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://teamcolorcodes.com/benfica-color-codes/"
+ },
+ {
+  "id": 6170,
+  "name": "Çorum",
+  "now": "#FF0000/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/%C3%87orum_F.K."
+ },
+ {
+  "id": 6259,
+  "name": "Municipal Limeño",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/C.D._Municipal_Lime%C3%B1o"
+ },
+ {
+  "id": 6470,
+  "name": "Labasa",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Labasa_F.C."
+ },
+ {
+  "id": 6567,
+  "name": "AS Pirae",
+  "now": "#FF7F00/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/tahiti.html"
+ },
+ {
+  "id": 6836,
+  "name": "Alianza Valledupar",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rtanoticias.com/alianza-valledupar-presenta-su-nuevo-uniforme/"
+ },
+ {
+  "id": 6886,
+  "name": "Rubio Ñu",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Club_Rubio_%C3%91u"
+ },
+ {
+  "id": 6897,
+  "name": "Juan Pablo II",
+  "now": "#D4AF37/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/ADC_Juan_Pablo_II_College"
+ },
+ {
+  "id": 6926,
+  "name": "Cerro Largo",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Cerro_Largo_F.C."
+ },
+ {
+  "id": 3627,
+  "name": "ES Mostaganem",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ES_Mostaganem"
+ },
+ {
+  "id": 3715,
+  "name": "Jwaneng Galaxy",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Jwaneng_Galaxy_F.C."
+ },
+ {
+  "id": 3726,
+  "name": "ASEC Koudougou",
+  "now": "#FFD700/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/ASEC_Koudougou"
+ },
+ {
+  "id": 3737,
+  "name": "Salitas",
+  "now": "#008000/#FFA500",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Salitas_FC"
+ },
+ {
+  "id": 3837,
+  "name": "Ceramica Cleopatra",
+  "now": "#7A263A/#D4AF37",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ceramica_Cleopatra_FC"
+ },
+ {
+  "id": 4017,
+  "name": "Al Nasr Benghazi",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Al_Nasr_Benghazi_SC"
+ },
+ {
+  "id": 4044,
+  "name": "Big Bullets",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Nyasa_Big_Bullets_FC"
+ },
+ {
+  "id": 4055,
+  "name": "Mighty Wanderers",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Mighty_Wanderers_FC"
+ },
+ {
+  "id": 4194,
+  "name": "Diables Noirs",
+  "now": "#000000/#FFD700",
+  "confidence": "medium",
+  "source": "https://fr.wikipedia.org/wiki/Diables_noirs_de_Brazzaville"
+ },
+ {
+  "id": 4227,
+  "name": "Guédiawaye FC",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Gu%C3%A9diawaye_FC"
+ },
+ {
+  "id": 4290,
+  "name": "Al Ahli Wad Madani",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Ahli_SC_(Wad_Madani)"
+ },
+ {
+  "id": 4301,
+  "name": "Kober Khartoum",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.ysscores.com/en/team/95923155/Kober-Khartoum"
+ },
+ {
+  "id": 4405,
+  "name": "URA Kampala",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Uganda_Revenue_Authority_FC"
+ },
+ {
+  "id": 4427,
+  "name": "Nchanga Rangers",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Nchanga_Rangers_F.C."
+ },
+ {
+  "id": 4657,
+  "name": "PSIM Yogyakarta",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/PSIM_Yogyakarta"
+ },
+ {
+  "id": 4843,
+  "name": "Kuala Lumpur City",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kuala_Lumpur_City_F.C."
+ },
+ {
+  "id": 4915,
+  "name": "Al Diraiyah",
+  "now": "#FFFFFF/#006400",
+  "confidence": "medium",
+  "source": "https://www.footyheadlines.com/7304846888/al-diriyah-26-27-home-away-kits-released.html"
+ },
+ {
+  "id": 4961,
+  "name": "Al-Karamah Homs",
+  "now": "#1E5BB8/#FFA500",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Karamah_SC"
+ },
+ {
+  "id": 5167,
+  "name": "Ararat Yerevan",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Ararat_Yerevan"
+ },
+ {
+  "id": 5366,
+  "name": "AGF",
+  "now": "#FFFFFF/#0A1F44",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/agf-aarhus-kits-t79/"
+ },
+ {
+  "id": 5459,
+  "name": "TPS",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/tps-turku-kits/"
+ },
+ {
+  "id": 5899,
+  "name": "Nacional",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/C.D._Nacional"
+ },
+ {
+  "id": 6239,
+  "name": "Guadalupe FC",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/es/guadalupe-fc-camisetas-t4778/"
+ },
+ {
+  "id": 6260,
+  "name": "Platense Zacatecoluca",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/C.D._Platense_Municipal_Zacatecoluca"
+ },
+ {
+  "id": 6471,
+  "name": "Lautoka",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Lautoka_F.C."
+ },
+ {
+  "id": 6837,
+  "name": "Cúcuta Deportivo",
+  "now": "#FF0000/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/C%C3%BAcuta_Deportivo"
+ },
+ {
+  "id": 6887,
+  "name": "Sportivo San Lorenzo",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Club_Sportivo_San_Lorenzo"
+ },
+ {
+  "id": 6898,
+  "name": "Los Chankas",
+  "now": "#800000/#FFA500",
+  "confidence": "medium",
+  "source": "https://peru21.pe/deportes/futbol-peruano/una-camiseta-con-identidad-los-chankas-presentaron-su-indumentaria-oficial-para-la-liga-1-video-los-chankas-club-los-chankas-noticia/"
+ },
+ {
+  "id": 6927,
+  "name": "Juventud",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_(Las_Piedras)"
+ },
+ {
+  "id": 3628,
+  "name": "JS Saoura",
+  "now": "#008000/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/JS_Saoura"
+ },
+ {
+  "id": 3727,
+  "name": "ASFA Yennenga",
+  "now": "#008000/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/ASFA_Yennenga"
+ },
+ {
+  "id": 3838,
+  "name": "El Gouna",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/El_Gouna_FC"
+ },
+ {
+  "id": 3867,
+  "name": "Arba Minch City",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Arba_Minch_City_FC"
+ },
+ {
+  "id": 3956,
+  "name": "Flamme Olympique",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Flamme_Olympique_FC"
+ },
+ {
+  "id": 3967,
+  "name": "Wakirya",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Wakriya_AC"
+ },
+ {
+  "id": 4045,
+  "name": "Blue Eagles",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Blue_Eagles_FC"
+ },
+ {
+  "id": 4056,
+  "name": "Moyale Barracks",
+  "now": "#D50000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/malawi.html"
+ },
+ {
+  "id": 4082,
+  "name": "La Cure Sylvester",
+  "now": "#D50000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://globalsportsarchive.com/team/soccer/la-cure-sylvester-sc/12389/"
+ },
+ {
+  "id": 4109,
+  "name": "Olympique Safi",
+  "now": "#1E5BB8/#D50000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Olympic_Club_Safi"
+ },
+ {
+  "id": 4195,
+  "name": "Inter Club",
+  "now": "#D50000/#FFD700",
+  "confidence": "medium",
+  "source": "https://fr.wikipedia.org/wiki/Inter_Club_de_Brazzaville"
+ },
+ {
+  "id": 4206,
+  "name": "Amagaju",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Amagaju_F.C."
+ },
+ {
+  "id": 4217,
+  "name": "Rayon Sports",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Rayon_Sports_F.C."
+ },
+ {
+  "id": 4228,
+  "name": "Génération Foot Dakar",
+  "now": "#800000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/G%C3%A9n%C3%A9ration_Foot"
+ },
+ {
+  "id": 4291,
+  "name": "Al Amal Atbara",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Alamal_SC_Atbara"
+ },
+ {
+  "id": 4302,
+  "name": "Tuti",
+  "now": "#FFFFFF/#008000",
+  "confidence": "medium",
+  "source": "https://footystats.org/clubs/tuti-sc-khartoum-689407"
+ },
+ {
+  "id": 4329,
+  "name": "Namungo",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Namungo_FC"
+ },
+ {
+  "id": 4395,
+  "name": "Express Kampala",
+  "now": "#D50000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Express_FC"
+ },
+ {
+  "id": 4406,
+  "name": "Vipers SC Buikwe",
+  "now": "#D50000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Vipers_SC"
+ },
+ {
+  "id": 4428,
+  "name": "Nkana",
+  "now": "#D50000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Nkana_F.C."
+ },
+ {
+  "id": 4607,
+  "name": "North District",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/North_District_FC"
+ },
+ {
+  "id": 4658,
+  "name": "Persebaya Surabaya",
+  "now": "#008000/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Persebaya_Surabaya"
+ },
+ {
+  "id": 4792,
+  "name": "Al-Qadsiya",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Qadsia_SC"
+ },
+ {
+  "id": 4844,
+  "name": "Kuching City",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kuching_City_F.C."
+ },
+ {
+  "id": 4916,
+  "name": "Al Faisaly",
+  "now": "#800000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Faisaly_FC"
+ },
+ {
+  "id": 5168,
+  "name": "Ararat-Armenia Yerevan",
+  "now": "#D50000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Ararat-Armenia"
+ },
+ {
+  "id": 5367,
+  "name": "Horsens",
+  "now": "#FCDB00/#1E1917",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AC_Horsens"
+ },
+ {
+  "id": 5460,
+  "name": "VPS",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Vaasan_Palloseura"
+ },
+ {
+  "id": 5712,
+  "name": "Žalgiris Vilnius",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_%C5%BDalgiris"
+ },
+ {
+  "id": 5902,
+  "name": "Argeș Pitești",
+  "now": "#6A1B9A/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/fc-arges-pitesti-kits/"
+ },
+ {
+  "id": 6240,
+  "name": "Sporting San José",
+  "now": "#0A1F44/#D4AF37",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Sporting_F.C."
+ },
+ {
+  "id": 6472,
+  "name": "Nadi",
+  "now": "#008000/#D4AF37",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/fiji.html"
+ },
+ {
+  "id": 6569,
+  "name": "AS Tamarii Punaruu",
+  "now": "#FF7900/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/A.S._Tamarii_Punaruu"
+ },
+ {
+  "id": 6838,
+  "name": "Fortaleza CEIF",
+  "now": "#D50000/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Fortaleza_C.E.I.F."
+ },
+ {
+  "id": 6888,
+  "name": "AD Tarma",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Asociaci%C3%B3n_Deportiva_Tarma"
+ },
+ {
+  "id": 6899,
+  "name": "Melgar",
+  "now": "#D50000/#000000",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/fbc-melgar-kits/"
+ },
+ {
+  "id": 6928,
+  "name": "Montevideo City Torque",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://colours-of-football.com/colours03/uru/torque/torque_1.html"
+ },
+ {
+  "id": 3629,
+  "name": "MB Rouissat",
+  "now": "#1E5BB8/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/MB_Rouissat"
+ },
+ {
+  "id": 3695,
+  "name": "Buffles du Borgou",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Les_Buffles_du_Borgou"
+ },
+ {
+  "id": 3717,
+  "name": "Mochudi Centre Chiefs",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Mochudi_Centre_Chiefs_SC"
+ },
+ {
+  "id": 3728,
+  "name": "ASFB",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ASF_Bobo_Dioulasso"
+ },
+ {
+  "id": 3739,
+  "name": "USFA",
+  "now": "#1E5BB8/#CE1126",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/US_des_Forces_Arm%C3%A9es"
+ },
+ {
+  "id": 3776,
+  "name": "Racing Club Abidjan",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/RC_Abidjan"
+ },
+ {
+  "id": 3839,
+  "name": "Ghazl El Mahalla",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Ghazl_El_Mahalla_SC"
+ },
+ {
+  "id": 4008,
+  "name": "Abu Salim",
+  "now": "#FFD700/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Abu_Salim_SC"
+ },
+ {
+  "id": 4083,
+  "name": "Pamplemousses",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Pamplemousses_SC"
+ },
+ {
+  "id": 4110,
+  "name": "Raja Casablanca",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Raja_CA"
+ },
+ {
+  "id": 4207,
+  "name": "Bugesera",
+  "now": "#CC0000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://rpl.rw/team/bugesera-fc"
+ },
+ {
+  "id": 4229,
+  "name": "La Linguère Saint-Louis",
+  "now": "#8E44AD/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/senegal.html"
+ },
+ {
+  "id": 4396,
+  "name": "Kampala CCA",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kampala_Capital_City_Authority_FC"
+ },
+ {
+  "id": 4418,
+  "name": "Green Buffaloes",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Green_Buffaloes_F.C."
+ },
+ {
+  "id": 4608,
+  "name": "Southern District",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Southern_District_FC"
+ },
+ {
+  "id": 4659,
+  "name": "Persijap Jepara",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/persijap-jepara-kits/"
+ },
+ {
+  "id": 4793,
+  "name": "Al-Salmiya",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Salmiya_SC"
+ },
+ {
+  "id": 4845,
+  "name": "Melaka FC",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/melaka-fc-2025-26-home-kit-397972/"
+ },
+ {
+  "id": 4917,
+  "name": "Al Hazem",
+  "now": "#D4AF37/#CE1126",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Al-Hazem_FC"
+ },
+ {
+  "id": 4963,
+  "name": "Al-Shourta Damascus",
+  "now": "#CE1126/#000000",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/syria.html"
+ },
+ {
+  "id": 5169,
+  "name": "Noah Armavir",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footyheadlines.com/3136307513/fc-noah-26-27-home-kit-released.html"
+ },
+ {
+  "id": 5368,
+  "name": "Lyngby",
+  "now": "#0E2B89/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Lyngby_Boldklub"
+ },
+ {
+  "id": 5495,
+  "name": "Brest",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Stade_Brestois_29"
+ },
+ {
+  "id": 5770,
+  "name": "Zimbru-2",
+  "now": "#FFD700/#008000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Zimbru_Chi%C8%99in%C4%83u"
+ },
+ {
+  "id": 5903,
+  "name": "Corvinul Hunedoara",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Corvinul_Hunedoara"
+ },
+ {
+  "id": 6251,
+  "name": "Alianza San Salvador",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Alianza_FC_(El_Salvador)"
+ },
+ {
+  "id": 6262,
+  "name": "Águila San Miguel",
+  "now": "#F47920/#000000",
+  "confidence": "high",
+  "source": "https://www.elsalvador.com/deportes/futbol/club-deportivo-aguila-camisetas-previa-lmf-torneo-apertura-2024/1153344/2024/"
+ },
+ {
+  "id": 6293,
+  "name": "Quiché FC",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/quiche-fc-2022-23-home-kit/"
+ },
+ {
+  "id": 6473,
+  "name": "Nadroga",
+  "now": "#D4AF37/#1E5BB8",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/fiji.html"
+ },
+ {
+  "id": 6570,
+  "name": "AS Tefana",
+  "now": "#008000/#FFD700",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/tahiti.html"
+ },
+ {
+  "id": 6839,
+  "name": "Independiente Santa Fe",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Independiente_Santa_Fe"
+ },
+ {
+  "id": 6889,
+  "name": "Alianza Atlético",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/tablesa/alianzaatletico.html"
+ },
+ {
+  "id": 6900,
+  "name": "Sport Boys",
+  "now": "#F171A4/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Sport_Boys"
+ },
+ {
+  "id": 6929,
+  "name": "Progreso",
+  "now": "#C8102E/#FFD700",
+  "confidence": "high",
+  "source": "https://www.footylogos.com/logos/progreso"
+ },
+ {
+  "id": 3630,
+  "name": "MC Alger",
+  "now": "#007A3B/#CE1126",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/MC_Alger"
+ },
+ {
+  "id": 3696,
+  "name": "Coton FC",
+  "now": "#00FFFF/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Coton_FC"
+ },
+ {
+  "id": 3718,
+  "name": "Morupule Wanderers",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Morupule_Wanderers_FC"
+ },
+ {
+  "id": 3729,
+  "name": "Etoile Filante",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/%C3%89toile_Filante_de_Ouagadougou"
+ },
+ {
+  "id": 3777,
+  "name": "SO Armée",
+  "now": "#FF7900/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SOA_(football)"
+ },
+ {
+  "id": 3958,
+  "name": "Hafia",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Hafia_FC"
+ },
+ {
+  "id": 4009,
+  "name": "Al Ahli Benghazi",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Ahly_SC_(Benghazi)"
+ },
+ {
+  "id": 4047,
+  "name": "Civil Service United",
+  "now": "#007A33/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Civil_Service_United_FC"
+ },
+ {
+  "id": 4058,
+  "name": "Silver Strikers",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Silver_Strikers_FC"
+ },
+ {
+  "id": 4084,
+  "name": "Petite Rivière Noire",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Petite_Rivi%C3%A8re_Noire_FC"
+ },
+ {
+  "id": 4111,
+  "name": "Renaissance Berkane",
+  "now": "#F7861F/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RS_Berkane"
+ },
+ {
+  "id": 4197,
+  "name": "Kondzo",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/AS_Kondzo"
+ },
+ {
+  "id": 4230,
+  "name": "SoNaCOS Diourbel",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Association_sportive_et_culturelle_SONACOS"
+ },
+ {
+  "id": 4293,
+  "name": "Al Hilal Omdurman",
+  "now": "#0038A8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Hilal_Club_(Omdurman)"
+ },
+ {
+  "id": 4320,
+  "name": "Azam",
+  "now": "#FFFFFF/#1D4ED8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Azam_F.C."
+ },
+ {
+  "id": 4331,
+  "name": "Simba",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Simba_S.C."
+ },
+ {
+  "id": 4419,
+  "name": "Green Eagles",
+  "now": "#009639/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Green_Eagles_F.C."
+ },
+ {
+  "id": 4430,
+  "name": "Power Dynamos",
+  "now": "#FFD700/#CE1126",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Power_Dynamos_F.C."
+ },
+ {
+  "id": 4609,
+  "name": "Tai Po",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Tai_Po_FC"
+ },
+ {
+  "id": 4660,
+  "name": "Persik Kediri",
+  "now": "#6A1B9A/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Persik_Kediri"
+ },
+ {
+  "id": 4846,
+  "name": "PDRM",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Polis_Diraja_Malaysia_FC"
+ },
+ {
+  "id": 4918,
+  "name": "Al Qadisiyah",
+  "now": "#FFD700/#CE1126",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Al_Qadsiah_FC"
+ },
+ {
+  "id": 4964,
+  "name": "Al-Taliya Hama",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Taliya_SC"
+ },
+ {
+  "id": 5170,
+  "name": "Pyunik Yerevan",
+  "now": "#003DA5/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Pyunik"
+ },
+ {
+  "id": 5369,
+  "name": "OB",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Odense_Boldklub"
+ },
+ {
+  "id": 5604,
+  "name": "Ferencváros",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC_(sports_club)"
+ },
+ {
+  "id": 5788,
+  "name": "AZ",
+  "now": "#ED1C24/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+ },
+ {
+  "id": 5904,
+  "name": "Csíkszereda",
+  "now": "#CE1126/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Cs%C3%ADkszereda_Miercurea_Ciuc"
+ },
+ {
+  "id": 6283,
+  "name": "Aurora B",
+  "now": "#000000/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Aurora_FC_(Guatemala)"
+ },
+ {
+  "id": 6294,
+  "name": "San Benito",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://es.wikipedia.org/wiki/San_Benito_F%C3%BAtbol_Club"
+ },
+ {
+  "id": 6474,
+  "name": "Nasinu",
+  "now": "#0038A8/#800000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Nasinu_F.C."
+ },
+ {
+  "id": 6571,
+  "name": "AS Vénus",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/A.S._V%C3%A9nus"
+ },
+ {
+  "id": 6840,
+  "name": "Internacional de Bogotá",
+  "now": "#FFFFFF/#000000",
+  "confidence": "medium",
+  "source": "https://www.eltiempo.com/deportes/futbol-colombiano/internacional-de-bogota-presento-su-camiseta-titular-para-el-2026-y-confirmo-sus-primeros-refuerzos-3516671"
+ },
+ {
+  "id": 6890,
+  "name": "Atlético Grau",
+  "now": "#FFFFFF/#CE1126",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Grau"
+ },
+ {
+  "id": 6901,
+  "name": "Sport Huancayo",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Sport_Huancayo"
+ },
+ {
+  "id": 6930,
+  "name": "Racing",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Racing_Club_de_Montevideo"
+ },
+ {
+  "id": 3631,
+  "name": "MC El Bayadh",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/MC_El_Bayadh"
+ },
+ {
+  "id": 3719,
+  "name": "Nico United",
+  "now": "#008000/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Nico_United"
+ },
+ {
+  "id": 3730,
+  "name": "KOZAF",
+  "now": "#FF7F00/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/KOZAF"
+ },
+ {
+  "id": 3767,
+  "name": "AFAD Djékanou",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_de_football_Amadou_Diallo_de_Dj%C3%A9kanou"
+ },
+ {
+  "id": 3841,
+  "name": "Kahrabaa Ismailia",
+  "now": "#F8C701/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kahraba_Ismailia_SC"
+ },
+ {
+  "id": 3959,
+  "name": "Horoya",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Horoya_AC"
+ },
+ {
+  "id": 4010,
+  "name": "Al Ahli Tripoli",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Ahli_SC_(Tripoli)"
+ },
+ {
+  "id": 4112,
+  "name": "Renaissance Zemamra",
+  "now": "#FF7F00/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/RCA_Zemamra"
+ },
+ {
+  "id": 4209,
+  "name": "Gasogi United",
+  "now": "#FF7F00/#000000",
+  "confidence": "high",
+  "source": "https://globalsportsarchive.com/en/soccer/team/gasogi-united-fc/42590/overview"
+ },
+ {
+  "id": 4231,
+  "name": "Stade Mbour",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Stade_de_Mbour"
+ },
+ {
+  "id": 4294,
+  "name": "Al Merrikh",
+  "now": "#CE1126/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Merrikh_SC"
+ },
+ {
+  "id": 4321,
+  "name": "Coastal Union",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Coastal_Union_F.C."
+ },
+ {
+  "id": 4420,
+  "name": "Kansanshi Dynamos",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kansanshi_Dynamos_F.C."
+ },
+ {
+  "id": 4431,
+  "name": "Red Arrows",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Red_Arrows_F.C."
+ },
+ {
+  "id": 4650,
+  "name": "Bali United",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Bali_United_F.C."
+ },
+ {
+  "id": 4661,
+  "name": "Persis Solo",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/persis-solo-kits-t7261/"
+ },
+ {
+  "id": 4795,
+  "name": "Al-Yarmouk",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Al-Yarmouk_SC_(Kuwait)"
+ },
+ {
+  "id": 4847,
+  "name": "Penang",
+  "now": "#6CACE4/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Penang_F.C."
+ },
+ {
+  "id": 4919,
+  "name": "NEOM",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.spl.com.sa/en/teams/3113/neom-sc/squad"
+ },
+ {
+  "id": 4965,
+  "name": "Al-Wahda Damascus",
+  "now": "#FF7F00/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Wahda_SC_(Syria)"
+ },
+ {
+  "id": 5171,
+  "name": "Shirak Gyumri",
+  "now": "#FF7F00/#000000",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/armenia/shirak/shirak_1.html"
+ },
+ {
+  "id": 5441,
+  "name": "Harju Laagri",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Harju_JK_Laagri"
+ },
+ {
+  "id": 5638,
+  "name": "FH",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FH_(men's_football)"
+ },
+ {
+  "id": 5789,
+  "name": "Ajax",
+  "now": "#D2122E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/ajax-amsterdam-kits-t13/"
+ },
+ {
+  "id": 5905,
+  "name": "Voluntari",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/fc-voluntari-kits/"
+ },
+ {
+  "id": 6253,
+  "name": "FAS Santa Ana",
+  "now": "#CE1126/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/C.D._FAS"
+ },
+ {
+  "id": 6475,
+  "name": "Navua",
+  "now": "#CE1126/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Navua_F.C."
+ },
+ {
+  "id": 6572,
+  "name": "Olympic Mahina",
+  "now": "#FF7F00/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/A.S._Olympique_de_Mahina"
+ },
+ {
+  "id": 6841,
+  "name": "Jaguares de Córdoba",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Jaguares_de_C%C3%B3rdoba"
+ },
+ {
+  "id": 6891,
+  "name": "CD Moquegua",
+  "now": "#000000/#D4AF37",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/cd-moquegua-kits/"
+ },
+ {
+  "id": 6902,
+  "name": "Sporting Cristal",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/sporting-cristal-kits-t931/"
+ },
+ {
+  "id": 3632,
+  "name": "Olympique Akbou",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Olympique_Akbou"
+ },
+ {
+  "id": 3720,
+  "name": "Orapa United",
+  "now": "#FF7F00/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Orapa_United_F.C."
+ },
+ {
+  "id": 3768,
+  "name": "ASEC Mimosas",
+  "now": "#FFED00/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ASEC_Mimosas"
+ },
+ {
+  "id": 3882,
+  "name": "St. George Addis Abeba",
+  "now": "#DA291C/#FFCD00",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Saint_George_S.C."
+ },
+ {
+  "id": 4011,
+  "name": "Al Akhdar",
+  "now": "#009639/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Al_Akhdar_SC"
+ },
+ {
+  "id": 4075,
+  "name": "ASPL 2000",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.national-football-teams.com/club/1606/2022_1/As_Port_Louis_2000.html"
+ },
+ {
+  "id": 4221,
+  "name": "AS Cambérène",
+  "now": "#009639/#FFD700",
+  "confidence": "medium",
+  "source": "https://fr.wikipedia.org/wiki/Association_sportive_Cambérène"
+ },
+ {
+  "id": 4232,
+  "name": "Teungueth Rufisque",
+  "now": "#0057B8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://teungueth-fc.com/"
+ },
+ {
+  "id": 4295,
+  "name": "Al Rabita Kosti",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Rabita_Kosti"
+ },
+ {
+  "id": 4322,
+  "name": "Dodoma Jiji",
+  "now": "#0057B8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Dodoma_Jiji_FC"
+ },
+ {
+  "id": 4333,
+  "name": "Tabora United",
+  "now": "#0057B8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Tabora_United"
+ },
+ {
+  "id": 4399,
+  "name": "Maroons FC Luzira",
+  "now": "#800000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Maroons_FC"
+ },
+ {
+  "id": 4421,
+  "name": "Konkola Blades",
+  "now": "#E30613/#0A1F44",
+  "confidence": "medium",
+  "source": "https://konkolabladesfc.com/about-us/"
+ },
+ {
+  "id": 4432,
+  "name": "Zanaco",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Zanaco_F.C."
+ },
+ {
+  "id": 4651,
+  "name": "Bhayangkara Presisi Indonesia",
+  "now": "#E30613/#009639",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/bhayangkara-fc-kits/"
+ },
+ {
+  "id": 4662,
+  "name": "Persita Tangerang",
+  "now": "#800080/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footyheadlines.com/2020/11/limited-edition-persita-tangerang-20-21-kit.html"
+ },
+ {
+  "id": 4796,
+  "name": "Kazma",
+  "now": "#FF7F00/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Kazma_SC"
+ },
+ {
+  "id": 4848,
+  "name": "Sabah",
+  "now": "#E30613/#0057B8",
+  "confidence": "high",
+  "source": "https://www.footyheadlines.com/2023/03/sabah-fc-2023-home-away-goalkeeper-kits.html"
+ },
+ {
+  "id": 4937,
+  "name": "Bucheon FC 1995",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://logotyp.us/logo/bucheon/"
+ },
+ {
+  "id": 4966,
+  "name": "Homs Al-Fidaa",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Homs_Al_Fidaa_SC"
+ },
+ {
+  "id": 5172,
+  "name": "Urartu Yerevan",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footballtransfers.com/en/teams/am/urartu"
+ },
+ {
+  "id": 5442,
+  "name": "Nõmme United",
+  "now": "#000000/#E30613",
+  "confidence": "medium",
+  "source": "https://footystats.org/clubs/fc-nomme-united-7034"
+ },
+ {
+  "id": 5639,
+  "name": "KA",
+  "now": "#FFE500/#0057B8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Knattspyrnuf%C3%A9lag_Akureyrar"
+ },
+ {
+  "id": 5790,
+  "name": "PSV",
+  "now": "#ED1C24/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/PSV_Eindhoven"
+ },
+ {
+  "id": 6254,
+  "name": "Fuerte San Francisco",
+  "now": "#0057B8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/CD_Fuerte_San_Francisco"
+ },
+ {
+  "id": 6285,
+  "name": "Coatepeque",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Deportivo_Coatepeque"
+ },
+ {
+  "id": 6296,
+  "name": "Santa Lucía Cotzumalguapa",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://es.wikipedia.org/wiki/F%C3%BAtbol_Club_Santa_Luc%C3%ADa_Cotzumalguapa"
+ },
+ {
+  "id": 6856,
+  "name": "Guayaquil City",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Guayaquil_City_F.C."
+ },
+ {
+  "id": 6892,
+  "name": "Cienciano",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Cienciano"
+ },
+ {
+  "id": 6903,
+  "name": "UTC",
+  "now": "#7A263A/#FFD700",
+  "confidence": "medium",
+  "source": "https://www.colours-of-football.com/colours03/peru/utc_cajamarca/utc_cajamarca_1.html"
+ },
+ {
+  "id": 3633,
+  "name": "Paradou AC Hidra",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Paradou_AC"
+ },
+ {
+  "id": 3699,
+  "name": "Dragons de l'Ouémé",
+  "now": "#FF7F00/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_Dragons_FC_de_l%27Ou%C3%A9m%C3%A9"
+ },
+ {
+  "id": 3710,
+  "name": "Black Lions",
+  "now": "#000000/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Black_Lions_F.C."
+ },
+ {
+  "id": 3732,
+  "name": "RC Bobo-Dioulasso",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/RC_Bobo_Dioulasso"
+ },
+ {
+  "id": 3769,
+  "name": "Africa Sports",
+  "now": "#008000/#CE1126",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/ivorycoast.html"
+ },
+ {
+  "id": 3780,
+  "name": "Stade d'Abidjan",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/ivorycoast.html"
+ },
+ {
+  "id": 3843,
+  "name": "National Bank of Egypt",
+  "now": "#FF7F00/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/National_Bank_of_Egypt_SC"
+ },
+ {
+  "id": 3872,
+  "name": "Dire Dawa City",
+  "now": "#FF7F00/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Dire_Dawa_City_SC"
+ },
+ {
+  "id": 3883,
+  "name": "Welayta Dicha Sodo",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Wolaitta_Dicha_S.C."
+ },
+ {
+  "id": 3961,
+  "name": "Milo",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Milo_FC"
+ },
+ {
+  "id": 4103,
+  "name": "COD Meknès",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CODM_Meknes"
+ },
+ {
+  "id": 4200,
+  "name": "Otohô",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/AS_Otoh%C3%B4"
+ },
+ {
+  "id": 4233,
+  "name": "US Gorée",
+  "now": "#40E0D0/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/senegal.html"
+ },
+ {
+  "id": 4296,
+  "name": "Al Shorta Al Qadarif",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.sofascore.com/football/team/al-shorta-club-al-qadarif/1170077"
+ },
+ {
+  "id": 4451,
+  "name": "Auckland FC",
+  "now": "#0091DA/#000000",
+  "confidence": "high",
+  "source": "https://aleagues.com.au/news/a-league-auckland-fc-news-name-jersey-colours/"
+ },
+ {
+  "id": 4652,
+  "name": "Borneo FC",
+  "now": "#F26522/#800000",
+  "confidence": "high",
+  "source": "https://borneofc.id/news/read/semangat-baru-di-jersey-musim-20222023"
+ },
+ {
+  "id": 4663,
+  "name": "Semen Padang",
+  "now": "#D71920/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Semen_Padang_F.C."
+ },
+ {
+  "id": 4797,
+  "name": "Khaitan",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Khaitan_SC"
+ },
+ {
+  "id": 4898,
+  "name": "Al-Duhail Doha",
+  "now": "#8B0000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Al-Duhail_SC"
+ },
+ {
+  "id": 4956,
+  "name": "Al-Ahli Damascus",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/syria.html"
+ },
+ {
+  "id": 4967,
+  "name": "Hottin Latakia",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Hutteen_SC"
+ },
+ {
+  "id": 5178,
+  "name": "WSG Tirol",
+  "now": "#009640/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/WSG_Tirol"
+ },
+ {
+  "id": 5443,
+  "name": "Tallinna FCI Levadia",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FCI_Levadia_Tallinn"
+ },
+ {
+  "id": 5640,
+  "name": "KR",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/%C3%8D%C3%BEr%C3%B3ttaf%C3%A9lag_Reykjav%C3%ADkur"
+ },
+ {
+  "id": 5791,
+  "name": "Willem II",
+  "now": "#E30613/#003399",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Willem_II_Tilburg"
+ },
+ {
+  "id": 5988,
+  "name": "Radnički Kragujevac",
+  "now": "#D42027/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Radni%C4%8Dki_1923"
+ },
+ {
+  "id": 6255,
+  "name": "Hércules San Salvador",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/H%C3%A9rcules_(Salvadoran_football_club)"
+ },
+ {
+  "id": 6297,
+  "name": "Suchitepéquez",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Suchitep%C3%A9quez"
+ },
+ {
+  "id": 6477,
+  "name": "Tavua",
+  "now": "#D4AF37/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Tavua_F.C."
+ },
+ {
+  "id": 6821,
+  "name": "Deportes Limache",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Deportes_Limache"
+ },
+ {
+  "id": 6857,
+  "name": "Leones del Norte",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Leones_F.C._(Ecuador)"
+ },
+ {
+  "id": 6893,
+  "name": "Comerciantes Unidos",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": ""
+ },
+ {
+  "id": 6904,
+  "name": "Universitario",
+  "now": "#EFE1B0/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Club_Universitario_de_Deportes"
+ },
+ {
+  "id": 3634,
+  "name": "USM Khenchela",
+  "now": "#FFFFFF/#000000",
+  "confidence": "medium",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=6402"
+ },
+ {
+  "id": 3700,
+  "name": "Dynamo Abomey",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/benin.html"
+ },
+ {
+  "id": 3733,
+  "name": "RCK",
+  "now": "#FF7900/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Rail_Club_du_Kadiogo"
+ },
+ {
+  "id": 3770,
+  "name": "Bouaké FC",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://mondialsport.ci/bouake-fc-denonce-un-arbitrage-favorable-a-l-africa-et-revient-sur-l-affaire-des-maillots-5914.sport"
+ },
+ {
+  "id": 3844,
+  "name": "Pharco",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/pharco-fc-2023-24-home-kit/"
+ },
+ {
+  "id": 3873,
+  "name": "EEPCo Addis Abeba",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ethio_Electric_SC"
+ },
+ {
+  "id": 3884,
+  "name": "Welwalo Adigrat University",
+  "now": "#D4AF37/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Welwalo_Adigrat_University_FC"
+ },
+ {
+  "id": 4051,
+  "name": "Kamuzu Barracks",
+  "now": "#000000/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Kamuzu_Barracks_FC"
+ },
+ {
+  "id": 4104,
+  "name": "FUS Rabat",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/morocco.html"
+ },
+ {
+  "id": 4212,
+  "name": "Kiyovu Sports",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/S.C._Kiyovu_Sports"
+ },
+ {
+  "id": 4223,
+  "name": "ASC Diaraf Dakar",
+  "now": "#FFFFFF/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ASC_Jaraaf"
+ },
+ {
+  "id": 4234,
+  "name": "US Ouakam",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/senegal.html"
+ },
+ {
+  "id": 4335,
+  "name": "Young Africans",
+  "now": "#008000/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Young_Africans_S.C."
+ },
+ {
+  "id": 4401,
+  "name": "NEC Kampala",
+  "now": "#FF7900/#000000",
+  "confidence": "medium",
+  "source": "https://necfcuganda.com/about/"
+ },
+ {
+  "id": 4423,
+  "name": "Mufulira Wanderers",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Mufulira_Wanderers_F.C."
+ },
+ {
+  "id": 4592,
+  "name": "Chongqing Tonglianglong",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Chongqing_Tonglianglong_F.C."
+ },
+ {
+  "id": 4653,
+  "name": "Dewa United",
+  "now": "#FF7900/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Dewa_United_Banten_F.C."
+ },
+ {
+  "id": 4730,
+  "name": "Mito HollyHock",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Mito_HollyHock"
+ },
+ {
+  "id": 4798,
+  "name": "Kuwait SC",
+  "now": "#1E5BB8/#CE1126",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kuwait_SC"
+ },
+ {
+  "id": 4899,
+  "name": "Al-Gharrafa SC",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Gharafa_SC"
+ },
+ {
+  "id": 4957,
+  "name": "Al-Foutoua",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Fotuwa_SC"
+ },
+ {
+  "id": 4968,
+  "name": "Jableh SC",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Jableh_SC"
+ },
+ {
+  "id": 5197,
+  "name": "Gabala",
+  "now": "#CE1126/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Gabala_FK"
+ },
+ {
+  "id": 5444,
+  "name": "Tallinna Flora",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footyheadlines.com/2022/05/flora-tallinn-2022-home-away-kits.html"
+ },
+ {
+  "id": 5641,
+  "name": "Keflavík",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Keflav%C3%ADk_%C3%8DF"
+ },
+ {
+  "id": 5867,
+  "name": "Aalesund",
+  "now": "#FF7900/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Aalesunds_FK"
+ },
+ {
+  "id": 6132,
+  "name": "Grasshoppers",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.gcz.ch/en/news/article/17/the-new-home-shirt-2023-24/"
+ },
+ {
+  "id": 6256,
+  "name": "Inter FA Santa Tecla",
+  "now": "#008000/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Inter_Santa_Tecla"
+ },
+ {
+  "id": 6298,
+  "name": "Universidad de San Carlos",
+  "now": "#0A1F44/#6CACE4",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Universidad_de_San_Carlos_(Guatemalan_football_club)"
+ },
+ {
+  "id": 6822,
+  "name": "Everton",
+  "now": "#1E5BB8/#D4AF37",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Everton_de_Vi%C3%B1a_del_Mar"
+ },
+ {
+  "id": 6858,
+  "name": "Universidad Católica",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/C.D._Universidad_Cat%C3%B3lica_del_Ecuador"
+ },
+ {
+  "id": 6894,
+  "name": "Cusco FC",
+  "now": "#000000/#D4AF37",
+  "confidence": "high",
+  "source": "https://www.footyheadlines.com/2020/01/no-more-real-garcilaso-peruvian-club.html"
+ },
+ {
+  "id": 6923,
+  "name": "Albion",
+  "now": "#FFFFFF/#CE1126",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Albion_F.C."
+ },
+ {
+  "id": 3635,
+  "name": "ÉS Ben Aknoun",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ES_Ben_Aknoun"
+ },
+ {
+  "id": 3701,
+  "name": "Dynamo Parakou",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/benin.html"
+ },
+ {
+  "id": 3723,
+  "name": "Township Rollers",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Township_Rollers_F.C."
+ },
+ {
+  "id": 3734,
+  "name": "Rahimo",
+  "now": "#7A263A/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Rahimo_FC"
+ },
+ {
+  "id": 3771,
+  "name": "CO Korhogo",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/ivorycoast.html"
+ },
+ {
+  "id": 3845,
+  "name": "Pyramids",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Pyramids_FC"
+ },
+ {
+  "id": 3952,
+  "name": "AS Kaloum",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_Kaloum_Star"
+ },
+ {
+  "id": 4014,
+  "name": "Al Hilal Benghazi",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Al_Hilal_Benghazi_SC"
+ },
+ {
+  "id": 4105,
+  "name": "Hassania US Agadir",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/morocco.html"
+ },
+ {
+  "id": 4224,
+  "name": "ASC HLM Dakar",
+  "now": "#FFD700/#009639",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/senegal.html"
+ },
+ {
+  "id": 4402,
+  "name": "Police FC Jinja",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Police_FC_(Uganda)"
+ },
+ {
+  "id": 4654,
+  "name": "Madura United",
+  "now": "#E30613/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Madura_United_F.C."
+ },
+ {
+  "id": 4731,
+  "name": "V-Varen Nagasaki",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/V-Varen_Nagasaki"
+ },
+ {
+  "id": 4840,
+  "name": "DPMM FC",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/DPMM_FC"
+ },
+ {
+  "id": 4958,
+  "name": "Al-Horriya Aleppo",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/syria.html"
+ },
+ {
+  "id": 4969,
+  "name": "Khan Shaykhun SC",
+  "now": "#009639/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.getthebadgein.net/post/khan-shaykhun-sc"
+ },
+ {
+  "id": 5198,
+  "name": "Karvan Yevlakh",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Karvan_%C4%B0K"
+ },
+ {
+  "id": 5445,
+  "name": "Tartu Tammeka",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://localwiki.org/tartu/Tartu_Tammeka"
+ },
+ {
+  "id": 5642,
+  "name": "ÍA",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/%C3%8D%C3%BEr%C3%B3ttabandalag_Akraness"
+ },
+ {
+  "id": 5765,
+  "name": "Sheriff-2",
+  "now": "#FFD700/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Sheriff_Tiraspol"
+ },
+ {
+  "id": 5868,
+  "name": "HamKam",
+  "now": "#009639/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.colours-of-football.com/colours03/nor/hamkam/hamkam_1.html"
+ },
+ {
+  "id": 6168,
+  "name": "Amedspor",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Amed_S.F.K."
+ },
+ {
+  "id": 6257,
+  "name": "Isidro Metapán",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/A.D._Isidro_Metapan"
+ },
+ {
+  "id": 6288,
+  "name": "Heredia",
+  "now": "#FFFFFF/#E30613",
+  "confidence": "medium",
+  "source": "https://es.wikipedia.org/wiki/Club_Deportivo_Heredia"
+ },
+ {
+  "id": 6336,
+  "name": "Atlas",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Atlas_F.C."
+ },
+ {
+  "id": 6823,
+  "name": "Unión La Calera",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Uni%C3%B3n_La_Calera"
+ },
+ {
+  "id": 6884,
+  "name": "2 de Mayo",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://es.wikipedia.org/wiki/Club_Sportivo_2_de_Mayo"
+ },
+ {
+  "id": 6895,
+  "name": "Deportivo Garcilaso",
+  "now": "#6CACE4/#E30613",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Deportivo_Garcilaso"
+ },
+ {
+  "id": 6924,
+  "name": "Boston River",
+  "now": "#E30613/#009639",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Boston_River"
+ }
+]
