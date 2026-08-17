@@ -1,0 +1,79 @@
+[
+ {
+  "id": 2676,
+  "name": "Quick Boys 2",
+  "duplicateOf": "Quick Boys",
+  "existingId": 1532,
+  "source": "https://en.soccerwiki.org/squad.php?clubid=4035"
+ },
+ {
+  "id": 123,
+  "name": "Sport Club Corinthians Paulista",
+  "duplicateOf": "Corinthians",
+  "existingId": 2967,
+  "source": "https://en.wikipedia.org/wiki/SC_Corinthians_Paulista"
+ },
+ {
+  "id": 2539,
+  "name": "First Vienna FC Youth",
+  "duplicateOf": "First Vienna FC",
+  "existingId": 716,
+  "source": "https://en.wikipedia.org/wiki/First_Vienna_FC"
+ },
+ {
+  "id": 1858,
+  "name": "FK Austria Vienna Youth",
+  "duplicateOf": "FK Austria Wien",
+  "existingId": 12,
+  "source": "https://fk-austria.at/en/akademie-2/academy"
+ },
+ {
+  "id": 2077,
+  "name": "Paksi FC",
+  "duplicateOf": "Paksi SE",
+  "existingId": 3371,
+  "source": "https://www.transfermarkt.us/paksi-fc/startseite/verein/12163"
+ },
+ {
+  "id": 2541,
+  "name": "Al-Nassr FC",
+  "duplicateOf": "Al Nassr",
+  "existingId": 3006,
+  "source": "https://en.wikipedia.org/wiki/Al-Nassr_FC"
+ },
+ {
+  "id": 436,
+  "name": "Sociedade Esportiva Palmeiras",
+  "duplicateOf": "Palmeiras",
+  "existingId": 2966,
+  "source": "https://en.wikipedia.org/wiki/SE_Palmeiras"
+ },
+ {
+  "id": 2160,
+  "name": "Chorley FC",
+  "duplicateOf": "Chorley",
+  "existingId": 2792,
+  "source": "https://en.wikipedia.org/wiki/Chorley_F.C."
+ },
+ {
+  "id": 2669,
+  "name": "Lecco Giovanili",
+  "duplicateOf": "Calcio Lecco 1912",
+  "existingId": 1317,
+  "source": "https://en.wikipedia.org/wiki/Calcio_Lecco_1912"
+ },
+ {
+  "id": 2278,
+  "name": "Sport Club Corinthians Paulista B",
+  "duplicateOf": "Corinthians",
+  "existingId": 2967,
+  "source": "https://www.transfermarkt.us/sport-club-corinthians-paulista/startseite/verein/199"
+ },
+ {
+  "id": 2670,
+  "name": "Padova Youth",
+  "duplicateOf": "Calcio Padova",
+  "existingId": 883,
+  "source": "https://en.wikipedia.org/wiki/Calcio_Padova"
+ }
+]

@@ -1,0 +1,344 @@
+[
+ {
+  "id": 842,
+  "name": "Ajax Cape Town",
+  "from": "Unclassified/Other / Non-League",
+  "to": "South Africa/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Cape_Town_Spurs_F.C."
+ },
+ {
+  "id": 1879,
+  "name": "Stal Alchevsk",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Ukraine/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Stal_Alchevsk"
+ },
+ {
+  "id": 1914,
+  "name": "Bidvest Wits FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "South Africa/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Bidvest_Wits_F.C."
+ },
+ {
+  "id": 745,
+  "name": "NK Ankaran Hrvatini",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Slovenia/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Ankaran_Hrvatini"
+ },
+ {
+  "id": 930,
+  "name": "Rochester Rhinos",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Rochester_Rhinos"
+ },
+ {
+  "id": 1440,
+  "name": "Wuhan Zall",
+  "from": "Unclassified/Other / Non-League",
+  "to": "China/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Wuhan_Yangtze_River_F.C."
+ },
+ {
+  "id": 1733,
+  "name": "IF Sylvia",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Sweden/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/IF_Sylvia"
+ },
+ {
+  "id": 1836,
+  "name": "AS Poissy",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_Poissy"
+ },
+ {
+  "id": 1917,
+  "name": "Shakhtjor Soligorsk",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belarus/Other / Non-League",
+  "status": "defunct",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Shakhtyor_Soligorsk"
+ },
+ {
+  "id": 2444,
+  "name": "Soviet Union",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Soviet Union/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": null
+ },
+ {
+  "id": 2527,
+  "name": "Team Wellington",
+  "from": "Unclassified/Other / Non-League",
+  "to": "New Zealand/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Team_Wellington_FC"
+ },
+ {
+  "id": 682,
+  "name": "SK Tavriya Simferopol",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Ukraine/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_Tavriya_Simferopol"
+ },
+ {
+  "id": 1997,
+  "name": "Hawke’s Bay United",
+  "from": "Unclassified/Other / Non-League",
+  "to": "New Zealand/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Hawke's_Bay_United_FC"
+ },
+ {
+  "id": 2337,
+  "name": "Cleveland City Stars",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Cleveland_City_Stars"
+ },
+ {
+  "id": 2361,
+  "name": "WaiBOP United",
+  "from": "Unclassified/Other / Non-League",
+  "to": "New Zealand/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/WaiBOP_United"
+ },
+ {
+  "id": 2380,
+  "name": "UNAM Pumas Premier",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Mexico/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Club_Universidad_Nacional_Premier"
+ },
+ {
+  "id": 797,
+  "name": "Paniliakos Pyrgos",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Greece/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Paniliakos_F.C."
+ },
+ {
+  "id": 855,
+  "name": "KSV Roeselare",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belgium/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KSV_Roeselare"
+ },
+ {
+  "id": 1102,
+  "name": "Ciudad Murcia (liq.)",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ciudad_de_Murcia"
+ },
+ {
+  "id": 1165,
+  "name": "Armătura Zalău",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Arm%C4%83tura_Zal%C4%83u"
+ },
+ {
+  "id": 1623,
+  "name": "Gaz Metan Medias",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://kids.kiddle.co/CS_Gaz_Metan_Media%C8%99"
+ },
+ {
+  "id": 2008,
+  "name": "Waitakere United",
+  "from": "Unclassified/Other / Non-League",
+  "to": "New Zealand/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Waitakere_United"
+ },
+ {
+  "id": 1500,
+  "name": "KFC Diest",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belgium/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KFC_Diest"
+ },
+ {
+  "id": 1646,
+  "name": "RKSV Leonidas",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RKSV_Leonidas"
+ },
+ {
+  "id": 2012,
+  "name": "Chikhura Sachkhere",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Georgia/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Chikhura_Sachkhere"
+ },
+ {
+  "id": 811,
+  "name": "FK Ventspils",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Latvia/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Ventspils"
+ },
+ {
+  "id": 1285,
+  "name": "Atlantas Klaipeda",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Lithuania/Other / Non-League",
+  "status": "defunct",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/atlantas-klaipeda/startseite/verein/5228"
+ },
+ {
+  "id": 1435,
+  "name": "MFK Mykolaiv",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Ukraine/Other / Non-League",
+  "status": "defunct",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/MFC_Mykolaiv"
+ },
+ {
+  "id": 1958,
+  "name": "FK Dinamo Vranje",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Serbia/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Dinamo_Vranje"
+ },
+ {
+  "id": 2065,
+  "name": "Happy Valley AA",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hong Kong/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Happy_Valley_AA"
+ },
+ {
+  "id": 2129,
+  "name": "CS Otopeni",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CS_Otopeni"
+ },
+ {
+  "id": 2269,
+  "name": "ASK-BSC Bruck/Leitha",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/Other / Non-League",
+  "status": "defunct",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/ask-bsc-bruck-leitha/startseite/verein/14601"
+ },
+ {
+  "id": 2431,
+  "name": "Wilmington Hammerheads",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Wilmington_Hammerheads_FC"
+ },
+ {
+  "id": 1144,
+  "name": "Atlanta SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Atlanta_SC"
+ },
+ {
+  "id": 2432,
+  "name": "Austin Aztex",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Austin_Aztex"
+ },
+ {
+  "id": 740,
+  "name": "Belenenses SAD",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Portugal/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/B-SAD"
+ },
+ {
+  "id": 837,
+  "name": "SuperSport United",
+  "from": "Unclassified/Other / Non-League",
+  "to": "South Africa/Other / Non-League",
+  "status": "defunct",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SuperSport_United_F.C."
+ },
+ {
+  "id": 1685,
+  "name": "Unia Janikowo",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/Other / Non-League",
+  "status": "defunct",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Unia_Janikowo"
+ }
+]

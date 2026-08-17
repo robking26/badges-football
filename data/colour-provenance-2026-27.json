@@ -18409,5 +18409,7077 @@
   "matchTier": "token-country",
   "verifiedAt": "2026-08-17",
   "confidence": "medium"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 69,
+  "team": "Dresdner SC",
+  "country": "Germany",
+  "league": "Landesklasse Sachsen",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Dresdner_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 283,
+  "team": "Club Sportif Sfaxien",
+  "country": "Tunisia",
+  "league": "Ligue Professionnelle 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CS_Sfaxien",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 522,
+  "team": "Al-Arabi SC",
+  "country": "Qatar",
+  "league": "Qatar Stars League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al-Arabi_SC_(Qatar)",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 628,
+  "team": "Oscherslebener SC",
+  "country": "Germany",
+  "league": "Landesliga Sachsen-Anhalt",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.kicker.de/oscherslebener-sc/info",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 678,
+  "team": "Westfalia Kinderhaus",
+  "country": "Germany",
+  "league": "Westfalenliga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/westfalia-kinderhaus/kader/verein/2211",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 744,
+  "team": "Union Perg",
+  "country": "Austria",
+  "league": "Landesliga (OÖ Liga)",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/union-perg/startseite/verein/2475",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 790,
+  "team": "Nyva Ternopil",
+  "country": "Ukraine",
+  "league": "Ukrainian Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 842,
+  "team": "Ajax Cape Town",
+  "country": "South Africa",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Cape_Town_Spurs_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 901,
+  "team": "Al-Rayyan SC",
+  "country": "Qatar",
+  "league": "Qatar Stars League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al-Rayyan_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 928,
+  "team": "El Mokawloon SC",
+  "country": "Egypt",
+  "league": "Egyptian Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al_Mokawloon_Al_Arab_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1023,
+  "team": "Al-Ahli SC",
+  "country": "Qatar",
+  "league": "Qatar Stars League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al_Ahli_SC_(Doha)",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1151,
+  "team": "Charlotte Eagles",
+  "country": "United States",
+  "league": "USL League Two",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Charlotte_Eagles",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1215,
+  "team": "Anagennisi Artas",
+  "country": "Greece",
+  "league": "Gamma Ethniki",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Anagennisi_Arta_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1253,
+  "team": "SuS Bad Westernkotten",
+  "country": "Germany",
+  "league": "Landesliga Westfalen",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/sus-bad-westernkotten/startseite/verein/4849",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1292,
+  "team": "Werderaner FC Viktoria 1920",
+  "country": "Germany",
+  "league": "Brandenburg-Liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Werderaner_FC_Viktoria_1920",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1391,
+  "team": "FK Senica",
+  "country": "Slovakia",
+  "league": "Slovak sixth tier (regional)",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Senica",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1482,
+  "team": "Bilbao Athletic",
+  "country": "Spain",
+  "league": "Primera Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Athletic_Bilbao_B",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1571,
+  "team": "Omiya Ardija",
+  "country": "Japan",
+  "league": "J2 League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/RB_Omiya_Ardija",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1686,
+  "team": "Radunia Stezyca",
+  "country": "Poland",
+  "league": "II liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://int.soccerway.com/teams/poland/radunia-stzyca/43855/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1729,
+  "team": "YEG Hassel",
+  "country": "Germany",
+  "league": "Westfalenliga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.co.uk/yeg-hassel/startseite/verein/8972",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1779,
+  "team": "Gornik Wieliczka",
+  "country": "Poland",
+  "league": "Klasa okręgowa (regional league Kraków)",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/G%C3%B3rnik_Wieliczka",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1833,
+  "team": "SDC Putten",
+  "country": "Netherlands",
+  "league": "Hoofdklasse",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/SDC_Putten",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1879,
+  "team": "Stal Alchevsk",
+  "country": "Ukraine",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Stal_Alchevsk",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1914,
+  "team": "Bidvest Wits FC",
+  "country": "South Africa",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Bidvest_Wits_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1936,
+  "team": "CS Sedan-Ardennes B",
+  "country": "France",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CS_Sedan_Ardennes",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1967,
+  "team": "FK Sloboda Uzice",
+  "country": "Serbia",
+  "league": "Serbian League West",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Sloboda_U%C5%BEice",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1995,
+  "team": "HHC Hardenberg",
+  "country": "Netherlands",
+  "league": "Tweede Divisie",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.national-football-teams.com/club/20540/2024_1/Hhc_Hardenberg.html",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2027,
+  "team": "Marino Luanco",
+  "country": "Spain",
+  "league": "Segunda Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Marino_de_Luanco",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2073,
+  "team": "NK Junak Sinj",
+  "country": "Croatia",
+  "league": "Treća NL (Croatian Third Football League)",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/NK_Junak_Sinj",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2097,
+  "team": "Altinordu FK",
+  "country": "Turkey",
+  "league": "TFF Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Alt%C4%B1nordu_F.K.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2145,
+  "team": "Institute FC",
+  "country": "Northern Ireland",
+  "league": "NIFL Championship",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Institute_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2165,
+  "team": "WA Tlemcen",
+  "country": "Algeria",
+  "league": "Ligue 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.worldfootball.net/teams/wa-tlemcen/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2191,
+  "team": "Deportes Temuco",
+  "country": "Chile",
+  "league": "Primera B",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Deportes_Temuco",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2219,
+  "team": "FK Khujand",
+  "country": "Tajikistan",
+  "league": "Tajikistan Higher League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Khujand",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2283,
+  "team": "Monza Giovanili",
+  "country": "Italy",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/A.C._Monza",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2333,
+  "team": "Diriangén FC",
+  "country": "Nicaragua",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Diriang%C3%A9n_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2353,
+  "team": "Kitchee SC",
+  "country": "Hong Kong",
+  "league": "Hong Kong Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Kitchee_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2378,
+  "team": "JSM Bejaia",
+  "country": "Algeria",
+  "league": "Inter-Régions Division",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/JSM_B%C3%A9ja%C3%AFa",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2408,
+  "team": "Céltiga FC",
+  "country": "Spain",
+  "league": "Tercera Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/C%C3%A9ltiga_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2437,
+  "team": "CE Sabadell B",
+  "country": "Spain",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CE_Sabadell_FC_B",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2481,
+  "team": "Tupapa Maraerenga",
+  "country": "Cook Islands",
+  "league": "Cook Islands Round Cup (Premiership)",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Tupapa_Maraerenga_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2516,
+  "team": "ASV Siegendorf",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.worldfootball.net/teams/asv-siegendorf/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2571,
+  "team": "AS Marsa",
+  "country": "Tunisia",
+  "league": "Ligue Professionnelle 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/AS_Marsa",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2619,
+  "team": "Audax Italiano B",
+  "country": "Chile",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Audax_Italiano",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2643,
+  "team": "Eléctrico FC",
+  "country": "Portugal",
+  "league": "Campeonato de Portugal",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/El%C3%A9ctrico_F.C.",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2672,
+  "team": "Fano Giovanili",
+  "country": "Italy",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Alma_Juventus_Fano",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 117,
+  "team": "Club Alianza Lima",
+  "country": "Peru",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Alianza_Lima",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 285,
+  "team": "Berliner AK 07",
+  "country": "Germany",
+  "league": "NOFV-Oberliga Nord",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Berliner_AK_07",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 556,
+  "team": "US Pistoiese 1921",
+  "country": "Italy",
+  "league": "Serie D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/U.S._Pistoiese_1921",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 639,
+  "team": "Okocimski KS Brzesko",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Okocimski_KS_Brzesko",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 680,
+  "team": "AS Vita Club Kinshasa",
+  "country": "DR Congo",
+  "league": "Linafoot",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/AS_Vita_Club",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 745,
+  "team": "NK Ankaran Hrvatini",
+  "country": "Slovenia",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/NK_Ankaran_Hrvatini",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 794,
+  "team": "SPAL",
+  "country": "Italy",
+  "league": "Serie C",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/SPAL",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 844,
+  "team": "Wollongong Wolves FC",
+  "country": "Australia",
+  "league": "National Premier Leagues NSW",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Wollongong_Wolves_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 906,
+  "team": "Leça FC",
+  "country": "Portugal",
+  "league": "Campeonato de Portugal",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Le%C3%A7a_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 930,
+  "team": "Rochester Rhinos",
+  "country": "United States",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Rochester_Rhinos",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1045,
+  "team": "Doxa Dramas",
+  "country": "Greece",
+  "league": "Gamma Ethniki",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Doxa_Dramas_F.C.",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1160,
+  "team": "US Grosseto 1912",
+  "country": "Italy",
+  "league": "Serie D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/US_Grosseto_1912",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1217,
+  "team": "Al-Sailiya SC",
+  "country": "Qatar",
+  "league": "Qatar Stars League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al-Sailiya_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1255,
+  "team": "Gwardia Koszalin",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Gwardia_Koszalin",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1364,
+  "team": "IK Frej",
+  "country": "Sweden",
+  "league": "Division 3",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/IK_Frej",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1394,
+  "team": "Valencia Mestalla",
+  "country": "Spain",
+  "league": "Segunda Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Valencia_CF_Mestalla",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1440,
+  "team": "Wuhan Zall",
+  "country": "China",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Wuhan_Yangtze_River_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1487,
+  "team": "DJK Ammerthal",
+  "country": "Germany",
+  "league": "Landesliga Bayern",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/DJK_Ammerthal",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1688,
+  "team": "LKS Lomza",
+  "country": "Poland",
+  "league": "III liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://int.soccerway.com/teams/poland/lks-lomza/6939/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1733,
+  "team": "IF Sylvia",
+  "country": "Sweden",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/IF_Sylvia",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1781,
+  "team": "Podlasie Biala Podlaska",
+  "country": "Poland",
+  "league": "III liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Podlasie_Bia%C5%82a_Podlaska",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1836,
+  "team": "AS Poissy",
+  "country": "France",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/AS_Poissy",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1880,
+  "team": "Shakhter Karaganda",
+  "country": "Kazakhstan",
+  "league": "Kazakhstan First League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Shakhter_Karagandy",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1917,
+  "team": "Shakhtjor Soligorsk",
+  "country": "Belarus",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Shakhtyor_Soligorsk",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1939,
+  "team": "Umm Salal SC",
+  "country": "Qatar",
+  "league": "Qatari Second Division",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Umm_Salal_SC",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1974,
+  "team": "Dinamo Bryansk",
+  "country": "Russia",
+  "league": "Russian Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Bryansk",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1996,
+  "team": "ATV Irdning",
+  "country": "Austria",
+  "league": "Landesliga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://int.soccerway.com/teams/austria/atv-irdning/10999/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2036,
+  "team": "Orleta Radzyn Podlaski",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Orl%C4%99ta_Radzy%C5%84_Podlaski",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2074,
+  "team": "UMF Víkingur Ólafsvík",
+  "country": "Iceland",
+  "league": "2. deild karla",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.sofascore.com/football/team/vikingur-olafsvik/36055",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2100,
+  "team": "1461 Trabzon",
+  "country": "Turkey",
+  "league": "TFF Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/1461_Trabzon_F.K.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2147,
+  "team": "Tractor FC",
+  "country": "Iran",
+  "league": "Persian Gulf Pro League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.co.uk/tractor-sazi-fc/startseite/verein/12935",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2166,
+  "team": "Concordia Knurow",
+  "country": "Poland",
+  "league": "V liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Concordia_Knur%C3%B3w",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2193,
+  "team": "Al-Faisaly Amman",
+  "country": "Jordan",
+  "league": "Jordanian Pro League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Jordanian_Pro_League",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2220,
+  "team": "Mohun Bagan AC",
+  "country": "India",
+  "league": "Indian Super League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Mohun_Bagan_Super_Giant_season",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2237,
+  "team": "CS Romontois",
+  "country": "Switzerland",
+  "league": "2. Liga Interregional",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://int.soccerway.com/teams/switzerland/cs-romontois/7359/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2336,
+  "team": "Al-Wehdat",
+  "country": "Jordan",
+  "league": "Jordanian Pro League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al-Wihdeh_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2358,
+  "team": "Iwate Grulla Morioka",
+  "country": "Japan",
+  "league": "Japan Football League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Iwate_Grulla_Morioka",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2379,
+  "team": "Keith FC",
+  "country": "Scotland",
+  "league": "Highland Football League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Keith_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2409,
+  "team": "Club Rápido de Bouzas",
+  "country": "Spain",
+  "league": "Primera Futgal",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/R%C3%A1pido_de_Bouzas",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2444,
+  "team": "Soviet Union",
+  "country": "Soviet Union",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2482,
+  "team": "UFC Fehring",
+  "country": "Austria",
+  "league": "Oberliga Süd Ost",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://int.soccerway.com/teams/austria/ufc-fehring/trophies/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2527,
+  "team": "Team Wellington",
+  "country": "New Zealand",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Team_Wellington_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2572,
+  "team": "EGS Gafsa",
+  "country": "Tunisia",
+  "league": "Ligue Professionnelle 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/EGS_Gafsa",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2645,
+  "team": "Naval de Talcahuano",
+  "country": "Chile",
+  "league": "Tercera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Naval_de_Talcahuano",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 315,
+  "team": "Al-Sadd SC",
+  "country": "Qatar",
+  "league": "Qatar Stars League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al_Sadd_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 643,
+  "team": "RSV Meinerzhagen",
+  "country": "Germany",
+  "league": "Westfalenliga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/RSV_Meinerzhagen",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 682,
+  "team": "SK Tavriya Simferopol",
+  "country": "Ukraine",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/SC_Tavriya_Simferopol",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 767,
+  "team": "Defensor Sporting Club",
+  "country": "Uruguay",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Defensor_Sporting",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 795,
+  "team": "Santiago Wanderers",
+  "country": "Chile",
+  "league": "Primera B",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Santiago_Wanderers",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 848,
+  "team": "OJC Rosmalen",
+  "country": "Netherlands",
+  "league": "Vierde Divisie",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/OJC_Rosmalen",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 907,
+  "team": "CSD Câmara de Lobos",
+  "country": "Portugal",
+  "league": "AF Madeira Divisão de Honra",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/C.S.D._C%C3%A2mara_de_Lobos",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 941,
+  "team": "Tatabányai SC",
+  "country": "Hungary",
+  "league": "Nemzeti Bajnokság III",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Tatab%C3%A1nyai_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1088,
+  "team": "HSC Hannover",
+  "country": "Germany",
+  "league": "Regionalliga Nord",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/hsc-hannover/datenfakten/verein/3925",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1163,
+  "team": "US Savoia 1908",
+  "country": "Italy",
+  "league": "Serie D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/SSD_Savoia_1908_FC",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1218,
+  "team": "FK Vozdovac",
+  "country": "Serbia",
+  "league": "Serbian First League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Vo%C5%BEdovac",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1256,
+  "team": "Stal Gorzyce",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Stal_Gorzyce",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1300,
+  "team": "Al-Khor SC",
+  "country": "Qatar",
+  "league": "Qatar Stars League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al-Khor_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1368,
+  "team": "Club Plaza Colonia",
+  "country": "Uruguay",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Club_Plaza_Colonia_de_Deportes",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1396,
+  "team": "Swit Nowy Dwor Mazowiecki",
+  "country": "Poland",
+  "league": "III liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/%C5%9Awit_Nowy_Dw%C3%B3r_Mazowiecki",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1442,
+  "team": "Olimpia Satu Mare",
+  "country": "Romania",
+  "league": "Liga III",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Olimpia_Satu_Mare",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1489,
+  "team": "HOANG ANH Gia Lai FC",
+  "country": "Vietnam",
+  "league": "V.League 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Hoang_Anh_Gia_Lai_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1579,
+  "team": "HSV De Zuidvogels",
+  "country": "Netherlands",
+  "league": "Eerste Klasse",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/HSV_De_Zuidvogels",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1617,
+  "team": "Drweca Nowe Miasto Lubawskie",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/drweca-nowe-miasto-lubawskie/stadion/verein/8051",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1689,
+  "team": "Iskierka Smierdnica",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://int.soccerway.com/teams/poland/iskierka-mierdnica/59580/matches/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1740,
+  "team": "Stomil Olsztyn",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Stomil_Olsztyn_(football)",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1787,
+  "team": "ADO '20 Heemskerk",
+  "country": "Netherlands",
+  "league": "Derde Divisie",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/ADO_'20",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1846,
+  "team": "Flota Swinoujscie",
+  "country": "Poland",
+  "league": "III liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://footballnation.eu/football-club/flota-swinoujscie/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1881,
+  "team": "Tobol Kostanay",
+  "country": "Kazakhstan",
+  "league": "Kazakhstan Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Tobol",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1918,
+  "team": "Resovia Rzeszów",
+  "country": "Poland",
+  "league": "II liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Resovia_(football)",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1947,
+  "team": "Central Español",
+  "country": "Uruguay",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/2026_Liga_AUF_Uruguaya",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1976,
+  "team": "Tekstilshchik Ivanovo",
+  "country": "Russia",
+  "league": "Russian Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Tekstilshchik_Ivanovo",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1997,
+  "team": "Hawke’s Bay United",
+  "country": "New Zealand",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Hawke's_Bay_United_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2045,
+  "team": "Rozwój Katowice",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Rozw%C3%B3j_Katowice",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2075,
+  "team": "FK Metalac Gornji Milanovac",
+  "country": "Serbia",
+  "league": "Serbian League West",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Metalac_Gornji_Milanovac",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2109,
+  "team": "FK Apolonia",
+  "country": "Albania",
+  "league": "Kategoria e Dytë",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Apolonia_Fier",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2151,
+  "team": "Sandnes Ulf",
+  "country": "Norway",
+  "league": "First Division",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Sandnes_Ulf",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2171,
+  "team": "RSD Alcalá",
+  "country": "Spain",
+  "league": "Segunda Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://grokipedia.com/page/RSD_Alcal%C3%A1",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2194,
+  "team": "FK Dordoi Bishkek",
+  "country": "Kyrgyzstan",
+  "league": "Kyrgyz Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Dordoi_Bishkek",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2221,
+  "team": "PSM Makassar",
+  "country": "Indonesia",
+  "league": "Super League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/PSM_Makassar",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2337,
+  "team": "Cleveland City Stars",
+  "country": "United States",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Cleveland_City_Stars",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2361,
+  "team": "WaiBOP United",
+  "country": "New Zealand",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/WaiBOP_United",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2380,
+  "team": "UNAM Pumas Premier",
+  "country": "Mexico",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Club_Universidad_Nacional_Premier",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2410,
+  "team": "ASA Tirgu Mures",
+  "country": "Romania",
+  "league": "Liga II",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/ASA_T%C3%A2rgu_Mure%C8%99",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2484,
+  "team": "Kristianstad FC",
+  "country": "Sweden",
+  "league": "Ettan",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Kristianstad_FC",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2530,
+  "team": "USV Scheiblingkirchen-Warth",
+  "country": "Austria",
+  "league": "Regionalliga Ost",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/usv-scheiblingkirchen-warth/startseite/verein/18469",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2623,
+  "team": "Mansoura SC",
+  "country": "Egypt",
+  "league": "Egyptian Second Division B",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/El_Mansoura_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2649,
+  "team": "Jeju United",
+  "country": "South Korea",
+  "league": "K League 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Jeju_SK_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2677,
+  "team": "Poggibonsi Youth",
+  "country": "Italy",
+  "league": "Serie D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/US_Poggibonsi",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 126,
+  "team": "Lierse SK",
+  "country": "Belgium",
+  "league": "Challenger Pro League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Lierse_SK_(2018)",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 359,
+  "team": "NK Rudar Velenje",
+  "country": "Slovenia",
+  "league": "Slovenian Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/NK_Rudar_Velenje",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 569,
+  "team": "Reggina 1914",
+  "country": "Italy",
+  "league": "Serie D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/AS_Reggina_1914",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 647,
+  "team": "KSZO Ostrowiec Swietokrzyski",
+  "country": "Poland",
+  "league": "III liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/KSZO_Ostrowiec_%C5%9Awi%C4%99tokrzyski",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 683,
+  "team": "CS Grevenmacher",
+  "country": "Luxembourg",
+  "league": "1. Division",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CS_Grevenmacher",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 771,
+  "team": "Bramfelder SV",
+  "country": "Germany",
+  "league": "Landesliga Hamburg",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Bramfelder_SV",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 797,
+  "team": "Paniliakos Pyrgos",
+  "country": "Greece",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Paniliakos_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 855,
+  "team": "KSV Roeselare",
+  "country": "Belgium",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/KSV_Roeselare",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 908,
+  "team": "Lusitano Évora GC",
+  "country": "Portugal",
+  "league": "Liga 3",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.fotmob.com/teams/888452/overview/lusitano-de-evora",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 942,
+  "team": "TSB Flensburg",
+  "country": "Germany",
+  "league": "Oberliga Schleswig-Holstein",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.national-football-teams.com/club/20222/2022_1/Tsb_Flensburg.html",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1102,
+  "team": "Ciudad Murcia (liq.)",
+  "country": "Spain",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Ciudad_de_Murcia",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1165,
+  "team": "Armătura Zalău",
+  "country": "Romania",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Arm%C4%83tura_Zal%C4%83u",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1219,
+  "team": "OFK Backa",
+  "country": "Serbia",
+  "league": "Serbian League Vojvodina",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/OFK_Ba%C4%8Dka",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1308,
+  "team": "USK Anif",
+  "country": "Austria",
+  "league": "Regionalliga West",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.worldfootball.net/teams/usk-anif/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1370,
+  "team": "ETO FC Győr",
+  "country": "Hungary",
+  "league": "Nemzeti Bajnokság I",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://football.fandom.com/wiki/Gy%C5%91ri_ETO_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1413,
+  "team": "Al-Gharafa SC",
+  "country": "Qatar",
+  "league": "Qatar Stars League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al-Gharafa_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1443,
+  "team": "1.HFK Olomouc",
+  "country": "Czech Republic",
+  "league": "Divize E",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/1._HFK_Olomouc",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1494,
+  "team": "USM Alger",
+  "country": "Algeria",
+  "league": "Ligue 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/History_of_USM_Alger_(2010%E2%80%93present)",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1623,
+  "team": "Gaz Metan Medias",
+  "country": "Romania",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://kids.kiddle.co/CS_Gaz_Metan_Media%C8%99",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1692,
+  "team": "CSM Ceahlaul Piatra Neamt",
+  "country": "Romania",
+  "league": "Liga III",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1745,
+  "team": "FAR Rabat",
+  "country": "Morocco",
+  "league": "Botola Pro",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/AS_FAR_(football_club)",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1795,
+  "team": "Wierna Malogoszcz",
+  "country": "Poland",
+  "league": "IV liga Świętokrzyskie",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Wierna_Ma%C5%82ogoszcz",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1857,
+  "team": "ASC 09 Dortmund",
+  "country": "Germany",
+  "league": "Oberliga Westfalen",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.worldfootball.net/teams/te40795/asc-09-dortmund/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1888,
+  "team": "Irtysh Pavlodar",
+  "country": "Kazakhstan",
+  "league": "Kazakhstan First League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Irtysh_Pavlodar",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1922,
+  "team": "Al Merreikh Omdurman",
+  "country": "Sudan",
+  "league": "Sudan Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al_Merrikh_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1952,
+  "team": "Ventforet Kofu",
+  "country": "Japan",
+  "league": "J2 League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Ventforet_Kofu",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1977,
+  "team": "Ural Yekaterinburg",
+  "country": "Russia",
+  "league": "Russian First League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Ural_Yekaterinburg",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2008,
+  "team": "Waitakere United",
+  "country": "New Zealand",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Waitakere_United",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2049,
+  "team": "Baltyk Gdynia",
+  "country": "Poland",
+  "league": "regional league",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Ba%C5%82tyk_Gdynia",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2153,
+  "team": "Coruxo FC",
+  "country": "Spain",
+  "league": "Segunda Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Coruxo_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2222,
+  "team": "Persib Bandung",
+  "country": "Indonesia",
+  "league": "Liga 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Persib_Bandung",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2363,
+  "team": "Hokkaido Consadole Sapporo",
+  "country": "Japan",
+  "league": "J2 League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Hokkaido_Consadole_Sapporo",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2390,
+  "team": "Barbados Defence Force SC",
+  "country": "Barbados",
+  "league": "Barbados Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Barbados_Defence_Force_Sports_Program",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2413,
+  "team": "SCO Angers B",
+  "country": "France",
+  "league": "Championnat National 3",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.worldfootball.net/teams/angers-sco-b/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2458,
+  "team": "Tacuarembó Futbol Club",
+  "country": "Uruguay",
+  "league": "Segunda División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Tacuaremb%C3%B3_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2489,
+  "team": "Sporting Club de Goa",
+  "country": "India",
+  "league": "I-League 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/SC_de_Goa",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2626,
+  "team": "SSC Hagen Ahrensburg",
+  "country": "Germany",
+  "league": "Oberliga Schleswig-Holstein",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://us.soccerway.com/teams/germany/ssc-hagen-ahrensburg/22252/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2651,
+  "team": "US Rumelange",
+  "country": "Luxembourg",
+  "league": "Division of Honour",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/US_Rumelange",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2686,
+  "team": "Kisvárda FC",
+  "country": "Hungary",
+  "league": "Nemzeti Bajnokság I",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Kisv%C3%A1rda_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 149,
+  "team": "Etoile Sportive du Sahel",
+  "country": "Tunisia",
+  "league": "Ligue Professionnelle 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/%C3%89toile_Sportive_du_Sahel",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 408,
+  "team": "Qatar SC",
+  "country": "Qatar",
+  "league": "Qatar Stars League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Qatar_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 570,
+  "team": "ACN Siena 1904",
+  "country": "Italy",
+  "league": "Serie D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Siena_FC_SSD",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 648,
+  "team": "Sport União Sintrense",
+  "country": "Portugal",
+  "league": "Campeonato de Portugal",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/S.U._Sintrense",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 696,
+  "team": "Eintracht Bad Kreuznach",
+  "country": "Germany",
+  "league": "Verbandsliga Südwest",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Eintracht_Bad_Kreuznach",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 775,
+  "team": "LR Vicenza Virtus",
+  "country": "Italy",
+  "league": "Serie C",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.wikidata.org/wiki/Q56542463",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 798,
+  "team": "Oud-Heverlee Leuven",
+  "country": "Belgium",
+  "league": "Belgian Pro League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 856,
+  "team": "US Lusitanos Saint-Maur",
+  "country": "France",
+  "league": "Championnat National 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/US_Lusitanos_Saint-Maur",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 910,
+  "team": "Blauw Wit Beursbengels",
+  "country": "Netherlands",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/ASV_Blauw-Wit",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 981,
+  "team": "NK Bratstvo Gracanica",
+  "country": "Bosnia and Herzegovina",
+  "league": "First League of the Federation of Bosnia and Herzegovina",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/NK_Bratstvo_Gra%C4%8Danica",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1106,
+  "team": "Viktoria Heiden",
+  "country": "Germany",
+  "league": "Landesliga Westfalen",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://reviersport.de/team/fc-viktoria-heiden",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1183,
+  "team": "SK St. Johann",
+  "country": "Austria",
+  "league": "Landesliga Tirol",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://int.soccerway.com/teams/austria/sk-stjohann/15610/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1222,
+  "team": "FK Macva Sabac",
+  "country": "Serbia",
+  "league": "Serbian First League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Ma%C4%8Dva_%C5%A0abac",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1262,
+  "team": "Wisloka Debica",
+  "country": "Poland",
+  "league": "III liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Wis%C5%82oka_D%C4%99bica",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1323,
+  "team": "The Strongest La Paz",
+  "country": "Bolivia",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/The_Strongest",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1371,
+  "team": "Kaposvári Rákóczi FC",
+  "country": "Hungary",
+  "league": "Nemzeti Bajnokság III",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Kaposv%C3%A1ri_R%C3%A1k%C3%B3czi_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1428,
+  "team": "Audax Italiano",
+  "country": "Chile",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Audax_Italiano",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1448,
+  "team": "Jeonbuk Hyundai Motors",
+  "country": "South Korea",
+  "league": "K League 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Jeonbuk_Hyundai_Motors",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1497,
+  "team": "FK Rudar Ugljevik",
+  "country": "Bosnia and Herzegovina",
+  "league": "First League of the Republika Srpska",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Rudar_Ugljevik",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1584,
+  "team": "Eintracht Mahlsdorf",
+  "country": "Germany",
+  "league": "Oberliga Nordost",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Eintracht_Mahlsdorf",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1796,
+  "team": "Pogon Lebork",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://us.soccerway.com/teams/poland/pogo-lbork/33823/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1891,
+  "team": "AC Vallemaggia",
+  "country": "Switzerland",
+  "league": "2. Liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.worldfootball.net/teams/ac-vallemaggia/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1924,
+  "team": "US Castelnuovo Garfagnana",
+  "country": "Italy",
+  "league": "Eccellenza",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/U.S._Castelnuovo_Garfagnana_S.C.S.D.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1953,
+  "team": "Coquimbo Unido",
+  "country": "Chile",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Coquimbo_Unido",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1979,
+  "team": "ATSV Stadl-Paura",
+  "country": "Austria",
+  "league": "Oberösterreich Liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/ATSV_Stadl-Paura",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2011,
+  "team": "CE Sabadell",
+  "country": "Spain",
+  "league": "Primera Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CE_Sabadell_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2054,
+  "team": "UE Sant Julia",
+  "country": "Andorra",
+  "league": "Segona Divisió",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/UE_Sant_Juli%C3%A0",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2113,
+  "team": "Polonia-Stal Swidnica",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Polonia-Stal_%C5%9Awidnica",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2156,
+  "team": "CSD Colo Colo B",
+  "country": "Chile",
+  "league": "Segunda División Profesional",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Colo-Colo_B",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2178,
+  "team": "AC Gozzano",
+  "country": "Italy",
+  "league": "Serie D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/AC_Gozzano",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2201,
+  "team": "Mash'al Mubarek",
+  "country": "Uzbekistan",
+  "league": "Uzbekistan Super League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Mash'al_Mubarek",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2223,
+  "team": "Persija Jakarta",
+  "country": "Indonesia",
+  "league": "Super League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Persija_Jakarta",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2253,
+  "team": "Difaâ El Jadida",
+  "country": "Morocco",
+  "league": "Botola Pro",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Difa%C3%A2_Hassani_El_Jadidi",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2312,
+  "team": "Papua New Guinea",
+  "country": "Papua New Guinea",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Papua_New_Guinea_national_soccer_team",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2343,
+  "team": "FA Selangor",
+  "country": "Malaysia",
+  "league": "Malaysia Super League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Selangor_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2364,
+  "team": "Cambodia",
+  "country": "Cambodia",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Cambodia_national_football_team",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2398,
+  "team": "Peña Sport FC",
+  "country": "Spain",
+  "league": "Segunda Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://int.soccerway.com/teams/spain/pe-a-sport/2070/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2460,
+  "team": "JS Kairouanaise",
+  "country": "Tunisia",
+  "league": "Ligue Professionnelle 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/JS_Kairouan",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2579,
+  "team": "SFC Stern 1900",
+  "country": "Germany",
+  "league": "Berlin-Liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/SFC_Stern_1900",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2652,
+  "team": "KF Istogu",
+  "country": "Kosovo",
+  "league": "First Football League of Kosovo",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/KF_Istogu",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2689,
+  "team": "Budafoki MTE",
+  "country": "Hungary",
+  "league": "Nemzeti Bajnokság II",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Budafoki_MTE",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 197,
+  "team": "Germania Halberstadt",
+  "country": "Germany",
+  "league": "NOFV-Oberliga Süd",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/VfB_Germania_Halberstadt",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 410,
+  "team": "KVC Westerlo",
+  "country": "Belgium",
+  "league": "Belgian Pro League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/K.V.C._Westerlo",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 571,
+  "team": "US Anconitana",
+  "country": "Italy",
+  "league": "Eccellenza Marche",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.sofascore.com/football/team/us-anconitana/379262",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 651,
+  "team": "Ceará Sporting Club",
+  "country": "Brazil",
+  "league": "Campeonato Brasileiro Série B",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Cear%C3%A1_Sporting_Club",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 697,
+  "team": "Turun Palloseura",
+  "country": "Finland",
+  "league": "Veikkausliiga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Turun_Palloseura",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 778,
+  "team": "Union Sandersdorf",
+  "country": "Germany",
+  "league": "NOFV-Oberliga Süd",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.kicker.de/union-sandersdorf/info",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 809,
+  "team": "MSK Puchov",
+  "country": "Slovakia",
+  "league": "2. Liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/M%C5%A0K_P%C3%BAchov",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 857,
+  "team": "Gleniffer Thistle",
+  "country": "Scotland",
+  "league": "SMAFA Premier Division",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://glenifferthistle.co.uk/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 911,
+  "team": "SKS Szczytno",
+  "country": "Poland",
+  "league": "Klasa Okręgowa",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/sks-szczytno/startseite/verein/3289",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 991,
+  "team": "FK Zemun",
+  "country": "Serbia",
+  "league": "Prva Liga Srbije",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.worldfootball.net/teams/te814/fk-zemun/se96609/2025-2026/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1110,
+  "team": "AS Cittadella",
+  "country": "Italy",
+  "league": "Serie C",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/AS_Cittadella",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1195,
+  "team": "US Poggibonsi",
+  "country": "Italy",
+  "league": "Serie D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/US_Poggibonsi",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1225,
+  "team": "Csepel FC",
+  "country": "Hungary",
+  "league": "Nemzeti Bajnokság III",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://int.soccerway.com/teams/hungary/csepel-fc/9351/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1269,
+  "team": "Lommel SK",
+  "country": "Belgium",
+  "league": "Belgian Pro League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/KFC_Lommel_SK",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1324,
+  "team": "Niki Volou",
+  "country": "Greece",
+  "league": "Super League 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Niki_Volos_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1381,
+  "team": "Hetman Zamosc",
+  "country": "Poland",
+  "league": "IV liga Lublin",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Hetman_Zamo%C5%9B%C4%87",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1431,
+  "team": "Vegalta Sendai",
+  "country": "Japan",
+  "league": "J2 League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.jleague.jp/en/club/sendai/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1459,
+  "team": "Jeziorak Ilawa",
+  "country": "Poland",
+  "league": "IV liga Warmia-Masuria",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Jeziorak_I%C5%82awa",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1500,
+  "team": "KFC Diest",
+  "country": "Belgium",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/KFC_Diest",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1585,
+  "team": "Koninklijke Lyra-Lierse Berlaar",
+  "country": "Belgium",
+  "league": "Belgian Division 1 (third tier)",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/K._Lyra-Lierse_Berlaar",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1646,
+  "team": "RKSV Leonidas",
+  "country": "Netherlands",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/RKSV_Leonidas",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1709,
+  "team": "FK Javor-Matis Ivanjica",
+  "country": "Serbia",
+  "league": "Serbian SuperLiga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Javor_Ivanjica",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1747,
+  "team": "BKS Stal Bielsko-Biala",
+  "country": "Poland",
+  "league": "V liga Silesia",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/BKS_Stal_Bielsko-Bia%C5%82a",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1797,
+  "team": "Excelsior '31 Rijssen",
+  "country": "Netherlands",
+  "league": "Derde Divisie",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Excelsior_'31",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1869,
+  "team": "BTS Neustadt",
+  "country": "Germany",
+  "league": "Bremen-Liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/bts-neustadt/startseite/verein/10362",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1892,
+  "team": "VF Colligiana",
+  "country": "Italy",
+  "league": "Eccellenza Toscana",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/ASD_Olimpia_Colligiana",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1925,
+  "team": "BECAMEX Binh Duong FC",
+  "country": "Vietnam",
+  "league": "V.League 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://football.fandom.com/wiki/Becamex_Binh_Duong_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1956,
+  "team": "NK Aluminij Kidricevo",
+  "country": "Slovenia",
+  "league": "Slovenian PrvaLiga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/NK_Aluminij",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1981,
+  "team": "CSM Ramnicu Valcea",
+  "country": "Romania",
+  "league": "Liga II",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://ro.wikipedia.org/wiki/SCM_R%C3%A2mnicu_V%C3%A2lcea_(fotbal)",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2012,
+  "team": "Chikhura Sachkhere",
+  "country": "Georgia",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Chikhura_Sachkhere",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2063,
+  "team": "ViOn Zlate Moravce-Vrable",
+  "country": "Slovakia",
+  "league": "2. Liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_ViOn_Zlat%C3%A9_Moravce",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2085,
+  "team": "Kozakken Boys",
+  "country": "Netherlands",
+  "league": "Tweede Divisie",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Kozakken_Boys",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2120,
+  "team": "Club Aurora",
+  "country": "Bolivia",
+  "league": "División de Fútbol Profesional",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Club_Aurora",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2157,
+  "team": "Nest-Sotra IL",
+  "country": "Norway",
+  "league": "4. divisjon",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Nest-Sotra_Fotball",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2179,
+  "team": "Equatorial Guinea",
+  "country": "Equatorial Guinea",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Equatorial_Guinea_national_football_team",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2208,
+  "team": "Tishreen Sports Club",
+  "country": "Syria",
+  "league": "Syrian Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Tishreen_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2224,
+  "team": "Persipura Jayapura",
+  "country": "Indonesia",
+  "league": "Liga 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Persipura_Jayapura",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2266,
+  "team": "Soroksár SC",
+  "country": "Hungary",
+  "league": "Nemzeti Bajnokság II",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.sofascore.com/football/team/soroksar-sc/25621",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2319,
+  "team": "Dinamo Samarqand",
+  "country": "Uzbekistan",
+  "league": "Uzbekistan Super League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Dinamo_Samarqand",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2346,
+  "team": "Rodlo Kwidzyn",
+  "country": "Poland",
+  "league": "Klasa Okręgowa",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Rod%C5%82o_Kwidzyn",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2367,
+  "team": "Arenas Club",
+  "country": "Spain",
+  "league": "Primera Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Arenas_Club_de_Getxo",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2399,
+  "team": "UB Conquense",
+  "country": "Spain",
+  "league": "Segunda Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/UB_Conquense",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2428,
+  "team": "Ypiranga Futebol Clube (RS)",
+  "country": "Brazil",
+  "league": "Campeonato Brasileiro Série C",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Ypiranga_Futebol_Clube",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2472,
+  "team": "Puerto Rico",
+  "country": "Puerto Rico",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Puerto_Rico_national_football_team",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2498,
+  "team": "CS Cerrito",
+  "country": "Uruguay",
+  "league": "Segunda División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Club_Sportivo_Cerrito",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2542,
+  "team": "Lechia Zielona Góra",
+  "country": "Poland",
+  "league": "II liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Lechia_Zielona_G%C3%B3ra",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2586,
+  "team": "ATSV Stockelsdorf",
+  "country": "Germany",
+  "league": "Schleswig-Holstein-Liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://de.wikipedia.org/wiki/ATSV_Stockelsdorf",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2636,
+  "team": "Al-Kharaitiyat SC",
+  "country": "Qatar",
+  "league": "Qatari Second Division",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al_Kharaitiyat_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2656,
+  "team": "FK Sportist Svoge",
+  "country": "Bulgaria",
+  "league": "Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Sportist_Svoge",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2691,
+  "team": "Houston Dash",
+  "country": "United States",
+  "league": "National Women's Soccer League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/2020_Houston_Dash_season",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 246,
+  "team": "BSG Wismut Gera",
+  "country": "Germany",
+  "league": "NOFV-Oberliga Süd",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/BSG_Wismut_Gera",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 575,
+  "team": "SuS Stadtlohn",
+  "country": "Germany",
+  "league": "Westfalenliga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/SuS_Stadtlohn",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 657,
+  "team": "Zug 94",
+  "country": "Switzerland",
+  "league": "1. Liga Classic",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Zug_94",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 712,
+  "team": "RC Mechelen",
+  "country": "Belgium",
+  "league": "Belgian Division 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/K.R.C._Mechelen",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 783,
+  "team": "Krylya Sovetov Samara",
+  "country": "Russia",
+  "league": "Russian Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/PFC_Krylia_Sovetov_Samara",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 811,
+  "team": "FK Ventspils",
+  "country": "Latvia",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Ventspils",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 858,
+  "team": "Académica Coimbra",
+  "country": "Portugal",
+  "league": "Liga 3",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Acad%C3%A9mica_de_Coimbra_(football)",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 912,
+  "team": "Korona Klewki",
+  "country": "Poland",
+  "league": "Klasa A",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.pl/korona-klewki/startseite/verein/3290",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 993,
+  "team": "Barcelona SC Guayaquil",
+  "country": "Ecuador",
+  "league": "Serie A",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Barcelona_S.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1120,
+  "team": "US Massese 1919",
+  "country": "Italy",
+  "league": "Eccellenza",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://it.wikipedia.org/wiki/Eccellenza_Toscana_2025-2026",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1199,
+  "team": "Kolejarz Stroze",
+  "country": "Poland",
+  "league": "V liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Kolejarz_Str%C3%B3%C5%BCe",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1227,
+  "team": "Arsenal Fútbol Club",
+  "country": "Argentina",
+  "league": "Primera B Metropolitana",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Arsenal_de_Sarand%C3%AD",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1279,
+  "team": "Brindisi FC",
+  "country": "Italy",
+  "league": "Serie D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Brindisi_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1343,
+  "team": "Union Ostermiething",
+  "country": "Austria",
+  "league": "OÖ Liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/union-ostermiething/startseite/verein/5668",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1384,
+  "team": "Olimpia Elblag",
+  "country": "Poland",
+  "league": "II liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.fotmob.com/teams/2415/overview/olimpia-elblag",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1433,
+  "team": "Lada Dimitrovgrad",
+  "country": "Russia",
+  "league": "Russian Second League Division B",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/lada-dimitrovgrad/startseite/verein/6413",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1460,
+  "team": "Pelikan Lowicz",
+  "country": "Poland",
+  "league": "III liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Pelikan_%C5%81owicz",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1535,
+  "team": "Quevilly-Rouen Métropole",
+  "country": "France",
+  "league": "Championnat National",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/US_Quevilly-Rouen_M%C3%A9tropole",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1586,
+  "team": "Sportfreunde Seligenstadt",
+  "country": "Germany",
+  "league": "Verbandsliga Hessen-Süd",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Sportfreunde_Seligenstadt",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1649,
+  "team": "Mieszko Gniezno",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Mieszko_Gniezno",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1710,
+  "team": "Spartak Nalchik",
+  "country": "Russia",
+  "league": "Russian Second League Division B",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/PFC_Spartak_Nalchik",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1748,
+  "team": "Deportes Cobreloa",
+  "country": "Chile",
+  "league": "Primera B",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Cobreloa",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1870,
+  "team": "Sokol Kleczew",
+  "country": "Poland",
+  "league": "II liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Sok%C3%B3%C5%82_Kleczew",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1909,
+  "team": "AC Bellaria Igea Marina",
+  "country": "Italy",
+  "league": "Serie D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/AC_Bellaria_Igea_Marina",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1926,
+  "team": "Lewart Lubartów",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Lewart_Lubart%C3%B3w",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1957,
+  "team": "NK Nedelisce",
+  "country": "Croatia",
+  "league": "Treća NL",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/NK_Nedeli%C5%A1%C4%87e",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1986,
+  "team": "North Carolina FC",
+  "country": "United States",
+  "league": "USL Championship",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/North_Carolina_FC",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2014,
+  "team": "Gwarek Ornontowice",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/gwarek-ornontowice/startseite/verein/11437",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2064,
+  "team": "Moto Club de São Luís (MA)",
+  "country": "Brazil",
+  "league": "Série D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Moto_Club_de_S%C3%A3o_Lu%C3%ADs",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2088,
+  "team": "Elche Ilicitano",
+  "country": "Spain",
+  "league": "Segunda Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Elche_CF_Ilicitano",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2128,
+  "team": "AFC Chindia Targoviste",
+  "country": "Romania",
+  "league": "Liga II",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Chindia_T%C3%A2rgovi%C8%99te",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2181,
+  "team": "Eintracht Miersdorf/Zeuthen",
+  "country": "Germany",
+  "league": "Landesliga Brandenburg",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.fussball.de/verein/sc-eintracht-miersdorf-zeuthen-brandenburg/-/id/00ES8GNBL0000015VV0AG08LVUPGND5I",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2209,
+  "team": "Zemplin Michalovce",
+  "country": "Slovakia",
+  "league": "Slovak First League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://us.soccerway.com/teams/slovakia/zemplin-michalovce/36650/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2225,
+  "team": "Saint George SA",
+  "country": "Ethiopia",
+  "league": "Ethiopian Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Saint_George_S.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2268,
+  "team": "Rampla Juniors FC",
+  "country": "Uruguay",
+  "league": "Segunda División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Rampla_Juniors",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2321,
+  "team": "Navbahor Namangan",
+  "country": "Uzbekistan",
+  "league": "Uzbekistan Super League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/PFC_Navbahor_Namangan",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2348,
+  "team": "Concordia Chiajna",
+  "country": "Romania",
+  "league": "Liga II",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://football.fandom.com/wiki/CS_Concordia_Chiajna",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2370,
+  "team": "Montedio Yamagata",
+  "country": "Japan",
+  "league": "J2 League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Montedio_Yamagata",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2430,
+  "team": "Flint City Bucks",
+  "country": "United States",
+  "league": "USL League Two",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Flint_City_Bucks",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2473,
+  "team": "Sporting Club de Lyon",
+  "country": "France",
+  "league": "Championnat National 3",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Lyon-La_Duch%C3%A8re",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2502,
+  "team": "Rocha FC",
+  "country": "Uruguay",
+  "league": "Segunda División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Rocha_F.C.",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2544,
+  "team": "PKC '83 Groningen",
+  "country": "Netherlands",
+  "league": "Eerste Klasse",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/pkc-83-groningen/kader/verein/18568",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2588,
+  "team": "FK Mohelnice",
+  "country": "Czech Republic",
+  "league": "Krajský přebor",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Mohelnice",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2637,
+  "team": "Borussia Bocholt",
+  "country": "Germany",
+  "league": "Kreisliga A",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Borussia_Bocholt",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2692,
+  "team": "Washington Spirit",
+  "country": "United States",
+  "league": "NWSL",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.nwslsoccer.com/teams/c31d72afc09f42ee86418633aa41390a/washington-spirit",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 469,
+  "team": "CS Sedan-Ardennes",
+  "country": "France",
+  "league": "Régional 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CS_Sedan_Ardennes",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 618,
+  "team": "RKS Radomsko",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/RKS_Radomsko",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 664,
+  "team": "US Créteil-Lusitanos",
+  "country": "France",
+  "league": "Championnat National 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/US_Cr%C3%A9teil-Lusitanos",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 721,
+  "team": "NK Zagorje",
+  "country": "Slovenia",
+  "league": "Ljubljana Regional League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/NK_Zagorje",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 787,
+  "team": "Spartak Vladikavkaz",
+  "country": "Russia",
+  "league": "Russian Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Spartak_Vladikavkaz",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 826,
+  "team": "AD Marco 09",
+  "country": "Portugal",
+  "league": "Liga 3",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/A.D._Marco_09",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 914,
+  "team": "Pogon Zdunska Wola",
+  "country": "Poland",
+  "league": "IV liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/pogon-zdunska-wola/startseite/verein/3293",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 999,
+  "team": "BFC Siófok",
+  "country": "Hungary",
+  "league": "Nemzeti Bajnokság III",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/BFC_Si%C3%B3fok",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1122,
+  "team": "Charleston Battery",
+  "country": "United States",
+  "league": "USL Championship",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Charleston_Battery",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1200,
+  "team": "CS Chênois",
+  "country": "Switzerland",
+  "league": "1. Liga Classic",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CS_Ch%C3%AAnois",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1230,
+  "team": "CSM Resita",
+  "country": "Romania",
+  "league": "Liga II",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CSM_Re%C8%99i%C8%9Ba",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1285,
+  "team": "Atlantas Klaipeda",
+  "country": "Lithuania",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/atlantas-klaipeda/startseite/verein/5228",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1346,
+  "team": "Northern Ireland",
+  "country": "Northern Ireland",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1386,
+  "team": "Dynamo Brest",
+  "country": "Belarus",
+  "league": "Belarusian Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Brest",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1435,
+  "team": "MFK Mykolaiv",
+  "country": "Ukraine",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/MFC_Mykolaiv",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1468,
+  "team": "Wydad Casablanca",
+  "country": "Morocco",
+  "league": "Botola",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.fotmob.com/teams/102050/overview/wydad-casablanca",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1539,
+  "team": "SuS Neuenkirchen",
+  "country": "Germany",
+  "league": "Westfalenliga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.sofascore.com/team/football/sus-neuenkirchen/75863",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1587,
+  "team": "Pápai Perutz FC",
+  "country": "Hungary",
+  "league": "Nemzeti Bajnokság III",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/P%C3%A1pai_PFC",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1675,
+  "team": "USM Blida",
+  "country": "Algeria",
+  "league": "Inter-Régions Division",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.flashscore.com/team/usm-blida/O27baJV9/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1714,
+  "team": "Goslarer SC",
+  "country": "Germany",
+  "league": "Landesliga Braunschweig",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Goslarer_SC_08",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1755,
+  "team": "América Football Club (RJ)",
+  "country": "Brazil",
+  "league": "Campeonato Carioca Série A2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/America_Football_Club_(Rio_de_Janeiro)",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1809,
+  "team": "Long Island Rough Riders",
+  "country": "United States",
+  "league": "USL League Two",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Long_Island_Rough_Riders",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1910,
+  "team": "Liverpool FC Montevideo",
+  "country": "Uruguay",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._(Montevideo)",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1927,
+  "team": "Tersana FC",
+  "country": "Egypt",
+  "league": "Egyptian Second Division",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Tersana_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1958,
+  "team": "FK Dinamo Vranje",
+  "country": "Serbia",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Dinamo_Vranje",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2065,
+  "team": "Happy Valley AA",
+  "country": "Hong Kong",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Happy_Valley_AA",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2089,
+  "team": "Sevilla FC C",
+  "country": "Spain",
+  "league": "Tercera Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Sevilla_FC_C",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2129,
+  "team": "CS Otopeni",
+  "country": "Romania",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CS_Otopeni",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2183,
+  "team": "Astra Giurgiu",
+  "country": "Romania",
+  "league": "Liga III",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Astra_Giurgiu",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2226,
+  "team": "ASV Schrems",
+  "country": "Austria",
+  "league": "1. Landesliga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.soccerway.com/teams/austria/asv-schrems/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2269,
+  "team": "ASK-BSC Bruck/Leitha",
+  "country": "Austria",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/ask-bsc-bruck-leitha/startseite/verein/14601",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2349,
+  "team": "Unión San Felipe",
+  "country": "Chile",
+  "league": "Primera B",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Uni%C3%B3n_San_Felipe",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2371,
+  "team": "UE Cornellà",
+  "country": "Spain",
+  "league": "Tercera Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.sofascore.com/football/team/ue-cornella/167162",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2431,
+  "team": "Wilmington Hammerheads",
+  "country": "United States",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Wilmington_Hammerheads_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2474,
+  "team": "ASV Pegnitz",
+  "country": "Germany",
+  "league": "Kreisklasse",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/asv-pegnitz/startseite/verein/17793",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2510,
+  "team": "Achilles '29",
+  "country": "Netherlands",
+  "league": "Tweede Klasse",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Achilles_'29",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2556,
+  "team": "SK Meiningen",
+  "country": "Austria",
+  "league": "Landesliga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://de.soccerway.com/teams/austria/sk-cht-austria-meiningen/13348",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2589,
+  "team": "Partizan Bardejov",
+  "country": "Slovakia",
+  "league": "4. liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Partiz%C3%A1n_Bardejov",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2663,
+  "team": "9 de Julio de Morteros",
+  "country": "Argentina",
+  "league": "Torneo Federal A",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/9_de_Julio_de_Morteros",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2693,
+  "team": "Sky Blue FC",
+  "country": "United States",
+  "league": "National Women's Soccer League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Gotham_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 249,
+  "team": "Sporting Club de Toulon",
+  "country": "France",
+  "league": "Championnat National 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/SC_Toulon",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 497,
+  "team": "Sportfreunde Hamborn 07",
+  "country": "Germany",
+  "league": "Landesliga Niederrhein",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Hamborn_07",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 624,
+  "team": "USV Elinkwijk",
+  "country": "Netherlands",
+  "league": "Tweede Klasse",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/USV_Elinkwijk",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 676,
+  "team": "Victoria Clarholz",
+  "country": "Germany",
+  "league": "Oberliga Westfalen",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://globalsportsarchive.com/en/soccer/team/tsv-victoria-clarholz/46886/overview",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 724,
+  "team": "Montevideo Wanderers",
+  "country": "Uruguay",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Montevideo_Wanderers_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 788,
+  "team": "Lada Togliatti",
+  "country": "Russia",
+  "league": "Russian Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.wikidata.org/wiki/Q1346121",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 835,
+  "team": "Be Quick 1887",
+  "country": "Netherlands",
+  "league": "Vierde Divisie",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Be_Quick_1887",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 886,
+  "team": "Dyce Juniors",
+  "country": "Scotland",
+  "league": "North of Scotland Football League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Dyce_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 921,
+  "team": "AD Fafe",
+  "country": "Portugal",
+  "league": "Campeonato de Portugal",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/AD_Fafe",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1008,
+  "team": "DVS '33 Ermelo",
+  "country": "Netherlands",
+  "league": "Derde Divisie",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/DVS_'33",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1144,
+  "team": "Atlanta SC",
+  "country": "United States",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Atlanta_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1212,
+  "team": "Olympiakos Volou",
+  "country": "Greece",
+  "league": "Thessaly FCA First Division",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Olympiacos_Volou_F.C.",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1232,
+  "team": "Gloria Bistrita",
+  "country": "Romania",
+  "league": "Liga II",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Gloria_Bistri%C8%9Ba",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1288,
+  "team": "PFK Marek Dupnitsa",
+  "country": "Bulgaria",
+  "league": "Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Marek_Dupnitsa",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1355,
+  "team": "Deportes La Serena",
+  "country": "Chile",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Deportes_La_Serena",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1388,
+  "team": "USC Paloma Hamburg",
+  "country": "Germany",
+  "league": "Oberliga Hamburg",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/USC_Paloma",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1436,
+  "team": "Slavia Mozyr",
+  "country": "Belarus",
+  "league": "Belarusian Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Slavia_Mozyr",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1479,
+  "team": "Berry Vikings (Berry College)",
+  "country": "United States",
+  "league": "NCAA Division III",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://berryvikings.com/sports/mens-soccer",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1541,
+  "team": "Zawisza Bydgoszcz",
+  "country": "Poland",
+  "league": "III liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Zawisza_Bydgoszcz",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1589,
+  "team": "Al-Qadsia SC",
+  "country": "Kuwait",
+  "league": "Kuwait Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Qadsia_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1676,
+  "team": "Al-Muharraq SC",
+  "country": "Bahrain",
+  "league": "Bahraini Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al-Muharraq_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1723,
+  "team": "USI Lupo-Martini Wolfsburg",
+  "country": "Germany",
+  "league": "Oberliga Niedersachsen",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Lupo_Martini_Wolfsburg",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1763,
+  "team": "Mlawianka Mlawa",
+  "country": "Poland",
+  "league": "III liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://int.soccerway.com/teams/poland/mlawianka-mlawa/56582/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1820,
+  "team": "Forlì FC",
+  "country": "Italy",
+  "league": "Serie C",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Forl%C3%AC_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1911,
+  "team": "AS Melfi",
+  "country": "Italy",
+  "league": "Eccellenza Lucana",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/AS_Melfi",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1928,
+  "team": "Avia Swidnik",
+  "country": "Poland",
+  "league": "II liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Avia_%C5%9Awidnik",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1959,
+  "team": "FK Indjija",
+  "country": "Serbia",
+  "league": "Srpska Liga Vojvodina",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://us.soccerway.com/teams/serbia/fk-indija/4540/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1990,
+  "team": "Minaur Baia Mare",
+  "country": "Romania",
+  "league": "Liga III",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CS_Minaur_Baia_Mare_(football)",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2024,
+  "team": "B71 Sandoy",
+  "country": "Faroe Islands",
+  "league": "1. deild",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/B71_Sandoy",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2068,
+  "team": "Dinamo Stavropol",
+  "country": "Russia",
+  "league": "Russian Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://us.soccerway.com/teams/russia/dinamo-stavropol/6632/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2093,
+  "team": "Negeri Sembilan FA",
+  "country": "Malaysia",
+  "league": "Malaysia Super League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Negeri_Sembilan_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2130,
+  "team": "UE Sant Andreu",
+  "country": "Spain",
+  "league": "Segunda Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/UE_Sant_Andreu",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2163,
+  "team": "CR Belouizdad",
+  "country": "Algeria",
+  "league": "Ligue Professionnelle 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CR_Belouizdad_league_record_by_opponent",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2184,
+  "team": "Al-Wakrah SC",
+  "country": "Qatar",
+  "league": "Qatar Stars League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Al-Wakrah_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2215,
+  "team": "Somalia",
+  "country": "Somalia",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Somalia_national_football_team",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2227,
+  "team": "S.H.B. Da Nang FC",
+  "country": "Vietnam",
+  "league": "V.League 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/SHB_Da_Nang",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2270,
+  "team": "Deportes Concepción",
+  "country": "Chile",
+  "league": "Primera División",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.campeonatochileno.cl/noticias/deportes-concepcion-estara-en-la-liga-de-primera-2026/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2331,
+  "team": "Racing Ferrol B",
+  "country": "Spain",
+  "league": "Preferente Autonómica de Galicia",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Racing_de_Ferrol",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2350,
+  "team": "Bears FC",
+  "country": "Bahamas",
+  "league": "BFA Senior League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Bears_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2374,
+  "team": "Desna Chernigiv",
+  "country": "Ukraine",
+  "league": "Chernihiv Oblast Championship",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Desna_Chernihiv",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2432,
+  "team": "Austin Aztex",
+  "country": "United States",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Austin_Aztex",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2477,
+  "team": "Tokushima Vortis",
+  "country": "Japan",
+  "league": "J2 League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Tokushima_Vortis",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2513,
+  "team": "El Shorta",
+  "country": "Egypt",
+  "league": "Egyptian Third Division",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Ittihad_El_Shorta_SC",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2568,
+  "team": "Club Portugalete",
+  "country": "Spain",
+  "league": "Tercera Federación",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Club_Portugalete",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2640,
+  "team": "FK Ventspils Academy",
+  "country": "Latvia",
+  "league": "Latvian First League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Ventspils",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2694,
+  "team": "Chicago Red Stars",
+  "country": "United States",
+  "league": "NWSL",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Chicago_Stars_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 252,
+  "team": "KSC Lokeren",
+  "country": "Belgium",
+  "league": "Challenger Pro League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/KSC_Lokeren_(2025)",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 513,
+  "team": "Sportfreunde Eisbachtal",
+  "country": "Germany",
+  "league": "Oberliga Rheinland-Pfalz/Saar",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Eisbachtaler_Sportfreunde",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 626,
+  "team": "Górnik Konin",
+  "country": "Poland",
+  "league": "IV liga (Greater Poland)",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/G%C3%B3rnik_Konin",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 677,
+  "team": "ES Zarzis",
+  "country": "Tunisia",
+  "league": "Ligue Professionnelle 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.playmakerstats.com/team/es-zarzis/11661",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 740,
+  "team": "Belenenses SAD",
+  "country": "Portugal",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/B-SAD",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 789,
+  "team": "ASC De Volewijckers",
+  "country": "Netherlands",
+  "league": "Vierde Klasse",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/ASC_De_Volewijckers",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 837,
+  "team": "SuperSport United",
+  "country": "South Africa",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/SuperSport_United_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 889,
+  "team": "KM Torhout",
+  "country": "Belgium",
+  "league": "Belgian Division 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/KM_Torhout",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 924,
+  "team": "Esperance Tunis",
+  "country": "Tunisia",
+  "league": "Ligue Professionnelle 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/List_of_Esp%C3%A9rance_Sportive_de_Tunis_seasons",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1019,
+  "team": "Ismaily SC",
+  "country": "Egypt",
+  "league": "Egyptian Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Ismaily_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1148,
+  "team": "Pittsburgh Riverhounds SC",
+  "country": "United States",
+  "league": "USL Championship",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.riverhounds.com/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1213,
+  "team": "AE Larisa",
+  "country": "Greece",
+  "league": "Super League Greece 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Athlitiki_Enosi_Larissa_F.C.",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1251,
+  "team": "New York Cosmos",
+  "country": "United States",
+  "league": "USL League One",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/New_York_Cosmos_(2026)",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1289,
+  "team": "Chernomorets Novorossijsk",
+  "country": "Russia",
+  "league": "Russian Second League Division A",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1361,
+  "team": "ND Gorica",
+  "country": "Slovenia",
+  "league": "Slovenian Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/ND_Gorica",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1390,
+  "team": "De Treffers",
+  "country": "Netherlands",
+  "league": "Tweede Divisie",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/De_Treffers",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1438,
+  "team": "Volgar Astrakhan",
+  "country": "Russia",
+  "league": "Russian Second League Division A",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Volgar_Astrakhan",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1480,
+  "team": "Salyut Belgorod",
+  "country": "Russia",
+  "league": "Russian Second League Division B",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Salyut_Belgorod",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1557,
+  "team": "Union Klosterfelde",
+  "country": "Germany",
+  "league": "NOFV-Oberliga Nord",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://us.soccerway.com/teams/germany/union-klosterfelde/40546/",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1602,
+  "team": "Friska Viljor FC",
+  "country": "Sweden",
+  "league": "Division 2 Norrland",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Friska_Viljor_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1685,
+  "team": "Unia Janikowo",
+  "country": "Poland",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "defunct",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Unia_Janikowo",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1727,
+  "team": "Keshla FK",
+  "country": "Azerbaijan",
+  "league": "Azerbaijan Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Template:Keshla_FK",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1777,
+  "team": "OSC Bremerhaven",
+  "country": "Germany",
+  "league": "Bremen-Liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/OSC_Bremerhaven",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1877,
+  "team": "Wigry Suwalki",
+  "country": "Poland",
+  "league": "III liga",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Wigry_Suwa%C5%82ki",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1912,
+  "team": "Marcianise",
+  "country": "Italy",
+  "league": "Serie D",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/ASD_Progreditur_Marcianise",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1934,
+  "team": "AS Béziers",
+  "country": "France",
+  "league": "Régional 1 (Occitanie)",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/AS_B%C3%A9ziers_(2007)",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1960,
+  "team": "FK Radnicki Pirot",
+  "country": "Serbia",
+  "league": "Serbian League East",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FK_Radni%C4%8Dki_Pirot",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 1994,
+  "team": "CSO Amneville",
+  "country": "France",
+  "league": "Régional 1 (Grand Est)",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CSO_Amn%C3%A9ville",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2025,
+  "team": "Stal Sanok",
+  "country": "Poland",
+  "league": "IV liga (Subcarpathia)",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Stal_Sanok",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2070,
+  "team": "Torpedo Vladimir",
+  "country": "Russia",
+  "league": "Russian Second League Division B",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Torpedo_Vladimir",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2096,
+  "team": "SK Brederis",
+  "country": "Austria",
+  "league": "Landesliga Vorarlberg",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/sk-brederis/startseite/verein/12370",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2133,
+  "team": "Club Athlétique Bizertin",
+  "country": "Tunisia",
+  "league": "Ligue Professionnelle 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/CA_Bizertin",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2164,
+  "team": "JS Kabylie",
+  "country": "Algeria",
+  "league": "Ligue Professionnelle 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.transfermarkt.us/js-kabylie/startseite/verein/13366",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2185,
+  "team": "Les Herbiers VF",
+  "country": "France",
+  "league": "Championnat National 2",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Les_Herbiers_VF",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2218,
+  "team": "Ethiopian Coffee Addis Abeba",
+  "country": "Ethiopia",
+  "league": "Ethiopian Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Ethiopian_Coffee_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2230,
+  "team": "Oman",
+  "country": "Oman",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Oman_national_football_team",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2332,
+  "team": "Mongolia",
+  "country": "Mongolia",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Mongolia_national_football_team",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2351,
+  "team": "Eastern SC",
+  "country": "Hong Kong",
+  "league": "Hong Kong Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Eastern_SC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2375,
+  "team": "FK Sevastopol",
+  "country": "Russia (Crimea)",
+  "league": "Russian Second League Division B",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/FC_Sevastopol_(2014)",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2407,
+  "team": "Marino Luanco Youth",
+  "country": "Spain",
+  "league": "Other / Non-League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Marino_de_Luanco",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2433,
+  "team": "Richmond Kickers",
+  "country": "United States",
+  "league": "USL League One",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.richmondkickers.com/",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2478,
+  "team": "NK Triglav Kranj",
+  "country": "Slovenia",
+  "league": "Slovenian Second League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/NK_Triglav_Kranj",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2514,
+  "team": "ES Sétif",
+  "country": "Algeria",
+  "league": "Ligue Professionnelle 1",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/ES_S%C3%A9tif_in_African_football",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2570,
+  "team": "Kampala City Council",
+  "country": "Uganda",
+  "league": "Uganda Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Kampala_Capital_City_Authority_FC",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2598,
+  "team": "Città di Gragnano",
+  "country": "Italy",
+  "league": "Promozione (Campania)",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.sofascore.com/football/team/gragnano/205713",
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2641,
+  "team": "Suva FA",
+  "country": "Fiji",
+  "league": "Fiji Premier League",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://en.wikipedia.org/wiki/Suva_F.C.",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "recategorise-web",
+  "id": 2698,
+  "team": "OL Reign",
+  "country": "United States",
+  "league": "NWSL",
+  "from": {
+   "c": "Unclassified",
+   "lg": "Other / Non-League"
+  },
+  "status": "active",
+  "sourceType": "web_search",
+  "source": "https://www.ol.fr/en/football/olreign/clubeng",
+  "confidence": "high",
+  "verifiedAt": "2026-08-17"
  }
 ]

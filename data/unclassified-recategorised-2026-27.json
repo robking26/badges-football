@@ -1,0 +1,3638 @@
+[
+ {
+  "id": 69,
+  "name": "Dresdner SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Landesklasse Sachsen",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Dresdner_SC"
+ },
+ {
+  "id": 283,
+  "name": "Club Sportif Sfaxien",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Tunisia/Ligue Professionnelle 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CS_Sfaxien"
+ },
+ {
+  "id": 522,
+  "name": "Al-Arabi SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Qatar/Qatar Stars League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Arabi_SC_(Qatar)"
+ },
+ {
+  "id": 628,
+  "name": "Oscherslebener SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Landesliga Sachsen-Anhalt",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.kicker.de/oscherslebener-sc/info"
+ },
+ {
+  "id": 678,
+  "name": "Westfalia Kinderhaus",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Westfalenliga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/westfalia-kinderhaus/kader/verein/2211"
+ },
+ {
+  "id": 744,
+  "name": "Union Perg",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/Landesliga (OÖ Liga)",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/union-perg/startseite/verein/2475"
+ },
+ {
+  "id": 790,
+  "name": "Nyva Ternopil",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Ukraine/Ukrainian Second League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+ },
+ {
+  "id": 901,
+  "name": "Al-Rayyan SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Qatar/Qatar Stars League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Rayyan_SC"
+ },
+ {
+  "id": 928,
+  "name": "El Mokawloon SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Egypt/Egyptian Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Mokawloon_Al_Arab_SC"
+ },
+ {
+  "id": 1023,
+  "name": "Al-Ahli SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Qatar/Qatar Stars League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Ahli_SC_(Doha)"
+ },
+ {
+  "id": 1151,
+  "name": "Charlotte Eagles",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/USL League Two",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Charlotte_Eagles"
+ },
+ {
+  "id": 1215,
+  "name": "Anagennisi Artas",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Greece/Gamma Ethniki",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Anagennisi_Arta_F.C."
+ },
+ {
+  "id": 1253,
+  "name": "SuS Bad Westernkotten",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Landesliga Westfalen",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/sus-bad-westernkotten/startseite/verein/4849"
+ },
+ {
+  "id": 1292,
+  "name": "Werderaner FC Viktoria 1920",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Brandenburg-Liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Werderaner_FC_Viktoria_1920"
+ },
+ {
+  "id": 1391,
+  "name": "FK Senica",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Slovakia/Slovak sixth tier (regional)",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Senica"
+ },
+ {
+  "id": 1482,
+  "name": "Bilbao Athletic",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Primera Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Athletic_Bilbao_B"
+ },
+ {
+  "id": 1571,
+  "name": "Omiya Ardija",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Japan/J2 League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RB_Omiya_Ardija"
+ },
+ {
+  "id": 1686,
+  "name": "Radunia Stezyca",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/II liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://int.soccerway.com/teams/poland/radunia-stzyca/43855/"
+ },
+ {
+  "id": 1729,
+  "name": "YEG Hassel",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Westfalenliga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.co.uk/yeg-hassel/startseite/verein/8972"
+ },
+ {
+  "id": 1779,
+  "name": "Gornik Wieliczka",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/Klasa okręgowa (regional league Kraków)",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/G%C3%B3rnik_Wieliczka"
+ },
+ {
+  "id": 1833,
+  "name": "SDC Putten",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Hoofdklasse",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/SDC_Putten"
+ },
+ {
+  "id": 1936,
+  "name": "CS Sedan-Ardennes B",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Other / Non-League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/CS_Sedan_Ardennes"
+ },
+ {
+  "id": 1967,
+  "name": "FK Sloboda Uzice",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Serbia/Serbian League West",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Sloboda_U%C5%BEice"
+ },
+ {
+  "id": 1995,
+  "name": "HHC Hardenberg",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Tweede Divisie",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.national-football-teams.com/club/20540/2024_1/Hhc_Hardenberg.html"
+ },
+ {
+  "id": 2027,
+  "name": "Marino Luanco",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Segunda Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Marino_de_Luanco"
+ },
+ {
+  "id": 2073,
+  "name": "NK Junak Sinj",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Croatia/Treća NL (Croatian Third Football League)",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Junak_Sinj"
+ },
+ {
+  "id": 2097,
+  "name": "Altinordu FK",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Turkey/TFF Second League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Alt%C4%B1nordu_F.K."
+ },
+ {
+  "id": 2145,
+  "name": "Institute FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Northern Ireland/NIFL Championship",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Institute_F.C."
+ },
+ {
+  "id": 2165,
+  "name": "WA Tlemcen",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Algeria/Ligue 2",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.worldfootball.net/teams/wa-tlemcen/"
+ },
+ {
+  "id": 2191,
+  "name": "Deportes Temuco",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Chile/Primera B",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Deportes_Temuco"
+ },
+ {
+  "id": 2219,
+  "name": "FK Khujand",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Tajikistan/Tajikistan Higher League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Khujand"
+ },
+ {
+  "id": 2283,
+  "name": "Monza Giovanili",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Other / Non-League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/A.C._Monza"
+ },
+ {
+  "id": 2333,
+  "name": "Diriangén FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Nicaragua/Primera División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Diriang%C3%A9n_FC"
+ },
+ {
+  "id": 2353,
+  "name": "Kitchee SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hong Kong/Hong Kong Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kitchee_SC"
+ },
+ {
+  "id": 2378,
+  "name": "JSM Bejaia",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Algeria/Inter-Régions Division",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/JSM_B%C3%A9ja%C3%AFa"
+ },
+ {
+  "id": 2408,
+  "name": "Céltiga FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Tercera Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/C%C3%A9ltiga_FC"
+ },
+ {
+  "id": 2437,
+  "name": "CE Sabadell B",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Other / Non-League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/CE_Sabadell_FC_B"
+ },
+ {
+  "id": 2481,
+  "name": "Tupapa Maraerenga",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Cook Islands/Cook Islands Round Cup (Premiership)",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Tupapa_Maraerenga_F.C."
+ },
+ {
+  "id": 2516,
+  "name": "ASV Siegendorf",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/Regionalliga Ost",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.worldfootball.net/teams/asv-siegendorf/"
+ },
+ {
+  "id": 2571,
+  "name": "AS Marsa",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Tunisia/Ligue Professionnelle 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_Marsa"
+ },
+ {
+  "id": 2619,
+  "name": "Audax Italiano B",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Chile/Other / Non-League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Audax_Italiano"
+ },
+ {
+  "id": 2643,
+  "name": "Eléctrico FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Portugal/Campeonato de Portugal",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/El%C3%A9ctrico_F.C."
+ },
+ {
+  "id": 2672,
+  "name": "Fano Giovanili",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Other / Non-League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Alma_Juventus_Fano"
+ },
+ {
+  "id": 117,
+  "name": "Club Alianza Lima",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Peru/Primera División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Alianza_Lima"
+ },
+ {
+  "id": 285,
+  "name": "Berliner AK 07",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/NOFV-Oberliga Nord",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Berliner_AK_07"
+ },
+ {
+  "id": 556,
+  "name": "US Pistoiese 1921",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie D",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/U.S._Pistoiese_1921"
+ },
+ {
+  "id": 639,
+  "name": "Okocimski KS Brzesko",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Okocimski_KS_Brzesko"
+ },
+ {
+  "id": 680,
+  "name": "AS Vita Club Kinshasa",
+  "from": "Unclassified/Other / Non-League",
+  "to": "DR Congo/Linafoot",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_Vita_Club"
+ },
+ {
+  "id": 794,
+  "name": "SPAL",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie C",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SPAL"
+ },
+ {
+  "id": 844,
+  "name": "Wollongong Wolves FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Australia/National Premier Leagues NSW",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Wollongong_Wolves_FC"
+ },
+ {
+  "id": 906,
+  "name": "Leça FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Portugal/Campeonato de Portugal",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Le%C3%A7a_F.C."
+ },
+ {
+  "id": 1045,
+  "name": "Doxa Dramas",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Greece/Gamma Ethniki",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Doxa_Dramas_F.C."
+ },
+ {
+  "id": 1160,
+  "name": "US Grosseto 1912",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie D",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/US_Grosseto_1912"
+ },
+ {
+  "id": 1217,
+  "name": "Al-Sailiya SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Qatar/Qatar Stars League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Sailiya_SC"
+ },
+ {
+  "id": 1255,
+  "name": "Gwardia Koszalin",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Gwardia_Koszalin"
+ },
+ {
+  "id": 1364,
+  "name": "IK Frej",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Sweden/Division 3",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/IK_Frej"
+ },
+ {
+  "id": 1394,
+  "name": "Valencia Mestalla",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Segunda Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Valencia_CF_Mestalla"
+ },
+ {
+  "id": 1487,
+  "name": "DJK Ammerthal",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Landesliga Bayern",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/DJK_Ammerthal"
+ },
+ {
+  "id": 1688,
+  "name": "LKS Lomza",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/III liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://int.soccerway.com/teams/poland/lks-lomza/6939/"
+ },
+ {
+  "id": 1781,
+  "name": "Podlasie Biala Podlaska",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/III liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Podlasie_Bia%C5%82a_Podlaska"
+ },
+ {
+  "id": 1880,
+  "name": "Shakhter Karaganda",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Kazakhstan/Kazakhstan First League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Shakhter_Karagandy"
+ },
+ {
+  "id": 1939,
+  "name": "Umm Salal SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Qatar/Qatari Second Division",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Umm_Salal_SC"
+ },
+ {
+  "id": 1974,
+  "name": "Dinamo Bryansk",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Second League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Bryansk"
+ },
+ {
+  "id": 1996,
+  "name": "ATV Irdning",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/Landesliga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://int.soccerway.com/teams/austria/atv-irdning/10999/"
+ },
+ {
+  "id": 2036,
+  "name": "Orleta Radzyn Podlaski",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Orl%C4%99ta_Radzy%C5%84_Podlaski"
+ },
+ {
+  "id": 2074,
+  "name": "UMF Víkingur Ólafsvík",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Iceland/2. deild karla",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.sofascore.com/football/team/vikingur-olafsvik/36055"
+ },
+ {
+  "id": 2100,
+  "name": "1461 Trabzon",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Turkey/TFF Second League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/1461_Trabzon_F.K."
+ },
+ {
+  "id": 2147,
+  "name": "Tractor FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Iran/Persian Gulf Pro League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.transfermarkt.co.uk/tractor-sazi-fc/startseite/verein/12935"
+ },
+ {
+  "id": 2166,
+  "name": "Concordia Knurow",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/V liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Concordia_Knur%C3%B3w"
+ },
+ {
+  "id": 2193,
+  "name": "Al-Faisaly Amman",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Jordan/Jordanian Pro League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Jordanian_Pro_League"
+ },
+ {
+  "id": 2220,
+  "name": "Mohun Bagan AC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "India/Indian Super League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Mohun_Bagan_Super_Giant_season"
+ },
+ {
+  "id": 2237,
+  "name": "CS Romontois",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Switzerland/2. Liga Interregional",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://int.soccerway.com/teams/switzerland/cs-romontois/7359/"
+ },
+ {
+  "id": 2336,
+  "name": "Al-Wehdat",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Jordan/Jordanian Pro League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Wihdeh_SC"
+ },
+ {
+  "id": 2358,
+  "name": "Iwate Grulla Morioka",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Japan/Japan Football League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Iwate_Grulla_Morioka"
+ },
+ {
+  "id": 2379,
+  "name": "Keith FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Scotland/Highland Football League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Keith_F.C."
+ },
+ {
+  "id": 2409,
+  "name": "Club Rápido de Bouzas",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Primera Futgal",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/R%C3%A1pido_de_Bouzas"
+ },
+ {
+  "id": 2482,
+  "name": "UFC Fehring",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/Oberliga Süd Ost",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://int.soccerway.com/teams/austria/ufc-fehring/trophies/"
+ },
+ {
+  "id": 2572,
+  "name": "EGS Gafsa",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Tunisia/Ligue Professionnelle 2",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/EGS_Gafsa"
+ },
+ {
+  "id": 2645,
+  "name": "Naval de Talcahuano",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Chile/Tercera División",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Naval_de_Talcahuano"
+ },
+ {
+  "id": 315,
+  "name": "Al-Sadd SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Qatar/Qatar Stars League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Sadd_SC"
+ },
+ {
+  "id": 643,
+  "name": "RSV Meinerzhagen",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Westfalenliga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RSV_Meinerzhagen"
+ },
+ {
+  "id": 767,
+  "name": "Defensor Sporting Club",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uruguay/Primera División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Defensor_Sporting"
+ },
+ {
+  "id": 795,
+  "name": "Santiago Wanderers",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Chile/Primera B",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Santiago_Wanderers"
+ },
+ {
+  "id": 848,
+  "name": "OJC Rosmalen",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Vierde Divisie",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/OJC_Rosmalen"
+ },
+ {
+  "id": 907,
+  "name": "CSD Câmara de Lobos",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Portugal/AF Madeira Divisão de Honra",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/C.S.D._C%C3%A2mara_de_Lobos"
+ },
+ {
+  "id": 941,
+  "name": "Tatabányai SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hungary/Nemzeti Bajnokság III",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Tatab%C3%A1nyai_SC"
+ },
+ {
+  "id": 1088,
+  "name": "HSC Hannover",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Regionalliga Nord",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.transfermarkt.us/hsc-hannover/datenfakten/verein/3925"
+ },
+ {
+  "id": 1163,
+  "name": "US Savoia 1908",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie D",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/SSD_Savoia_1908_FC"
+ },
+ {
+  "id": 1218,
+  "name": "FK Vozdovac",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Serbia/Serbian First League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Vo%C5%BEdovac"
+ },
+ {
+  "id": 1256,
+  "name": "Stal Gorzyce",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Stal_Gorzyce"
+ },
+ {
+  "id": 1300,
+  "name": "Al-Khor SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Qatar/Qatar Stars League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Khor_SC"
+ },
+ {
+  "id": 1368,
+  "name": "Club Plaza Colonia",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uruguay/Primera División",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Club_Plaza_Colonia_de_Deportes"
+ },
+ {
+  "id": 1396,
+  "name": "Swit Nowy Dwor Mazowiecki",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/III liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/%C5%9Awit_Nowy_Dw%C3%B3r_Mazowiecki"
+ },
+ {
+  "id": 1442,
+  "name": "Olimpia Satu Mare",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Liga III",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Olimpia_Satu_Mare"
+ },
+ {
+  "id": 1489,
+  "name": "HOANG ANH Gia Lai FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Vietnam/V.League 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Hoang_Anh_Gia_Lai_FC"
+ },
+ {
+  "id": 1579,
+  "name": "HSV De Zuidvogels",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Eerste Klasse",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/HSV_De_Zuidvogels"
+ },
+ {
+  "id": 1617,
+  "name": "Drweca Nowe Miasto Lubawskie",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.transfermarkt.us/drweca-nowe-miasto-lubawskie/stadion/verein/8051"
+ },
+ {
+  "id": 1689,
+  "name": "Iskierka Smierdnica",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://int.soccerway.com/teams/poland/iskierka-mierdnica/59580/matches/"
+ },
+ {
+  "id": 1740,
+  "name": "Stomil Olsztyn",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Stomil_Olsztyn_(football)"
+ },
+ {
+  "id": 1787,
+  "name": "ADO '20 Heemskerk",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Derde Divisie",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ADO_'20"
+ },
+ {
+  "id": 1846,
+  "name": "Flota Swinoujscie",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/III liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://footballnation.eu/football-club/flota-swinoujscie/"
+ },
+ {
+  "id": 1881,
+  "name": "Tobol Kostanay",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Kazakhstan/Kazakhstan Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Tobol"
+ },
+ {
+  "id": 1918,
+  "name": "Resovia Rzeszów",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/II liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Resovia_(football)"
+ },
+ {
+  "id": 1947,
+  "name": "Central Español",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uruguay/Primera División",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/2026_Liga_AUF_Uruguaya"
+ },
+ {
+  "id": 1976,
+  "name": "Tekstilshchik Ivanovo",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Second League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Tekstilshchik_Ivanovo"
+ },
+ {
+  "id": 2045,
+  "name": "Rozwój Katowice",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Rozw%C3%B3j_Katowice"
+ },
+ {
+  "id": 2075,
+  "name": "FK Metalac Gornji Milanovac",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Serbia/Serbian League West",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Metalac_Gornji_Milanovac"
+ },
+ {
+  "id": 2109,
+  "name": "FK Apolonia",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Albania/Kategoria e Dytë",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Apolonia_Fier"
+ },
+ {
+  "id": 2151,
+  "name": "Sandnes Ulf",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Norway/First Division",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Sandnes_Ulf"
+ },
+ {
+  "id": 2171,
+  "name": "RSD Alcalá",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Segunda Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://grokipedia.com/page/RSD_Alcal%C3%A1"
+ },
+ {
+  "id": 2194,
+  "name": "FK Dordoi Bishkek",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Kyrgyzstan/Kyrgyz Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Dordoi_Bishkek"
+ },
+ {
+  "id": 2221,
+  "name": "PSM Makassar",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Indonesia/Super League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/PSM_Makassar"
+ },
+ {
+  "id": 2410,
+  "name": "ASA Tirgu Mures",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Liga II",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/ASA_T%C3%A2rgu_Mure%C8%99"
+ },
+ {
+  "id": 2484,
+  "name": "Kristianstad FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Sweden/Ettan",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Kristianstad_FC"
+ },
+ {
+  "id": 2530,
+  "name": "USV Scheiblingkirchen-Warth",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/Regionalliga Ost",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/usv-scheiblingkirchen-warth/startseite/verein/18469"
+ },
+ {
+  "id": 2623,
+  "name": "Mansoura SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Egypt/Egyptian Second Division B",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/El_Mansoura_SC"
+ },
+ {
+  "id": 2649,
+  "name": "Jeju United",
+  "from": "Unclassified/Other / Non-League",
+  "to": "South Korea/K League 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Jeju_SK_FC"
+ },
+ {
+  "id": 2677,
+  "name": "Poggibonsi Youth",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie D",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/US_Poggibonsi"
+ },
+ {
+  "id": 126,
+  "name": "Lierse SK",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belgium/Challenger Pro League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Lierse_SK_(2018)"
+ },
+ {
+  "id": 359,
+  "name": "NK Rudar Velenje",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Slovenia/Slovenian Second League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Rudar_Velenje"
+ },
+ {
+  "id": 569,
+  "name": "Reggina 1914",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie D",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_Reggina_1914"
+ },
+ {
+  "id": 647,
+  "name": "KSZO Ostrowiec Swietokrzyski",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/III liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KSZO_Ostrowiec_%C5%9Awi%C4%99tokrzyski"
+ },
+ {
+  "id": 683,
+  "name": "CS Grevenmacher",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Luxembourg/1. Division",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CS_Grevenmacher"
+ },
+ {
+  "id": 771,
+  "name": "Bramfelder SV",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Landesliga Hamburg",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Bramfelder_SV"
+ },
+ {
+  "id": 908,
+  "name": "Lusitano Évora GC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Portugal/Liga 3",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.fotmob.com/teams/888452/overview/lusitano-de-evora"
+ },
+ {
+  "id": 942,
+  "name": "TSB Flensburg",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Oberliga Schleswig-Holstein",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.national-football-teams.com/club/20222/2022_1/Tsb_Flensburg.html"
+ },
+ {
+  "id": 1219,
+  "name": "OFK Backa",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Serbia/Serbian League Vojvodina",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/OFK_Ba%C4%8Dka"
+ },
+ {
+  "id": 1308,
+  "name": "USK Anif",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/Regionalliga West",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.worldfootball.net/teams/usk-anif/"
+ },
+ {
+  "id": 1370,
+  "name": "ETO FC Győr",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hungary/Nemzeti Bajnokság I",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://football.fandom.com/wiki/Gy%C5%91ri_ETO_FC"
+ },
+ {
+  "id": 1413,
+  "name": "Al-Gharafa SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Qatar/Qatar Stars League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Gharafa_SC"
+ },
+ {
+  "id": 1443,
+  "name": "1.HFK Olomouc",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Czech Republic/Divize E",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/1._HFK_Olomouc"
+ },
+ {
+  "id": 1494,
+  "name": "USM Alger",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Algeria/Ligue 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/History_of_USM_Alger_(2010%E2%80%93present)"
+ },
+ {
+  "id": 1692,
+  "name": "CSM Ceahlaul Piatra Neamt",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Liga III",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+ },
+ {
+  "id": 1745,
+  "name": "FAR Rabat",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Morocco/Botola Pro",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_FAR_(football_club)"
+ },
+ {
+  "id": 1795,
+  "name": "Wierna Malogoszcz",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga Świętokrzyskie",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Wierna_Ma%C5%82ogoszcz"
+ },
+ {
+  "id": 1857,
+  "name": "ASC 09 Dortmund",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Oberliga Westfalen",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.worldfootball.net/teams/te40795/asc-09-dortmund/"
+ },
+ {
+  "id": 1888,
+  "name": "Irtysh Pavlodar",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Kazakhstan/Kazakhstan First League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Irtysh_Pavlodar"
+ },
+ {
+  "id": 1922,
+  "name": "Al Merreikh Omdurman",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Sudan/Sudan Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Merrikh_SC"
+ },
+ {
+  "id": 1952,
+  "name": "Ventforet Kofu",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Japan/J2 League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ventforet_Kofu"
+ },
+ {
+  "id": 1977,
+  "name": "Ural Yekaterinburg",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian First League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Ural_Yekaterinburg"
+ },
+ {
+  "id": 2049,
+  "name": "Baltyk Gdynia",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/regional league",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Ba%C5%82tyk_Gdynia"
+ },
+ {
+  "id": 2153,
+  "name": "Coruxo FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Segunda Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Coruxo_FC"
+ },
+ {
+  "id": 2222,
+  "name": "Persib Bandung",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Indonesia/Liga 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Persib_Bandung"
+ },
+ {
+  "id": 2363,
+  "name": "Hokkaido Consadole Sapporo",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Japan/J2 League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Hokkaido_Consadole_Sapporo"
+ },
+ {
+  "id": 2390,
+  "name": "Barbados Defence Force SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Barbados/Barbados Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Barbados_Defence_Force_Sports_Program"
+ },
+ {
+  "id": 2413,
+  "name": "SCO Angers B",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Championnat National 3",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.worldfootball.net/teams/angers-sco-b/"
+ },
+ {
+  "id": 2458,
+  "name": "Tacuarembó Futbol Club",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uruguay/Segunda División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Tacuaremb%C3%B3_F.C."
+ },
+ {
+  "id": 2489,
+  "name": "Sporting Club de Goa",
+  "from": "Unclassified/Other / Non-League",
+  "to": "India/I-League 2",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_de_Goa"
+ },
+ {
+  "id": 2626,
+  "name": "SSC Hagen Ahrensburg",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Oberliga Schleswig-Holstein",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://us.soccerway.com/teams/germany/ssc-hagen-ahrensburg/22252/"
+ },
+ {
+  "id": 2651,
+  "name": "US Rumelange",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Luxembourg/Division of Honour",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/US_Rumelange"
+ },
+ {
+  "id": 2686,
+  "name": "Kisvárda FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hungary/Nemzeti Bajnokság I",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kisv%C3%A1rda_FC"
+ },
+ {
+  "id": 149,
+  "name": "Etoile Sportive du Sahel",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Tunisia/Ligue Professionnelle 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/%C3%89toile_Sportive_du_Sahel"
+ },
+ {
+  "id": 408,
+  "name": "Qatar SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Qatar/Qatar Stars League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Qatar_SC"
+ },
+ {
+  "id": 570,
+  "name": "ACN Siena 1904",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie D",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Siena_FC_SSD"
+ },
+ {
+  "id": 648,
+  "name": "Sport União Sintrense",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Portugal/Campeonato de Portugal",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/S.U._Sintrense"
+ },
+ {
+  "id": 696,
+  "name": "Eintracht Bad Kreuznach",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Verbandsliga Südwest",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Eintracht_Bad_Kreuznach"
+ },
+ {
+  "id": 775,
+  "name": "LR Vicenza Virtus",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie C",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.wikidata.org/wiki/Q56542463"
+ },
+ {
+  "id": 798,
+  "name": "Oud-Heverlee Leuven",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belgium/Belgian Pro League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+ },
+ {
+  "id": 856,
+  "name": "US Lusitanos Saint-Maur",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Championnat National 2",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/US_Lusitanos_Saint-Maur"
+ },
+ {
+  "id": 910,
+  "name": "Blauw Wit Beursbengels",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Other / Non-League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/ASV_Blauw-Wit"
+ },
+ {
+  "id": 981,
+  "name": "NK Bratstvo Gracanica",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Bosnia and Herzegovina/First League of the Federation of Bosnia and Herzegovina",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Bratstvo_Gra%C4%8Danica"
+ },
+ {
+  "id": 1106,
+  "name": "Viktoria Heiden",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Landesliga Westfalen",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://reviersport.de/team/fc-viktoria-heiden"
+ },
+ {
+  "id": 1183,
+  "name": "SK St. Johann",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/Landesliga Tirol",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://int.soccerway.com/teams/austria/sk-stjohann/15610/"
+ },
+ {
+  "id": 1222,
+  "name": "FK Macva Sabac",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Serbia/Serbian First League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Ma%C4%8Dva_%C5%A0abac"
+ },
+ {
+  "id": 1262,
+  "name": "Wisloka Debica",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/III liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Wis%C5%82oka_D%C4%99bica"
+ },
+ {
+  "id": 1323,
+  "name": "The Strongest La Paz",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Bolivia/Primera División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/The_Strongest"
+ },
+ {
+  "id": 1371,
+  "name": "Kaposvári Rákóczi FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hungary/Nemzeti Bajnokság III",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kaposv%C3%A1ri_R%C3%A1k%C3%B3czi_FC"
+ },
+ {
+  "id": 1428,
+  "name": "Audax Italiano",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Chile/Primera División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Audax_Italiano"
+ },
+ {
+  "id": 1448,
+  "name": "Jeonbuk Hyundai Motors",
+  "from": "Unclassified/Other / Non-League",
+  "to": "South Korea/K League 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Jeonbuk_Hyundai_Motors"
+ },
+ {
+  "id": 1497,
+  "name": "FK Rudar Ugljevik",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Bosnia and Herzegovina/First League of the Republika Srpska",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Rudar_Ugljevik"
+ },
+ {
+  "id": 1584,
+  "name": "Eintracht Mahlsdorf",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Oberliga Nordost",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Eintracht_Mahlsdorf"
+ },
+ {
+  "id": 1796,
+  "name": "Pogon Lebork",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://us.soccerway.com/teams/poland/pogo-lbork/33823/"
+ },
+ {
+  "id": 1891,
+  "name": "AC Vallemaggia",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Switzerland/2. Liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.worldfootball.net/teams/ac-vallemaggia/"
+ },
+ {
+  "id": 1924,
+  "name": "US Castelnuovo Garfagnana",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Eccellenza",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/U.S._Castelnuovo_Garfagnana_S.C.S.D."
+ },
+ {
+  "id": 1953,
+  "name": "Coquimbo Unido",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Chile/Primera División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Coquimbo_Unido"
+ },
+ {
+  "id": 1979,
+  "name": "ATSV Stadl-Paura",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/Oberösterreich Liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/ATSV_Stadl-Paura"
+ },
+ {
+  "id": 2011,
+  "name": "CE Sabadell",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Primera Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CE_Sabadell_FC"
+ },
+ {
+  "id": 2054,
+  "name": "UE Sant Julia",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Andorra/Segona Divisió",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UE_Sant_Juli%C3%A0"
+ },
+ {
+  "id": 2113,
+  "name": "Polonia-Stal Swidnica",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Polonia-Stal_%C5%9Awidnica"
+ },
+ {
+  "id": 2156,
+  "name": "CSD Colo Colo B",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Chile/Segunda División Profesional",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Colo-Colo_B"
+ },
+ {
+  "id": 2178,
+  "name": "AC Gozzano",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie D",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AC_Gozzano"
+ },
+ {
+  "id": 2201,
+  "name": "Mash'al Mubarek",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uzbekistan/Uzbekistan Super League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Mash'al_Mubarek"
+ },
+ {
+  "id": 2223,
+  "name": "Persija Jakarta",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Indonesia/Super League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Persija_Jakarta"
+ },
+ {
+  "id": 2253,
+  "name": "Difaâ El Jadida",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Morocco/Botola Pro",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Difa%C3%A2_Hassani_El_Jadidi"
+ },
+ {
+  "id": 2312,
+  "name": "Papua New Guinea",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Papua New Guinea/Other / Non-League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Papua_New_Guinea_national_soccer_team"
+ },
+ {
+  "id": 2343,
+  "name": "FA Selangor",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Malaysia/Malaysia Super League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Selangor_F.C."
+ },
+ {
+  "id": 2364,
+  "name": "Cambodia",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Cambodia/Other / Non-League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Cambodia_national_football_team"
+ },
+ {
+  "id": 2398,
+  "name": "Peña Sport FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Segunda Federación",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://int.soccerway.com/teams/spain/pe-a-sport/2070/"
+ },
+ {
+  "id": 2460,
+  "name": "JS Kairouanaise",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Tunisia/Ligue Professionnelle 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/JS_Kairouan"
+ },
+ {
+  "id": 2579,
+  "name": "SFC Stern 1900",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Berlin-Liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SFC_Stern_1900"
+ },
+ {
+  "id": 2652,
+  "name": "KF Istogu",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Kosovo/First Football League of Kosovo",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KF_Istogu"
+ },
+ {
+  "id": 2689,
+  "name": "Budafoki MTE",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hungary/Nemzeti Bajnokság II",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Budafoki_MTE"
+ },
+ {
+  "id": 197,
+  "name": "Germania Halberstadt",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/NOFV-Oberliga Süd",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/VfB_Germania_Halberstadt"
+ },
+ {
+  "id": 410,
+  "name": "KVC Westerlo",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belgium/Belgian Pro League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/K.V.C._Westerlo"
+ },
+ {
+  "id": 571,
+  "name": "US Anconitana",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Eccellenza Marche",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.sofascore.com/football/team/us-anconitana/379262"
+ },
+ {
+  "id": 651,
+  "name": "Ceará Sporting Club",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Brazil/Campeonato Brasileiro Série B",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Cear%C3%A1_Sporting_Club"
+ },
+ {
+  "id": 697,
+  "name": "Turun Palloseura",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Finland/Veikkausliiga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Turun_Palloseura"
+ },
+ {
+  "id": 778,
+  "name": "Union Sandersdorf",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/NOFV-Oberliga Süd",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.kicker.de/union-sandersdorf/info"
+ },
+ {
+  "id": 809,
+  "name": "MSK Puchov",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Slovakia/2. Liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/M%C5%A0K_P%C3%BAchov"
+ },
+ {
+  "id": 857,
+  "name": "Gleniffer Thistle",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Scotland/SMAFA Premier Division",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://glenifferthistle.co.uk/"
+ },
+ {
+  "id": 911,
+  "name": "SKS Szczytno",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/Klasa Okręgowa",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/sks-szczytno/startseite/verein/3289"
+ },
+ {
+  "id": 991,
+  "name": "FK Zemun",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Serbia/Prva Liga Srbije",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.worldfootball.net/teams/te814/fk-zemun/se96609/2025-2026/"
+ },
+ {
+  "id": 1110,
+  "name": "AS Cittadella",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie C",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_Cittadella"
+ },
+ {
+  "id": 1195,
+  "name": "US Poggibonsi",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie D",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/US_Poggibonsi"
+ },
+ {
+  "id": 1225,
+  "name": "Csepel FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hungary/Nemzeti Bajnokság III",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://int.soccerway.com/teams/hungary/csepel-fc/9351/"
+ },
+ {
+  "id": 1269,
+  "name": "Lommel SK",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belgium/Belgian Pro League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KFC_Lommel_SK"
+ },
+ {
+  "id": 1324,
+  "name": "Niki Volou",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Greece/Super League 2",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Niki_Volos_F.C."
+ },
+ {
+  "id": 1381,
+  "name": "Hetman Zamosc",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga Lublin",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Hetman_Zamo%C5%9B%C4%87"
+ },
+ {
+  "id": 1431,
+  "name": "Vegalta Sendai",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Japan/J2 League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.jleague.jp/en/club/sendai/"
+ },
+ {
+  "id": 1459,
+  "name": "Jeziorak Ilawa",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga Warmia-Masuria",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Jeziorak_I%C5%82awa"
+ },
+ {
+  "id": 1585,
+  "name": "Koninklijke Lyra-Lierse Berlaar",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belgium/Belgian Division 1 (third tier)",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/K._Lyra-Lierse_Berlaar"
+ },
+ {
+  "id": 1709,
+  "name": "FK Javor-Matis Ivanjica",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Serbia/Serbian SuperLiga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Javor_Ivanjica"
+ },
+ {
+  "id": 1747,
+  "name": "BKS Stal Bielsko-Biala",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/V liga Silesia",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/BKS_Stal_Bielsko-Bia%C5%82a"
+ },
+ {
+  "id": 1797,
+  "name": "Excelsior '31 Rijssen",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Derde Divisie",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Excelsior_'31"
+ },
+ {
+  "id": 1869,
+  "name": "BTS Neustadt",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Bremen-Liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/bts-neustadt/startseite/verein/10362"
+ },
+ {
+  "id": 1892,
+  "name": "VF Colligiana",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Eccellenza Toscana",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/ASD_Olimpia_Colligiana"
+ },
+ {
+  "id": 1925,
+  "name": "BECAMEX Binh Duong FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Vietnam/V.League 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://football.fandom.com/wiki/Becamex_Binh_Duong_F.C."
+ },
+ {
+  "id": 1956,
+  "name": "NK Aluminij Kidricevo",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Slovenia/Slovenian PrvaLiga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Aluminij"
+ },
+ {
+  "id": 1981,
+  "name": "CSM Ramnicu Valcea",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Liga II",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://ro.wikipedia.org/wiki/SCM_R%C3%A2mnicu_V%C3%A2lcea_(fotbal)"
+ },
+ {
+  "id": 2063,
+  "name": "ViOn Zlate Moravce-Vrable",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Slovakia/2. Liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_ViOn_Zlat%C3%A9_Moravce"
+ },
+ {
+  "id": 2085,
+  "name": "Kozakken Boys",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Tweede Divisie",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kozakken_Boys"
+ },
+ {
+  "id": 2120,
+  "name": "Club Aurora",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Bolivia/División de Fútbol Profesional",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Club_Aurora"
+ },
+ {
+  "id": 2157,
+  "name": "Nest-Sotra IL",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Norway/4. divisjon",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Nest-Sotra_Fotball"
+ },
+ {
+  "id": 2179,
+  "name": "Equatorial Guinea",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Equatorial Guinea/Other / Non-League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Equatorial_Guinea_national_football_team"
+ },
+ {
+  "id": 2208,
+  "name": "Tishreen Sports Club",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Syria/Syrian Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Tishreen_SC"
+ },
+ {
+  "id": 2224,
+  "name": "Persipura Jayapura",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Indonesia/Liga 2",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Persipura_Jayapura"
+ },
+ {
+  "id": 2266,
+  "name": "Soroksár SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hungary/Nemzeti Bajnokság II",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.sofascore.com/football/team/soroksar-sc/25621"
+ },
+ {
+  "id": 2319,
+  "name": "Dinamo Samarqand",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uzbekistan/Uzbekistan Super League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Dinamo_Samarqand"
+ },
+ {
+  "id": 2346,
+  "name": "Rodlo Kwidzyn",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/Klasa Okręgowa",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Rod%C5%82o_Kwidzyn"
+ },
+ {
+  "id": 2367,
+  "name": "Arenas Club",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Primera Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Arenas_Club_de_Getxo"
+ },
+ {
+  "id": 2399,
+  "name": "UB Conquense",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Segunda Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UB_Conquense"
+ },
+ {
+  "id": 2428,
+  "name": "Ypiranga Futebol Clube (RS)",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Brazil/Campeonato Brasileiro Série C",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ypiranga_Futebol_Clube"
+ },
+ {
+  "id": 2472,
+  "name": "Puerto Rico",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Puerto Rico/Other / Non-League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Puerto_Rico_national_football_team"
+ },
+ {
+  "id": 2498,
+  "name": "CS Cerrito",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uruguay/Segunda División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Club_Sportivo_Cerrito"
+ },
+ {
+  "id": 2542,
+  "name": "Lechia Zielona Góra",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/II liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Lechia_Zielona_G%C3%B3ra"
+ },
+ {
+  "id": 2586,
+  "name": "ATSV Stockelsdorf",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Schleswig-Holstein-Liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://de.wikipedia.org/wiki/ATSV_Stockelsdorf"
+ },
+ {
+  "id": 2636,
+  "name": "Al-Kharaitiyat SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Qatar/Qatari Second Division",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al_Kharaitiyat_SC"
+ },
+ {
+  "id": 2656,
+  "name": "FK Sportist Svoge",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Bulgaria/Second League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Sportist_Svoge"
+ },
+ {
+  "id": 2691,
+  "name": "Houston Dash",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/National Women's Soccer League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/2020_Houston_Dash_season"
+ },
+ {
+  "id": 246,
+  "name": "BSG Wismut Gera",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/NOFV-Oberliga Süd",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/BSG_Wismut_Gera"
+ },
+ {
+  "id": 575,
+  "name": "SuS Stadtlohn",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Westfalenliga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/SuS_Stadtlohn"
+ },
+ {
+  "id": 657,
+  "name": "Zug 94",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Switzerland/1. Liga Classic",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Zug_94"
+ },
+ {
+  "id": 712,
+  "name": "RC Mechelen",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belgium/Belgian Division 2",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/K.R.C._Mechelen"
+ },
+ {
+  "id": 783,
+  "name": "Krylya Sovetov Samara",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/PFC_Krylia_Sovetov_Samara"
+ },
+ {
+  "id": 858,
+  "name": "Académica Coimbra",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Portugal/Liga 3",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Acad%C3%A9mica_de_Coimbra_(football)"
+ },
+ {
+  "id": 912,
+  "name": "Korona Klewki",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/Klasa A",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.pl/korona-klewki/startseite/verein/3290"
+ },
+ {
+  "id": 993,
+  "name": "Barcelona SC Guayaquil",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Ecuador/Serie A",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Barcelona_S.C."
+ },
+ {
+  "id": 1120,
+  "name": "US Massese 1919",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Eccellenza",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://it.wikipedia.org/wiki/Eccellenza_Toscana_2025-2026"
+ },
+ {
+  "id": 1199,
+  "name": "Kolejarz Stroze",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/V liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Kolejarz_Str%C3%B3%C5%BCe"
+ },
+ {
+  "id": 1227,
+  "name": "Arsenal Fútbol Club",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Argentina/Primera B Metropolitana",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Arsenal_de_Sarand%C3%AD"
+ },
+ {
+  "id": 1279,
+  "name": "Brindisi FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie D",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Brindisi_FC"
+ },
+ {
+  "id": 1343,
+  "name": "Union Ostermiething",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/OÖ Liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/union-ostermiething/startseite/verein/5668"
+ },
+ {
+  "id": 1384,
+  "name": "Olimpia Elblag",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/II liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.fotmob.com/teams/2415/overview/olimpia-elblag"
+ },
+ {
+  "id": 1433,
+  "name": "Lada Dimitrovgrad",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Second League Division B",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/lada-dimitrovgrad/startseite/verein/6413"
+ },
+ {
+  "id": 1460,
+  "name": "Pelikan Lowicz",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/III liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Pelikan_%C5%81owicz"
+ },
+ {
+  "id": 1535,
+  "name": "Quevilly-Rouen Métropole",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Championnat National",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/US_Quevilly-Rouen_M%C3%A9tropole"
+ },
+ {
+  "id": 1586,
+  "name": "Sportfreunde Seligenstadt",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Verbandsliga Hessen-Süd",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Sportfreunde_Seligenstadt"
+ },
+ {
+  "id": 1649,
+  "name": "Mieszko Gniezno",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Mieszko_Gniezno"
+ },
+ {
+  "id": 1710,
+  "name": "Spartak Nalchik",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Second League Division B",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/PFC_Spartak_Nalchik"
+ },
+ {
+  "id": 1748,
+  "name": "Deportes Cobreloa",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Chile/Primera B",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Cobreloa"
+ },
+ {
+  "id": 1870,
+  "name": "Sokol Kleczew",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/II liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Sok%C3%B3%C5%82_Kleczew"
+ },
+ {
+  "id": 1909,
+  "name": "AC Bellaria Igea Marina",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie D",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/AC_Bellaria_Igea_Marina"
+ },
+ {
+  "id": 1926,
+  "name": "Lewart Lubartów",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Lewart_Lubart%C3%B3w"
+ },
+ {
+  "id": 1957,
+  "name": "NK Nedelisce",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Croatia/Treća NL",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/NK_Nedeli%C5%A1%C4%87e"
+ },
+ {
+  "id": 1986,
+  "name": "North Carolina FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/USL Championship",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/North_Carolina_FC"
+ },
+ {
+  "id": 2014,
+  "name": "Gwarek Ornontowice",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/gwarek-ornontowice/startseite/verein/11437"
+ },
+ {
+  "id": 2064,
+  "name": "Moto Club de São Luís (MA)",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Brazil/Série D",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Moto_Club_de_S%C3%A3o_Lu%C3%ADs"
+ },
+ {
+  "id": 2088,
+  "name": "Elche Ilicitano",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Segunda Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Elche_CF_Ilicitano"
+ },
+ {
+  "id": 2128,
+  "name": "AFC Chindia Targoviste",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Liga II",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Chindia_T%C3%A2rgovi%C8%99te"
+ },
+ {
+  "id": 2181,
+  "name": "Eintracht Miersdorf/Zeuthen",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Landesliga Brandenburg",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.fussball.de/verein/sc-eintracht-miersdorf-zeuthen-brandenburg/-/id/00ES8GNBL0000015VV0AG08LVUPGND5I"
+ },
+ {
+  "id": 2209,
+  "name": "Zemplin Michalovce",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Slovakia/Slovak First League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://us.soccerway.com/teams/slovakia/zemplin-michalovce/36650/"
+ },
+ {
+  "id": 2225,
+  "name": "Saint George SA",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Ethiopia/Ethiopian Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Saint_George_S.C."
+ },
+ {
+  "id": 2268,
+  "name": "Rampla Juniors FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uruguay/Segunda División",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Rampla_Juniors"
+ },
+ {
+  "id": 2321,
+  "name": "Navbahor Namangan",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uzbekistan/Uzbekistan Super League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/PFC_Navbahor_Namangan"
+ },
+ {
+  "id": 2348,
+  "name": "Concordia Chiajna",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Liga II",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://football.fandom.com/wiki/CS_Concordia_Chiajna"
+ },
+ {
+  "id": 2370,
+  "name": "Montedio Yamagata",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Japan/J2 League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Montedio_Yamagata"
+ },
+ {
+  "id": 2430,
+  "name": "Flint City Bucks",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/USL League Two",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Flint_City_Bucks"
+ },
+ {
+  "id": 2473,
+  "name": "Sporting Club de Lyon",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Championnat National 3",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Lyon-La_Duch%C3%A8re"
+ },
+ {
+  "id": 2502,
+  "name": "Rocha FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uruguay/Segunda División",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Rocha_F.C."
+ },
+ {
+  "id": 2544,
+  "name": "PKC '83 Groningen",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Eerste Klasse",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/pkc-83-groningen/kader/verein/18568"
+ },
+ {
+  "id": 2588,
+  "name": "FK Mohelnice",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Czech Republic/Krajský přebor",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Mohelnice"
+ },
+ {
+  "id": 2637,
+  "name": "Borussia Bocholt",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Kreisliga A",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Borussia_Bocholt"
+ },
+ {
+  "id": 2692,
+  "name": "Washington Spirit",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/NWSL",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.nwslsoccer.com/teams/c31d72afc09f42ee86418633aa41390a/washington-spirit"
+ },
+ {
+  "id": 469,
+  "name": "CS Sedan-Ardennes",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Régional 2",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/CS_Sedan_Ardennes"
+ },
+ {
+  "id": 618,
+  "name": "RKS Radomsko",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RKS_Radomsko"
+ },
+ {
+  "id": 664,
+  "name": "US Créteil-Lusitanos",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Championnat National 2",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/US_Cr%C3%A9teil-Lusitanos"
+ },
+ {
+  "id": 721,
+  "name": "NK Zagorje",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Slovenia/Ljubljana Regional League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Zagorje"
+ },
+ {
+  "id": 787,
+  "name": "Spartak Vladikavkaz",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Second League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Spartak_Vladikavkaz"
+ },
+ {
+  "id": 826,
+  "name": "AD Marco 09",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Portugal/Liga 3",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/A.D._Marco_09"
+ },
+ {
+  "id": 914,
+  "name": "Pogon Zdunska Wola",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/pogon-zdunska-wola/startseite/verein/3293"
+ },
+ {
+  "id": 999,
+  "name": "BFC Siófok",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hungary/Nemzeti Bajnokság III",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/BFC_Si%C3%B3fok"
+ },
+ {
+  "id": 1122,
+  "name": "Charleston Battery",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/USL Championship",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Charleston_Battery"
+ },
+ {
+  "id": 1200,
+  "name": "CS Chênois",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Switzerland/1. Liga Classic",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CS_Ch%C3%AAnois"
+ },
+ {
+  "id": 1230,
+  "name": "CSM Resita",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Liga II",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CSM_Re%C8%99i%C8%9Ba"
+ },
+ {
+  "id": 1346,
+  "name": "Northern Ireland",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Northern Ireland/Other / Non-League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team"
+ },
+ {
+  "id": 1386,
+  "name": "Dynamo Brest",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belarus/Belarusian Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Brest"
+ },
+ {
+  "id": 1468,
+  "name": "Wydad Casablanca",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Morocco/Botola",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.fotmob.com/teams/102050/overview/wydad-casablanca"
+ },
+ {
+  "id": 1539,
+  "name": "SuS Neuenkirchen",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Westfalenliga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.sofascore.com/team/football/sus-neuenkirchen/75863"
+ },
+ {
+  "id": 1587,
+  "name": "Pápai Perutz FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hungary/Nemzeti Bajnokság III",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/P%C3%A1pai_PFC"
+ },
+ {
+  "id": 1675,
+  "name": "USM Blida",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Algeria/Inter-Régions Division",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.flashscore.com/team/usm-blida/O27baJV9/"
+ },
+ {
+  "id": 1714,
+  "name": "Goslarer SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Landesliga Braunschweig",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Goslarer_SC_08"
+ },
+ {
+  "id": 1755,
+  "name": "América Football Club (RJ)",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Brazil/Campeonato Carioca Série A2",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/America_Football_Club_(Rio_de_Janeiro)"
+ },
+ {
+  "id": 1809,
+  "name": "Long Island Rough Riders",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/USL League Two",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Long_Island_Rough_Riders"
+ },
+ {
+  "id": 1910,
+  "name": "Liverpool FC Montevideo",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uruguay/Primera División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._(Montevideo)"
+ },
+ {
+  "id": 1927,
+  "name": "Tersana FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Egypt/Egyptian Second Division",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Tersana_SC"
+ },
+ {
+  "id": 2089,
+  "name": "Sevilla FC C",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Tercera Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Sevilla_FC_C"
+ },
+ {
+  "id": 2183,
+  "name": "Astra Giurgiu",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Liga III",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Astra_Giurgiu"
+ },
+ {
+  "id": 2226,
+  "name": "ASV Schrems",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/1. Landesliga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.soccerway.com/teams/austria/asv-schrems/"
+ },
+ {
+  "id": 2349,
+  "name": "Unión San Felipe",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Chile/Primera B",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Uni%C3%B3n_San_Felipe"
+ },
+ {
+  "id": 2371,
+  "name": "UE Cornellà",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Tercera Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.sofascore.com/football/team/ue-cornella/167162"
+ },
+ {
+  "id": 2474,
+  "name": "ASV Pegnitz",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Kreisklasse",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/asv-pegnitz/startseite/verein/17793"
+ },
+ {
+  "id": 2510,
+  "name": "Achilles '29",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Tweede Klasse",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Achilles_'29"
+ },
+ {
+  "id": 2556,
+  "name": "SK Meiningen",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/Landesliga",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://de.soccerway.com/teams/austria/sk-cht-austria-meiningen/13348"
+ },
+ {
+  "id": 2589,
+  "name": "Partizan Bardejov",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Slovakia/4. liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Partiz%C3%A1n_Bardejov"
+ },
+ {
+  "id": 2663,
+  "name": "9 de Julio de Morteros",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Argentina/Torneo Federal A",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/9_de_Julio_de_Morteros"
+ },
+ {
+  "id": 2693,
+  "name": "Sky Blue FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/National Women's Soccer League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Gotham_FC"
+ },
+ {
+  "id": 249,
+  "name": "Sporting Club de Toulon",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Championnat National 2",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_Toulon"
+ },
+ {
+  "id": 497,
+  "name": "Sportfreunde Hamborn 07",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Landesliga Niederrhein",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Hamborn_07"
+ },
+ {
+  "id": 624,
+  "name": "USV Elinkwijk",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Tweede Klasse",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/USV_Elinkwijk"
+ },
+ {
+  "id": 676,
+  "name": "Victoria Clarholz",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Oberliga Westfalen",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://globalsportsarchive.com/en/soccer/team/tsv-victoria-clarholz/46886/overview"
+ },
+ {
+  "id": 724,
+  "name": "Montevideo Wanderers",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uruguay/Primera División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Montevideo_Wanderers_F.C."
+ },
+ {
+  "id": 788,
+  "name": "Lada Togliatti",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Second League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.wikidata.org/wiki/Q1346121"
+ },
+ {
+  "id": 835,
+  "name": "Be Quick 1887",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Vierde Divisie",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Be_Quick_1887"
+ },
+ {
+  "id": 886,
+  "name": "Dyce Juniors",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Scotland/North of Scotland Football League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Dyce_F.C."
+ },
+ {
+  "id": 921,
+  "name": "AD Fafe",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Portugal/Campeonato de Portugal",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AD_Fafe"
+ },
+ {
+  "id": 1008,
+  "name": "DVS '33 Ermelo",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Derde Divisie",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/DVS_'33"
+ },
+ {
+  "id": 1212,
+  "name": "Olympiakos Volou",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Greece/Thessaly FCA First Division",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Olympiacos_Volou_F.C."
+ },
+ {
+  "id": 1232,
+  "name": "Gloria Bistrita",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Liga II",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Gloria_Bistri%C8%9Ba"
+ },
+ {
+  "id": 1288,
+  "name": "PFK Marek Dupnitsa",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Bulgaria/Second League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Marek_Dupnitsa"
+ },
+ {
+  "id": 1355,
+  "name": "Deportes La Serena",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Chile/Primera División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Deportes_La_Serena"
+ },
+ {
+  "id": 1388,
+  "name": "USC Paloma Hamburg",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Oberliga Hamburg",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/USC_Paloma"
+ },
+ {
+  "id": 1436,
+  "name": "Slavia Mozyr",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belarus/Belarusian Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Slavia_Mozyr"
+ },
+ {
+  "id": 1479,
+  "name": "Berry Vikings (Berry College)",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/NCAA Division III",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://berryvikings.com/sports/mens-soccer"
+ },
+ {
+  "id": 1541,
+  "name": "Zawisza Bydgoszcz",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/III liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Zawisza_Bydgoszcz"
+ },
+ {
+  "id": 1589,
+  "name": "Al-Qadsia SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Kuwait/Kuwait Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Qadsia_SC"
+ },
+ {
+  "id": 1676,
+  "name": "Al-Muharraq SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Bahrain/Bahraini Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Muharraq_SC"
+ },
+ {
+  "id": 1723,
+  "name": "USI Lupo-Martini Wolfsburg",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Oberliga Niedersachsen",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Lupo_Martini_Wolfsburg"
+ },
+ {
+  "id": 1763,
+  "name": "Mlawianka Mlawa",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/III liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://int.soccerway.com/teams/poland/mlawianka-mlawa/56582/"
+ },
+ {
+  "id": 1820,
+  "name": "Forlì FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie C",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Forl%C3%AC_FC"
+ },
+ {
+  "id": 1911,
+  "name": "AS Melfi",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Eccellenza Lucana",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/AS_Melfi"
+ },
+ {
+  "id": 1928,
+  "name": "Avia Swidnik",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/II liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Avia_%C5%9Awidnik"
+ },
+ {
+  "id": 1959,
+  "name": "FK Indjija",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Serbia/Srpska Liga Vojvodina",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://us.soccerway.com/teams/serbia/fk-indija/4540/"
+ },
+ {
+  "id": 1990,
+  "name": "Minaur Baia Mare",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Romania/Liga III",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CS_Minaur_Baia_Mare_(football)"
+ },
+ {
+  "id": 2024,
+  "name": "B71 Sandoy",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Faroe Islands/1. deild",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/B71_Sandoy"
+ },
+ {
+  "id": 2068,
+  "name": "Dinamo Stavropol",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Second League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://us.soccerway.com/teams/russia/dinamo-stavropol/6632/"
+ },
+ {
+  "id": 2093,
+  "name": "Negeri Sembilan FA",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Malaysia/Malaysia Super League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Negeri_Sembilan_FC"
+ },
+ {
+  "id": 2130,
+  "name": "UE Sant Andreu",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Segunda Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UE_Sant_Andreu"
+ },
+ {
+  "id": 2163,
+  "name": "CR Belouizdad",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Algeria/Ligue Professionnelle 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CR_Belouizdad_league_record_by_opponent"
+ },
+ {
+  "id": 2184,
+  "name": "Al-Wakrah SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Qatar/Qatar Stars League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Al-Wakrah_SC"
+ },
+ {
+  "id": 2215,
+  "name": "Somalia",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Somalia/Other / Non-League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Somalia_national_football_team"
+ },
+ {
+  "id": 2227,
+  "name": "S.H.B. Da Nang FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Vietnam/V.League 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SHB_Da_Nang"
+ },
+ {
+  "id": 2270,
+  "name": "Deportes Concepción",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Chile/Primera División",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.campeonatochileno.cl/noticias/deportes-concepcion-estara-en-la-liga-de-primera-2026/"
+ },
+ {
+  "id": 2331,
+  "name": "Racing Ferrol B",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Preferente Autonómica de Galicia",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Racing_de_Ferrol"
+ },
+ {
+  "id": 2350,
+  "name": "Bears FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Bahamas/BFA Senior League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Bears_FC"
+ },
+ {
+  "id": 2374,
+  "name": "Desna Chernigiv",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Ukraine/Chernihiv Oblast Championship",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Desna_Chernihiv"
+ },
+ {
+  "id": 2477,
+  "name": "Tokushima Vortis",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Japan/J2 League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Tokushima_Vortis"
+ },
+ {
+  "id": 2513,
+  "name": "El Shorta",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Egypt/Egyptian Third Division",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Ittihad_El_Shorta_SC"
+ },
+ {
+  "id": 2568,
+  "name": "Club Portugalete",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Tercera Federación",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Club_Portugalete"
+ },
+ {
+  "id": 2640,
+  "name": "FK Ventspils Academy",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Latvia/Latvian First League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Ventspils"
+ },
+ {
+  "id": 2694,
+  "name": "Chicago Red Stars",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/NWSL",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Chicago_Stars_FC"
+ },
+ {
+  "id": 252,
+  "name": "KSC Lokeren",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belgium/Challenger Pro League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KSC_Lokeren_(2025)"
+ },
+ {
+  "id": 513,
+  "name": "Sportfreunde Eisbachtal",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Oberliga Rheinland-Pfalz/Saar",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Eisbachtaler_Sportfreunde"
+ },
+ {
+  "id": 626,
+  "name": "Górnik Konin",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga (Greater Poland)",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/G%C3%B3rnik_Konin"
+ },
+ {
+  "id": 677,
+  "name": "ES Zarzis",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Tunisia/Ligue Professionnelle 1",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.playmakerstats.com/team/es-zarzis/11661"
+ },
+ {
+  "id": 789,
+  "name": "ASC De Volewijckers",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Vierde Klasse",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/ASC_De_Volewijckers"
+ },
+ {
+  "id": 889,
+  "name": "KM Torhout",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Belgium/Belgian Division 2",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KM_Torhout"
+ },
+ {
+  "id": 924,
+  "name": "Esperance Tunis",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Tunisia/Ligue Professionnelle 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/List_of_Esp%C3%A9rance_Sportive_de_Tunis_seasons"
+ },
+ {
+  "id": 1019,
+  "name": "Ismaily SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Egypt/Egyptian Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ismaily_SC"
+ },
+ {
+  "id": 1148,
+  "name": "Pittsburgh Riverhounds SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/USL Championship",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.riverhounds.com/"
+ },
+ {
+  "id": 1213,
+  "name": "AE Larisa",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Greece/Super League Greece 2",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Athlitiki_Enosi_Larissa_F.C."
+ },
+ {
+  "id": 1251,
+  "name": "New York Cosmos",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/USL League One",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/New_York_Cosmos_(2026)"
+ },
+ {
+  "id": 1289,
+  "name": "Chernomorets Novorossijsk",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Second League Division A",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+ },
+ {
+  "id": 1361,
+  "name": "ND Gorica",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Slovenia/Slovenian Second League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ND_Gorica"
+ },
+ {
+  "id": 1390,
+  "name": "De Treffers",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Netherlands/Tweede Divisie",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/De_Treffers"
+ },
+ {
+  "id": 1438,
+  "name": "Volgar Astrakhan",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Second League Division A",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Volgar_Astrakhan"
+ },
+ {
+  "id": 1480,
+  "name": "Salyut Belgorod",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Second League Division B",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Salyut_Belgorod"
+ },
+ {
+  "id": 1557,
+  "name": "Union Klosterfelde",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/NOFV-Oberliga Nord",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://us.soccerway.com/teams/germany/union-klosterfelde/40546/"
+ },
+ {
+  "id": 1602,
+  "name": "Friska Viljor FC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Sweden/Division 2 Norrland",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Friska_Viljor_FC"
+ },
+ {
+  "id": 1727,
+  "name": "Keshla FK",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Azerbaijan/Azerbaijan Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Template:Keshla_FK"
+ },
+ {
+  "id": 1777,
+  "name": "OSC Bremerhaven",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Germany/Bremen-Liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/OSC_Bremerhaven"
+ },
+ {
+  "id": 1877,
+  "name": "Wigry Suwalki",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/III liga",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Wigry_Suwa%C5%82ki"
+ },
+ {
+  "id": 1912,
+  "name": "Marcianise",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Serie D",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/ASD_Progreditur_Marcianise"
+ },
+ {
+  "id": 1934,
+  "name": "AS Béziers",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Régional 1 (Occitanie)",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/AS_B%C3%A9ziers_(2007)"
+ },
+ {
+  "id": 1960,
+  "name": "FK Radnicki Pirot",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Serbia/Serbian League East",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Radni%C4%8Dki_Pirot"
+ },
+ {
+  "id": 1994,
+  "name": "CSO Amneville",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Régional 1 (Grand Est)",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CSO_Amn%C3%A9ville"
+ },
+ {
+  "id": 2025,
+  "name": "Stal Sanok",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Poland/IV liga (Subcarpathia)",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Stal_Sanok"
+ },
+ {
+  "id": 2070,
+  "name": "Torpedo Vladimir",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia/Russian Second League Division B",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Torpedo_Vladimir"
+ },
+ {
+  "id": 2096,
+  "name": "SK Brederis",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Austria/Landesliga Vorarlberg",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/sk-brederis/startseite/verein/12370"
+ },
+ {
+  "id": 2133,
+  "name": "Club Athlétique Bizertin",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Tunisia/Ligue Professionnelle 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CA_Bizertin"
+ },
+ {
+  "id": 2164,
+  "name": "JS Kabylie",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Algeria/Ligue Professionnelle 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.transfermarkt.us/js-kabylie/startseite/verein/13366"
+ },
+ {
+  "id": 2185,
+  "name": "Les Herbiers VF",
+  "from": "Unclassified/Other / Non-League",
+  "to": "France/Championnat National 2",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Les_Herbiers_VF"
+ },
+ {
+  "id": 2218,
+  "name": "Ethiopian Coffee Addis Abeba",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Ethiopia/Ethiopian Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ethiopian_Coffee_SC"
+ },
+ {
+  "id": 2230,
+  "name": "Oman",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Oman/Other / Non-League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Oman_national_football_team"
+ },
+ {
+  "id": 2332,
+  "name": "Mongolia",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Mongolia/Other / Non-League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Mongolia_national_football_team"
+ },
+ {
+  "id": 2351,
+  "name": "Eastern SC",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Hong Kong/Hong Kong Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Eastern_SC"
+ },
+ {
+  "id": 2375,
+  "name": "FK Sevastopol",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Russia (Crimea)/Russian Second League Division B",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Sevastopol_(2014)"
+ },
+ {
+  "id": 2407,
+  "name": "Marino Luanco Youth",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Spain/Other / Non-League",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Marino_de_Luanco"
+ },
+ {
+  "id": 2433,
+  "name": "Richmond Kickers",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/USL League One",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.richmondkickers.com/"
+ },
+ {
+  "id": 2478,
+  "name": "NK Triglav Kranj",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Slovenia/Slovenian Second League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Triglav_Kranj"
+ },
+ {
+  "id": 2514,
+  "name": "ES Sétif",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Algeria/Ligue Professionnelle 1",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ES_S%C3%A9tif_in_African_football"
+ },
+ {
+  "id": 2570,
+  "name": "Kampala City Council",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Uganda/Uganda Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kampala_Capital_City_Authority_FC"
+ },
+ {
+  "id": 2598,
+  "name": "Città di Gragnano",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Italy/Promozione (Campania)",
+  "status": "active",
+  "confidence": "medium",
+  "source": "https://www.sofascore.com/football/team/gragnano/205713"
+ },
+ {
+  "id": 2641,
+  "name": "Suva FA",
+  "from": "Unclassified/Other / Non-League",
+  "to": "Fiji/Fiji Premier League",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Suva_F.C."
+ },
+ {
+  "id": 2698,
+  "name": "OL Reign",
+  "from": "Unclassified/Other / Non-League",
+  "to": "United States/NWSL",
+  "status": "active",
+  "confidence": "high",
+  "source": "https://www.ol.fr/en/football/olreign/clubeng"
+ }
+]
