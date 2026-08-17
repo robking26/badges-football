@@ -5,23 +5,7 @@
     "country": "Andorra",
     "league": "Primera Divisió",
     "currentColour": "#D0021B/#FFFFFF",
-    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked)"
-  },
-  {
-    "id": 3225,
-    "name": "FS La Massana",
-    "country": "Andorra",
-    "league": "Primera Divisió",
-    "currentColour": "#D0021B/#1E5BB8",
-    "reason": "FUTSAL (fútbol sala) club, not football — candidate for removal"
-  },
-  {
-    "id": 3430,
-    "name": "FC West Armenia",
-    "country": "Armenia",
-    "league": "Premier League",
-    "currentColour": "#C8102E/#FFFFFF",
-    "reason": "club dissolved May 2025 — candidate for removal"
+    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked) — best-effort colour, verify later"
   },
   {
     "id": 3168,
@@ -29,7 +13,7 @@
     "country": "Austria",
     "league": "Regionalliga Ost",
     "currentColour": "#003DA5/#FFFFFF",
-    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked)"
+    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked) — best-effort colour, verify later"
   },
   {
     "id": 3442,
@@ -37,7 +21,7 @@
     "country": "Belarus",
     "league": "Premier League",
     "currentColour": "#D50032/#FFFFFF",
-    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked)"
+    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked) — best-effort colour, verify later"
   },
   {
     "id": 3446,
@@ -45,7 +29,7 @@
     "country": "Belarus",
     "league": "Premier League",
     "currentColour": "#D50032/#FFFFFF",
-    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked)"
+    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked) — best-effort colour, verify later"
   },
   {
     "id": 3452,
@@ -53,7 +37,7 @@
     "country": "Georgia",
     "league": "Erovnuli Liga",
     "currentColour": "#1E5BB8/#F5A623",
-    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked)"
+    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked) — best-effort colour, verify later"
   },
   {
     "id": 3211,
@@ -61,6 +45,6 @@
     "country": "Luxembourg",
     "league": "National Division",
     "currentColour": "#D50000/#FFFFFF",
-    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked)"
+    "reason": "no reliable colour source reachable (search snippets carry none; source pages egress-blocked) — best-effort colour, verify later"
   }
 ]

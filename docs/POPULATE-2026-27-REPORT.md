@@ -174,6 +174,24 @@ high 74 / medium 186 / low 330 at first add). **162 web-search-sourced** (with U
 artifacts: `data/colour-websourced-2026-27.json` (162 with URLs),
 `data/colour-still-unresolved-2026-27.json` (9).
 
+## Update 2026-08-17 (g) — the final 9 unverified clubs
+
+Went back at the 9 clubs left low. Result:
+- **CF Esperança d'Andorra — fixed** (green → blue/white; verified via Wikipedia/search,
+  now high confidence).
+- **2 removed as bad data** (owner-approved): FS La Massana (a *futsal* club, not
+  football) and FC West Armenia (dissolved May 2025). Logged as `remove-club` in the
+  provenance. Dataset **3,617 → 3,615**.
+- **6 remain low** — real current clubs (FC Pas de la Casa, Sportunion Mauer, Arsenal
+  Dzerzhinsk, FK Molodechno, FC Gareji Sagarejo, US Mondorf) whose colours are not
+  obtainable from any reachable source (confirmed with raised budget + multi-angle,
+  multi-language WebSearch — snippets carry no colours and the source pages are
+  egress-blocked). They keep a best-effort colour, flagged low, listed in
+  `data/colour-still-unresolved-2026-27.json` for later verification.
+
+**Final state — 588 added clubs live: high 176 / medium 406 / low 6.** Only 6 of the
+original 330 low-confidence colours remain unverified (1.0%).
+
 ## The binding constraint (why colours weren't populated in the first pass)
 
 The build environment's egress proxy **blocks** official club sites, Wikipedia and

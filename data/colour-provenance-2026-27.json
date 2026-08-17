@@ -18252,5 +18252,21 @@
   "confidence": "high",
   "basis": "Red Bull",
   "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "remove-club",
+  "id": 3225,
+  "team": "FS La Massana",
+  "country": "Andorra",
+  "reason": "FS La Massana — futsal (fútbol sala) club, not football",
+  "verifiedAt": "2026-08-17"
+ },
+ {
+  "action": "remove-club",
+  "id": 3430,
+  "team": "FC West Armenia",
+  "country": "Armenia",
+  "reason": "FC West Armenia — dissolved May 2025",
+  "verifiedAt": "2026-08-17"
  }
 ]
