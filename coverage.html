@@ -74,8 +74,10 @@ Real Madrid
 …or paste CSV:
 name,country,league
 Arsenal FC,England,Premier League"></textarea>
+    <input type="file" id="file" accept=".csv,text/csv,text/plain" style="display:none;">
     <div class="row">
       <button class="btn g" id="go">Check coverage</button>
+      <button class="btn" id="upload">Upload CSV</button>
       <button class="btn" id="sample">Load sample</button>
       <span class="hint" id="count"></span>
     </div>
@@ -121,6 +123,20 @@ Arsenal FC,England,Premier League"></textarea>
 
   $('#sample').addEventListener('click', function(){
     $('#inp').value = ['Manchester City','Arsenal FC','Real Madrid','FC Barcelona','Inter Milan','Juventus','Bayern Munich','Blackburn Rovers','Celtic','Rangers','Wrexham AFC','Some Tiny Non-League Club','FC Made Up United'].join('\n');
+    $('#inp').dispatchEvent(new Event('input'));
+  });
+
+  // upload a CSV/text file into the textarea
+  $('#upload').addEventListener('click', function(){ $('#file').click(); });
+  $('#file').addEventListener('change', function(){
+    var f = $('#file').files && $('#file').files[0]; if(!f) return;
+    var err=$('#err'); err.classList.remove('show');
+    if(f.size > 8*1024*1024){ err.textContent='File too large (max 8 MB).'; err.classList.add('show'); $('#file').value=''; return; }
+    var reader = new FileReader();
+    reader.onload = function(){ $('#inp').value = String(reader.result||''); $('#inp').dispatchEvent(new Event('input')); };
+    reader.onerror = function(){ err.textContent='Could not read that file.'; err.classList.add('show'); };
+    reader.readAsText(f);
+    $('#file').value = '';
   });
 
   $('#go').addEventListener('click', function(){
