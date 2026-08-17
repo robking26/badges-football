@@ -67,6 +67,23 @@ integrity clean. Details: `data/duplicates-merged-2026-27.json`;
 duplicate pairs (San Marino, Canadian Premier League clubs, CD Universidad
 Católica) were **out of scope** for this merge and remain documented below.
 
+## Update 2026-08-17 (c) — remaining duplicate pairs resolved
+
+The remaining pre-existing duplicate pairs were sorted. **6 true duplicates merged**
+(base-slug record kept, better colours retained, twin removed): CD Universidad
+Católica (kept white/blue/red #909; dropped #2462), and the five Canadian Premier
+League clubs — Pacific FC, Cavalry FC, Valour FC, Forge FC (identical colours), and
+Atlético Ottawa (kept #2705's correct Atléti red/white/navy). Dataset **3,033 →
+3,027**; 0 errors, 0 colours changed on untouched records.
+
+**San Marino #1853/#1886 was NOT merged** — it is not a true duplicate: #1886 is
+the national team (light blue), while #1853's legal name *"Cattolica Calcio San
+Marino"* is the **club** San Marino Calcio sharing the display name. Deleting either
+would lose a distinct entity, so it is recorded in
+`data/needs-disambiguation-2026-27.json` for a manual rename/re-league decision.
+
+Merge audit trail: `data/duplicates-merged-2026-27.json` (now 8 pairs total).
+
 ## The binding constraint (why colours weren't populated)
 
 The build environment's egress proxy **blocks** official club sites, Wikipedia and

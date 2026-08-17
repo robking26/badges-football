@@ -48,5 +48,77 @@
    }
   },
   "note": "kept correct Segunda División from #2903 + correct blue/white from #1829 (dropped #2903 erroneous green)"
+ },
+ {
+  "keptId": 909,
+  "keptName": "CD Universidad Católica",
+  "removedId": 2462,
+  "result": {
+   "c": "Chile",
+   "lg": "Chilean Primera División",
+   "p": "#FFFFFF",
+   "s2": "#0379E5"
+  },
+  "note": "CD Universidad Católica — kept accurate white/blue/red (dropped #2462 washed light-blue)"
+ },
+ {
+  "keptId": 2678,
+  "keptName": "Pacific FC",
+  "removedId": 2699,
+  "result": {
+   "c": "Canada",
+   "lg": "Canadian Premier League",
+   "p": "#553099",
+   "s2": "#5BA6C4"
+  },
+  "note": "Pacific FC — identical colours; dropped duplicate #2699"
+ },
+ {
+  "keptId": 2679,
+  "keptName": "Cavalry FC",
+  "removedId": 2701,
+  "result": {
+   "c": "Canada",
+   "lg": "Canadian Premier League",
+   "p": "#FC3C49",
+   "s2": "#FFFFFF"
+  },
+  "note": "Cavalry FC — identical colours; dropped duplicate #2701"
+ },
+ {
+  "keptId": 2680,
+  "keptName": "Valour FC",
+  "removedId": 2702,
+  "result": {
+   "c": "Canada",
+   "lg": "Canadian Premier League",
+   "p": "#800002",
+   "s2": "#B99552"
+  },
+  "note": "Valour FC — identical colours; dropped duplicate #2702"
+ },
+ {
+  "keptId": 2681,
+  "keptName": "Forge FC",
+  "removedId": 2703,
+  "result": {
+   "c": "Canada",
+   "lg": "Canadian Premier League",
+   "p": "#54555A",
+   "s2": "#BF4519"
+  },
+  "note": "Forge FC — identical colours; dropped duplicate #2703"
+ },
+ {
+  "keptId": 2682,
+  "keptName": "Atlético Ottawa",
+  "removedId": 2705,
+  "result": {
+   "c": "Canada",
+   "lg": "Canadian Premier League",
+   "p": "#CF321F",
+   "s2": "#FFFFFF"
+  },
+  "note": "Atlético Ottawa — kept #2705 red/white/navy (Atléti-affiliated), dropped sky-blue variant"
  }
 ]

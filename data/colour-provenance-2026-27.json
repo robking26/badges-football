@@ -7244,5 +7244,71 @@
   "verifiedAt": "2026-08-17",
   "confidence": "high",
   "note": "kept correct Segunda División from #2903 + correct blue/white from #1829 (dropped #2903 erroneous green)"
+ },
+ {
+  "action": "merge-duplicate",
+  "id": 909,
+  "team": "CD Universidad Católica",
+  "removedDuplicateId": 2462,
+  "league": "Chilean Primera División",
+  "country": "Chile",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high",
+  "note": "CD Universidad Católica — kept accurate white/blue/red (dropped #2462 washed light-blue)"
+ },
+ {
+  "action": "merge-duplicate",
+  "id": 2678,
+  "team": "Pacific FC",
+  "removedDuplicateId": 2699,
+  "league": "Canadian Premier League",
+  "country": "Canada",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high",
+  "note": "Pacific FC — identical colours; dropped duplicate #2699"
+ },
+ {
+  "action": "merge-duplicate",
+  "id": 2679,
+  "team": "Cavalry FC",
+  "removedDuplicateId": 2701,
+  "league": "Canadian Premier League",
+  "country": "Canada",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high",
+  "note": "Cavalry FC — identical colours; dropped duplicate #2701"
+ },
+ {
+  "action": "merge-duplicate",
+  "id": 2680,
+  "team": "Valour FC",
+  "removedDuplicateId": 2702,
+  "league": "Canadian Premier League",
+  "country": "Canada",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high",
+  "note": "Valour FC — identical colours; dropped duplicate #2702"
+ },
+ {
+  "action": "merge-duplicate",
+  "id": 2681,
+  "team": "Forge FC",
+  "removedDuplicateId": 2703,
+  "league": "Canadian Premier League",
+  "country": "Canada",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high",
+  "note": "Forge FC — identical colours; dropped duplicate #2703"
+ },
+ {
+  "action": "merge-duplicate",
+  "id": 2682,
+  "team": "Atlético Ottawa",
+  "removedDuplicateId": 2705,
+  "league": "Canadian Premier League",
+  "country": "Canada",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high",
+  "note": "Atlético Ottawa — kept #2705 red/white/navy (Atléti-affiliated), dropped sky-blue variant"
  }
 ]

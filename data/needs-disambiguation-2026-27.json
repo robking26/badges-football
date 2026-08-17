@@ -1,0 +1,12 @@
+[
+ {
+  "ids": [
+   1853,
+   1886
+  ],
+  "name": "San Marino",
+  "country": "San Marino",
+  "reason": "Not a true duplicate: #1886 is the national team (light blue); #1853 legal name \"Cattolica Calcio San Marino\" is the CLUB San Marino Calcio sharing the display name. Needs the club record renamed/re-leagued rather than deleted.",
+  "recommendedAction": "Rename #1853 to its club identity (e.g. \"San Marino Calcio\") and set its real league; keep #1886 as the national team."
+ }
+]
