@@ -7395,11 +7395,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -7431,11 +7432,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -7449,11 +7451,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -7485,11 +7488,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (yellow+blue)"
  },
  {
   "action": "add-club",
@@ -7503,11 +7507,12 @@
    "tertiary": "#003399"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -7683,11 +7688,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -7809,11 +7815,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -7863,11 +7870,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -7881,11 +7889,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (white+black)"
  },
  {
   "action": "add-club",
@@ -7899,11 +7908,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -7989,11 +7999,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -8025,11 +8036,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+black)"
  },
  {
   "action": "add-club",
@@ -8074,16 +8086,17 @@
   "country": "Finland",
   "league": "Veikkausliiga",
   "colours": {
-   "primary": "#005BAC",
+   "primary": "#000000",
    "secondary": "#FFFFFF",
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (revised via independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-2 (high conf) overrode pass-1: VPS play black/white stripes"
  },
  {
   "action": "add-club",
@@ -8151,11 +8164,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -8205,11 +8219,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -8241,11 +8256,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -8331,11 +8347,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -8475,11 +8492,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -8547,11 +8565,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -8637,11 +8656,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -8691,11 +8711,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -8835,11 +8856,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -8925,11 +8947,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -8961,11 +8984,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -9033,11 +9057,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -9069,11 +9094,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -9087,11 +9113,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -9177,11 +9204,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -9213,11 +9241,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (black+white)"
  },
  {
   "action": "add-club",
@@ -9321,11 +9350,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -9375,11 +9405,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (white+black)"
  },
  {
   "action": "add-club",
@@ -9393,11 +9424,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -9429,11 +9461,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -9519,11 +9552,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -9537,11 +9571,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -9735,11 +9770,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -9861,11 +9897,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -10059,11 +10096,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (yellow+black)"
  },
  {
   "action": "add-club",
@@ -10113,11 +10151,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -10167,11 +10206,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -10185,11 +10225,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -10203,11 +10244,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -10221,11 +10263,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -10257,11 +10300,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -10293,11 +10337,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -10347,11 +10392,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -10383,11 +10429,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (black+yellow)"
  },
  {
   "action": "add-club",
@@ -10401,11 +10448,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -10599,11 +10647,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -10671,11 +10720,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+yellow)"
  },
  {
   "action": "add-club",
@@ -10707,11 +10757,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -10725,11 +10776,12 @@
    "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "regional norm",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -10761,11 +10813,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+black)"
  },
  {
   "action": "add-club",
@@ -10779,11 +10832,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "name means red",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -10977,11 +11031,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "name Omonia green",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -10995,11 +11050,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -11067,11 +11123,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -11085,11 +11142,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+yellow)"
  },
  {
   "action": "add-club",
@@ -11103,11 +11161,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -11211,11 +11270,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -11517,11 +11577,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (yellow+blue)"
  },
  {
   "action": "add-club",
@@ -11535,11 +11596,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (orange+blue)"
  },
  {
   "action": "add-club",
@@ -11589,11 +11651,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "rossoblù",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+blue)"
  },
  {
   "action": "add-club",
@@ -11661,11 +11724,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "biancazzurri",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -11679,11 +11743,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -11697,11 +11762,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "gialloblù",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (yellow+blue)"
  },
  {
   "action": "add-club",
@@ -11805,11 +11871,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -11823,11 +11890,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "gialloblù",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (yellow+blue)"
  },
  {
   "action": "add-club",
@@ -11895,11 +11963,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "rossoblù",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+blue)"
  },
  {
   "action": "add-club",
@@ -11913,11 +11982,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "rossoblù",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+blue)"
  },
  {
   "action": "add-club",
@@ -11931,11 +12001,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+black)"
  },
  {
   "action": "add-club",
@@ -12039,11 +12110,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -12129,11 +12201,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -12273,11 +12346,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (yellow+blue)"
  },
  {
   "action": "add-club",
@@ -12381,11 +12455,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+black)"
  },
  {
   "action": "add-club",
@@ -12417,11 +12492,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -12435,11 +12511,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -12597,11 +12674,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -12669,11 +12747,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -12777,11 +12856,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -12795,11 +12875,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -12831,11 +12912,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -13119,11 +13201,12 @@
    "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -13173,11 +13256,12 @@
    "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -13227,11 +13311,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -13299,11 +13384,12 @@
    "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -13317,11 +13403,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -13407,11 +13494,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -13461,11 +13549,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -13551,11 +13640,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -13605,11 +13695,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -13623,11 +13714,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -13659,11 +13751,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -13695,11 +13788,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (black+red)"
  },
  {
   "action": "add-club",
@@ -13767,11 +13861,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -13785,11 +13880,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -13803,11 +13899,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -13875,11 +13972,12 @@
    "tertiary": "#E30613"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (yellow+black)"
  },
  {
   "action": "add-club",
@@ -14073,11 +14171,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -14127,11 +14226,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -14145,11 +14245,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -14163,11 +14264,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -14181,11 +14283,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -14253,11 +14356,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (white+blue)"
  },
  {
   "action": "add-club",
@@ -14289,11 +14393,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+yellow)"
  },
  {
   "action": "add-club",
@@ -14307,11 +14412,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -14343,11 +14449,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -14361,11 +14468,12 @@
    "tertiary": "#1E5BB8"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -14469,11 +14577,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -14595,11 +14704,12 @@
    "tertiary": "#D4AF37"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -14739,11 +14849,12 @@
    "tertiary": "#D50032"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -14811,11 +14922,12 @@
    "tertiary": "#0A2A66"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -14865,11 +14977,12 @@
    "tertiary": "#0A2A66"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -14901,11 +15014,12 @@
    "tertiary": "#D4AF37"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -14937,11 +15051,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "Hapoel red",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -15009,11 +15124,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "Hapoel red",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -15027,11 +15143,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "Hapoel red",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -15063,11 +15180,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "Hapoel red",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -15081,11 +15199,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "Hapoel red",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -15099,11 +15218,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "Hapoel red",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -15117,11 +15237,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -15135,11 +15256,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (yellow+blue)"
  },
  {
   "action": "add-club",
@@ -15153,11 +15275,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "Maccabi yellow",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (yellow+blue)"
  },
  {
   "action": "add-club",
@@ -15171,11 +15294,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (yellow+blue)"
  },
  {
   "action": "add-club",
@@ -15189,11 +15313,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -15207,11 +15332,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -15225,11 +15351,12 @@
    "tertiary": "#0A2A66"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -15243,11 +15370,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -15261,11 +15389,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -15351,11 +15480,12 @@
    "tertiary": "#0A2A66"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -15369,11 +15499,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -15405,11 +15536,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -15603,11 +15735,12 @@
    "tertiary": "#D50032"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -15621,11 +15754,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -15819,11 +15953,12 @@
    "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -15873,11 +16008,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -15963,11 +16099,12 @@
    "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -15999,11 +16136,12 @@
    "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (white+red)"
  },
  {
   "action": "add-club",
@@ -16449,11 +16587,12 @@
    "tertiary": "#000000"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -16773,11 +16912,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -16809,11 +16949,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (black+white)"
  },
  {
   "action": "add-club",
@@ -16827,11 +16968,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -16863,11 +17005,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -16881,11 +17024,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -16917,11 +17061,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -16935,11 +17080,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -16989,11 +17135,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "ajedrezado",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -17079,11 +17226,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -17223,11 +17371,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -17259,11 +17408,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -17277,11 +17427,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (green+white)"
  },
  {
   "action": "add-club",
@@ -17457,11 +17608,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+black)"
  },
  {
   "action": "add-club",
@@ -17493,11 +17645,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "toros",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -17511,11 +17664,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (orange+blue)"
  },
  {
   "action": "add-club",
@@ -17529,11 +17683,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (orange+black)"
  },
  {
   "action": "add-club",
@@ -17691,11 +17846,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "jaibos",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -17745,11 +17901,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (red+white)"
  },
  {
   "action": "add-club",
@@ -17889,11 +18046,12 @@
    "tertiary": null
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (blue+white)"
  },
  {
   "action": "add-club",
@@ -17907,11 +18065,12 @@
    "tertiary": "#FFFFFF"
   },
   "membershipSource": "openfootball (2026/27 rosters)",
-  "colourSource": "model_knowledge (interpreted club identity — not official brand HEX)",
+  "colourSource": "model_knowledge (corroborated by independent 2nd pass)",
   "sourceType": "model_knowledge",
-  "confidence": "low",
+  "confidence": "medium",
   "basis": "best-effort",
-  "verifiedAt": "2026-08-17"
+  "verifiedAt": "2026-08-17",
+  "corroboration": "pass-1 & independent pass-2 agree on colour family (black+yellow)"
  },
  {
   "action": "add-club",

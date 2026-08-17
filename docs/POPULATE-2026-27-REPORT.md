@@ -112,6 +112,34 @@ full provenance in `data/colour-provenance-2026-27.json`.
 > against official sources when access allows. They are flagged `cf: "heuristic"` in
 > the dataset (amber confidence dot) and `confidence: "low"` in the provenance log.
 
+## Update 2026-08-17 (e) — low-confidence colours corroborated by a second source
+
+The owner asked for another source to raise confidence on the 330 low-confidence
+colours. **No external colour source is reachable** from the sandbox — Wikipedia,
+Wikidata, TheSportsDB (curl *and* WebFetch), and every football API return
+`EGRESS_BLOCKED`; npm/PyPI/GitHub carry no worldwide club-colour dataset (teamcolors
+= EPL/MLS only; the FIFA-12 dataset has no colours). So a web citation genuinely
+isn't obtainable here.
+
+The honest alternative used: an **independent second pass** — fresh agents re-derived
+each of the 330 clubs' colours *blind* to the first pass, each giving a factual basis.
+Pass-1 and pass-2 were then reconciled by colour family:
+
+- **158 corroborated** — both independent derivations agree on the colour family →
+  confidence raised low → **medium** (`colourSource: "model_knowledge (corroborated
+  by independent 2nd pass)"`).
+- **1 corrected** — pass-2 was high-confidence and overrode pass-1 (Vaasan PS →
+  black/white stripes).
+- **171 remain low** — the two passes disagree and neither is high-confidence, so the
+  club stays flagged; **both candidate colour sets are recorded** in
+  `data/colour-reconciliation-2026-27.json` for genuine manual verification.
+
+Confidence distribution of the 590 added clubs moved from (high 74 / medium 186 /
+low 330) to **(high 74 / medium 345 / low 171)**. This is corroboration by
+independent estimation, not an external citation — stated plainly so the audit trail
+stays truthful. The 171 still-low clubs should be verified against official sources
+when web access allows.
+
 ## The binding constraint (why colours weren't populated in the first pass)
 
 The build environment's egress proxy **blocks** official club sites, Wikipedia and

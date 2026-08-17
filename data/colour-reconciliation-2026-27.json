@@ -1,0 +1,2502 @@
+{
+ "corroborated": [
+  {
+   "id": 3039,
+   "name": "FC Fredericia",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3041,
+   "name": "FC Roskilde",
+   "colours": "#003399/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3042,
+   "name": "HB Køge",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3044,
+   "name": "Hobro IK",
+   "colours": "#FFDD00/#005BAC",
+   "families": "yellow+blue"
+  },
+  {
+   "id": 3045,
+   "name": "Hvidovre IF",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3055,
+   "name": "JK Tallinna Kalev",
+   "colours": "#007A33/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3062,
+   "name": "FC Suðuroy",
+   "colours": "#005BAC/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3065,
+   "name": "NSÍ Runavík",
+   "colours": "#003399/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3066,
+   "name": "TB Tvøroyri",
+   "colours": "#FFFFFF/#000000",
+   "families": "white+black"
+  },
+  {
+   "id": 3067,
+   "name": "AC Oulu",
+   "colours": "#003399/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3072,
+   "name": "IFK Mariehamn",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3074,
+   "name": "KTP",
+   "colours": "#E30613/#000000",
+   "families": "red+black"
+  },
+  {
+   "id": 3081,
+   "name": "UMF Stjarnan",
+   "colours": "#005BAC/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3084,
+   "name": "FK Liepāja",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3086,
+   "name": "FK RFS",
+   "colours": "#7A263A/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3091,
+   "name": "Banga Gargždai",
+   "colours": "#003399/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3099,
+   "name": "Kauno Žalgiris",
+   "colours": "#007A33/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3103,
+   "name": "IL Hødd",
+   "colours": "#003399/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3108,
+   "name": "Ranheim IL",
+   "colours": "#003399/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3111,
+   "name": "Skeid Fotball",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3119,
+   "name": "FC Rosengård 1917",
+   "colours": "#005BAC/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3124,
+   "name": "Hässleholms IF",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3126,
+   "name": "Husqvarna FF",
+   "colours": "#003399/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3130,
+   "name": "IFK Skövde",
+   "colours": "#005BAC/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3132,
+   "name": "IK Brage",
+   "colours": "#007A33/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3133,
+   "name": "IK Oddevold",
+   "colours": "#003399/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3138,
+   "name": "Ljungskile SK",
+   "colours": "#005BAC/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3140,
+   "name": "Norrby IF",
+   "colours": "#000000/#FFFFFF",
+   "families": "black+white"
+  },
+  {
+   "id": 3146,
+   "name": "Sandvikens IF",
+   "colours": "#005BAC/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3149,
+   "name": "Trelleborgs FF",
+   "colours": "#FFFFFF/#000000",
+   "families": "white+black"
+  },
+  {
+   "id": 3150,
+   "name": "Umeå FC",
+   "colours": "#003399/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3152,
+   "name": "Varbergs BoIS",
+   "colours": "#007A33/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3157,
+   "name": "Favoritner AC",
+   "colours": "#D50000/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3158,
+   "name": "FC Hertha Wels",
+   "colours": "#005CA9/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3169,
+   "name": "SV Donau Wien",
+   "colours": "#005CA9/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3176,
+   "name": "USV St. Anna",
+   "colours": "#D50000/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3187,
+   "name": "Göppinger SV",
+   "colours": "#FFD200/#000000",
+   "families": "yellow+black"
+  },
+  {
+   "id": 3190,
+   "name": "SC Wiedenbrück",
+   "colours": "#009640/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3193,
+   "name": "SpVgg Ansbach",
+   "colours": "#D50000/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3194,
+   "name": "SpVgg Hankofen-Hailing",
+   "colours": "#D50000/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3195,
+   "name": "SV Rödinghausen",
+   "colours": "#009640/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3196,
+   "name": "TSV Aubstadt",
+   "colours": "#D50000/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3198,
+   "name": "TSV Schwaben Augsburg",
+   "colours": "#009640/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3200,
+   "name": "Türkspor Dortmund",
+   "colours": "#E30A17/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3203,
+   "name": "FC Mondercange",
+   "colours": "#D50000/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3205,
+   "name": "Progrès Niedercorn",
+   "colours": "#000000/#FFD200",
+   "families": "black+yellow"
+  },
+  {
+   "id": 3206,
+   "name": "RFCU Luxemburg",
+   "colours": "#0033A0/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3217,
+   "name": "Stade Lausanne-Ouchy",
+   "colours": "#003DA5/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3221,
+   "name": "FC Ordino",
+   "colours": "#1E5BB8/#D4AF37",
+   "families": "blue+yellow"
+  },
+  {
+   "id": 3223,
+   "name": "FC Rànger's",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3224,
+   "name": "FC Santa Coloma",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3226,
+   "name": "Inter Club d'Escaldes",
+   "colours": "#0A2472/#000000",
+   "families": "blue+black"
+  },
+  {
+   "id": 3227,
+   "name": "Penya Encarnada",
+   "colours": "#D0021B/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3238,
+   "name": "Omonia 29is Maiou",
+   "colours": "#009639/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3239,
+   "name": "Omonia Aradippou",
+   "colours": "#009639/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3243,
+   "name": "College 1975 FC",
+   "colours": "#D0021B/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3244,
+   "name": "Europa FC",
+   "colours": "#1E5BB8/#F7C600",
+   "families": "blue+yellow"
+  },
+  {
+   "id": 3245,
+   "name": "Europa Point FC",
+   "colours": "#0A2472/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3251,
+   "name": "Manchester 62 FC",
+   "colours": "#D0021B/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3268,
+   "name": "Arzignano Valchiampo",
+   "colours": "#F7C600/#1E5BB8",
+   "families": "yellow+blue"
+  },
+  {
+   "id": 3269,
+   "name": "ASC Alcione",
+   "colours": "#EE7203/#0A2472",
+   "families": "orange+blue"
+  },
+  {
+   "id": 3272,
+   "name": "AZ Picerno",
+   "colours": "#D0021B/#0A2472",
+   "families": "red+blue"
+  },
+  {
+   "id": 3276,
+   "name": "FC Legnago Salus",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3277,
+   "name": "Giana Erminio",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3278,
+   "name": "Giugliano",
+   "colours": "#F7C600/#0A2472",
+   "families": "yellow+blue"
+  },
+  {
+   "id": 3284,
+   "name": "Team Altamura",
+   "colours": "#D0021B/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3285,
+   "name": "Trento Calcio 1921",
+   "colours": "#F7C600/#0A2472",
+   "families": "yellow+blue"
+  },
+  {
+   "id": 3289,
+   "name": "USD Sestri Levante",
+   "colours": "#D0021B/#0A2472",
+   "families": "red+blue"
+  },
+  {
+   "id": 3290,
+   "name": "Virtus Verona",
+   "colours": "#D0021B/#0A2472",
+   "families": "red+blue"
+  },
+  {
+   "id": 3291,
+   "name": "Balzan FC",
+   "colours": "#D0021B/#000000",
+   "families": "red+black"
+  },
+  {
+   "id": 3297,
+   "name": "Marsaxlokk FC",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3302,
+   "name": "St. Patrick FC",
+   "colours": "#009639/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3310,
+   "name": "FC Arouca",
+   "colours": "#F7C600/#1E5BB8",
+   "families": "yellow+blue"
+  },
+  {
+   "id": 3316,
+   "name": "União Torreense",
+   "colours": "#009639/#000000",
+   "families": "green+black"
+  },
+  {
+   "id": 3318,
+   "name": "Egnatia Rrogozhine",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3319,
+   "name": "FC Dinamo City",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3328,
+   "name": "NK GOŠK Gabela",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3332,
+   "name": "Sloga Doboj",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3338,
+   "name": "FK Krumovgrad",
+   "colours": "#009639/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3339,
+   "name": "Hebar Pazardzhik",
+   "colours": "#008751/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3341,
+   "name": "Septemvri Sofia",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3357,
+   "name": "FK Pardubice",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3360,
+   "name": "MFK Chrudim",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3363,
+   "name": "SFC Opava",
+   "colours": "#0033A0/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3367,
+   "name": "Viktoria Žižkov",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3368,
+   "name": "Vysočina Jihlava",
+   "colours": "#0033A0/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3373,
+   "name": "FC Suhareka",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3376,
+   "name": "KF Ferizaj",
+   "colours": "#0033A0/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3381,
+   "name": "FK Bokelj",
+   "colours": "#0033A0/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3384,
+   "name": "FK Mornar",
+   "colours": "#0033A0/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3385,
+   "name": "FK Otrant",
+   "colours": "#0033A0/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3387,
+   "name": "Jedinstvo Bijelo Polje",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3389,
+   "name": "FC Struga",
+   "colours": "#000000/#E30613",
+   "families": "black+red"
+  },
+  {
+   "id": 3393,
+   "name": "FK Voska Sport",
+   "colours": "#0033A0/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3394,
+   "name": "GFK Tikvesh",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3395,
+   "name": "KF Besa Dobërdoll",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3399,
+   "name": "Sileks Kratovo",
+   "colours": "#F4C400/#000000",
+   "families": "yellow+black"
+  },
+  {
+   "id": 3410,
+   "name": "Unirea Slobozia",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3413,
+   "name": "IMT Beograd",
+   "colours": "#0033A0/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3414,
+   "name": "Jedinstvo Ub",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3415,
+   "name": "Tekstilac Odžaci",
+   "colours": "#0033A0/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3416,
+   "name": "Železničar Pančevo",
+   "colours": "#0033A0/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3420,
+   "name": "KFC Komárno",
+   "colours": "#FFFFFF/#0033A0",
+   "families": "white+blue"
+  },
+  {
+   "id": 3422,
+   "name": "MFK Zemplín Michalovce",
+   "colours": "#0033A0/#F4C400",
+   "families": "blue+yellow"
+  },
+  {
+   "id": 3423,
+   "name": "ND Primorje",
+   "colours": "#009639/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3425,
+   "name": "NK Radomlje",
+   "colours": "#009639/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3426,
+   "name": "BKMA Yerevan",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3432,
+   "name": "Gandzasar Kapan",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3439,
+   "name": "Sumgayıt FK",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3447,
+   "name": "FK Slaviya Mozyr",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3451,
+   "name": "FC Gagra",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3454,
+   "name": "FC Telavi",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3456,
+   "name": "Samgurali Tskhaltubo",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3458,
+   "name": "Hapoel Afula",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3462,
+   "name": "Hapoel Kfar Shalem",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3463,
+   "name": "Hapoel Nir Ramat HaSharon",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3465,
+   "name": "Hapoel Ra'anana",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3466,
+   "name": "Hapoel Ramat Gan",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3467,
+   "name": "Hapoel Umm al-Fahm",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3468,
+   "name": "Ironi Tiberias",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3469,
+   "name": "Maccabi Bnei Raina",
+   "colours": "#F5C518/#0A2A66",
+   "families": "yellow+blue"
+  },
+  {
+   "id": 3470,
+   "name": "Maccabi Herzliya",
+   "colours": "#F5C518/#1E5BB8",
+   "families": "yellow+blue"
+  },
+  {
+   "id": 3471,
+   "name": "Maccabi Kabilio Jaffa",
+   "colours": "#F5C518/#0A2A66",
+   "families": "yellow+blue"
+  },
+  {
+   "id": 3472,
+   "name": "Maccabi Petach-Tikva",
+   "colours": "#0A2A66/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3473,
+   "name": "MS Kafr Qasim",
+   "colours": "#2E8B57/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3474,
+   "name": "FK Kyzylzhar",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3475,
+   "name": "FK Okzhetpes",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3476,
+   "name": "FK Ulytau",
+   "colours": "#2E8B57/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3481,
+   "name": "Dacia Buiucani",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3482,
+   "name": "FC Floreşti",
+   "colours": "#2E8B57/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3484,
+   "name": "Spartanii Sportul",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3495,
+   "name": "Fakel Voronezh",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3496,
+   "name": "FK Dinamo Makhachkala",
+   "colours": "#1E5BB8/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3507,
+   "name": "FC LNZ Cherkasy",
+   "colours": "#00843D/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3510,
+   "name": "Kolos Kovalivka",
+   "colours": "#00843D/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3515,
+   "name": "Rukh Lviv",
+   "colours": "#D50032/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3517,
+   "name": "Bala Town",
+   "colours": "#FFFFFF/#D50032",
+   "families": "white+red"
+  },
+  {
+   "id": 3542,
+   "name": "Amazonas FC AM",
+   "colours": "#0A6E3B/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3560,
+   "name": "Dalian Yingbo",
+   "colours": "#003DA5/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3562,
+   "name": "Qingdao Hainiu",
+   "colours": "#000000/#FFFFFF",
+   "families": "black+white"
+  },
+  {
+   "id": 3563,
+   "name": "Qingdao West Coast",
+   "colours": "#00529B/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3565,
+   "name": "Shenzhen Peng City",
+   "colours": "#E30613/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3566,
+   "name": "Tianjin Jinmen Tiger",
+   "colours": "#003DA5/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3568,
+   "name": "Yunnan Yukun",
+   "colours": "#C8102E/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3569,
+   "name": "Zhejiang Professional",
+   "colours": "#007A33/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3572,
+   "name": "Boyacá Chicó",
+   "colours": "#003DA5/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3577,
+   "name": "Llaneros FC",
+   "colours": "#007A33/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3585,
+   "name": "Santa Ana",
+   "colours": "#C8102E/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3587,
+   "name": "Libertad de Loja",
+   "colours": "#C8102E/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3588,
+   "name": "Manta",
+   "colours": "#009639/#FFFFFF",
+   "families": "green+white"
+  },
+  {
+   "id": 3598,
+   "name": "Cancún FC",
+   "colours": "#E30613/#000000",
+   "families": "red+black"
+  },
+  {
+   "id": 3600,
+   "name": "Club Celaya",
+   "colours": "#6CACE4/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3601,
+   "name": "Correcaminos UAT",
+   "colours": "#F26522/#003DA5",
+   "families": "orange+blue"
+  },
+  {
+   "id": 3602,
+   "name": "Coyotes de Tlaxcala",
+   "colours": "#8A5A2B/#000000",
+   "families": "orange+black"
+  },
+  {
+   "id": 3611,
+   "name": "Tampico Madero",
+   "colours": "#6CACE4/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3614,
+   "name": "Atlético Tembetary",
+   "colours": "#C8102E/#FFFFFF",
+   "families": "red+white"
+  },
+  {
+   "id": 3622,
+   "name": "Sportivo Trinidense",
+   "colours": "#003DA5/#FFFFFF",
+   "families": "blue+white"
+  },
+  {
+   "id": 3623,
+   "name": "Al Ra'ed",
+   "colours": "#000000/#D4AF37",
+   "families": "black+yellow"
+  }
+ ],
+ "corrected": [
+  {
+   "id": 3077,
+   "name": "Vaasan PS",
+   "from": "#005BAC/#FFFFFF",
+   "to": "#000000/#FFFFFF",
+   "basis": "VPS play black/white stripes"
+  }
+ ],
+ "stillLow": [
+  {
+   "id": 3043,
+   "name": "Hillerød GI",
+   "country": "Denmark",
+   "pass1": "#005BAC/#FFFFFF",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "Danish club playing in red/white",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3052,
+   "name": "FC Kuressaare",
+   "country": "Estonia",
+   "pass1": "#005BAC/#FFD700",
+   "pass2": "#009639/#000000",
+   "pass2basis": "green kit recollection, uncertain — guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3053,
+   "name": "Harju JK",
+   "country": "Estonia",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Estonian blue/white regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3056,
+   "name": "JK Tammeka",
+   "country": "Estonia",
+   "pass1": "#007A33/#000000",
+   "pass2": "#008751/#FFFFFF",
+   "pass2basis": "green shirt, Tartu club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3057,
+   "name": "Paide Linnameeskond",
+   "country": "Estonia",
+   "pass1": "#003399/#FFFFFF",
+   "pass2": "#1A1A1A/#FFFFFF",
+   "pass2basis": "black and white stripes club identity",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3058,
+   "name": "Pärnu JK Vaprus",
+   "country": "Estonia",
+   "pass1": "#005BAC/#FFFFFF",
+   "pass2": "#007A33/#FFFFFF",
+   "pass2basis": "Vaprus Pärnu associated with green/white — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3060,
+   "name": "B68 Toftir",
+   "country": "Faroe Islands",
+   "pass1": "#FFD700/#000000",
+   "pass2": "#FFD200/#003DA5",
+   "pass2basis": "yellow/blue guess, common Faroese kit scheme",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3061,
+   "name": "EB/Streymur",
+   "country": "Faroe Islands",
+   "pass1": "#007A33/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "blue/white guess, Faroese club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3064,
+   "name": "KÍ Klaksvík",
+   "country": "Faroe Islands",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "Faroese side plays in blue and white",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3068,
+   "name": "FF Jaro",
+   "country": "Finland",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#FFD200/#000000",
+   "pass2basis": "Jakobstad club colours yellow/black",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3071,
+   "name": "IF Gnistan",
+   "country": "Finland",
+   "pass1": "#F7941E/#000000",
+   "pass2": "#003DA5/#FFD200",
+   "pass2basis": "blue/yellow guess, Helsinki club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3079,
+   "name": "IF Vestri",
+   "country": "Iceland",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#D50032/#1A1A1A",
+   "pass2basis": "red/black guess, Ísafjörður club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3080,
+   "name": "UMF Afturelding",
+   "country": "Iceland",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#FFD100/#111111",
+   "pass2basis": "yellow/black guess, Mosfellsbær",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3082,
+   "name": "BFC Daugavpils",
+   "country": "Latvia",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Latvian blue/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3083,
+   "name": "FK Auda",
+   "country": "Latvia",
+   "pass1": "#007A33/#FFFFFF",
+   "pass2": "#007A3D/#1A1A1A",
+   "pass2basis": "green/black guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3085,
+   "name": "FK Metta",
+   "country": "Latvia",
+   "pass1": "#005BAC/#FFD700",
+   "pass2": "#F26522/#1A1A1A",
+   "pass2basis": "Riga club, orange/black recollection — uncertain guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3087,
+   "name": "FK Tukums 2000",
+   "country": "Latvia",
+   "pass1": "#003399/#FFFFFF",
+   "pass2": "#003DA5/#FFD200",
+   "pass2basis": "unknown — Latvian regional norm guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3088,
+   "name": "FS Jelgava",
+   "country": "Latvia",
+   "pass1": "#005BAC/#FFFFFF",
+   "pass2": "#1E5BB8/#FDD116",
+   "pass2basis": "blue/yellow guess, Latvian club — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3089,
+   "name": "Grobiņas SC",
+   "country": "Latvia",
+   "pass1": "#007A33/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Latvian blue/white regional norm guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3090,
+   "name": "SK Super Nova",
+   "country": "Latvia",
+   "pass1": "#F7941E/#003399",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Latvian blue/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3092,
+   "name": "DFK Dainava",
+   "country": "Lithuania",
+   "pass1": "#005BAC/#FFD700",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "unknown — guess, Alytus club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3093,
+   "name": "FA Šiauliai",
+   "country": "Lithuania",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "green/white recollection — uncertain guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3094,
+   "name": "FC Džiugas",
+   "country": "Lithuania",
+   "pass1": "#005BAC/#FFFFFF",
+   "pass2": "#1E5BB8/#FFD200",
+   "pass2basis": "unknown — Telšiai club colour guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3095,
+   "name": "FC Hegelmann",
+   "country": "Lithuania",
+   "pass1": "#000000/#FFD700",
+   "pass2": "#007A3D/#FFFFFF",
+   "pass2basis": "green/white guess, Kaunas club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3096,
+   "name": "FK Panevėžys",
+   "country": "Lithuania",
+   "pass1": "#E30613/#000000",
+   "pass2": "#1E5BB8/#111111",
+   "pass2basis": "unknown — guess, Lithuanian club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3097,
+   "name": "FK Riteriai",
+   "country": "Lithuania",
+   "pass1": "#003399/#FFFFFF",
+   "pass2": "#1A1A1A/#FFD700",
+   "pass2basis": "'Knights' club, black/gold guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3101,
+   "name": "Egersunds IK",
+   "country": "Norway",
+   "pass1": "#E30613/#000000",
+   "pass2": "#D50032/#FFFFFF",
+   "pass2basis": "red/white guess, Norwegian club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3104,
+   "name": "KFUM Oslo",
+   "country": "Norway",
+   "pass1": "#6CACE4/#E30613",
+   "pass2": "#6CACE4/#0A1A3F",
+   "pass2basis": "light blue and navy YMCA club colours",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3105,
+   "name": "Kongsvinger IL",
+   "country": "Norway",
+   "pass1": "#003399/#FFFFFF",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "KIL play in red and white",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3113,
+   "name": "Ängelholms FF",
+   "country": "Sweden",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#FFD700/#1A1A1A",
+   "pass2basis": "yellow and black club identity",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3114,
+   "name": "Ariana FC",
+   "country": "Sweden",
+   "pass1": "#005BAC/#FFFFFF",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "unknown — Swedish lower-league guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3117,
+   "name": "Eskilsminne IF",
+   "country": "Sweden",
+   "pass1": "#005BAC/#FFFFFF",
+   "pass2": "#003DA5/#D50032",
+   "pass2basis": "unknown — Swedish regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3118,
+   "name": "Falkenbergs FF",
+   "country": "Sweden",
+   "pass1": "#003399/#FFFFFF",
+   "pass2": "#111111/#FFFFFF",
+   "pass2basis": "black and white stripes",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3120,
+   "name": "FC Trollhättan",
+   "country": "Sweden",
+   "pass1": "#E30613/#000000",
+   "pass2": "#FFD200/#1E5BB8",
+   "pass2basis": "unknown — Swedish club colour guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3139,
+   "name": "Lunds BK",
+   "country": "Sweden",
+   "pass1": "#000000/#FFDD00",
+   "pass2": "#1A1A1A/#FFFFFF",
+   "pass2basis": "Lund club black/white guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3143,
+   "name": "Oskarshamns AIK",
+   "country": "Sweden",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#003DA5/#FFD200",
+   "pass2basis": "unknown — Swedish regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3147,
+   "name": "Skövde AIK",
+   "country": "Sweden",
+   "pass1": "#005BAC/#FFFFFF",
+   "pass2": "#E30613/#1A1A1A",
+   "pass2basis": "red/black recollection — uncertain guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3148,
+   "name": "Torslanda IK",
+   "country": "Sweden",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Swedish club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3151,
+   "name": "Utsiktens BK",
+   "country": "Sweden",
+   "pass1": "#005BAC/#000000",
+   "pass2": "#1A1A1A/#FFFFFF",
+   "pass2basis": "Gothenburg club black/white guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3154,
+   "name": "ASKÖ Oedt",
+   "country": "Austria",
+   "pass1": "#009640/#FFFFFF",
+   "pass2": "#D50032/#FFFFFF",
+   "pass2basis": "unknown — Austrian regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3155,
+   "name": "Deutschlandsberger SC",
+   "country": "Austria",
+   "pass1": "#009640/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Styrian regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3160,
+   "name": "FCM Traiskirchen",
+   "country": "Austria",
+   "pass1": "#009640/#FFFFFF",
+   "pass2": "#003DA5/#FFFFFF",
+   "pass2basis": "unknown — Austrian regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3163,
+   "name": "SC Neusiedl/See 1919",
+   "country": "Austria",
+   "pass1": "#005CA9/#FFFFFF",
+   "pass2": "#C8102E/#FFFFFF",
+   "pass2basis": "unknown — regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3164,
+   "name": "SC Retz",
+   "country": "Austria",
+   "pass1": "#D50000/#FFFFFF",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "unknown — Lower Austria green/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3165,
+   "name": "SC Weiz",
+   "country": "Austria",
+   "pass1": "#009640/#FFFFFF",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "unknown — Styrian club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3167,
+   "name": "SK Treibach",
+   "country": "Austria",
+   "pass1": "#D50000/#FFFFFF",
+   "pass2": "#D50032/#1A1A1A",
+   "pass2basis": "unknown — Austrian regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3168,
+   "name": "Sportunion Mauer",
+   "country": "Austria",
+   "pass1": "#003DA5/#FFFFFF",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "unknown — Vienna regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3170,
+   "name": "SV Gloggnitz",
+   "country": "Austria",
+   "pass1": "#009640/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Austrian regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3171,
+   "name": "SV Oberwart",
+   "country": "Austria",
+   "pass1": "#D50000/#FFFFFF",
+   "pass2": "#007A3D/#FFFFFF",
+   "pass2basis": "unknown — Austrian regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3172,
+   "name": "SV Stripfing/Weiden",
+   "country": "Austria",
+   "pass1": "#D50000/#000000",
+   "pass2": "#1E5BB8/#FFD100",
+   "pass2basis": "unknown — regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3173,
+   "name": "SV Wildon",
+   "country": "Austria",
+   "pass1": "#009640/#FFFFFF",
+   "pass2": "#E30613/#1A1A1A",
+   "pass2basis": "unknown — Styrian red/black guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3174,
+   "name": "TWL Elektra",
+   "country": "Austria",
+   "pass1": "#003DA5/#FFD200",
+   "pass2": "#FFD200/#000000",
+   "pass2basis": "unknown — Vienna club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3175,
+   "name": "Union Gurten",
+   "country": "Austria",
+   "pass1": "#009640/#FFFFFF",
+   "pass2": "#003DA5/#FFFFFF",
+   "pass2basis": "unknown — Austrian Union club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3177,
+   "name": "WSC Hertha",
+   "country": "Austria",
+   "pass1": "#000000/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "Hertha name implies blue/white — uncertain guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3179,
+   "name": "DJK Vilzing",
+   "country": "Germany",
+   "pass1": "#D50000/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Bavarian club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3180,
+   "name": "Eintracht Hohkeppel",
+   "country": "Germany",
+   "pass1": "#009640/#FFFFFF",
+   "pass2": "#D50032/#1A1A1A",
+   "pass2basis": "unknown — German regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3183,
+   "name": "FC Gießen",
+   "country": "Germany",
+   "pass1": "#0033A0/#000000",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "blue/white guess, Hessian club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3188,
+   "name": "Greifswalder FC",
+   "country": "Germany",
+   "pass1": "#D50000/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "Greifswald club associated with blue/white — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3191,
+   "name": "SG Barockstadt Fulda-Lehnerz",
+   "country": "Germany",
+   "pass1": "#0033A0/#FFD200",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "unknown — guess, Fulda",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3192,
+   "name": "SGV Freiberg",
+   "country": "Germany",
+   "pass1": "#D50000/#000000",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "unknown — Baden-Württemberg red/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3197,
+   "name": "TSV Buchbach",
+   "country": "Germany",
+   "pass1": "#D50000/#000000",
+   "pass2": "#007A33/#FFFFFF",
+   "pass2basis": "unknown — Bavarian club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3199,
+   "name": "TSV Steinbach Haiger",
+   "country": "Germany",
+   "pass1": "#D50000/#000000",
+   "pass2": "#C8102E/#FFFFFF",
+   "pass2basis": "red/white guess, Hessian club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3204,
+   "name": "FC Rodange 91",
+   "country": "Luxembourg",
+   "pass1": "#0033A0/#FFFFFF",
+   "pass2": "#D50032/#1A1A1A",
+   "pass2basis": "unknown — Luxembourg regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3207,
+   "name": "SC Bettembourg",
+   "country": "Luxembourg",
+   "pass1": "#D50000/#000000",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Luxembourg club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3208,
+   "name": "UNA Strassen",
+   "country": "Luxembourg",
+   "pass1": "#009640/#FFFFFF",
+   "pass2": "#003DA5/#FFFFFF",
+   "pass2basis": "unknown — Luxembourg regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3209,
+   "name": "Union Titus Pétange",
+   "country": "Luxembourg",
+   "pass1": "#D50000/#000000",
+   "pass2": "#009639/#FFD100",
+   "pass2basis": "green/yellow guess, Luxembourg",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3210,
+   "name": "US Hostert",
+   "country": "Luxembourg",
+   "pass1": "#0033A0/#FFFFFF",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "unknown — Luxembourg red/white regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3211,
+   "name": "US Mondorf",
+   "country": "Luxembourg",
+   "pass1": "#D50000/#FFFFFF",
+   "pass2": "#FFD200/#000000",
+   "pass2basis": "unknown — Luxembourg club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3216,
+   "name": "FC Stade Nyonnais",
+   "country": "Switzerland",
+   "pass1": "#D50000/#000000",
+   "pass2": "#D50032/#FFFFFF",
+   "pass2basis": "Nyon red/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3219,
+   "name": "Atlétic Escaldes",
+   "country": "Andorra",
+   "pass1": "#1E5BB8/#FFFFFF",
+   "pass2": "#E30613/#0A1A3F",
+   "pass2basis": "unknown — Andorran red/navy guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3220,
+   "name": "CF Esperança d'Andorra",
+   "country": "Andorra",
+   "pass1": "#009639/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Andorran club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3222,
+   "name": "FC Pas de la Casa",
+   "country": "Andorra",
+   "pass1": "#D0021B/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Andorran guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3225,
+   "name": "FS La Massana",
+   "country": "Andorra",
+   "pass1": "#D0021B/#1E5BB8",
+   "pass2": "#D50032/#FFFFFF",
+   "pass2basis": "unknown — Andorran regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3228,
+   "name": "UE Santa Coloma",
+   "country": "Andorra",
+   "pass1": "#1E5BB8/#D0021B",
+   "pass2": "#FFD200/#000000",
+   "pass2basis": "UE Santa Coloma associated with yellow/black — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3236,
+   "name": "Karmiotissa Polemidion",
+   "country": "Cyprus",
+   "pass1": "#F7C600/#000000",
+   "pass2": "#003DA5/#FFD200",
+   "pass2basis": "blue/yellow guess, Cypriot club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3247,
+   "name": "Glacis United FC",
+   "country": "Gibraltar",
+   "pass1": "#D0021B/#FFFFFF",
+   "pass2": "#E30613/#1A1A1A",
+   "pass2basis": "unknown — Gibraltar red/black guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3249,
+   "name": "Lions Gibraltar",
+   "country": "Gibraltar",
+   "pass1": "#F7C600/#0A2472",
+   "pass2": "#FFD200/#000000",
+   "pass2basis": "unknown — Gibraltar club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3250,
+   "name": "Lynx FC",
+   "country": "Gibraltar",
+   "pass1": "#000000/#F5A800",
+   "pass2": "#1A1A1A/#FFD200",
+   "pass2basis": "unknown — Gibraltar club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3252,
+   "name": "Mons Calpe S.C.",
+   "country": "Gibraltar",
+   "pass1": "#1E5BB8/#FFFFFF",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "unknown — Gibraltar red/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3253,
+   "name": "St. Joseph's FC",
+   "country": "Gibraltar",
+   "pass1": "#009639/#FFFFFF",
+   "pass2": "#E30613/#000000",
+   "pass2basis": "St Joseph's associated with red/black — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3254,
+   "name": "AE Kifisias",
+   "country": "Greece",
+   "pass1": "#F7C600/#1E5BB8",
+   "pass2": "#003DA5/#FFFFFF",
+   "pass2basis": "blue/white guess, Athens suburb club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3266,
+   "name": "Volos NFC",
+   "country": "Greece",
+   "pass1": "#0A2472/#D0021B",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "blue and white",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3270,
+   "name": "ASD Pineto Calcio",
+   "country": "Italy",
+   "pass1": "#F7C600/#0A2472",
+   "pass2": "#003DA5/#FFFFFF",
+   "pass2basis": "unknown — Abruzzo regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3273,
+   "name": "Caldiero Terme",
+   "country": "Italy",
+   "pass1": "#009639/#FFFFFF",
+   "pass2": "#E30613/#0A1A3F",
+   "pass2basis": "unknown — Veneto red/blue guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3274,
+   "name": "Clodiense SSD",
+   "country": "Italy",
+   "pass1": "#6CACE4/#D0021B",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Chioggia club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3286,
+   "name": "US Pergolettese",
+   "country": "Italy",
+   "pass1": "#808080/#0A2472",
+   "pass2": "#7F7F7F/#111111",
+   "pass2basis": "grey/black recollection, Crema — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3287,
+   "name": "US Pianese",
+   "country": "Italy",
+   "pass1": "#FFFFFF/#000000",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "Tuscan white/blue guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3294,
+   "name": "Gżira United",
+   "country": "Malta",
+   "pass1": "#7A263A/#FFFFFF",
+   "pass2": "#F26522/#0A1A3F",
+   "pass2basis": "orange/blue recollection — uncertain guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3298,
+   "name": "Melita FC",
+   "country": "Malta",
+   "pass1": "#1E5BB8/#F7C600",
+   "pass2": "#D50032/#FFFFFF",
+   "pass2basis": "unknown — Maltese regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3299,
+   "name": "Mosta FC",
+   "country": "Malta",
+   "pass1": "#D0021B/#1E5BB8",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "blue/white guess, Malta",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3300,
+   "name": "Naxxar Lions FC",
+   "country": "Malta",
+   "pass1": "#F7C600/#000000",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "Lions red/white guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3305,
+   "name": "CD Mafra",
+   "country": "Portugal",
+   "pass1": "#D0021B/#FFFFFF",
+   "pass2": "#D50032/#1A1A1A",
+   "pass2basis": "red/black guess, Portuguese club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3309,
+   "name": "FC Alverca",
+   "country": "Portugal",
+   "pass1": "#D0021B/#FFFFFF",
+   "pass2": "#C8102E/#1E5BB8",
+   "pass2basis": "red/blue recollection, Portugal — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3315,
+   "name": "UD Oliveirense",
+   "country": "Portugal",
+   "pass1": "#1E5BB8/#FFFFFF",
+   "pass2": "#000000/#FFD200",
+   "pass2basis": "Oliveirense play black and yellow stripes",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3317,
+   "name": "AF Elbasani",
+   "country": "Albania",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#C8102E/#1E5BB8",
+   "pass2basis": "red/blue guess, Elbasan",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3320,
+   "name": "KF Bylis Ballsh",
+   "country": "Albania",
+   "pass1": "#D4001A/#FFFFFF",
+   "pass2": "#003DA5/#FFFFFF",
+   "pass2basis": "unknown — Albanian regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3326,
+   "name": "HŠK Posušje",
+   "country": "Bosnia & Herzegovina",
+   "pass1": "#E30613/#000000",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Croat-Bosnian club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3327,
+   "name": "Igman Konjic",
+   "country": "Bosnia & Herzegovina",
+   "pass1": "#1E5BB8/#FFFFFF",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "Bosnian green/white guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3329,
+   "name": "Radnik Bijeljina",
+   "country": "Bosnia & Herzegovina",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#003DA5/#FFFFFF",
+   "pass2basis": "blue/white guess, Bosnian Serb club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3351,
+   "name": "FC Sellier & Bellot Vlašim",
+   "country": "Czechia",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#1E5BB8/#FFD100",
+   "pass2basis": "blue/yellow guess, Czech club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3355,
+   "name": "FK MAS Táborsko",
+   "country": "Czechia",
+   "pass1": "#0033A0/#FFFFFF",
+   "pass2": "#1E5BB8/#FFD700",
+   "pass2basis": "blue/yellow recollection — uncertain guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3359,
+   "name": "FK Varnsdorf",
+   "country": "Czechia",
+   "pass1": "#0033A0/#FFFFFF",
+   "pass2": "#003DA5/#FFD200",
+   "pass2basis": "blue/yellow guess, Czech club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3362,
+   "name": "MFK Vyškov",
+   "country": "Czechia",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "unknown — Moravian green/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3364,
+   "name": "SK Líšeň",
+   "country": "Czechia",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#007A3D/#FFFFFF",
+   "pass2basis": "unknown — Brno district guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3375,
+   "name": "KF Dukagjini",
+   "country": "Kosovo",
+   "pass1": "#1E5BB8/#FFFFFF",
+   "pass2": "#D50032/#1A1A1A",
+   "pass2basis": "unknown — Kosovo regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3378,
+   "name": "KF Gjilani",
+   "country": "Kosovo",
+   "pass1": "#E30613/#000000",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "Kosovar red/white guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3379,
+   "name": "KF Llapi",
+   "country": "Kosovo",
+   "pass1": "#0033A0/#F4C400",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Podujevë club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3380,
+   "name": "KF Malisheva",
+   "country": "Kosovo",
+   "pass1": "#E30613/#FFFFFF",
+   "pass2": "#003DA5/#FFFFFF",
+   "pass2basis": "unknown — Kosovo regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3383,
+   "name": "FK Jezero",
+   "country": "Montenegro",
+   "pass1": "#009639/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Montenegrin blue/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3388,
+   "name": "OFK Petrovac",
+   "country": "Montenegro",
+   "pass1": "#E30613/#0033A0",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "unknown — Montenegrin red/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3390,
+   "name": "FK AP Brera Strumica",
+   "country": "North Macedonia",
+   "pass1": "#0033A0/#FFFFFF",
+   "pass2": "#003DA5/#FFD200",
+   "pass2basis": "unknown — Macedonian regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3396,
+   "name": "KF Gostivari",
+   "country": "North Macedonia",
+   "pass1": "#0033A0/#FFFFFF",
+   "pass2": "#D50032/#FFFFFF",
+   "pass2basis": "unknown — Macedonian regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3403,
+   "name": "Puszcza Niepołomice",
+   "country": "Poland",
+   "pass1": "#009639/#000000",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "'Puszcza' (forest) green and white identity",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3421,
+   "name": "MFK Skalica",
+   "country": "Slovakia",
+   "pass1": "#000000/#F4C400",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "blue/white guess, Slovakia",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3429,
+   "name": "FC Noah",
+   "country": "Armenia",
+   "pass1": "#1E5BB8/#FFFFFF",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "Armenian red/blue guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3430,
+   "name": "FC West Armenia",
+   "country": "Armenia",
+   "pass1": "#C8102E/#FFFFFF",
+   "pass2": "#E30613/#1E5BB8",
+   "pass2basis": "unknown — Armenian club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3431,
+   "name": "FK Van",
+   "country": "Armenia",
+   "pass1": "#E8730C/#000000",
+   "pass2": "#D50032/#FFD200",
+   "pass2basis": "unknown — Armenian club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3433,
+   "name": "Araz-Naxçıvan PFK",
+   "country": "Azerbaijan",
+   "pass1": "#D50032/#0A2A66",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "unknown — Azerbaijani red/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3437,
+   "name": "Şamaxı FK",
+   "country": "Azerbaijan",
+   "pass1": "#1E5BB8/#FFFFFF",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "unknown — Azerbaijani club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3438,
+   "name": "Səbail FK",
+   "country": "Azerbaijan",
+   "pass1": "#0A2A66/#6CACE4",
+   "pass2": "#003DA5/#FFFFFF",
+   "pass2basis": "unknown — Baku club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3440,
+   "name": "Turan Tovuz",
+   "country": "Azerbaijan",
+   "pass1": "#D50032/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "white/blue recollection — uncertain guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3441,
+   "name": "Zira FK",
+   "country": "Azerbaijan",
+   "pass1": "#1E5BB8/#FFFFFF",
+   "pass2": "#007A33/#FFFFFF",
+   "pass2basis": "Zira associated with green/white — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3442,
+   "name": "Arsenal Dzerzhinsk",
+   "country": "Belarus",
+   "pass1": "#D50032/#FFFFFF",
+   "pass2": "#D50032/#003DA5",
+   "pass2basis": "Arsenal name — red/blue guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3444,
+   "name": "FK Isloch Minsk",
+   "country": "Belarus",
+   "pass1": "#1E5BB8/#F5A623",
+   "pass2": "#FFD100/#1E5BB8",
+   "pass2basis": "yellow/blue guess, Belarus",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3445,
+   "name": "FK Maxline Vitebsk",
+   "country": "Belarus",
+   "pass1": "#F5A623/#1E5BB8",
+   "pass2": "#FFD700/#1A1A1A",
+   "pass2basis": "Vitebsk yellow/black guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3446,
+   "name": "FK Molodechno",
+   "country": "Belarus",
+   "pass1": "#D50032/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Belarusian club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3448,
+   "name": "FK Slutsk",
+   "country": "Belarus",
+   "pass1": "#2E8B57/#FFFFFF",
+   "pass2": "#C8102E/#FFFFFF",
+   "pass2basis": "unknown — Belarus guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3449,
+   "name": "FK Smorgon",
+   "country": "Belarus",
+   "pass1": "#D50032/#000000",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "unknown — Belarusian red/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3452,
+   "name": "FC Gareji Sagarejo",
+   "country": "Georgia",
+   "pass1": "#1E5BB8/#F5A623",
+   "pass2": "#D50032/#FFFFFF",
+   "pass2basis": "unknown — Georgian regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3453,
+   "name": "FC Iberia 1999",
+   "country": "Georgia",
+   "pass1": "#7A263A/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Georgian guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3455,
+   "name": "Kolkheti Poti",
+   "country": "Georgia",
+   "pass1": "#2E8B57/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Poti club blue/white guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3460,
+   "name": "Hapoel Hadera",
+   "country": "Israel",
+   "pass1": "#D50032/#000000",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "Hapoel movement clubs play in red",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3464,
+   "name": "Hapoel Petach-Tikva",
+   "country": "Israel",
+   "pass1": "#D50032/#0A2A66",
+   "pass2": "#C8102E/#FFFFFF",
+   "pass2basis": "red/white, Hapoel-network norm",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3477,
+   "name": "FK Yelimay",
+   "country": "Kazakhstan",
+   "pass1": "#D50032/#000000",
+   "pass2": "#009639/#FFD700",
+   "pass2basis": "Semey club green/gold guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3478,
+   "name": "FK Zhenis",
+   "country": "Kazakhstan",
+   "pass1": "#0A2A66/#F5C518",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Astana-based club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3479,
+   "name": "Tobyl Kostanay",
+   "country": "Kazakhstan",
+   "pass1": "#1E5BB8/#F5C518",
+   "pass2": "#FFD200/#007A3D",
+   "pass2basis": "yellow and green club colours",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3480,
+   "name": "CS Petrocub",
+   "country": "Moldova",
+   "pass1": "#1E5BB8/#D50032",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "green/white guess, Hîncești",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3483,
+   "name": "FC Milsami",
+   "country": "Moldova",
+   "pass1": "#2E8B57/#FFFFFF",
+   "pass2": "#D50032/#1A1A1A",
+   "pass2basis": "red/black guess, Orhei club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3492,
+   "name": "Akron Tolyatti",
+   "country": "Russia",
+   "pass1": "#1E5BB8/#F5C518",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "green identity recollection — uncertain guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3497,
+   "name": "FK Nizhny Novgorod",
+   "country": "Russia",
+   "pass1": "#0A2A66/#6CACE4",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "blue and white",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3508,
+   "name": "FK Obolon",
+   "country": "Ukraine",
+   "pass1": "#1E5BB8/#F5C518",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "Obolon Kyiv play blue and white",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3509,
+   "name": "Inhulets Petrove",
+   "country": "Ukraine",
+   "pass1": "#00843D/#F5C518",
+   "pass2": "#007A3D/#FFFFFF",
+   "pass2basis": "green/white guess, agrarian club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3511,
+   "name": "Kryvbas Kryvyi Rih",
+   "country": "Ukraine",
+   "pass1": "#D50032/#000000",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "Kryvbas red and white historic colours",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3512,
+   "name": "Livyi Bereh",
+   "country": "Ukraine",
+   "pass1": "#0A2A66/#FFFFFF",
+   "pass2": "#E30613/#000000",
+   "pass2basis": "unknown — Kyiv club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3513,
+   "name": "NK Veres",
+   "country": "Ukraine",
+   "pass1": "#00843D/#000000",
+   "pass2": "#D50032/#1A1A1A",
+   "pass2basis": "red/black guess, Rivne club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3514,
+   "name": "Polissya Zhytomyr",
+   "country": "Ukraine",
+   "pass1": "#1E5BB8/#F5C518",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "green/white recollection, Zhytomyr",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3519,
+   "name": "Briton Ferry Llansawel AFC",
+   "country": "Wales",
+   "pass1": "#00843D/#FFFFFF",
+   "pass2": "#003DA5/#FFFFFF",
+   "pass2basis": "unknown — Welsh regional guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3521,
+   "name": "Cardiff Metropolitan",
+   "country": "Wales",
+   "pass1": "#00843D/#000000",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "green/white recollection, university club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3523,
+   "name": "Flint Town United",
+   "country": "Wales",
+   "pass1": "#1E5BB8/#FFFFFF",
+   "pass2": "#1A1A1A/#FFFFFF",
+   "pass2basis": "'The Silkmen' black/white guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3524,
+   "name": "Haverfordwest County",
+   "country": "Wales",
+   "pass1": "#0A2A66/#000000",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "The Bluebirds play in blue",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3526,
+   "name": "Penybont FC",
+   "country": "Wales",
+   "pass1": "#1E5BB8/#F5C518",
+   "pass2": "#003DA5/#FFFFFF",
+   "pass2basis": "blue/white guess, Bridgend club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3550,
+   "name": "CR Brasil AL",
+   "country": "Brazil",
+   "pass1": "#C8102E/#FFFFFF",
+   "pass2": "#E30613/#1A1A1A",
+   "pass2basis": "CRB Alagoas red, white and black identity",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3553,
+   "name": "Grêmio Novorizontino SP",
+   "country": "Brazil",
+   "pass1": "#F26522/#000000",
+   "pass2": "#000000/#FFFFFF",
+   "pass2basis": "Novorizontino colours black, white and red",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3558,
+   "name": "Volta Redonda RJ",
+   "country": "Brazil",
+   "pass1": "#F26522/#000000",
+   "pass2": "#1A1A1A/#FFD200",
+   "pass2basis": "Voltaço black, yellow and white",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3561,
+   "name": "Meizhou Hakka",
+   "country": "China",
+   "pass1": "#FFC72C/#003DA5",
+   "pass2": "#FFD700/#1E5BB8",
+   "pass2basis": "yellow/blue recollection — uncertain guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3567,
+   "name": "Wuhan Three Towns",
+   "country": "China",
+   "pass1": "#C8102E/#D4AF37",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Wuhan club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3574,
+   "name": "Deportivo Pasto",
+   "country": "Colombia",
+   "pass1": "#7A263A/#F26522",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "El Volcánico associated with red/white — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3580,
+   "name": "AD Guanacasteca",
+   "country": "Costa Rica",
+   "pass1": "#F26522/#000000",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Costa Rican guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3581,
+   "name": "AD San Carlos",
+   "country": "Costa Rica",
+   "pass1": "#003DA5/#FFFFFF",
+   "pass2": "#FFD700/#1E5BB8",
+   "pass2basis": "'Toros del Norte' yellow/blue guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3583,
+   "name": "Municipal Liberia",
+   "country": "Costa Rica",
+   "pass1": "#FFD200/#E30613",
+   "pass2": "#FFD200/#000000",
+   "pass2basis": "unknown — Costa Rican club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3584,
+   "name": "Municipal Pérez Zeledón",
+   "country": "Costa Rica",
+   "pass1": "#003DA5/#FFFFFF",
+   "pass2": "#003DA5/#FFD200",
+   "pass2basis": "blue/yellow guess, Costa Rican club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3586,
+   "name": "Santos de Guápiles",
+   "country": "Costa Rica",
+   "pass1": "#009639/#FFFFFF",
+   "pass2": "#1A1A1A/#FFFFFF",
+   "pass2basis": "Santos black/white guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3589,
+   "name": "Mushuc Runa",
+   "country": "Ecuador",
+   "pass1": "#003DA5/#E30613",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "blue/white guess, indigenous Ecuadorian club",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3590,
+   "name": "Orense SC",
+   "country": "Ecuador",
+   "pass1": "#003DA5/#FFD200",
+   "pass2": "#009639/#FFFFFF",
+   "pass2basis": "Machala green recollection — uncertain guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3593,
+   "name": "Alebrijes de Oaxaca",
+   "country": "Mexico",
+   "pass1": "#007A33/#E30613",
+   "pass2": "#E30613/#000000",
+   "pass2basis": "Alebrijes associated with red/black — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3595,
+   "name": "Atlético La Paz",
+   "country": "Mexico",
+   "pass1": "#1C1C1C/#C0C0C0",
+   "pass2": "#D50032/#1A1A1A",
+   "pass2basis": "unknown — Mexican expansion club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3609,
+   "name": "Mineros de Zacatecas",
+   "country": "Mexico",
+   "pass1": "#E30613/#C0C0C0",
+   "pass2": "#C8102E/#111111",
+   "pass2basis": "red/black guess, Mineros",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3613,
+   "name": "Tepatitlán",
+   "country": "Mexico",
+   "pass1": "#007A33/#FFFFFF",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Mexican club guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3616,
+   "name": "Deportivo Recoleta",
+   "country": "Paraguay",
+   "pass1": "#C8102E/#000000",
+   "pass2": "#1E5BB8/#FFFFFF",
+   "pass2basis": "unknown — Paraguayan guess",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3617,
+   "name": "General Caballero DJLM",
+   "country": "Paraguay",
+   "pass1": "#003DA5/#FFFFFF",
+   "pass2": "#E30613/#FFFFFF",
+   "pass2basis": "Paraguayan red/white guess — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  },
+  {
+   "id": 3620,
+   "name": "Sportivo Ameliano",
+   "country": "Paraguay",
+   "pass1": "#C8102E/#FFFFFF",
+   "pass2": "#000000/#FFFFFF",
+   "pass2basis": "Ameliano associated with black/white — uncertain",
+   "reason": "families disagree, neither high-confidence"
+  }
+ ]
+}
