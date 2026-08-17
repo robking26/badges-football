@@ -45,7 +45,7 @@ module.exports = (req, res) => {
       if (p1) { req.query.slug = p1; return routes.badgeSlug(req, res); }
       return routes.badge(req, res);
     case 'club':
-      req.query.slug = p1 || '';
+      if (p1) req.query.slug = p1;
       return routes.clubSlug(req, res);
     case 'teams':
       if (p1 === 'resolve') return routes.teamsResolve(req, res);

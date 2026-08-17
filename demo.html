@@ -279,14 +279,14 @@
   }
 
   function badgeURL(slug, size){
-    var p = '/v1/badge/'+slug+'.svg?key='+encodeURIComponent(state.key)+'&size='+(size||state.size);
+    var p = '/v1/badge?slug='+encodeURIComponent(slug)+'&key='+encodeURIComponent(state.key)+'&size='+(size||state.size);
     return state.base + p;
   }
   // build an <img> that logs its request
   function badge(slug, size){
     size = size || state.size;
     var url = badgeURL(slug, size);
-    log('GET', '/v1/badge/'+slug+'.svg?size='+size);
+    log('GET', '/v1/badge?slug='+slug+'&size='+size);
     return '<img class="badge" width="'+size+'" height="'+size+'" alt="'+nm(slug)+'" loading="lazy" src="'+url+'" onerror="this.classList.add(\'miss\')">';
   }
   function placeholder(size){ size=size||state.size; return '<div class="ph" style="width:'+size+'px;height:'+size+'px;"></div>'; }
