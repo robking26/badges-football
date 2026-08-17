@@ -143,6 +143,7 @@
         <h2 style="margin:0;">Usage</h2>
         <span id="usage-summary" class="muted" style="font-size:13px;"></span>
         <span class="spacer" style="flex:1;"></span>
+        <button class="btn ghost sm" id="usage-export">Export CSV</button>
         <label for="usage-days" style="margin:0;">Window</label>
         <select id="usage-days" style="width:auto;padding:6px 8px;font-size:13px;">
           <option value="7" selected>Last 7 days</option>
@@ -208,6 +209,7 @@
   $('#admin-signout').addEventListener('click', signout);
   $('#admin-refresh').addEventListener('click', refreshAll);
   $('#usage-days').addEventListener('change', loadUsage);
+  $('#usage-export').addEventListener('click', exportUsageCSV);
 
   /* ---- store banner ---- */
   function banner(storeEnabled){
@@ -282,11 +284,32 @@
         var note=$('#usage-note');
         if(j.backend!=='upstash'){ note.classList.remove('hidden'); note.innerHTML='Metering is in-memory — usage reflects only the current instance with no history. Configure Upstash for accurate analytics.'; }
         else { note.classList.add('hidden'); }
+        LAST_USAGE = j;
         renderUsage(j.accounts);
       })
       .catch(function(){});
   }
   var USAGE_DAYS = 7;
+  var LAST_USAGE = null;
+
+  function csvCell(v){ v = String(v==null?'':v); return /[",\n]/.test(v) ? ('"'+v.replace(/"/g,'""')+'"') : v; }
+  function exportUsageCSV(){
+    if(!LAST_USAGE || !LAST_USAGE.accounts || !LAST_USAGE.accounts.length){ toast('Nothing to export'); return; }
+    var dates = (LAST_USAGE.accounts[0].series||[]).map(function(s){ return s.date; });
+    var header = ['email','label','plan','active','daily_limit','today','remaining_today','total_'+LAST_USAGE.days+'d','avg_per_day'].concat(dates);
+    var lines = [header.map(csvCell).join(',')];
+    LAST_USAGE.accounts.forEach(function(a){
+      var row = [a.email, a.label, a.plan, a.active, (a.daily_limit>0?a.daily_limit:''), a.today,
+        (a.remaining_today<0?'':a.remaining_today), a.total, a.avg]
+        .concat((a.series||[]).map(function(s){ return s.used; }));
+      lines.push(row.map(csvCell).join(','));
+    });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([lines.join('\n')], {type:'text/csv'}));
+    a.download = 'badges-usage-'+LAST_USAGE.days+'d.csv';
+    document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 100);
+  }
+
   function renderUsage(list){
     var tb=$('#usage-rows');
     if(!list.length){ tb.innerHTML='<tr><td colspan="8" class="muted">No accounts.</td></tr>'; return; }

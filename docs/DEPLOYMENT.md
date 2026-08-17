@@ -141,6 +141,14 @@ Instead of the CLI, you can create and manage client accounts from a web UI at
    per-provider breakdown (requests over the window + teams linked). Accurate
    history needs Upstash; on the in-memory fallback it reflects only the current
    instance.
+5. **Export CSV** — the Usage panel's *Export CSV* button downloads the current
+   window as a spreadsheet (per client: plan, quota, today, remaining, period
+   total, avg/day, and one column per day) for billing or reporting.
+6. **Quota alerts** — when Resend is configured (section 2) and a client's plan
+   has a finite daily quota, Badges emails **ALERT_TO_EMAIL** (or
+   `LEAD_TO_EMAIL`) the first time they cross `FBA_ALERT_PERCENT` (default 80%)
+   and again at 100% of their daily limit — once each per day. Needs Upstash for
+   the dedupe guard and accurate counts.
 
 Live create/edit/delete **requires the Upstash store** (section 1) so accounts
 persist and take effect immediately. Without Upstash, the admin UI still works
