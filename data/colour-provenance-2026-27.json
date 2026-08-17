@@ -7222,5 +7222,27 @@
   "matchTier": "exact-slug",
   "verifiedAt": "2026-08-17",
   "confidence": "high"
+ },
+ {
+  "action": "merge-duplicate",
+  "id": 1081,
+  "team": "AFC Wimbledon",
+  "removedDuplicateId": 2766,
+  "league": "League One",
+  "country": "England",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high",
+  "note": "kept correct League One placement + club navy/gold from #2766"
+ },
+ {
+  "action": "merge-duplicate",
+  "id": 1829,
+  "team": "Real Sociedad B",
+  "removedDuplicateId": 2903,
+  "league": "Segunda División",
+  "country": "Spain",
+  "verifiedAt": "2026-08-17",
+  "confidence": "high",
+  "note": "kept correct Segunda División from #2903 + correct blue/white from #1829 (dropped #2903 erroneous green)"
  }
 ]

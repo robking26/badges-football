@@ -49,6 +49,24 @@ Monza → Serie A, Ireland → Republic of Ireland). 0 ids changed, 0 colours ch
 0 integrity errors. Details: `data/corrections-applied-2026-27.json` (182) and
 `data/corrections-skipped-2026-27.json` (4).
 
+## Update 2026-08-17 (b) — flagged duplicates merged
+
+The 2 flagged duplicate pairs were merged. In each pair the base-slug record was
+kept (so the public `badges_id` survives) and folded together with the correct
+league and colours; the twin was removed:
+
+- **AFC Wimbledon** — kept #1081 as `afc-wimbledon` → England / League One, navy
+  `#002F87` / gold `#FBBB1E`; removed #2766.
+- **Real Sociedad B** — kept #1829 as `real-sociedad-b` → Spain / Segunda División,
+  blue `#0000FF` / white `#FFFFFF` (dropped #2903's erroneous green); removed #2903.
+
+Dataset **3,035 → 3,033**. Both suffixed collision slugs (`…-2`) are gone; the
+canonical slugs now resolve to the correct records. 0 other records touched,
+integrity clean. Details: `data/duplicates-merged-2026-27.json`;
+`data/duplicates-blocked-2026-27.json` is now empty. The remaining pre-existing
+duplicate pairs (San Marino, Canadian Premier League clubs, CD Universidad
+Católica) were **out of scope** for this merge and remain documented below.
+
 ## The binding constraint (why colours weren't populated)
 
 The build environment's egress proxy **blocks** official club sites, Wikipedia and

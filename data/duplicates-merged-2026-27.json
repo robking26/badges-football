@@ -1,0 +1,52 @@
+[
+ {
+  "keptId": 1081,
+  "keptName": "AFC Wimbledon",
+  "removedId": 2766,
+  "result": {
+   "c": "England",
+   "lg": "League One",
+   "p": "#002F87",
+   "s2": "#FBBB1E"
+  },
+  "before": {
+   "keep": {
+    "c": "Unclassified",
+    "lg": "Other / Non-League",
+    "p": "#0000FF",
+    "s2": "#FFFF00"
+   },
+   "drop": {
+    "i": 2766,
+    "c": "England",
+    "lg": "League One"
+   }
+  },
+  "note": "kept correct League One placement + club navy/gold from #2766"
+ },
+ {
+  "keptId": 1829,
+  "keptName": "Real Sociedad B",
+  "removedId": 2903,
+  "result": {
+   "c": "Spain",
+   "lg": "Segunda División",
+   "p": "#0000FF",
+   "s2": "#FFFFFF"
+  },
+  "before": {
+   "keep": {
+    "c": "Spain",
+    "lg": "Other / Non-League",
+    "p": "#0000FF",
+    "s2": "#FFFFFF"
+   },
+   "drop": {
+    "i": 2903,
+    "c": "Spain",
+    "lg": "Segunda División"
+   }
+  },
+  "note": "kept correct Segunda División from #2903 + correct blue/white from #1829 (dropped #2903 erroneous green)"
+ }
+]
