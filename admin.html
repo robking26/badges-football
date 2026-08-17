@@ -154,9 +154,9 @@
       <div style="overflow-x:auto;">
         <table>
           <thead><tr>
-            <th>Client</th><th>Plan</th><th>Today</th><th class="hide-sm">Remaining</th><th>Total</th><th class="hide-sm">Avg/day</th><th>Trend</th>
+            <th>Client</th><th>Plan</th><th>Today</th><th class="hide-sm">Remaining</th><th>Total</th><th class="hide-sm">Avg/day</th><th>Trend</th><th>By provider</th>
           </tr></thead>
-          <tbody id="usage-rows"><tr><td colspan="7" class="muted">Loading…</td></tr></tbody>
+          <tbody id="usage-rows"><tr><td colspan="8" class="muted">Loading…</td></tr></tbody>
         </table>
       </div>
     </div>
@@ -273,6 +273,7 @@
 
   function loadUsage(){
     var days = $('#usage-days').value || '7';
+    USAGE_DAYS = parseInt(days, 10) || 7;
     fetch('/v1/admin/usage?days='+days, { headers:{ 'Authorization':'Bearer '+TOKEN } })
       .then(function(r){ if(r.status===401){ signout(); throw new Error('exp'); } return r.json(); })
       .then(function(j){
@@ -285,9 +286,10 @@
       })
       .catch(function(){});
   }
+  var USAGE_DAYS = 7;
   function renderUsage(list){
     var tb=$('#usage-rows');
-    if(!list.length){ tb.innerHTML='<tr><td colspan="7" class="muted">No accounts.</td></tr>'; return; }
+    if(!list.length){ tb.innerHTML='<tr><td colspan="8" class="muted">No accounts.</td></tr>'; return; }
     tb.innerHTML='';
     list.forEach(function(a){
       var limit = a.daily_limit>0 ? num(a.daily_limit) : '∞';
@@ -300,10 +302,36 @@
         '<td class="hide-sm">'+rem+'</td>'+
         '<td>'+num(a.total)+'</td>'+
         '<td class="hide-sm">'+num(a.avg)+'</td>'+
-        '<td>'+sparkline(a.series)+'</td>';
+        '<td>'+sparkline(a.series)+'</td>'+
+        '<td><button class="btn ghost sm" data-usage-owner="'+encodeURIComponent(a.owner||a.email)+'" data-open="0">Providers</button></td>';
       tb.appendChild(tr);
     });
   }
+  // expand a client's per-provider breakdown on demand
+  document.addEventListener('click', function(e){
+    var b=e.target.closest('[data-usage-owner]'); if(!b) return;
+    var owner=decodeURIComponent(b.getAttribute('data-usage-owner'));
+    var tr=b.closest('tr');
+    var next=tr.nextElementSibling;
+    if(next && next.classList.contains('usage-detail')){ next.remove(); b.textContent='Providers'; return; }
+    b.textContent='Loading…';
+    fetch('/v1/admin/usage?days='+USAGE_DAYS+'&owner='+encodeURIComponent(owner), { headers:{ 'Authorization':'Bearer '+TOKEN } })
+      .then(function(r){ if(r.status===401){ signout(); throw new Error('exp'); } return r.json(); })
+      .then(function(j){
+        b.textContent='Hide';
+        var det=document.createElement('tr'); det.className='usage-detail';
+        var inner;
+        if(!j.providers || !j.providers.length){ inner='<span class="muted">No linked or used providers.</span>'; }
+        else {
+          inner='<table style="width:auto;min-width:320px;margin:2px 0;"><thead><tr><th>Provider</th><th>Requests ('+USAGE_DAYS+'d)</th><th>Teams linked</th></tr></thead><tbody>'+
+            j.providers.map(function(p){ return '<tr><td class="mono">'+p.provider+'</td><td>'+num(p.requests)+'</td><td>'+num(p.teams_linked)+'</td></tr>'; }).join('')+
+            '</tbody></table>';
+        }
+        det.innerHTML='<td colspan="8" style="background:var(--surface);">'+inner+'</td>';
+        tr.parentNode.insertBefore(det, tr.nextSibling);
+      })
+      .catch(function(){ b.textContent='Providers'; });
+  });
 
   /* ---- create ---- */
   $('#create-form').addEventListener('submit', function(e){

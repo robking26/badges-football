@@ -137,8 +137,10 @@ Instead of the CLI, you can create and manage client accounts from a web UI at
    password, copy their key, or delete the account.
 4. **Usage** — the admin's Usage panel shows each client's requests today vs
    their quota, remaining quota, period total, average/day and a 7/14/30-day
-   trend sparkline (busiest first). Accurate history needs Upstash; on the
-   in-memory fallback it reflects only the current instance.
+   trend sparkline (busiest first). Click **Providers** on a row for a
+   per-provider breakdown (requests over the window + teams linked). Accurate
+   history needs Upstash; on the in-memory fallback it reflects only the current
+   instance.
 
 Live create/edit/delete **requires the Upstash store** (section 1) so accounts
 persist and take effect immediately. Without Upstash, the admin UI still works

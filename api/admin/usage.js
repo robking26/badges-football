@@ -5,6 +5,7 @@
 const admin = require('../../lib/admin');
 const accounts = require('../../lib/accounts');
 const ratelimit = require('../../lib/ratelimit');
+const providersLib = require('../../lib/providers');
 const { PLANS } = require('../../lib/keys');
 
 module.exports = async (req, res) => {
@@ -19,6 +20,23 @@ module.exports = async (req, res) => {
   if (!days || days < 1) days = 7;
   if (days > 30) days = 30;
 
+  // On-demand per-provider breakdown for one account.
+  const ownerQ = req.query && req.query.owner ? String(req.query.owner) : '';
+  if (ownerQ) {
+    const [byProvider, linked] = await Promise.all([
+      ratelimit.providerBreakdown(ownerQ, days),
+      providersLib.listOwnerProviders(ownerQ)
+    ]);
+    const teamsByProvider = {};
+    linked.forEach(l => { teamsByProvider[l.provider] = l.teams; });
+    const seen = {};
+    const rows = byProvider.map(p => { seen[p.provider] = 1; return { provider: p.provider, requests: p.requests, teams_linked: teamsByProvider[p.provider] || 0 }; });
+    // include linked providers that had no requests in the window
+    linked.forEach(l => { if (!seen[l.provider]) rows.push({ provider: l.provider, requests: 0, teams_linked: l.teams }); });
+    res.status(200).json({ owner: ownerQ, days: days, backend: ratelimit.backendName(), providers: rows });
+    return;
+  }
+
   const list = await accounts.listAsync();
   const owners = list.map(a => a.owner || a.email);
   const series = await ratelimit.usageSeriesMany(owners, days);
@@ -30,6 +48,7 @@ module.exports = async (req, res) => {
     const dailyLimit = PLANS[plan].daily; // plan default (0 = unlimited)
     return {
       email: a.email,
+      owner: owner,
       label: a.label,
       plan: a.plan,
       active: a.active,

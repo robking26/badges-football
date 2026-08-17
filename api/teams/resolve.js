@@ -11,6 +11,7 @@
    provider IDs are reported so callers can flag gaps in their coverage. */
 const { baseUrl, authorize, cors } = require('../../lib/badges');
 const { resolveOneAsync, resolveProviderAny, ownerHasProvider, hasProvider, teamRecord } = require('../../lib/providers');
+const ratelimit = require('../../lib/ratelimit');
 
 module.exports = async (req, res) => {
   cors(res);
@@ -37,6 +38,7 @@ module.exports = async (req, res) => {
       if (club) resolved.push(Object.assign({ query: { provider: provider, team_id: id } }, teamRecord(club, base)));
       else unmatched.push(id);
     }
+    if (resolved.length) await ratelimit.bumpProvider(owner, provider.toLowerCase());
     res.setHeader('Cache-Control', 'no-store');
     res.status(200).json({ provider: provider, requested: ids.length, matched: resolved.length, unmatched: unmatched, results: resolved });
     return;
@@ -45,6 +47,7 @@ module.exports = async (req, res) => {
   // ---- single ----
   const r = await resolveOneAsync(q, owner);
   if (r.error) { res.status(r.error === 'not_found' ? 404 : 400).json({ error: r.error, message: r.message }); return; }
+  if (q.provider) await ratelimit.bumpProvider(owner, String(q.provider).toLowerCase());
   res.setHeader('Cache-Control', 'no-store');
   res.status(200).json(Object.assign({ matched: r.matched }, teamRecord(r.club, base)));
 };

@@ -545,11 +545,17 @@ button{ font-family:inherit; touch-action:manipulation; }
     <form id="connect-form">
       <label for="conn-provider">Provider name</label>
       <input id="conn-provider" type="text" placeholder="opta, sportradar, or your own (e.g. inhouse)" required>
-      <label for="conn-csv">Team list (CSV)</label>
+      <div style="display:flex;align-items:baseline;gap:10px;">
+        <label for="conn-csv" style="flex:1;">Team list (CSV)</label>
+        <a href="#" id="conn-template" class="conn-hint" style="font-weight:600;color:var(--md-primary,#0F6B41);">Download template</a>
+      </div>
       <textarea id="conn-csv" placeholder="id,name,country,league&#10;123,Blackburn Rovers,England,Championship&#10;456,Arsenal FC,England,Premier League"></textarea>
       <p class="conn-hint">Header row required. Recognised columns: <code>id</code>, <code>name</code>, and optional <code>country</code>, <code>league</code> (these help matching).</p>
       <p id="conn-error" class="login-error"></p>
-      <button type="submit" class="primary" id="conn-submit" style="margin-top:14px;">Link provider</button>
+      <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+        <button type="button" class="primary" id="conn-preview" style="flex:1;background:transparent;color:var(--md-primary,#0F6B41);border:1px solid var(--md-primary,#0F6B41);">Preview matches</button>
+        <button type="submit" class="primary" id="conn-submit" style="flex:1;" disabled>Save mapping</button>
+      </div>
     </form>
     <div id="conn-report" class="conn-report"></div>
     <div id="conn-list" class="conn-list"></div>
@@ -1222,33 +1228,59 @@ window.DATA = [{"i":0,"s":"1.FC Saarbrücken","l":"1.Fußball-Club Saarbrücken 
       .catch(function(){});
   }
   function openConnect(){
-    if(connGate){ connReport.classList.remove('show'); connReport.innerHTML=''; connErr.classList.remove('show'); connGate.classList.remove('hidden'); document.body.style.overflow='hidden'; loadConnList(); setTimeout(function(){ connProv.focus(); }, 60); }
+    if(connGate){ connReport.classList.remove('show'); connReport.innerHTML=''; connErr.classList.remove('show'); var s=document.getElementById('conn-submit'); if(s) s.disabled=true; connGate.classList.remove('hidden'); document.body.style.overflow='hidden'; loadConnList(); setTimeout(function(){ connProv.focus(); }, 60); }
   }
   function closeConnect(e){ if(e) e.preventDefault(); connGate.classList.add('hidden'); document.body.style.overflow=''; }
   if(connectBtn) connectBtn.addEventListener('click', openConnect);
   if(connClose) connClose.addEventListener('click', closeConnect);
   if(connGate) connGate.addEventListener('click', function(e){ if(e.target===connGate) closeConnect(); });
 
-  if(connForm) connForm.addEventListener('submit', function(e){
-    e.preventDefault();
-    connErr.classList.remove('show'); connReport.classList.remove('show');
+  var connPreview  = document.getElementById('conn-preview');
+  var connTemplate = document.getElementById('conn-template');
+
+  function esc(s){ return String(s).replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function renderReport(j, saved){
+    var head = saved ? ('Saved — linked ' + j.matched + ' of ' + j.requested + ' teams for “' + esc(j.provider) + '”.')
+                     : ('Preview: ' + j.matched + ' of ' + j.requested + ' teams will link for “' + esc(j.provider) + '”.');
+    var html = '<div class="big">' + head + '</div>';
+    if(j.unmatched_count || j.ambiguous_count){
+      html += '<p class="conn-hint">' + j.unmatched_count + ' unmatched' + (j.ambiguous_count ? (', ' + j.ambiguous_count + ' ambiguous') : '') + ' — add country/league columns to improve matching.</p>';
+      var samples = [];
+      (j.unmatched||[]).slice(0,6).forEach(function(u){ samples.push('unmatched: “' + esc(u.name) + '” [' + esc(u.id) + ']'); });
+      (j.ambiguous||[]).slice(0,4).forEach(function(a){ samples.push('ambiguous: “' + esc(a.name) + '” → ' + esc(a.options.join(', '))); });
+      if(samples.length) html += '<p class="conn-hint" style="margin-top:6px;">' + samples.join('<br>') + '</p>';
+    }
+    if(saved && j.example) html += '<p class="conn-hint" style="margin-top:8px;">Try it: <code>' + esc(j.example) + '</code></p>';
+    connReport.innerHTML = html; connReport.classList.add('show');
+  }
+  function runImport(preview){
+    connErr.classList.remove('show');
     var provider = (connProv.value||'').trim().toLowerCase();
     var csv = connCsv.value||'';
     if(!provider || !csv.trim()){ connErr.textContent='Enter a provider name and paste your team list.'; connErr.classList.add('show'); return; }
-    connSubmit.disabled=true; connSubmit.textContent='Linking…';
-    fetch('/v1/mappings/import', { method:'POST', headers: Object.assign({'Content-Type':'application/json'}, authHeaders()), body: JSON.stringify({ provider: provider, csv: csv }) })
+    var btn = preview ? connPreview : connSubmit; var lbl = btn.textContent;
+    btn.disabled = true; btn.textContent = preview ? 'Checking…' : 'Saving…';
+    fetch('/v1/mappings/import', { method:'POST', headers: Object.assign({'Content-Type':'application/json'}, authHeaders()), body: JSON.stringify({ provider: provider, csv: csv, preview: preview }) })
       .then(function(r){ return r.json().then(function(j){ return {ok:r.ok,j:j}; }); })
       .then(function(res){
-        if(!res.ok){ connErr.textContent = (res.j && res.j.message) || 'Could not link provider.'; connErr.classList.add('show'); return; }
-        var j = res.j;
-        var html = '<div class="big">Linked '+j.matched+' of '+j.requested+' teams for “'+j.provider+'”.</div>';
-        if(j.unmatched_count) html += '<p class="conn-hint">'+j.unmatched_count+' unmatched'+(j.ambiguous_count?(', '+j.ambiguous_count+' ambiguous'):'')+' — add country/league columns to improve matching.</p>';
-        if(j.example) html += '<p class="conn-hint" style="margin-top:8px;">Try it: <code>'+j.example+'</code></p>';
-        connReport.innerHTML = html; connReport.classList.add('show');
-        connCsv.value=''; loadConnList();
+        if(!res.ok){ connErr.textContent=(res.j && res.j.message)||'Could not process.'; connErr.classList.add('show'); return; }
+        renderReport(res.j, !preview);
+        if(preview){ connSubmit.disabled = res.j.matched < 1; }
+        else { connCsv.value=''; loadConnList(); }
       })
       .catch(function(){ connErr.textContent='Request failed — try again.'; connErr.classList.add('show'); })
-      .then(function(){ connSubmit.disabled=false; connSubmit.textContent='Link provider'; });
+      .then(function(){ btn.disabled=false; btn.textContent=lbl; if(!preview) connSubmit.disabled=true; });
+  }
+  if(connPreview) connPreview.addEventListener('click', function(){ runImport(true); });
+  if(connForm) connForm.addEventListener('submit', function(e){ e.preventDefault(); runImport(false); });
+  // editing the inputs requires a fresh preview before saving
+  [connProv, connCsv].forEach(function(el){ if(el) el.addEventListener('input', function(){ connSubmit.disabled = true; }); });
+  if(connTemplate) connTemplate.addEventListener('click', function(e){
+    e.preventDefault();
+    var csv = 'id,name,country,league\n123,Blackburn Rovers,England,Championship\n456,Arsenal FC,England,Premier League\n789,FC Barcelona,Spain,La Liga\n';
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], {type:'text/csv'}));
+    a.download = 'badges-provider-template.csv'; document.body.appendChild(a); a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 100);
   });
 
   if(connList) connList.addEventListener('click', function(e){

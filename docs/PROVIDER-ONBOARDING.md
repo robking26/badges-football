@@ -22,7 +22,8 @@ configured — it is on badges.football.)
 2. Click **Connect data** in the header.
 3. Enter a **provider name** — `opta`, `sportradar`, or your own label like
    `inhouse`.
-4. Paste your **team list as CSV** with a header row:
+4. Paste your **team list as CSV** with a header row (or click **Download
+   template** for the format):
 
    ```csv
    id,name,country,league
@@ -30,9 +31,10 @@ configured — it is on badges.football.)
    456,Arsenal FC,England,Premier League
    ```
    `id` and `name` are required; `country` and `league` are optional but improve
-   matching. Click **Link provider**.
-5. You'll see how many teams matched, plus any unmatched/ambiguous rows to
-   refine. It's live immediately.
+   matching.
+5. Click **Preview matches** to see how many teams match and which rows are
+   unmatched/ambiguous — nothing is saved yet. Refine your CSV if needed, then
+   click **Save mapping**. It's live immediately.
 
 ### From the API
 

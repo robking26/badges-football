@@ -8,6 +8,7 @@
 */
 const { authorize, cors } = require('../lib/badges');
 const { resolveOneAsync, badgeSVG } = require('../lib/providers');
+const ratelimit = require('../lib/ratelimit');
 
 module.exports = async (req, res) => {
   cors(res);
@@ -16,6 +17,7 @@ module.exports = async (req, res) => {
 
   const q = req.query || {};
   const r = await resolveOneAsync(q, req.apiKey && req.apiKey.owner);
+  if (!r.error && q.provider) { await ratelimit.bumpProvider(req.apiKey && req.apiKey.owner, String(q.provider).toLowerCase()); }
   if (r.error) {
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
     res.status(r.error === 'not_found' ? 404 : 400).json({ error: r.error, message: r.message });

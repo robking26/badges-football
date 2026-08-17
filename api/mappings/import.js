@@ -65,11 +65,13 @@ module.exports = async (req, res) => {
     else unmatched.push({ id: row.id, name: row.name });
   }
 
+  const dryRun = body.preview === true || body.dryRun === true;
   let stored = 0;
-  if (Object.keys(mapping).length) stored = await storeOwnerMappings(owner, provider, mapping);
+  if (!dryRun && Object.keys(mapping).length) stored = await storeOwnerMappings(owner, provider, mapping);
 
   res.status(200).json({
     ok: true,
+    dry_run: dryRun,
     provider: provider,
     requested: rows.length,
     matched: Object.keys(mapping).length,

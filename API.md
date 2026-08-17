@@ -130,7 +130,8 @@ another key. See `GET /v1/providers` for the currently supported set.
 Body: `{ "provider": "opta", "rows": [ { "id", "name", "country?", "league?" } ] }`
 (or `{ "provider", "csv" }`). Maps your IDs to canonical teams, stored against
 your account, live immediately. Returns a match report (matched / unmatched /
-ambiguous). Requires the store (Upstash) to be configured.
+ambiguous). Add `"preview": true` for a **dry run** — it returns the same report
+without saving. Requires the store (Upstash) to be configured.
 
 ### `GET /v1/mappings` — your linked providers
 Lists the providers you've linked and how many teams each covers.
