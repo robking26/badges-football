@@ -1,6 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
+  "functions": {
+    "api/main.js": { "includeFiles": "api/_data/**" }
+  },
   "rewrites": [
     { "source": "/v1", "destination": "/api/main?ep=root" },
     { "source": "/v1/clubs", "destination": "/api/main?ep=clubs" },
