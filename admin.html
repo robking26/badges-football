@@ -83,6 +83,17 @@
   #lib-table td.namecell{ font-weight:500; }
   #lib-table td .sub{ color:var(--on-var); font-size:12px; font-weight:400; }
   tr.rowdirty{ background:#fffbe9; }
+  tr.rowhidden td.namecell{ opacity:.55; }
+  .pilltoggle{ padding:4px 10px; font-size:12px; border:1px solid transparent; }
+  .pilltoggle.on{ background:var(--pc); color:var(--on-pc); }
+  .pilltoggle.off{ background:#ffdad6; color:#410002; }
+  .vis-country{ border:1px solid var(--outline-2); border-radius:12px; margin-bottom:8px; }
+  .vis-chead{ display:flex; align-items:center; gap:8px; padding:10px 12px; cursor:pointer; }
+  .vis-chead .cname{ flex:1; font-weight:600; }
+  .vis-leagues{ border-top:1px solid var(--outline-2); padding:4px 12px 8px; }
+  .vis-lg{ display:flex; align-items:center; gap:8px; padding:6px 0; font-size:13px; }
+  .vis-lg .lname{ flex:1; }
+  .countpill{ font-size:11px; color:var(--on-var); background:var(--surface-3); border-radius:999px; padding:2px 8px; }
 
   /* modal */
   .modal-overlay{ position:fixed; inset:0; background:rgba(0,0,0,.4); display:flex; align-items:flex-start; justify-content:center; padding:5vh 16px; z-index:50; overflow:auto; }
@@ -213,6 +224,7 @@
           </div>
           <div class="f"><label for="lib-country">Country</label><select id="lib-country"></select></div>
           <div class="f"><label for="lib-league">League</label><select id="lib-league"></select></div>
+          <div class="f"><label for="lib-vis">Visibility</label><select id="lib-vis"><option value="">All</option><option value="pub">In API only</option><option value="hidden">Hidden only</option></select></div>
           <div class="f" style="flex:0 0 auto;">
             <label style="visibility:hidden;">.</label>
             <label class="chk"><input type="checkbox" id="lib-grey"> Grey only</label>
@@ -222,6 +234,9 @@
           <span id="lib-count" class="muted"></span>
           <span class="spacer" style="flex:1;"></span>
           <span id="lib-dirty" class="pill hidden"></span>
+          <button class="btn ghost sm" id="lib-pub-view" title="Mark every club matching the current filters as callable in the API">Publish filtered</button>
+          <button class="btn ghost sm" id="lib-unpub-view" title="Hide every club matching the current filters from the API">Hide filtered</button>
+          <button class="btn ghost sm" id="lib-visibility">Visibility manager</button>
           <button class="btn ghost sm" id="lib-add">＋ Add club</button>
           <button class="btn ghost sm" id="lib-dupes">Find duplicates</button>
           <button class="btn ghost sm" id="lib-leagues">Manage leagues</button>
@@ -234,7 +249,7 @@
         <div style="overflow-x:auto;">
           <table id="lib-table">
             <thead><tr>
-              <th style="width:44px;">Badge</th><th>Name</th><th class="hide-sm">Country</th><th>League</th><th style="width:96px;">Colours</th><th class="hide-sm">Status</th><th style="width:70px;"></th>
+              <th style="width:44px;">Badge</th><th>Name</th><th class="hide-sm">Country</th><th>League</th><th style="width:96px;">Colours</th><th class="hide-sm">Status</th><th style="width:92px;">In API</th><th style="width:70px;"></th>
             </tr></thead>
             <tbody id="lib-rows"><tr><td colspan="7" class="muted" style="padding:18px;">Loading library…</td></tr></tbody>
           </table>
@@ -514,7 +529,8 @@
   }
 
   /* ---------- dirty tracking ---------- */
-  var FIELDS=['i','s','l','c','lg','cf','p','s2','t3','sf','ss','sh','bs'];
+  var FIELDS=['i','s','l','c','lg','cf','p','s2','t3','sf','ss','sh','bs','pub'];
+  function isPub(c){ return c.pub!==0; }
   function sig(c){ var o={}; FIELDS.forEach(function(f){ o[f]=c[f]===undefined?null:c[f]; }); return JSON.stringify(o); }
   function diff(){
     var added=0,removed=0,modified=0; var seen=new Set();
@@ -545,7 +561,7 @@
         } else { WORK=j.clubs.map(function(c){ return Object.assign({},c); }); }
         reindex(); loaded=true;
         if(!canCommit){ b.className='banner warn'; b.innerHTML='Editing works, but <b>saving is not configured</b>. Set <code>GITHUB_TOKEN</code> and <code>GITHUB_REPO</code> in the environment to enable “Save to GitHub”. Target branch: <code>'+esc(BRANCH)+'</code>.'; }
-        else { b.className='banner ok'; b.textContent='Connected — edits save to '+j.repo+' @ '+BRANCH+' on “Save to GitHub”.'; }
+        else { b.className='banner ok'; b.innerHTML='Connected — edits save to <b>'+esc(j.repo)+'</b> @ '+esc(BRANCH)+' on “Save to GitHub”. <b>'+(j.published||0).toLocaleString()+'</b> of '+j.clubs.length.toLocaleString()+' clubs are callable in the client API.'; }
         buildCountrySelect(); buildLeagueSelect(); render(); markDirty();
       })
       .catch(function(e){ if(String(e.message)!=='401'){ b.className='banner warn'; b.textContent='Could not load library.'; } });
@@ -565,11 +581,13 @@
     if(cur && leaguesOf(c).indexOf(cur)>=0) sel.value=cur; else sel.value='';
   }
   function filtered(){
-    var q=$('#lib-search').value.trim().toLowerCase(), c=$('#lib-country').value, l=$('#lib-league').value, grey=$('#lib-grey').checked;
+    var q=$('#lib-search').value.trim().toLowerCase(), c=$('#lib-country').value, l=$('#lib-league').value, grey=$('#lib-grey').checked, vis=$('#lib-vis').value;
     return WORK.filter(function(x){
       if(c && x.c!==c) return false;
       if(l && x.lg!==l) return false;
       if(grey && !(x.p===GREY.p && x.s2===GREY.s2)) return false;
+      if(vis==='pub' && !isPub(x)) return false;
+      if(vis==='hidden' && isPub(x)) return false;
       if(q && x.s.toLowerCase().indexOf(q)<0 && String(x.l||'').toLowerCase().indexOf(q)<0) return false;
       return true;
     });
@@ -577,21 +595,24 @@
   var CAP=400;
   function render(){
     var list=filtered(); var tb=$('#lib-rows');
-    $('#lib-count').textContent='Showing '+Math.min(list.length,CAP).toLocaleString()+' of '+list.length.toLocaleString()+' matching · '+WORK.length.toLocaleString()+' total';
-    if(!list.length){ tb.innerHTML='<tr><td colspan="7" class="muted" style="padding:18px;">No clubs match.</td></tr>'; return; }
+    var totalPub=WORK.reduce(function(n,c){ return n+(isPub(c)?1:0); },0);
+    $('#lib-count').innerHTML='Showing '+Math.min(list.length,CAP).toLocaleString()+' of '+list.length.toLocaleString()+' matching · '+WORK.length.toLocaleString()+' total · <b>'+totalPub.toLocaleString()+' callable in API</b>';
+    if(!list.length){ tb.innerHTML='<tr><td colspan="8" class="muted" style="padding:18px;">No clubs match.</td></tr>'; return; }
     var rows=list.slice(0,CAP).map(function(c){
       var isDirty=ORIG.get(c.i)!==sig(c) || ORIG.get(c.i)===undefined;
       var cfLabel=(CF.find(function(x){return x[0]===c.cf;})||[c.cf,c.cf])[1];
-      return '<tr class="'+(isDirty?'rowdirty':'')+'" data-id="'+c.i+'">'+
+      var pub=isPub(c);
+      return '<tr class="'+(isDirty?'rowdirty':'')+(pub?'':' rowhidden')+'" data-id="'+c.i+'">'+
         '<td><span class="badge-cell">'+badgeSVG(c)+'</span></td>'+
         '<td class="namecell">'+esc(c.s)+'<div class="sub">'+esc(c.l||'')+'</div></td>'+
         '<td class="hide-sm">'+esc(c.c)+'</td>'+
         '<td>'+esc(c.lg)+'</td>'+
         '<td><div class="swatches"><span class="sw" style="background:'+c.sf+'" title="fill '+c.sf+'"></span><span class="sw" style="background:'+c.ss+'" title="stroke '+c.ss+'"></span><span class="sw" style="background:'+c.sh+'" title="shimmer '+c.sh+'"></span><span class="sw" style="background:'+c.bs+'" title="trim '+c.bs+'"></span></div></td>'+
         '<td class="hide-sm"><span class="pill">'+esc(cfLabel)+'</span></td>'+
+        '<td><button class="btn sm pilltoggle '+(pub?'on':'off')+'" data-pub="'+c.i+'" title="Click to toggle API visibility">'+(pub?'In API':'Hidden')+'</button></td>'+
         '<td><button class="btn ghost sm" data-edit="'+c.i+'">Edit</button></td></tr>';
     }).join('');
-    if(list.length>CAP) rows+='<tr><td colspan="7" class="muted" style="padding:12px;">…'+(list.length-CAP).toLocaleString()+' more. Narrow the filters to see them.</td></tr>';
+    if(list.length>CAP) rows+='<tr><td colspan="8" class="muted" style="padding:12px;">…'+(list.length-CAP).toLocaleString()+' more. Narrow the filters to see them.</td></tr>';
     tb.innerHTML=rows;
   }
 
@@ -625,6 +646,7 @@
           '<div><label>Country</label><input id="m-c" list="m-countries" value="'+esc(c.c||'')+'"><datalist id="m-countries">'+countries().map(function(x){return '<option>'+esc(x)+'</option>';}).join('')+'</datalist></div>'+
           '<div><label>Status (confidence)</label><select id="m-cf">'+CF.map(function(x){return '<option value="'+x[0]+'"'+(x[0]===c.cf?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select></div>'+
         '</div>'+
+        '<label class="chk" style="margin-top:12px;"><input type="checkbox" id="m-pub"'+(c.pub!==0?' checked':'')+'> Callable in the client API (published)</label>'+
         '<div style="margin-top:12px;"><label>League</label>'+
           '<div style="display:flex;gap:8px;">'+
             '<select id="m-lg" style="flex:1;"><option value="__new__">＋ New league…</option>'+optionList(leagueOpts,c.lg)+'</select>'+
@@ -673,7 +695,8 @@
         i: isNew ? (WORK.reduce(function(m,x){return Math.max(m,x.i);},0)+1) : c.i,
         s:$('#m-s',box).value.trim(), l:$('#m-l',box).value.trim()||$('#m-s',box).value.trim(),
         c:$('#m-c',box).value.trim(), lg:lg, cf:$('#m-cf',box).value,
-        sf:v.sf.toUpperCase(), ss:v.ss.toUpperCase(), sh:v.sh.toUpperCase(), bs:v.bs.toUpperCase()
+        sf:v.sf.toUpperCase(), ss:v.ss.toUpperCase(), sh:v.sh.toUpperCase(), bs:v.bs.toUpperCase(),
+        pub: $('#m-pub',box).checked ? 1 : 0
       };
       // derive semantic colours from render layers
       rec.p=rec.sf; rec.s2=rec.ss; rec.t3=(rec.bs!==rec.sf && rec.bs!==rec.ss)?rec.bs:null;
@@ -756,6 +779,46 @@
     box.addEventListener('click',function(e){ var b=e.target.closest('[data-mergeid]'); if(b){ var c=byId.get(parseInt(b.getAttribute('data-mergeid'),10)); if(c) mergeModal(c); } });
   }
 
+  /* ---------- visibility manager (country -> league tree) ---------- */
+  function visModal(){
+    function tree(){
+      var m={}; WORK.forEach(function(c){ var t=m[c.c]||(m[c.c]={tot:0,pub:0,lg:{}}); t.tot++; if(isPub(c))t.pub++; var l=t.lg[c.lg]||(t.lg[c.lg]={tot:0,pub:0}); l.tot++; if(isPub(c))l.pub++; });
+      return m;
+    }
+    function pill(pub,tot){ return '<span class="countpill">'+pub+' / '+tot+' in API</span>'; }
+    function build(){
+      var m=tree(); var names=Object.keys(m).sort();
+      return names.map(function(c){
+        var t=m[c]; var open=OPEN[c];
+        var lgs=Object.keys(t.lg).sort().map(function(l){
+          var lo=t.lg[l];
+          return '<div class="vis-lg"><span class="lname">'+esc(l)+'</span>'+pill(lo.pub,lo.tot)+
+            '<button class="btn ghost sm" data-lgpub="1" data-c="'+esc(c)+'" data-l="'+esc(l)+'">Publish</button>'+
+            '<button class="btn ghost sm" data-lgpub="0" data-c="'+esc(c)+'" data-l="'+esc(l)+'">Hide</button></div>';
+        }).join('');
+        return '<div class="vis-country"><div class="vis-chead" data-toggle="'+esc(c)+'"><span class="cname">'+esc(c)+'</span>'+pill(t.pub,t.tot)+
+          '<button class="btn ghost sm" data-cpub="1" data-c="'+esc(c)+'">Publish all</button>'+
+          '<button class="btn ghost sm" data-cpub="0" data-c="'+esc(c)+'">Hide all</button>'+
+          '<span style="width:14px;text-align:center;">'+(open?'▾':'▸')+'</span></div>'+
+          (open?'<div class="vis-leagues">'+lgs+'</div>':'')+'</div>';
+      }).join('');
+    }
+    openModal('<div class="modal-head"><h2>API visibility</h2><button class="x" data-close>&times;</button></div>'+
+      '<div class="modal-body"><p class="muted">Mark whole countries, individual leagues, or single clubs as callable in the client API. Only published clubs reach the gallery and the API.</p>'+
+      '<div style="max-height:56vh;overflow:auto;" id="vis-tree">'+build()+'</div></div>'+
+      '<div class="modal-foot"><span class="spacer" style="flex:1;"></span><button class="btn sm" data-close>Done</button></div>');
+    var box=$('#modal-box');
+    function rebuild(){ $('#vis-tree',box).innerHTML=build(); }
+    box.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click',function(){ closeModal(); render(); markDirty(); }); });
+    box.addEventListener('click',function(e){
+      var tg=e.target.closest('[data-toggle]'); var cp=e.target.closest('[data-cpub]'); var lp=e.target.closest('[data-lgpub]');
+      if(cp){ e.stopPropagation(); var c=cp.getAttribute('data-c'); var to=cp.getAttribute('data-cpub')==='1'; WORK.forEach(function(x){ if(x.c===c) x.pub=to?1:0; }); rebuild(); markDirty(); return; }
+      if(lp){ e.stopPropagation(); var c2=lp.getAttribute('data-c'), l=lp.getAttribute('data-l'); var to2=lp.getAttribute('data-lgpub')==='1'; WORK.forEach(function(x){ if(x.c===c2 && x.lg===l) x.pub=to2?1:0; }); rebuild(); markDirty(); return; }
+      if(tg){ var name=tg.getAttribute('data-toggle'); OPEN[name]=!OPEN[name]; rebuild(); }
+    });
+  }
+  var OPEN={};
+
   /* ---------- save ---------- */
   function save(){
     var d=diff(); if(!d.total){ toast('No changes'); return; }
@@ -784,16 +847,22 @@
 
   /* ---------- wiring ---------- */
   document.addEventListener('click',function(e){
-    var eb=e.target.closest('[data-edit]'); if(eb){ var c=byId.get(parseInt(eb.getAttribute('data-edit'),10)); if(c) editModal(c,false); }
+    var eb=e.target.closest('[data-edit]'); if(eb){ var c=byId.get(parseInt(eb.getAttribute('data-edit'),10)); if(c){ editModal(c,false); return; } }
+    var pb=e.target.closest('[data-pub]'); if(pb){ var t=byId.get(parseInt(pb.getAttribute('data-pub'),10)); if(t){ t.pub=isPub(t)?0:1; render(); markDirty(); } }
   });
+  function setPubFor(list,pub){ if(!list.length) return; list.forEach(function(c){ c.pub=pub?1:0; }); render(); markDirty(); toast((pub?'Published ':'Hid ')+list.length+' club'+(list.length===1?'':'s')); }
   function bind(){
     $('#lib-search').addEventListener('input',render);
     $('#lib-country').addEventListener('change',function(){ buildLeagueSelect(); render(); });
     $('#lib-league').addEventListener('change',render);
     $('#lib-grey').addEventListener('change',render);
-    $('#lib-add').addEventListener('click',function(){ var c=$('#lib-country').value; editModal({s:'',l:'',c:c||'',lg:'',cf:'heuristic',p:GREY.p,s2:GREY.s2,t3:GREY.t3,sf:GREY.p,ss:GREY.s2,sh:GREY.s2,bs:GREY.p},true); });
+    $('#lib-vis').addEventListener('change',render);
+    $('#lib-add').addEventListener('click',function(){ var c=$('#lib-country').value; editModal({s:'',l:'',c:c||'',lg:'',cf:'heuristic',p:GREY.p,s2:GREY.s2,t3:GREY.t3,sf:GREY.p,ss:GREY.s2,sh:GREY.s2,bs:GREY.p,pub:1},true); });
     $('#lib-dupes').addEventListener('click',dupesModal);
     $('#lib-leagues').addEventListener('click',leaguesModal);
+    $('#lib-visibility').addEventListener('click',visModal);
+    $('#lib-pub-view').addEventListener('click',function(){ var f=filtered(); if(confirm('Mark all '+f.length+' filtered club(s) as callable in the API?')) setPubFor(f,true); });
+    $('#lib-unpub-view').addEventListener('click',function(){ var f=filtered(); if(confirm('Hide all '+f.length+' filtered club(s) from the API?')) setPubFor(f,false); });
     $('#lib-save').addEventListener('click',save);
     $('#lib-discard').addEventListener('click',discard);
   }
