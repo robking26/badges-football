@@ -77657,12 +77657,17 @@
   "team": "Atlético Vega Real",
   "country": "Dominican Republic",
   "league": "Liga Dominicana de Fútbol",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: ligadominicanadefutbol.com (official colours red/yellow)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/54/2025_1/Dominican_Republic.html",
   "verification": "LAST_AVAILABLE_2025_26",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -77670,12 +77675,17 @@
   "team": "Cibao FC",
   "country": "Dominican Republic",
   "league": "Liga Dominicana de Fútbol",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Cibao_FC + footballkitarchive (Fiebre Naranja, orange)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/54/2025_1/Dominican_Republic.html",
   "verification": "LAST_AVAILABLE_2025_26",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -77683,12 +77693,17 @@
   "team": "Delfines del Este",
   "country": "Dominican Republic",
   "league": "Liga Dominicana de Fútbol",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Delfines_del_Este_FC (white and blue)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/54/2025_1/Dominican_Republic.html",
   "verification": "LAST_AVAILABLE_2025_26",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -77696,12 +77711,17 @@
   "team": "Jarabacoa FC",
   "country": "Dominican Republic",
   "league": "Liga Dominicana de Fútbol",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: futboldominicano.net (white and green)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/54/2025_1/Dominican_Republic.html",
   "verification": "LAST_AVAILABLE_2025_26",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -77709,12 +77729,17 @@
   "team": "Moca FC",
   "country": "Dominican Republic",
   "league": "Liga Dominicana de Fútbol",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Moca_FC (aurinegros, gold and black)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/54/2025_1/Dominican_Republic.html",
   "verification": "LAST_AVAILABLE_2025_26",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#D4AF37",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -77722,12 +77747,17 @@
   "team": "Salcedo FC",
   "country": "Dominican Republic",
   "league": "Liga Dominicana de Fútbol",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Salcedo_FC (La Tropa Celeste, light blue)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/54/2025_1/Dominican_Republic.html",
   "verification": "LAST_AVAILABLE_2025_26",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -77735,12 +77765,17 @@
   "team": "Universidad O&M",
   "country": "Dominican Republic",
   "league": "Liga Dominicana de Fútbol",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Universidad_O&M_FC (blue, gold, white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/54/2025_1/Dominican_Republic.html",
   "verification": "LAST_AVAILABLE_2025_26",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#D4AF37",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -77923,12 +77958,17 @@
   "team": "Zacatecoluca FC",
   "country": "El Salvador",
   "league": "Primera División",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: elsalvador.com / es.wikipedia (blue and yellow, Boca-style)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/58/2026_1/El_Salvador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1F44",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -77954,12 +77994,17 @@
   "team": "Brasilia Suchitoto",
   "country": "El Salvador",
   "league": "Segunda División",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/C.D._Brasilia + club Facebook (green and yellow)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/58/2026_1/El_Salvador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -77980,12 +78025,17 @@
   "team": "Dragón San Miguel",
   "country": "El Salvador",
   "league": "Segunda División",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/C.D._Dragón (green and white, El Monstruo Verde)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/58/2026_1/El_Salvador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78045,12 +78095,17 @@
   "team": "Titan Texistepeque",
   "country": "El Salvador",
   "league": "Segunda División",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/C.D._Titán (red and blue)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/58/2026_1/El_Salvador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78058,12 +78113,17 @@
   "team": "Achuapa",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: guatemala.com / en.wikipedia (orange, Los Cebolleros)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78071,12 +78131,17 @@
   "team": "Antigua GFC",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Antigua_Guatemala_FC (white with green stripes, Panzas Verdes)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78084,12 +78149,17 @@
   "team": "Aurora FC",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Aurora_FC (yellow and black, aurinegros)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78097,12 +78167,17 @@
   "team": "Cobán Imperial",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: guatefutbol.com / en.wikipedia (azul imperial, gold, white, Príncipes Azules)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#D4AF37",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -78110,12 +78185,17 @@
   "team": "Comunicaciones",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Comunicaciones_FC (white and black, Cremas/Albos)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78123,12 +78203,17 @@
   "team": "Guastatoya",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: guatemala.com / en.wikipedia (Auriverdes, yellow with green/black)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#009639",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -78136,12 +78221,17 @@
   "team": "Malacateco",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Deportivo_Malacateco (red home, black alt, Los Toros)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78149,12 +78239,17 @@
   "team": "Marquense",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: guatefutbol.com / es.wikipedia (yellow with red and green, Los Leones)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#E1091A",
+   "tertiary": "#009639"
+  }
  },
  {
   "action": "csv-add",
@@ -78162,12 +78257,17 @@
   "team": "Mictlán",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Deportivo_Mictlán (white shirt/red socks, blue alt; crest red with blue)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#E1091A",
+   "tertiary": "#1E5BB8"
+  }
  },
  {
   "action": "csv-add",
@@ -78175,12 +78275,17 @@
   "team": "Mixco",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: guatefutbol.com / es.wikipedia (rosado current kit; traditional green and yellow)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E91E63",
+   "secondary": "#009639",
+   "tertiary": "#FFD700"
+  }
  },
  {
   "action": "csv-add",
@@ -78188,12 +78293,17 @@
   "team": "Municipal",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: CSD Municipal 'Los Rojos' - red and white; sports.fandom / Footy Headlines",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78201,12 +78311,17 @@
   "team": "Xelajú MC",
   "country": "Guatemala",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia CSD Xelaju MC - red jersey, blue shorts",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/77/2025/Guatemala.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78351,12 +78466,17 @@
   "team": "Nueva Concepción",
   "country": "Guatemala",
   "league": "Primera División",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: guatefutbol.com - home yellow with green accents",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#009639",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78467,12 +78587,17 @@
   "team": "Atlético Choloma",
   "country": "Honduras",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia CD Choloma / diez.hn - red shirt with black stripe",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/82/2025_1/Honduras.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78480,12 +78605,17 @@
   "team": "Juticalpa FC",
   "country": "Honduras",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia Juticalpa FC - green and white home, colours green and yellow",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/82/2025_1/Honduras.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": "#FFD700"
+  }
  },
  {
   "action": "csv-add",
@@ -78493,12 +78623,17 @@
   "team": "Lobos UPNFM",
   "country": "Honduras",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: deportestvc.com / footballkitarchive - Lobos UPNFM orange home, blue away, yellow",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/82/2025_1/Honduras.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#1E5BB8",
+   "tertiary": "#FFD700"
+  }
  },
  {
   "action": "csv-add",
@@ -78506,12 +78641,17 @@
   "team": "Marathón",
   "country": "Honduras",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia CD Marathon 'El Monstruo Verde' - green and white",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/82/2025_1/Honduras.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78519,12 +78659,17 @@
   "team": "Motagua",
   "country": "Honduras",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia FC Motagua 'Ciclon Azul' - dark blue and white",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/82/2025_1/Honduras.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1F44",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78532,12 +78677,17 @@
   "team": "Olancho FC",
   "country": "Honduras",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en/es.wikipedia Olancho FC 'Los Potros' - blue and yellow",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/82/2025_1/Honduras.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78545,12 +78695,17 @@
   "team": "Olimpia",
   "country": "Honduras",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia Club Atletico Olimpia - white (with red)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/82/2025_1/Honduras.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#E1091A",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78558,12 +78713,17 @@
   "team": "Platense",
   "country": "Honduras",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia Platense FC 'Escualos' - white home with green accents, grey alternate",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/82/2025_1/Honduras.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#009639",
+   "tertiary": "#808080"
+  }
  },
  {
   "action": "csv-add",
@@ -78571,12 +78731,17 @@
   "team": "Policía Nacional",
   "country": "Honduras",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia Genesis Policia Nacional FC - deep blue with yellow",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/82/2025_1/Honduras.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78584,12 +78749,17 @@
   "team": "Real España",
   "country": "Honduras",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia Real CD Espana 'Aurinegros' - yellow (gold) and black, white detail",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/82/2025_1/Honduras.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -78597,12 +78767,17 @@
   "team": "Victoria",
   "country": "Honduras",
   "league": "Liga Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en/es.wikipedia CD Victoria 'Jaibas Bravas' - blue and white vertical stripes",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/82/2025_1/Honduras.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78610,12 +78785,17 @@
   "team": "Arsenal Roatán",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia Arsenal FC (Honduras) - red and white, name inspired by Arsenal",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78623,12 +78803,17 @@
   "team": "Atlético Esperanzano",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: diez.hn / es.wikipedia Atletico Esperanzano - black with yellow trim",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78636,12 +78821,17 @@
   "team": "Atlético Junior",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: diez.hn / es.wikipedia CD Atletico Junior 'Toro' - red shirt with blue details",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#1E5BB8",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -78649,12 +78839,17 @@
   "team": "Atlético Limeño",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: diez.hn Liga Ascenso uniforms - Atletico Limeno green shirt, yellow socks",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78662,12 +78857,17 @@
   "team": "Broncos del Sur",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: diez.hn / es.wikipedia Broncos del Sur - light blue and white (Argentina-like), black shorts",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -78675,12 +78875,17 @@
   "team": "CD Choloma",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia Club Deportivo Choloma - red shirt with horizontal black stripe",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78688,12 +78893,17 @@
   "team": "Deportes Savio",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: diez.hn / radiohouse.hn Deportes Savio 'Toros Rojos' - red with black and gold stripe",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": "#D4AF37"
+  }
  },
  {
   "action": "csv-add",
@@ -78701,12 +78911,17 @@
   "team": "Independiente Siguatepeque",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Independiente Siguatepeque 'Las Panteras Negras' - black identity colour",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78714,12 +78929,17 @@
   "team": "Lone FC",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: diez.hn Liga Ascenso uniforms - Lone FC rojinegro (red and black)",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78727,12 +78947,17 @@
   "team": "Parrillas One",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia / diez.hn CD Parrillas One - yellow with green stripes",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#009639",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78740,12 +78965,17 @@
   "team": "Real Juventud",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: diez.hn / en.wikipedia CD Real Juventud 'Pateplumas' - white with red stripes",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#E1091A",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78753,12 +78983,17 @@
   "team": "San Juan Gualjoco",
   "country": "Honduras",
   "league": "Liga de Ascenso",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: San Juan de Gualjoco 'Avispon Verde' - green and white",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78766,12 +79001,17 @@
   "team": "Arnett Gardens",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: worldfootball.net Arnett Gardens 'Junglists' - red and black",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78779,12 +79019,17 @@
   "team": "Cavalier",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia Cavalier FC - white and black",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78792,12 +79037,17 @@
   "team": "Chapelton Maroons",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Chapelton Maroons FC - club name/nickname 'Maroons' indicates maroon",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#800000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78805,12 +79055,17 @@
   "team": "Dunbeholden",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: admiral-sports.com Dunbeholden FC - red, white and blue",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": "#1E5BB8"
+  }
  },
  {
   "action": "csv-add",
@@ -78818,12 +79073,17 @@
   "team": "Harbour View",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia / hvfc.net Harbour View 'Stars of the East' - gold and royal blue",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#D4AF37",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78831,12 +79091,17 @@
   "team": "Humble Lions",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: admiral-sports.com Humble Lions - Rastafarian red, gold and green",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#D4AF37",
+   "tertiary": "#E1091A"
+  }
  },
  {
   "action": "csv-add",
@@ -78844,12 +79109,17 @@
   "team": "Molynes United",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: admiral-sports.com Molynes United - navy and sky blue with yellow (also green/yellow cited)",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1F44",
+   "secondary": "#6CACE4",
+   "tertiary": "#FFD700"
+  }
  },
  {
   "action": "csv-add",
@@ -78857,12 +79127,17 @@
   "team": "Montego Bay United",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: worldfootball.net / en.wikipedia Montego Bay United (ex Seba) - white and blue",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78870,12 +79145,17 @@
   "team": "Mount Pleasant FA",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: admiral-sports.com Mount Pleasant FA - royal blue signature colour",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78883,12 +79163,17 @@
   "team": "Portmore United",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: admiral-sports.com / en.wikipedia Portmore United - blue and white",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78896,12 +79181,17 @@
   "team": "Racing United",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: admiral-sports.com Racing United - gold and blue",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#D4AF37",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78909,12 +79199,17 @@
   "team": "Tivoli Gardens",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia / worldfootball Tivoli Gardens - orange and black",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78922,12 +79217,17 @@
   "team": "Vere United",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: admiral-sports.com Vere United - green and white with gold and black",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": "#D4AF37"
+  }
  },
  {
   "action": "csv-add",
@@ -78935,12 +79235,17 @@
   "team": "Waterhouse",
   "country": "Jamaica",
   "league": "Jamaica Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: football.fandom / worldfootball Waterhouse 'Fire-House' - yellow and sky blue",
+  "sourceType": "web_search",
   "source": "https://national-football-teams.com/leagues/93/2025/Jamaica.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#6CACE4",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -78966,12 +79271,17 @@
   "team": "Jaiba Brava",
   "country": "Mexico",
   "league": "Liga de Expansión MX",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia Club Jaiba Brava (Tampico-Madero) - celeste (light blue) and black",
+  "sourceType": "web_search",
   "source": "https://www.ligamx.net/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -79590,12 +79900,17 @@
   "team": "AC Port of Spain",
   "country": "Trinidad & Tobago",
   "league": "Premier Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org / footballkitarchive AC Port of Spain (red & white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/189/2025/Trinidad_Tobago.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -79603,12 +79918,17 @@
   "team": "Caledonia AIA",
   "country": "Trinidad & Tobago",
   "league": "Premier Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: rsssf.org/colours/trinidad.html Morvant Caledonia (blue shirt/white edges/black shorts)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/189/2025/Trinidad_Tobago.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -79616,12 +79936,17 @@
   "team": "Central FC",
   "country": "Trinidad & Tobago",
   "league": "Premier Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Central FC (The Sharks - blue & sky-blue hoops, white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/189/2025/Trinidad_Tobago.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#6CACE4",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -79629,12 +79954,17 @@
   "team": "Club Sando",
   "country": "Trinidad & Tobago",
   "league": "Premier Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: rsssf.org/colours/trinidad.html Club Sando (yellow & dark blue hoops)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/189/2025/Trinidad_Tobago.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#0A1F44",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -79642,12 +79972,17 @@
   "team": "Cunupia FC",
   "country": "Trinidad & Tobago",
   "league": "Premier Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Cunupia FC (black & yellow)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/189/2025/Trinidad_Tobago.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -79655,12 +79990,17 @@
   "team": "Defence Force",
   "country": "Trinidad & Tobago",
   "league": "Premier Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org / footballkitarchive Defence Force FC (green base, black)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/189/2025/Trinidad_Tobago.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -79681,12 +80021,17 @@
   "team": "Point Fortin Civic",
   "country": "Trinidad & Tobago",
   "league": "Premier Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: rsssf.org/colours/trinidad.html Point Fortin Civic (red shirt with yellow cross)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/189/2025/Trinidad_Tobago.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -79694,12 +80039,17 @@
   "team": "Police FC",
   "country": "Trinidad & Tobago",
   "league": "Premier Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Police FC Trinidad (blue & white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/189/2025/Trinidad_Tobago.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -79720,12 +80070,17 @@
   "team": "San Juan Jabloteh",
   "country": "Trinidad & Tobago",
   "league": "Premier Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: rsssf.org/colours/trinidad.html San Juan Jabloteh (yellow shirt, black & red edges)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/189/2025/Trinidad_Tobago.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": "#E1091A"
+  }
  },
  {
   "action": "csv-add",
@@ -79733,12 +80088,17 @@
   "team": "Tobago Phoenix 1976",
   "country": "Trinidad & Tobago",
   "league": "Premier Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: globalsportsarchive.com Tobago FC Phoenix 1976 (red/black/white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/189/2025/Trinidad_Tobago.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -79746,12 +80106,17 @@
   "team": "Atlanta United 2",
   "country": "United States",
   "league": "MLS NEXT Pro",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org / trucolor.net Atlanta United 2 (red, black, gold)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/200/2026/Usa.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": "#D4AF37"
+  }
  },
  {
   "action": "csv-add",
@@ -80659,12 +81024,17 @@
   "team": "AC Boise",
   "country": "United States",
   "league": "USL League One",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: uslleagueone.com / sportslogos.net AC Boise (black home, green sleeves, purple accents)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/200/2026/Usa.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#009639",
+   "tertiary": "#663399"
+  }
  },
  {
   "action": "csv-add",
@@ -83132,12 +83502,17 @@
   "team": "Excursionistas",
   "country": "Argentina",
   "league": "Primera B Metropolitana",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Club Atlético Excursionistas - green & white vertical stripes",
+  "sourceType": "web_search",
   "source": "https://www.afa.com.ar/es/pages/primera-b",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83145,12 +83520,17 @@
   "team": "Fénix",
   "country": "Argentina",
   "league": "Primera B Metropolitana",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Club Atlético Fénix (Argentina) - white & black stripes",
+  "sourceType": "web_search",
   "source": "https://www.afa.com.ar/es/pages/primera-b",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83158,12 +83538,17 @@
   "team": "Ituzaingó",
   "country": "Argentina",
   "league": "Primera B Metropolitana",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: caituzaingo.com.ar / a24 - Ituzaingó green & white (Verde León del Oeste)",
+  "sourceType": "web_search",
   "source": "https://www.afa.com.ar/es/pages/primera-b",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83171,12 +83556,17 @@
   "team": "Liniers",
   "country": "Argentina",
   "league": "Primera B Metropolitana",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Liniers de Bahía Blanca - white & black vertical stripes",
+  "sourceType": "web_search",
   "source": "https://www.afa.com.ar/es/pages/primera-b",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83184,12 +83574,17 @@
   "team": "Luján",
   "country": "Argentina",
   "league": "Primera B Metropolitana",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: aquiascenso / copaargentina - Club Luján red & white (River Plate style)",
+  "sourceType": "web_search",
   "source": "https://www.afa.com.ar/es/pages/primera-b",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#E1091A",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83197,12 +83592,17 @@
   "team": "Real Pilar",
   "country": "Argentina",
   "league": "Primera B Metropolitana",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Real Pilar FC - black & white (black primary)",
+  "sourceType": "web_search",
   "source": "https://www.afa.com.ar/es/pages/primera-b",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83210,12 +83610,17 @@
   "team": "Sacachispas",
   "country": "Argentina",
   "league": "Primera B Metropolitana",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Sacachispas FC - lila (violet) & white; hex approximated to violet",
+  "sourceType": "web_search",
   "source": "https://www.afa.com.ar/es/pages/primera-b",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#8E44AD",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83223,12 +83628,17 @@
   "team": "San Martín de Burzaco",
   "country": "Argentina",
   "league": "Primera B Metropolitana",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: footballkitarchive / debrown - San Martín de Burzaco blue with white chest stripe",
+  "sourceType": "web_search",
   "source": "https://www.afa.com.ar/es/pages/primera-b",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83344,12 +83754,17 @@
   "team": "Gimnasia y Esgrima (LP)",
   "country": "Argentina",
   "league": "Liga Profesional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Gimnasia La Plata - white shirt with blue band",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_AFA_Liga_Profesional_de_F%C3%BAtbol",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83357,12 +83772,17 @@
   "team": "Gimnasia y Esgrima (M)",
   "country": "Argentina",
   "league": "Liga Profesional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: gimnasiayesgrimamza.com.ar - GyE Mendoza black & white stripes (Blanquinegro)",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_AFA_Liga_Profesional_de_F%C3%BAtbol",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83370,12 +83790,17 @@
   "team": "Sarmiento (J)",
   "country": "Argentina",
   "league": "Liga Profesional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Sarmiento de Junín - green shirt with white stripes",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_AFA_Liga_Profesional_de_F%C3%BAtbol",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83689,12 +84114,17 @@
   "team": "Ferrocarril Midland",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Ferrocarril Midland - white shirt with blue diagonal stripe",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83702,12 +84132,17 @@
   "team": "Gimnasia y Esgrima (J)",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org GyE de Jujuy - celeste & white",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83715,12 +84150,17 @@
   "team": "Gimnasia y Tiro",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: lagacetasalta / fotmob - Gimnasia y Tiro Salta celeste & white (El Albo)",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83728,12 +84168,17 @@
   "team": "Güemes",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: caguemes.com / interiorfutbolero - Güemes SdE red & black vertical stripes",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83741,12 +84186,17 @@
   "team": "Los Andes",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Los Andes (Lomas de Zamora) - red & white vertical stripes",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83754,12 +84204,17 @@
   "team": "Mitre (SdE)",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Mitre (SdE) - yellow & black (aurinegro, Peñarol-inspired)",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83767,12 +84222,17 @@
   "team": "Nueva Chicago",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Nueva Chicago - green shirt with black vertical stripes",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83780,12 +84240,17 @@
   "team": "Patronato",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Patronato - red & black vertical stripes (rojinegro)",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83793,12 +84258,17 @@
   "team": "Quilmes",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: quilmesaclub.org.ar - Quilmes AC white shirt with navy blue",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#0A1F44",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83806,12 +84276,17 @@
   "team": "Racing (C)",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Racing de Córdoba (Nueva Italia) - celeste & white stripes",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83819,12 +84294,17 @@
   "team": "San Martín (SJ)",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org San Martín de San Juan - green & black",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83832,12 +84312,17 @@
   "team": "San Martín (T)",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org San Martín de Tucumán - red & white vertical stripes",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83845,12 +84330,17 @@
   "team": "San Miguel",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Club Atlético San Miguel - green & white (Trueno Verde)",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83858,12 +84348,17 @@
   "team": "San Telmo",
   "country": "Argentina",
   "league": "Primera Nacional",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org San Telmo - blue & light blue bastones (Candombero)",
+  "sourceType": "web_search",
   "source": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1F44",
+   "secondary": "#6CACE4",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84177,12 +84672,17 @@
   "team": "FADEP",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: interiorfutbolero.com.ar / tiempodesanjuan - FADEP red & black vertical stripes",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84190,12 +84690,17 @@
   "team": "Germinal",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Club Atlético Germinal (Rawson) - green & white stripes",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84203,12 +84708,17 @@
   "team": "Gimnasia y Esgrima (Chivilcoy)",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: heraldicaargentina/interiorfutbolero - GyE Chivilcoy, green bars crest (verdiblanco), no explicit kit statement",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84216,12 +84726,17 @@
   "team": "Gimnasia y Esgrima (Concepción del Uruguay)",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org GyE Concepción del Uruguay - celeste & white",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84229,12 +84744,17 @@
   "team": "Guillermo Brown",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Guillermo Brown de Puerto Madryn - white with blue band",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84242,12 +84762,17 @@
   "team": "Huracán Las Heras",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Huracán Las Heras - white shirt with red collar/cuffs",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#E1091A",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84255,12 +84780,17 @@
   "team": "Independiente (Chivilcoy)",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Independiente de Chivilcoy - red (El Rojo)",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84268,12 +84798,17 @@
   "team": "Juventud Unida Universitario",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Juventud Unida Universitario San Luis - blue & yellow vertical stripes",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84281,12 +84816,17 @@
   "team": "Kimberley",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Kimberley de Mar del Plata - white & green stripes",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84294,12 +84834,17 @@
   "team": "Olimpo",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Club Olimpo - black & yellow (aurinegro, Peñarol-inspired)",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84307,12 +84852,17 @@
   "team": "San Martín (Formosa)",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: copaargentina - Gral San Martín de Formosa - blue & white (Gimnasia LP style)",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84320,12 +84870,17 @@
   "team": "San Martín (Mendoza)",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Atlético San Martín de Mendoza - red & white vertical stripes",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84333,12 +84888,17 @@
   "team": "Santamarina",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Santamarina (Tandil) - black & yellow (aurinegro, Peñarol-inspired)",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84346,12 +84906,17 @@
   "team": "Sarmiento (La Banda)",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: copaargentina / lalocal - Sarmiento de La Banda white & blue",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84359,12 +84924,17 @@
   "team": "Sarmiento (Resistencia)",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Sarmiento de Resistencia - yellow shirt with red vertical stripes",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#E1091A",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84372,12 +84942,17 @@
   "team": "Sol de América (Formosa)",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Club Sol de América (Formosa) - blue & white",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84385,12 +84960,17 @@
   "team": "Sol de Mayo",
   "country": "Argentina",
   "league": "Torneo Federal A",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Club Sol de Mayo (Viedma) - celeste & white (Albiceleste)",
+  "sourceType": "web_search",
   "source": "https://www.programaoffside.com.ar/inicio/noticia/699.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87332,12 +87912,17 @@
   "team": "22 de Julio",
   "country": "Ecuador",
   "league": "LigaPro Serie B",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: extra.ec / es.wikipedia (verde esmeraldeño, navy alt)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/56/2026/Ecuador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#0A1F44",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87345,12 +87930,17 @@
   "team": "9 de Octubre",
   "country": "Ecuador",
   "league": "LigaPro Serie B",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/9_de_Octubre_F.C. (sky blue and white, Guayaquil flag)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/56/2026/Ecuador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87358,12 +87948,17 @@
   "team": "Atlético Guayaquil",
   "country": "Ecuador",
   "league": "LigaPro Serie B",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Atlético_Fútbol_Club_(Guayaquil) (Atlético Rojiblanco)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/56/2026/Ecuador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87371,12 +87966,17 @@
   "team": "Cuenca Juniors",
   "country": "Ecuador",
   "league": "LigaPro Serie B",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Club_Deportivo_Cuenca_Juniors (blue with gold, black)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/56/2026/Ecuador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#D4AF37",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -87384,12 +87984,17 @@
   "team": "Cumbayá",
   "country": "Ecuador",
   "league": "LigaPro Serie B",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: primicias.ec / lared (turquesa with blue and orange details)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/56/2026/Ecuador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#30D5C8",
+   "secondary": "#1E5BB8",
+   "tertiary": "#F26722"
+  }
  },
  {
   "action": "csv-add",
@@ -87397,12 +88002,17 @@
   "team": "Gualaceo",
   "country": "Ecuador",
   "league": "LigaPro Serie B",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Gualaceo_Sporting_Club (yellow and green, city flag)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/56/2026/Ecuador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#009639",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87410,12 +88020,17 @@
   "team": "Independiente Juniors",
   "country": "Ecuador",
   "league": "LigaPro Serie B",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Club_Deportivo_Independiente_Juniors (Negriazul, black and blue)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/56/2026/Ecuador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#0A1F44",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87423,12 +88038,17 @@
   "team": "LDU Portoviejo",
   "country": "Ecuador",
   "league": "LigaPro Serie B",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: ldup.com.ec/simbolos (green and white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/56/2026/Ecuador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87449,12 +88069,17 @@
   "team": "Santo Domingo",
   "country": "Ecuador",
   "league": "LigaPro Serie B",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Club_Deportivo_Santo_Domingo (red and green home, navy alt)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/56/2026/Ecuador.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#009639",
+   "tertiary": "#0A1F44"
+  }
  },
  {
   "action": "csv-add",
@@ -87542,12 +88167,17 @@
   "team": "Deportivo Santaní",
   "country": "Paraguay",
   "league": "División Intermedia",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org/wiki/Club_Deportivo_Santani (Albinegra - black & white)",
+  "sourceType": "web_search",
   "source": "https://www.apf.org.py/intermedia",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87555,12 +88185,17 @@
   "team": "Encarnación FC",
   "country": "Paraguay",
   "league": "División Intermedia",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Encarnacion FC (Albirroja - red & white)",
+  "sourceType": "web_search",
   "source": "https://www.apf.org.py/intermedia",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87568,12 +88203,17 @@
   "team": "Fernando de la Mora",
   "country": "Paraguay",
   "league": "División Intermedia",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Club Fernando de la Mora (El Rojo de Palomar - red)",
+  "sourceType": "web_search",
   "source": "https://www.apf.org.py/intermedia",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87581,12 +88221,17 @@
   "team": "Guaireña",
   "country": "Paraguay",
   "league": "División Intermedia",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Guairena FC (Albiceleste - sky blue & white)",
+  "sourceType": "web_search",
   "source": "https://www.apf.org.py/intermedia",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87594,12 +88239,17 @@
   "team": "Independiente CG",
   "country": "Paraguay",
   "league": "División Intermedia",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Club Independiente de Campo Grande official FB (#Vamos_Azules - blue)",
+  "sourceType": "web_search",
   "source": "https://www.apf.org.py/intermedia",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87607,12 +88257,17 @@
   "team": "Martín Ledesma",
   "country": "Paraguay",
   "league": "División Intermedia",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Club General Martin Ledesma (Aurirrojos - red & yellow)",
+  "sourceType": "web_search",
   "source": "https://www.apf.org.py/intermedia",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87633,12 +88288,17 @@
   "team": "Resistencia",
   "country": "Paraguay",
   "league": "División Intermedia",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Resistencia SC (El Triangulo Rojo - red)",
+  "sourceType": "web_search",
   "source": "https://www.apf.org.py/intermedia",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -87646,12 +88306,17 @@
   "team": "Sportivo Carapeguá",
   "country": "Paraguay",
   "league": "División Intermedia",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Club Sportivo Carapegua (El Potro - white & red)",
+  "sourceType": "web_search",
   "source": "https://www.apf.org.py/intermedia",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88050,12 +88715,17 @@
   "team": "Academia Cantolao",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Academia Cantolao official X post (colores representativos desde 1981 - yellow & black)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88063,12 +88733,17 @@
   "team": "Agropecuaria Jaén",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org ADA Jaen (La Verde Amarela - green & yellow)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88076,12 +88751,17 @@
   "team": "Alianza Universidad",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Alianza Universidad de Huanuco (Azulgranas - blue & red)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#E1091A",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88089,12 +88769,17 @@
   "team": "Ayacucho FC",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Ayacucho FC (white, orange, black)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#F26722",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -88102,12 +88787,17 @@
   "team": "Bentín Tacna Heroica",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Bentin Tacna Heroica (Vendaval Azul - blue, alt white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88115,12 +88805,17 @@
   "team": "Binacional",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org / official Deportivo Binacional (light blue & white, gold trim)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": "#D4AF37"
+  }
  },
  {
   "action": "csv-add",
@@ -88128,12 +88823,17 @@
   "team": "Carlos Mannucci",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Club Carlos A. Mannucci (La Tricolor - blue, white, red)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": "#E1091A"
+  }
  },
  {
   "action": "csv-add",
@@ -88141,12 +88841,17 @@
   "team": "Comerciantes Iquitos",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org AD Comerciantes FC Iquitos (green shirt, white shorts)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88154,12 +88859,17 @@
   "team": "César Vallejo",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Universidad Cesar Vallejo (orange with navy blue)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#0A1F44",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88167,12 +88877,17 @@
   "team": "Deportivo Llacuabamba",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Deportivo Llacuabamba (Celeste - sky blue)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88180,12 +88895,17 @@
   "team": "Estudiantil CNI",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Estudiantil CNI (Albos - white, alt green)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#009639",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88193,12 +88913,17 @@
   "team": "Pirata FC",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Pirata FC (green chest, white sleeves)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88206,12 +88931,17 @@
   "team": "San Marcos",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org FC San Marcos Ancash (Leones Blancos - green & white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88219,12 +88949,17 @@
   "team": "Santos FC",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Santos de Nasca (La maquina azul - blue, alt white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88232,12 +88967,17 @@
   "team": "Sport Huancayo B",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Sport Huancayo (Rojo Matador - red with gold)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#D4AF37",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88245,12 +88985,17 @@
   "team": "Universidad San Martín",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org Universidad San Martin (Los Albos - white, alt navy)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#0A1F44",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88258,12 +89003,17 @@
   "team": "Unión Comercio",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Union Comercio (green & white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -88271,12 +89021,17 @@
   "team": "Unión Minas",
   "country": "Peru",
   "league": "Liga 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: es.wikipedia.org Union Minas Centromin (yellow shirt, blue shorts)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/145/2026_2/Peru.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
