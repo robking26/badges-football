@@ -528,6 +528,16 @@
       '<stop offset="0.504635" stop-color="'+bs+'" stop-opacity="0.5"/><stop offset="1" stop-color="'+bs+'" stop-opacity="0.2"/></linearGradient></defs></svg>';
   }
 
+  /* ---------- colour model: primary/secondary/tertiary drive the 4 shape layers
+     (mirrors lib/colours.js / the original generator) ---------- */
+  function normHex(h){ h=String(h==null?'':h).trim().replace(/^#/,'').toUpperCase(); if(h.length===3)h=h.split('').map(function(x){return x+x;}).join(''); return '#'+h; }
+  function nearWhite(h){ h=String(h).replace(/^#/,''); return parseInt(h.slice(0,2),16)>=250 && parseInt(h.slice(2,4),16)>=250 && parseInt(h.slice(4,6),16)>=250; }
+  function sameC(a,b){ return normHex(a)===normHex(b); }
+  function badgeStroke(p,s2,t3){ var cand; if(t3){ cand=(sameC(t3,s2)||nearWhite(t3))?p:t3; } else cand=p; if(sameC(cand,p)&&nearWhite(p)){ cand=s2; if(nearWhite(s2))cand='#000000'; } return normHex(cand); }
+  function computeLayers(p,s2,t3){ p=normHex(p); s2=normHex(s2); t3=t3?normHex(t3):null; return { sf:p, ss:s2, sh:s2, bs:badgeStroke(p,s2,t3) }; }
+  // set p/s2/t3 on a record and recompute its shape layers
+  function applyColours(rec,p,s2,t3){ rec.p=normHex(p); rec.s2=normHex(s2); rec.t3=t3?normHex(t3):null; var L=computeLayers(rec.p,rec.s2,rec.t3); rec.sf=L.sf; rec.ss=L.ss; rec.sh=L.sh; rec.bs=L.bs; return rec; }
+
   /* ---------- dirty tracking ---------- */
   var FIELDS=['i','s','l','c','lg','cf','p','s2','t3','sf','ss','sh','bs','pub'];
   function isPub(c){ return c.pub!==0; }
@@ -607,7 +617,7 @@
         '<td class="namecell">'+esc(c.s)+'<div class="sub">'+esc(c.l||'')+'</div></td>'+
         '<td class="hide-sm">'+esc(c.c)+'</td>'+
         '<td>'+esc(c.lg)+'</td>'+
-        '<td><div class="swatches"><span class="sw" style="background:'+c.sf+'" title="fill '+c.sf+'"></span><span class="sw" style="background:'+c.ss+'" title="stroke '+c.ss+'"></span><span class="sw" style="background:'+c.sh+'" title="shimmer '+c.sh+'"></span><span class="sw" style="background:'+c.bs+'" title="trim '+c.bs+'"></span></div></td>'+
+        '<td><div class="swatches"><span class="sw" style="background:'+c.p+'" title="primary '+c.p+'"></span><span class="sw" style="background:'+c.s2+'" title="secondary '+c.s2+'"></span>'+(c.t3?'<span class="sw" style="background:'+c.t3+'" title="tertiary '+c.t3+'"></span>':'<span class="sw" style="background:repeating-linear-gradient(45deg,#ccc,#ccc 3px,#fff 3px,#fff 6px)" title="no tertiary"></span>')+'</div></td>'+
         '<td class="hide-sm"><span class="pill">'+esc(cfLabel)+'</span></td>'+
         '<td><button class="btn sm pilltoggle '+(pub?'on':'off')+'" data-pub="'+c.i+'" title="Click to toggle API visibility">'+(pub?'In API':'Hidden')+'</button></td>'+
         '<td><button class="btn ghost sm" data-edit="'+c.i+'">Edit</button></td></tr>';
@@ -655,13 +665,12 @@
         '</div>'+
         '<div style="display:flex;gap:16px;align-items:flex-start;margin-top:16px;">'+
           '<div style="flex:1;">'+
-            colorRow('sf','Shield fill',c.sf)+
-            colorRow('ss','Shield stroke',c.ss)+
-            colorRow('sh','Shimmer',c.sh)+
-            colorRow('bs','Outer trim',c.bs)+
-            '<button type="button" class="btn ghost sm" id="m-simple" style="margin-top:4px;">Simple 2-tone</button>'+
+            colorRow('p','Primary',c.p)+
+            colorRow('s2','Secondary',c.s2)+
+            colorRow('t3','Tertiary',c.t3,true)+
+            '<p class="muted" style="font-size:12px;margin:6px 0 0;">The shield, stroke, shimmer and outer trim are generated from these. Tertiary is optional (it becomes the outer trim).</p>'+
           '</div>'+
-          '<div class="preview-badge" id="m-preview">'+badgeSVG(c)+'</div>'+
+          '<div class="preview-badge" id="m-preview">'+badgeSVG(computeLayers(c.p,c.s2,c.t3))+'</div>'+
         '</div>'+
       '</div>'+
       '<div class="modal-foot">'+
@@ -672,13 +681,12 @@
       '</div>';
     openModal(html);
     var box=$('#modal-box');
-    function cur(){ return { sf:$('[data-hex="sf"]',box).value, ss:$('[data-hex="ss"]',box).value, sh:$('[data-hex="sh"]',box).value, bs:$('[data-hex="bs"]',box).value }; }
-    function refreshPreview(){ var v=cur(); if(HEX(v.sf)&&HEX(v.ss)&&HEX(v.sh)&&HEX(v.bs)) $('#m-preview',box).innerHTML=badgeSVG(v); }
+    function cur(){ return { p:$('[data-hex="p"]',box).value.trim(), s2:$('[data-hex="s2"]',box).value.trim(), t3:$('[data-hex="t3"]',box).value.trim() }; }
+    function refreshPreview(){ var v=cur(); if(HEX(v.p)&&HEX(v.s2)&&(!v.t3||HEX(v.t3))) $('#m-preview',box).innerHTML=badgeSVG(computeLayers(v.p,v.s2,v.t3||null)); }
     // colour sync
     box.querySelectorAll('input[type=color]').forEach(function(inp){ inp.addEventListener('input',function(){ var k=inp.getAttribute('data-col'); $('[data-hex="'+k+'"]',box).value=inp.value.toUpperCase(); refreshPreview(); }); });
     box.querySelectorAll('input[data-hex]').forEach(function(inp){ inp.addEventListener('input',function(){ var k=inp.getAttribute('data-hex'); var v=inp.value.trim(); if(HEX(v)) $('[data-col="'+k+'"]',box).value=v; refreshPreview(); }); });
     box.querySelectorAll('[data-clear]').forEach(function(b){ b.addEventListener('click',function(){ var k=b.getAttribute('data-clear'); $('[data-hex="'+k+'"]',box).value=''; refreshPreview(); }); });
-    $('#m-simple',box).addEventListener('click',function(){ var f=$('[data-hex="sf"]',box).value, s=$('[data-hex="ss"]',box).value; $('[data-hex="sh"]',box).value=s; $('[data-col="sh"]',box).value=HEX(s)?s:'#000000'; $('[data-hex="bs"]',box).value=f; $('[data-col="bs"]',box).value=HEX(f)?f:'#000000'; refreshPreview(); });
     var lgSel=$('#m-lg',box), lgNew=$('#m-lg-new',box);
     lgSel.addEventListener('change',function(){ if(lgSel.value==='__new__'){ lgNew.classList.remove('hidden'); lgNew.focus(); } else lgNew.classList.add('hidden'); });
     if(!c.lg){ lgSel.value='__new__'; lgNew.classList.remove('hidden'); }
@@ -690,16 +698,15 @@
       if(!$('#m-c',box).value.trim()) return toast('Country required');
       var lg = lgSel.value==='__new__' ? lgNew.value.trim() : lgSel.value;
       if(!lg) return toast('League required');
-      if(!(HEX(v.sf)&&HEX(v.ss)&&HEX(v.sh)&&HEX(v.bs))) return toast('All four colours must be #RRGGBB');
+      if(!HEX(v.p)||!HEX(v.s2)) return toast('Primary and secondary must be #RRGGBB');
+      if(v.t3 && !HEX(v.t3)) return toast('Tertiary must be #RRGGBB or cleared');
       var rec={
         i: isNew ? (WORK.reduce(function(m,x){return Math.max(m,x.i);},0)+1) : c.i,
         s:$('#m-s',box).value.trim(), l:$('#m-l',box).value.trim()||$('#m-s',box).value.trim(),
         c:$('#m-c',box).value.trim(), lg:lg, cf:$('#m-cf',box).value,
-        sf:v.sf.toUpperCase(), ss:v.ss.toUpperCase(), sh:v.sh.toUpperCase(), bs:v.bs.toUpperCase(),
         pub: $('#m-pub',box).checked ? 1 : 0
       };
-      // derive semantic colours from render layers
-      rec.p=rec.sf; rec.s2=rec.ss; rec.t3=(rec.bs!==rec.sf && rec.bs!==rec.ss)?rec.bs:null;
+      applyColours(rec, v.p, v.s2, v.t3||null); // sets p/s2/t3 + derived shape layers
       if(isNew){ WORK.push(rec); } else { var ix=WORK.findIndex(function(x){return x.i===c.i;}); WORK[ix]=rec; }
       reindex(); afterMutate(); closeModal(); toast(isNew?'Club added':'Saved to draft');
     });
@@ -725,7 +732,7 @@
     if(!cands.length){ $('#mg-go',box).disabled=true; }
     $('#mg-go',box).addEventListener('click',function(){
       var tid=parseInt($('#mg-target',box).value,10); var keep=byId.get(tid); if(!keep) return;
-      if($('#mg-colours',box).checked){ ['p','s2','t3','sf','ss','sh','bs'].forEach(function(k){ keep[k]=loser[k]; }); keep.cf=loser.cf; }
+      if($('#mg-colours',box).checked){ applyColours(keep, loser.p, loser.s2, loser.t3); keep.cf=loser.cf; }
       WORK=WORK.filter(function(x){ return x.i!==loser.i; }); reindex(); afterMutate(); closeModal(); toast('Merged into '+keep.s);
     });
   }
