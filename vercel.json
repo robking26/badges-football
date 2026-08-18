@@ -17,7 +17,8 @@
     { "source": "/v1/mappings/import", "destination": "/api/main?ep=mappings-import" },
     { "source": "/v1/admin/login", "destination": "/api/main?ep=admin-login" },
     { "source": "/v1/admin/accounts", "destination": "/api/main?ep=admin-accounts" },
-    { "source": "/v1/admin/usage", "destination": "/api/main?ep=admin-usage" }
+    { "source": "/v1/admin/usage", "destination": "/api/main?ep=admin-usage" },
+    { "source": "/v1/admin/library", "destination": "/api/main?ep=admin-library" }
   ],
   "headers": [
     {
