@@ -1,0 +1,5455 @@
+[
+ {
+  "id": 5131,
+  "name": "Bylis Ballshi",
+  "now": "#E30613/#FFCC00",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/albania.html"
+ },
+ {
+  "id": 5150,
+  "name": "FC Santa Coloma B",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/fc-santa-coloma-b-kits-t9984/"
+ },
+ {
+  "id": 5174,
+  "name": "Austria Wien II",
+  "now": "#59268B/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/austria-wien-kits-t704/"
+ },
+ {
+  "id": 5223,
+  "name": "ML Vitsyebsk",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Vitebsk"
+ },
+ {
+  "id": 5254,
+  "name": "Lommel",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Lommel_SK"
+ },
+ {
+  "id": 5269,
+  "name": "BSK Banja Luka",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://sr.wikipedia.org/sr-el/%D0%A4%D0%9A_%D0%91%D0%A1%D0%9A_%D0%91%D0%B0%D1%9A%D0%B0_%D0%9B%D1%83%D0%BA%D0%B0"
+ },
+ {
+  "id": 5264,
+  "name": "Stupčanica Olovo",
+  "now": "#008000/#FFCC00",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/NK_Stup%C4%8Danica_Olovo"
+ },
+ {
+  "id": 5310,
+  "name": "Bjelovar",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/NK_Bjelovar"
+ },
+ {
+  "id": 5308,
+  "name": "Sesvete",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://nksesvete.hr/"
+ },
+ {
+  "id": 5340,
+  "name": "MEAP Nisou",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/MEAP_Nisou"
+ },
+ {
+  "id": 5359,
+  "name": "HIK",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=3611"
+ },
+ {
+  "id": 5449,
+  "name": "HB Tórshavn II",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://www.footballcrests.com/clubs/havnar-boltfelag"
+ },
+ {
+  "id": 5468,
+  "name": "RoPS",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=1270"
+ },
+ {
+  "id": 5502,
+  "name": "FC Borgo",
+  "now": "#000000/#E30613",
+  "confidence": "high",
+  "source": "https://fr.wikipedia.org/wiki/Football_Club_Borgo"
+ },
+ {
+  "id": 5541,
+  "name": "LB Châteauroux",
+  "now": "#1E5BB8/#E30613",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/fra/chateauraux/chateauroux_1.html"
+ },
+ {
+  "id": 5513,
+  "name": "US Créteil Football",
+  "now": "#0A1F44/#6CACE4",
+  "confidence": "medium",
+  "source": "https://www.uscl.fr/2022/08/25/les-nouveaux-maillots-devoiles-2022-2023/"
+ },
+ {
+  "id": 5576,
+  "name": "Borussia Mönchengladbach II",
+  "now": "#FFFFFF/#008000",
+  "confidence": "high",
+  "source": "https://teamcolorcodes.com/borussia-monchengladbach-color-codes/"
+ },
+ {
+  "id": 5581,
+  "name": "Sportfreunde Siegen",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=485"
+ },
+ {
+  "id": 5589,
+  "name": "Kampaniakos",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.thesportsdb.com/team/149282-kampaniakos"
+ },
+ {
+  "id": 5616,
+  "name": "Szeged-Csanád",
+  "now": "#1E5BB8/#000000",
+  "confidence": "medium",
+  "source": "https://www.fotmob.com/teams/278659/overview/szeged-csanad-grosics-akademia"
+ },
+ {
+  "id": 5625,
+  "name": "Völsungur",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/%C3%8D%C3%BEr%C3%B3ttaf%C3%A9lagi%C3%B0_V%C3%B6lsungur"
+ },
+ {
+  "id": 5704,
+  "name": "Skanstes SK",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://globalsportsarchive.com/team/soccer/skanstes-sk/50296/"
+ },
+ {
+  "id": 5742,
+  "name": "Atert Bissen",
+  "now": "#FFCC00/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Atert_Bissen"
+ },
+ {
+  "id": 5748,
+  "name": "Mġarr United",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/M%C4%A1arr_United_F.C."
+ },
+ {
+  "id": 5787,
+  "name": "Jong Utrecht",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://teamcolorcodes.com/fc-utrecht-color-codes/"
+ },
+ {
+  "id": 5813,
+  "name": "Ards",
+  "now": "#1E5BB8/#E30613",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ards_F.C."
+ },
+ {
+  "id": 5821,
+  "name": "Rathfriland Rangers",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Rathfriland_Rangers_F.C."
+ },
+ {
+  "id": 5849,
+  "name": "Lysekloster",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://www.fotball.no/fotballdata/klubb/hjem/?fiksId=872"
+ },
+ {
+  "id": 5871,
+  "name": "Pogoń Grodzisk Mazowiecki",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://sport.tvp.pl/81842450/pogon-grodzisk-mazowiecki"
+ },
+ {
+  "id": 5892,
+  "name": "Vilaverdense",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Vilaverdense_F.C."
+ },
+ {
+  "id": 5927,
+  "name": "Dynamo Makhachkala",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/dynamo-makhachkala-kits/"
+ },
+ {
+  "id": 5929,
+  "name": "Zenit Saint Petersburg",
+  "now": "#005BAB/#FFFFFF",
+  "confidence": "high",
+  "source": "https://teamcolorcodes.com/fc-zenit-color-codes/"
+ },
+ {
+  "id": 5974,
+  "name": "Cumbernauld Colts",
+  "now": "#FFCC00/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://cumbernauldcoltsfc.com/"
+ },
+ {
+  "id": 5982,
+  "name": "FK Loznica",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Loznica"
+ },
+ {
+  "id": 6003,
+  "name": "Brinje Grosuplje",
+  "now": "#1E5BB8/#FFCC00",
+  "confidence": "medium",
+  "source": "https://planetnogomet.si/novice/brinje-grosuplje-pomladi-25-novi-dresi/"
+ },
+ {
+  "id": 6074,
+  "name": "Atlético Paso",
+  "now": "#008000/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CD_Atl%C3%A9tico_Paso"
+ },
+ {
+  "id": 6048,
+  "name": "Espanyol B",
+  "now": "#0072CE/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RCD_Espanyol"
+ },
+ {
+  "id": 6091,
+  "name": "Navalcarnero",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/CDA_Navalcarnero"
+ },
+ {
+  "id": 6056,
+  "name": "Tarazona",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/sd-tarazona/startseite/verein/41403"
+ },
+ {
+  "id": 6100,
+  "name": "FC Järfälla",
+  "now": "#7A263A/#000000",
+  "confidence": "medium",
+  "source": "https://www.fcjarfalla.se/sida/?ID=312544"
+ },
+ {
+  "id": 6125,
+  "name": "Kriens",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_Kriens"
+ },
+ {
+  "id": 6152,
+  "name": "Erbaaspor",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://tr.wikipedia.org/wiki/Erbaaspor"
+ },
+ {
+  "id": 6165,
+  "name": "Somaspor",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Somaspor"
+ },
+ {
+  "id": 6187,
+  "name": "Real Pharma Odesa",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Real_Pharma_Odesa"
+ },
+ {
+  "id": 6211,
+  "name": "Colwyn Bay",
+  "now": "#7A263A/#6CACE4",
+  "confidence": "high",
+  "source": "https://cbfc.wales/new-eco-friendly-home-kit-unveiled/"
+ },
+ {
+  "id": 5135,
+  "name": "Erzeni Shijak",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KF_Erzeni"
+ },
+ {
+  "id": 5181,
+  "name": "Linzer ASK II",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/LASK"
+ },
+ {
+  "id": 5225,
+  "name": "Naftan Navapolatsk",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Naftan_Novopolotsk"
+ },
+ {
+  "id": 5255,
+  "name": "OH Leuven",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+ },
+ {
+  "id": 5257,
+  "name": "Budućnost Banovići",
+  "now": "#006400/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Budu%C4%87nost_Banovi%C4%87i"
+ },
+ {
+  "id": 5282,
+  "name": "Sutjeska Foča",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Sutjeska_Fo%C4%8Da"
+ },
+ {
+  "id": 5298,
+  "name": "BSK Bijelo Brdo",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/NK_BSK_Bijelo_Brdo"
+ },
+ {
+  "id": 5320,
+  "name": "Solin",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/NK_Solin"
+ },
+ {
+  "id": 5329,
+  "name": "Olympiakos Nicosia",
+  "now": "#000000/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Olympiakos_Nicosia"
+ },
+ {
+  "id": 5360,
+  "name": "Ishøj",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Ish%C3%B8j_IF"
+ },
+ {
+  "id": 5450,
+  "name": "KÍ Klaksvík II",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Klaksv%C3%ADkar_%C3%8Dtr%C3%B3ttarfelag"
+ },
+ {
+  "id": 5469,
+  "name": "SalPa",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Salon_Palloilijat"
+ },
+ {
+  "id": 5503,
+  "name": "FC Chambly Oise",
+  "now": "#0A1F44/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Chambly_Oise"
+ },
+ {
+  "id": 5522,
+  "name": "Le Poiré-sur-Vie VF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Vend%C3%A9e_Poir%C3%A9-sur-Vie_Football"
+ },
+ {
+  "id": 5528,
+  "name": "US Granville",
+  "now": "#FFFFFF/#000000",
+  "confidence": "medium",
+  "source": "https://www.wikimanche.fr/US_Granville_Football"
+ },
+ {
+  "id": 5558,
+  "name": "Eimsbütteler TV",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.etv-hamburg.de/de/sportangebot/sportangebote-und-abteilungen/fussball/"
+ },
+ {
+  "id": 5563,
+  "name": "SSV Jeddeloh II",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SSV_Jeddeloh"
+ },
+ {
+  "id": 5590,
+  "name": "Kavala",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Kavala_F.C."
+ },
+ {
+  "id": 5637,
+  "name": "Þróttur Vogar",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/%C3%9Er%C3%B3ttur_Vogum"
+ },
+ {
+  "id": 5687,
+  "name": "Rahoveci",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/KF_Rahoveci"
+ },
+ {
+  "id": 5709,
+  "name": "Tukums 2000",
+  "now": "#008000/#000000",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/fk-tukums-2000-2023-kits/"
+ },
+ {
+  "id": 5728,
+  "name": "Avenir Beggen",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Avenir_Beggen"
+ },
+ {
+  "id": 5747,
+  "name": "Mtarfa FC",
+  "now": "#FFD700/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Mtarfa_F.C."
+ },
+ {
+  "id": 5794,
+  "name": "Koninklijke HFC",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Koninklijke_HFC"
+ },
+ {
+  "id": 5814,
+  "name": "Armagh City",
+  "now": "#007FFF/#000000",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/nir/armagh/armagh_1.html"
+ },
+ {
+  "id": 5834,
+  "name": "Rosario",
+  "now": "#6CACE4/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Rosario_Youth_Club_F.C."
+ },
+ {
+  "id": 5850,
+  "name": "Notodden",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Notodden_FK"
+ },
+ {
+  "id": 5877,
+  "name": "Rekord Bielsko-Biała",
+  "now": "#FFFFFF/#008000",
+  "confidence": "high",
+  "source": "https://pl.wikipedia.org/wiki/Rekord_Bielsko-Bia%C5%82a_(pi%C5%82ka_no%C5%BCna)"
+ },
+ {
+  "id": 5893,
+  "name": "Vitória Guimarães B",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/por/guimaraes/guimaraes_1.html"
+ },
+ {
+  "id": 5932,
+  "name": "Dynamo-2 Moscow",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Moscow"
+ },
+ {
+  "id": 5943,
+  "name": "AC Juvenes/Dogana",
+  "now": "#6CACE4/#E30613",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/A.C._Juvenes/Dogana"
+ },
+ {
+  "id": 5968,
+  "name": "Dunipace",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Dunipace_F.C."
+ },
+ {
+  "id": 5983,
+  "name": "FK Smederevo",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Smederevo_1924"
+ },
+ {
+  "id": 6004,
+  "name": "Dravinja",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/ND_Dravinja"
+ },
+ {
+  "id": 6075,
+  "name": "Atlético Sanluqueño",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Sanluque%C3%B1o_CF"
+ },
+ {
+  "id": 6079,
+  "name": "Estepona",
+  "now": "#E30613/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/cd-estepona-2024-25-kits/"
+ },
+ {
+  "id": 6051,
+  "name": "Náxara",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://es.wikipedia.org/wiki/N%C3%A1xara_Club_Deportivo"
+ },
+ {
+  "id": 6057,
+  "name": "Terrassa",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Terrassa_FC"
+ },
+ {
+  "id": 6126,
+  "name": "Lugano II",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Lugano"
+ },
+ {
+  "id": 6135,
+  "name": "Erokspor",
+  "now": "#008000/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Esenler_Erokspor"
+ },
+ {
+  "id": 6143,
+  "name": "Ümraniyespor",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/%C3%9Cmraniyespor"
+ },
+ {
+  "id": 6183,
+  "name": "SK Poltava",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/sc-poltava-kits/"
+ },
+ {
+  "id": 6197,
+  "name": "CPD Llanuwchllyn",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Llanuwchllyn_F.C."
+ },
+ {
+  "id": 6228,
+  "name": "Trethomas Bluebirds",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Trethomas_Bluebirds_A.F.C."
+ },
+ {
+  "id": 5136,
+  "name": "FK Kukësi",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/albania/kukesi_fk/kukesi_fk_1.html"
+ },
+ {
+  "id": 5152,
+  "name": "Sporting Club Escaldes",
+  "now": "#007A33/#FFCC00",
+  "confidence": "high",
+  "source": "https://scescaldes.com/"
+ },
+ {
+  "id": 5175,
+  "name": "Rapid Wien II",
+  "now": "#006341/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SK_Rapid_Wien"
+ },
+ {
+  "id": 5214,
+  "name": "Arsenal Dzyarzhynsk",
+  "now": "#CC0000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Arsenal_Dzerzhinsk"
+ },
+ {
+  "id": 5234,
+  "name": "Olympic Charleroi",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Olympic_Charleroi"
+ },
+ {
+  "id": 5268,
+  "name": "Čelik Zenica",
+  "now": "#CC0000/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_%C4%8Celik_Zenica"
+ },
+ {
+  "id": 5265,
+  "name": "TOŠK Tešanj",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_TO%C5%A0K_Te%C5%A1anj"
+ },
+ {
+  "id": 5299,
+  "name": "Cibalia",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://hr.wikipedia.org/wiki/HNK_Cibalia_Vinkovci"
+ },
+ {
+  "id": 5321,
+  "name": "Trnje",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://hr.wikipedia.org/wiki/NK_Trnje_Zagreb"
+ },
+ {
+  "id": 5341,
+  "name": "Omonia 29M",
+  "now": "#00843D/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/PAC_Omonia_29M"
+ },
+ {
+  "id": 5361,
+  "name": "Middelfart",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.dbu.dk/resultater/hold/38138_306564"
+ },
+ {
+  "id": 5451,
+  "name": "NSÍ Runavík II",
+  "now": "#FFCC00/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NS%C3%8D_Runav%C3%ADk"
+ },
+ {
+  "id": 5480,
+  "name": "SJK Akatemia",
+  "now": "#000000/#D4AF37",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Sein%C3%A4joen_Jalkapallokerho"
+ },
+ {
+  "id": 5519,
+  "name": "FC Chauray",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.fff.fr/competition/club/525269-f-c-chauray/information.html"
+ },
+ {
+  "id": 5486,
+  "name": "Le Puy-en-Velay FC",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Le_Puy_Foot_43_Auvergne"
+ },
+ {
+  "id": 5491,
+  "name": "US Orléans",
+  "now": "#CC0000/#FFCC00",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/US_Orl%C3%A9ans"
+ },
+ {
+  "id": 5571,
+  "name": "Eintracht Frankfurt II",
+  "now": "#E1000F/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Eintracht_Frankfurt"
+ },
+ {
+  "id": 5564,
+  "name": "SV Atlas Delmenhorst",
+  "now": "#1E5BB8/#FFCC00",
+  "confidence": "high",
+  "source": "https://de.wikipedia.org/wiki/SV_Atlas_Delmenhorst_(2012)"
+ },
+ {
+  "id": 5591,
+  "name": "Makedonikos",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Makedonikos_F.C."
+ },
+ {
+  "id": 5618,
+  "name": "Tiszakécske",
+  "now": "#1E5BB8/#FFCC00",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Tiszak%C3%A9cske_FC"
+ },
+ {
+  "id": 5648,
+  "name": "Alcione Milano",
+  "now": "#FF6600/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Alcione_Milano"
+ },
+ {
+  "id": 5688,
+  "name": "Ramiz Sadiku",
+  "now": "#000000/#FFCC00",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/KF_Ramiz_Sadiku"
+ },
+ {
+  "id": 5705,
+  "name": "Tukums 2000-2",
+  "now": "#007A33/#000000",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/fk-tukums-2000-2023-home-kit/"
+ },
+ {
+  "id": 5729,
+  "name": "Berdenia Berbourg",
+  "now": "#000000/#FF6600",
+  "confidence": "high",
+  "source": "https://globalsportsarchive.com/team/soccer/fc-berdenia-berbourg/21027/"
+ },
+ {
+  "id": 5749,
+  "name": "Pietà Hotspurs",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Piet%C3%A0_Hotspurs_F.C."
+ },
+ {
+  "id": 5766,
+  "name": "Speranis Nisporeni",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Speran%C8%9Ba_Nisporeni"
+ },
+ {
+  "id": 5795,
+  "name": "RKAV Volendam",
+  "now": "#FF6600/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RKAV_Volendam"
+ },
+ {
+  "id": 5815,
+  "name": "Ballinamallard United",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ballinamallard_United_F.C."
+ },
+ {
+  "id": 5835,
+  "name": "St James' Swifts",
+  "now": "#FFCC00/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/St_James'_Swifts_F.C."
+ },
+ {
+  "id": 5839,
+  "name": "Odd Skien",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Odds_BK"
+ },
+ {
+  "id": 5879,
+  "name": "Śląsk Wrocław II",
+  "now": "#006341/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.slaskwroclaw.pl/"
+ },
+ {
+  "id": 5900,
+  "name": "Kerry FC",
+  "now": "#008542/#D4AF37",
+  "confidence": "high",
+  "source": "https://kerryfc.com/kerry-fc-launch-2025-macron-home-and-away-jerseys/"
+ },
+ {
+  "id": 5933,
+  "name": "Irtysh Omsk",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D1%82%D1%8B%D1%88_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1,_%D0%9E%D0%BC%D1%81%D0%BA)"
+ },
+ {
+  "id": 5944,
+  "name": "Cosmos Serravalle",
+  "now": "#007A33/#FFCC00",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/S.S._Cosmos"
+ },
+ {
+  "id": 5978,
+  "name": "East Kilbride",
+  "now": "#D4AF37/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/East_Kilbride_F.C."
+ },
+ {
+  "id": 5984,
+  "name": "FK Ušće Novi Beograd",
+  "now": "#CC0000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://srbijasport.net/club/3226-usce-novi-beograd"
+ },
+ {
+  "id": 6005,
+  "name": "Ilirija Ljubljana",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ND_Ilirija_1911"
+ },
+ {
+  "id": 6086,
+  "name": "Atlético Tordesillas",
+  "now": "#CC0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://es.wikipedia.org/wiki/Sociedad_Deportiva_Atl%C3%A9tico_Tordesillas"
+ },
+ {
+  "id": 6026,
+  "name": "Europa",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CE_Europa"
+ },
+ {
+  "id": 6052,
+  "name": "Olot",
+  "now": "#CC0000/#1E5BB8",
+  "confidence": "high",
+  "source": "https://ca.wikipedia.org/wiki/Uni%C3%B3_Esportiva_Olot"
+ },
+ {
+  "id": 6058,
+  "name": "Tudelano",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CD_Tudelano"
+ },
+ {
+  "id": 6102,
+  "name": "Gefle IF",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Gefle_IF"
+ },
+ {
+  "id": 6127,
+  "name": "Luzern II",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Luzern"
+ },
+ {
+  "id": 6136,
+  "name": "Erzurumspor FK",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Erzurumspor_F.K."
+ },
+ {
+  "id": 6141,
+  "name": "Vanspor",
+  "now": "#CC0000/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Vanspor_F.K."
+ },
+ {
+  "id": 6188,
+  "name": "Skala Stryi",
+  "now": "#800000/#007A33",
+  "confidence": "high",
+  "source": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BA%D0%B0%D0%BB%D0%B0_1911"
+ },
+ {
+  "id": 6198,
+  "name": "CPD Y Rhyl 1879",
+  "now": "#FFFFFF/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/C.P.D._Y_Rhyl_1879"
+ },
+ {
+  "id": 6229,
+  "name": "Ynyshir Albions",
+  "now": "#CC0000/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Ynyshir_Albions_F.C."
+ },
+ {
+  "id": 5132,
+  "name": "FK Vora",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KF_Vora"
+ },
+ {
+  "id": 5153,
+  "name": "UE Santa Coloma B",
+  "now": "#FFD200/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UE_Santa_Coloma"
+ },
+ {
+  "id": 5226,
+  "name": "Nyoman Hrodna",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Neman_Grodno"
+ },
+ {
+  "id": 5235,
+  "name": "Patro Eisden Maasmechelen",
+  "now": "#FFD200/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/K._Patro_Eisden_Maasmechelen"
+ },
+ {
+  "id": 5271,
+  "name": "Drina Zvornik",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Drina_Zvornik"
+ },
+ {
+  "id": 5266,
+  "name": "Tuzla City",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Tuzla_City"
+ },
+ {
+  "id": 5300,
+  "name": "Croatia Zmijavci",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/NK_Croatia_Zmijavci"
+ },
+ {
+  "id": 5322,
+  "name": "Uljanik",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.istrapedia.hr/en/natuknice/399/nogometni-klub-uljanik"
+ },
+ {
+  "id": 5342,
+  "name": "PAEEK",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/PAEEK"
+ },
+ {
+  "id": 5354,
+  "name": "Middelfart G&BK",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Middelfart_Boldklub"
+ },
+ {
+  "id": 5471,
+  "name": "Tampere United",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Tampere_United"
+ },
+ {
+  "id": 5504,
+  "name": "FC Dieppe",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Dieppe"
+ },
+ {
+  "id": 5523,
+  "name": "Locminé St Colomban",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Saint-Colomban_Sportive_Locmin%C3%A9"
+ },
+ {
+  "id": 5514,
+  "name": "US Pays du Valois",
+  "now": "#1E5BB8/#008000",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.us/us-le-pays-du-valois/startseite/verein/103163"
+ },
+ {
+  "id": 5549,
+  "name": "Erzgebirge Aue",
+  "now": "#582C83/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/ger/erzgebirge/erzgebirge_1.html"
+ },
+ {
+  "id": 5579,
+  "name": "SV Bergisch Gladbach 09",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SV_Bergisch_Gladbach_09"
+ },
+ {
+  "id": 5601,
+  "name": "Marko Markopoulou",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Marko_1927_F.C."
+ },
+ {
+  "id": 5655,
+  "name": "Atalanta U23",
+  "now": "#000000/#1961B3",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Atalanta_BC"
+ },
+ {
+  "id": 5689,
+  "name": "Rilindja 1974",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/KF_Rilindja_1974"
+ },
+ {
+  "id": 5713,
+  "name": "Atmosfera Mažeikiai",
+  "now": "#000000/#E4002B",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Atmosfera_(2012)"
+ },
+ {
+  "id": 5730,
+  "name": "Blo-Wäiss Medernach",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.worldfootball.net/teams/blo-weiss-medernach/"
+ },
+ {
+  "id": 5750,
+  "name": "Sirens FC",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Sirens_F.C."
+ },
+ {
+  "id": 5796,
+  "name": "Arsimi Čegrane",
+  "now": "#008000/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/KF_Arsimi"
+ },
+ {
+  "id": 5824,
+  "name": "Ballyclare Comrades",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ballyclare_Comrades_F.C."
+ },
+ {
+  "id": 5822,
+  "name": "Strabane Athletic",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Strabane_Athletic_F.C."
+ },
+ {
+  "id": 5851,
+  "name": "Pors",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Pors_Fotball"
+ },
+ {
+  "id": 5880,
+  "name": "Świt Skolwin",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/%C5%9Awit_Szczecin"
+ },
+ {
+  "id": 5901,
+  "name": "Treaty United",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Treaty_United_F.C."
+ },
+ {
+  "id": 5934,
+  "name": "Kaluga",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B0_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1)"
+ },
+ {
+  "id": 5945,
+  "name": "FC Fiorentino",
+  "now": "#1E5BB8/#E4002B",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Fiorentino"
+ },
+ {
+  "id": 5957,
+  "name": "Formartine United",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Formartine_United_F.C."
+ },
+ {
+  "id": 5985,
+  "name": "Grafičar Beograd",
+  "now": "#6A1B9A/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RFK_Grafi%C4%8Dar_Beograd"
+ },
+ {
+  "id": 6006,
+  "name": "Jadran Dekani",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Dekani"
+ },
+ {
+  "id": 6045,
+  "name": "Barbastro",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "high",
+  "source": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Deportiva_Barbastro"
+ },
+ {
+  "id": 6068,
+  "name": "Orihuela",
+  "now": "#1E5BB8/#FFD200",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Orihuela_CF"
+ },
+ {
+  "id": 6071,
+  "name": "UCAM Murcia",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UCAM_Murcia_CF"
+ },
+ {
+  "id": 6103,
+  "name": "Hammarby TFF",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Hammarby_Fotboll"
+ },
+ {
+  "id": 6128,
+  "name": "Paradiso",
+  "now": "#006B3C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Paradiso"
+ },
+ {
+  "id": 6137,
+  "name": "Iğdır FK",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/I%C4%9Fd%C4%B1r_F.K."
+ },
+ {
+  "id": 6166,
+  "name": "Yeni Mersin İdmanyurdu",
+  "now": "#E4002B/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Yeni_Mersin_%C4%B0dmanyurdu"
+ },
+ {
+  "id": 6200,
+  "name": "Denbigh Town",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Denbigh_Town_F.C."
+ },
+ {
+  "id": 5133,
+  "name": "Flamurtari Vlorë",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Flamurtari_FC"
+ },
+ {
+  "id": 5236,
+  "name": "RFC Liège",
+  "now": "#C8102E/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RFC_Li%C3%A8ge"
+ },
+ {
+  "id": 5330,
+  "name": "Pafos",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/cyprus.html"
+ },
+ {
+  "id": 5363,
+  "name": "Næstved",
+  "now": "#00843D/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/N%C3%A6stved_Boldklub"
+ },
+ {
+  "id": 5456,
+  "name": "Víkingur Gøta",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/V%C3%ADkingur_G%C3%B8ta"
+ },
+ {
+  "id": 5470,
+  "name": "TPV",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.transfermarkt.co.uk/tampereen-pallo-veikot/startseite/verein/11150"
+ },
+ {
+  "id": 5483,
+  "name": "FC Fleury 91",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/fc-fleury-91-kits/"
+ },
+ {
+  "id": 5542,
+  "name": "Lyon La Duchère",
+  "now": "#C8102E/#FFD200",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Lyon-La_Duch%C3%A8re"
+ },
+ {
+  "id": 5529,
+  "name": "US Saint-Malo",
+  "now": "#000000/#D4AF37",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/US_Saint-Malo"
+ },
+ {
+  "id": 5551,
+  "name": "FC Augsburg II",
+  "now": "#BA3733/#46714D",
+  "confidence": "high",
+  "source": "https://teamcolorcodes.com/fc-augsburg-color-codes/"
+ },
+ {
+  "id": 5555,
+  "name": "TSV Landsberg",
+  "now": "#C8102E/#00843D",
+  "confidence": "medium",
+  "source": "https://globalsportsarchive.com/en/soccer/team/tsv-1882-landsberg/23199/"
+ },
+ {
+  "id": 5592,
+  "name": "Nestos Chrysoupolis",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/greece.html"
+ },
+ {
+  "id": 5649,
+  "name": "Desenzano",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "high",
+  "source": "https://it.wikipedia.org/wiki/Desenzano_Football_Club"
+ },
+ {
+  "id": 5690,
+  "name": "Trepça",
+  "now": "#00843D/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/KF_Trep%C3%A7a"
+ },
+ {
+  "id": 5714,
+  "name": "Babrungas Plunge",
+  "now": "#800000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/lithuania.html"
+ },
+ {
+  "id": 5823,
+  "name": "Warrenpoint Town",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.nifootballleague.com/all-clubs/warrenpoint-town/"
+ },
+ {
+  "id": 5862,
+  "name": "Rana",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Rana_FK"
+ },
+ {
+  "id": 5872,
+  "name": "Unia Skierniewice",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=6899"
+ },
+ {
+  "id": 5906,
+  "name": "1599 Șelimbăr",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.csc1599selimbar.ro/"
+ },
+ {
+  "id": 5920,
+  "name": "KAMAZ",
+  "now": "#FFFFFF/#6CACE4",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_KAMAZ_Naberezhnye_Chelny"
+ },
+ {
+  "id": 5946,
+  "name": "Libertas Borgo Maggiore",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AC_Libertas"
+ },
+ {
+  "id": 5958,
+  "name": "Fraserburgh",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Fraserburgh_F.C."
+ },
+ {
+  "id": 5986,
+  "name": "Kabel Novi Sad",
+  "now": "#C8102E/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Kabel"
+ },
+ {
+  "id": 6046,
+  "name": "Barcelona Atlètic",
+  "now": "#004D98/#A50044",
+  "confidence": "high",
+  "source": "https://www.fcbarcelona.com/en/club/identity/colours"
+ },
+ {
+  "id": 6027,
+  "name": "Gimnàstic de Tarragona",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/esp/tarragona/tarragona_1.html"
+ },
+ {
+  "id": 6053,
+  "name": "Osasuna B",
+  "now": "#C8102E/#0A1F44",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/ca-osasuna-kits/"
+ },
+ {
+  "id": 6043,
+  "name": "UD Llanera",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.national-football-teams.com/club/28932/1968_1/Ud_Llanera.html"
+ },
+ {
+  "id": 6104,
+  "name": "IF Karlstad Fotboll",
+  "now": "#000000/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/IF_Karlstad_Fotboll"
+ },
+ {
+  "id": 6117,
+  "name": "Rapperswil-Jona",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Rapperswil-Jona"
+ },
+ {
+  "id": 6167,
+  "name": "İskenderunspor",
+  "now": "#FF7F00/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/%C4%B0skenderunspor"
+ },
+ {
+  "id": 6171,
+  "name": "Ahrobiznes Volochysk",
+  "now": "#00843D/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Ahrobiznes_Volochysk"
+ },
+ {
+  "id": 5137,
+  "name": "Iliria Fushë-Krujë",
+  "now": "#008000/#E30613",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KF_Iliria_Fush%C3%AB-Kruj%C3%AB"
+ },
+ {
+  "id": 5155,
+  "name": "Ararat-2 Yerevan",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Ararat_Yerevan"
+ },
+ {
+  "id": 5177,
+  "name": "Sturm Graz II",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SK_Sturm_Graz"
+ },
+ {
+  "id": 5216,
+  "name": "Baranavichy",
+  "now": "#E30613/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Baranovichi"
+ },
+ {
+  "id": 5227,
+  "name": "Slaviya Mazyr",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Slavia_Mozyr"
+ },
+ {
+  "id": 5243,
+  "name": "RFC Meux",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/R.F.C._Meux"
+ },
+ {
+  "id": 5284,
+  "name": "Zvijezda 09",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Zvijezda_09"
+ },
+ {
+  "id": 5324,
+  "name": "Varaždin B",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/NK_Vara%C5%BEdin_(2012)"
+ },
+ {
+  "id": 5362,
+  "name": "Nykøbing FC",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Nyk%C3%B8bing_FC"
+ },
+ {
+  "id": 5452,
+  "name": "Víkingur Gøta II",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.colours-of-football.com/colours03/faroe/Vikingur/Vikingur_1.html"
+ },
+ {
+  "id": 5472,
+  "name": "VJS",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.national-football-teams.com/club/24668/2025_2/Vjs_Vantaa.html"
+ },
+ {
+  "id": 5534,
+  "name": "FC Limonest Dardilly Saint-Didier",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "medium",
+  "source": "https://fr.wikipedia.org/wiki/Football_Club_Limonest_Dardilly_Saint-Didier"
+ },
+ {
+  "id": 5543,
+  "name": "Nîmes Olympique",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/N%C3%AEmes_Olympique"
+ },
+ {
+  "id": 5492,
+  "name": "US Thionville Lusitanos",
+  "now": "#808080/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/US_Thionville_Lusitanos"
+ },
+ {
+  "id": 5552,
+  "name": "FC Bayern München II",
+  "now": "#DC052D/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich_II"
+ },
+ {
+  "id": 5582,
+  "name": "VfB 03 Hilden",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://de.wikipedia.org/wiki/VfB_03_Hilden"
+ },
+ {
+  "id": 5602,
+  "name": "Olympiacos B",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C."
+ },
+ {
+  "id": 5650,
+  "name": "Dolomiti Bellunesi",
+  "now": "#E5007D/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Dolomiti_Bellunesi_(football_club)"
+ },
+ {
+  "id": 5752,
+  "name": "St. Lucia FC",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/St._Lucia_F.C."
+ },
+ {
+  "id": 5801,
+  "name": "Belasica Strumica",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Belasica"
+ },
+ {
+  "id": 5826,
+  "name": "Banbridge Town",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Banbridge_Town_F.C."
+ },
+ {
+  "id": 5843,
+  "name": "Arendal",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Arendal_Fotball"
+ },
+ {
+  "id": 5852,
+  "name": "Sandviken",
+  "now": "#FFFFFF/#E30613",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/IL_Sandviken"
+ },
+ {
+  "id": 5881,
+  "name": "1º Dezembro",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/S.U._1%C2%BA_Dezembro"
+ },
+ {
+  "id": 5907,
+  "name": "AFC Câmpulung Muscel",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/AFC_C%C3%A2mpulung_Muscel"
+ },
+ {
+  "id": 5935,
+  "name": "Kuban Krasnodar",
+  "now": "#FFD700/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Kuban_Krasnodar"
+ },
+ {
+  "id": 5975,
+  "name": "Gretna 2008",
+  "now": "#000000/#808080",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Gretna_F.C._2008"
+ },
+ {
+  "id": 5987,
+  "name": "Radnik Surdulica",
+  "now": "#6CACE4/#0A1F44",
+  "confidence": "medium",
+  "source": "https://www.colours-of-football.com/colours03/scg/radnik_surdulica/radnik_surdulica_1.html"
+ },
+ {
+  "id": 6008,
+  "name": "Krka",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Krka"
+ },
+ {
+  "id": 6036,
+  "name": "Basconia",
+  "now": "#000000/#FFD700",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/es/cd-basconia-2022-23-kits/"
+ },
+ {
+  "id": 6089,
+  "name": "Gimnástica Segoviana",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Gimn%C3%A1stica_Segoviana_CF"
+ },
+ {
+  "id": 6040,
+  "name": "Ourense CF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ourense_CF"
+ },
+ {
+  "id": 6020,
+  "name": "UD Logroñés",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UD_Logro%C3%B1%C3%A9s"
+ },
+ {
+  "id": 6105,
+  "name": "IFK Stocksund",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/IFK_Stocksund"
+ },
+ {
+  "id": 6118,
+  "name": "Vaduz",
+  "now": "#E30613/#7A263A",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Vaduz"
+ },
+ {
+  "id": 6153,
+  "name": "Isparta 32",
+  "now": "#008000/#E5007D",
+  "confidence": "high",
+  "source": "https://tr.wikipedia.org/wiki/Isparta_32_SK"
+ },
+ {
+  "id": 6172,
+  "name": "Bukovyna Chernivtsi",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FSC_Bukovyna_Chernivtsi"
+ },
+ {
+  "id": 6193,
+  "name": "Vorskla-2 Poltava",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+ },
+ {
+  "id": 5141,
+  "name": "Kastrioti Krujë",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KS_Kastrioti"
+ },
+ {
+  "id": 5156,
+  "name": "Ararat-Armenia-2 Yerevan",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Ararat-Armenia"
+ },
+ {
+  "id": 5183,
+  "name": "SV Lafnitz",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/aut/aut.html"
+ },
+ {
+  "id": 5215,
+  "name": "BATE Barysaw",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/belarus.html"
+ },
+ {
+  "id": 5210,
+  "name": "Slonim",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/belarus.html"
+ },
+ {
+  "id": 5237,
+  "name": "RFC Seraing",
+  "now": "#DA291C/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/R.F.C._Seraing_(1922)"
+ },
+ {
+  "id": 5259,
+  "name": "Gradina Srebrenik",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/OFK_Gradina"
+ },
+ {
+  "id": 5267,
+  "name": "Zvijezda Gradačac",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/NK_Zvijezda_Grada%C4%8Dac"
+ },
+ {
+  "id": 5302,
+  "name": "Dugopolje",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://globalsportsarchive.com/team/soccer/nk-dugopolje/20775/"
+ },
+ {
+  "id": 5309,
+  "name": "Vukovar 1991",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/HNK_Vukovar_1991"
+ },
+ {
+  "id": 5343,
+  "name": "PO Ahironas-Onisilos",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Achyronas-Onisilos_FC"
+ },
+ {
+  "id": 5364,
+  "name": "Skive",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Skive_IK"
+ },
+ {
+  "id": 5473,
+  "name": "Ekenäs IF",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Eken%C3%A4s_IF"
+ },
+ {
+  "id": 5531,
+  "name": "Andrézieux-Bouthéon FC",
+  "now": "#DA291C/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Andr%C3%A9zieux-Bouth%C3%A9on_FC"
+ },
+ {
+  "id": 5520,
+  "name": "FC Lorient II",
+  "now": "#F36F21/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Lorient"
+ },
+ {
+  "id": 5524,
+  "name": "Olympique Saumur FC",
+  "now": "#DA291C/#1E5BB8",
+  "confidence": "high",
+  "source": "https://www.transfermarkt.us/olympique-saumur/startseite/verein/26870"
+ },
+ {
+  "id": 5494,
+  "name": "Valenciennes FC",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Valenciennes_FC"
+ },
+ {
+  "id": 5553,
+  "name": "FC Memmingen",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Memmingen"
+ },
+ {
+  "id": 5556,
+  "name": "VfB Eichstätt",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.bfv.de/vereine/vfb-eichstaett/00ES8GNHN4000008VV0AG08LVUPGND5I"
+ },
+ {
+  "id": 5603,
+  "name": "Panargiakos",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "high",
+  "source": "https://el.wikipedia.org/wiki/%CE%A0%CE%B1%CE%BD%CE%B1%CF%81%CE%B3%CE%B5%CE%B9%CE%B1%CE%BA%CF%8C%CF%82_%CE%91.%CE%A0.%CE%9F."
+ },
+ {
+  "id": 5620,
+  "name": "Grindavík",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://umfg.is/umfg/log-og-samthykktir/"
+ },
+ {
+  "id": 5651,
+  "name": "Folgore Caratese",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/US_Folgore_Caratese_ASD"
+ },
+ {
+  "id": 5693,
+  "name": "Vëllaznimi",
+  "now": "#DA291C/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KF_V%C3%ABllaznimi_Gjakov%C3%AB"
+ },
+ {
+  "id": 5743,
+  "name": "Käerjéng 97",
+  "now": "#DA291C/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/UN_K%C3%A4erj%C3%A9ng_97"
+ },
+ {
+  "id": 5753,
+  "name": "Swieqi United",
+  "now": "#F36F21/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Swieqi_United_F.C."
+ },
+ {
+  "id": 5802,
+  "name": "Bregalnica Štip",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Bregalnica_%C5%A0tip"
+ },
+ {
+  "id": 5836,
+  "name": "Bangor",
+  "now": "#D4AF37/#1E5BB8",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/nireland.html"
+ },
+ {
+  "id": 5842,
+  "name": "Åsane IL",
+  "now": "#F36F21/#0A1F44",
+  "confidence": "medium",
+  "source": "https://www.fotball.no/fotballdata/klubb/hjem/?fiksId=1633"
+ },
+ {
+  "id": 5840,
+  "name": "Stabæk Bærum",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Stab%C3%A6k_Fotball"
+ },
+ {
+  "id": 5895,
+  "name": "Académica",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/academica-de-coimbra-kits/"
+ },
+ {
+  "id": 5908,
+  "name": "ASA Târgu Mureș",
+  "now": "#DA291C/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ASA_2013_T%C3%A2rgu_Mure%C8%99"
+ },
+ {
+  "id": 5936,
+  "name": "Leningradets",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Leningradets_Leningrad_Oblast"
+ },
+ {
+  "id": 5947,
+  "name": "SC Faetano",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_Faetano"
+ },
+ {
+  "id": 5959,
+  "name": "Invergordon",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Invergordon_F.C."
+ },
+ {
+  "id": 5989,
+  "name": "Baník Lehota pod Vtáčnikom",
+  "now": "#FFFFFF/#DA291C",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/OFK_Ban%C3%ADk_Lehota_pod_Vt%C3%A1%C4%8Dnikom"
+ },
+ {
+  "id": 6009,
+  "name": "Krško",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/NK_Kr%C5%A1ko_Posavje"
+ },
+ {
+  "id": 6037,
+  "name": "Bergantiños",
+  "now": "#DA291C/#1E5BB8",
+  "confidence": "high",
+  "source": "https://es.wikipedia.org/wiki/Berganti%C3%B1os_F%C3%BAtbol_Club"
+ },
+ {
+  "id": 6039,
+  "name": "Gimnástica Torrelavega",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Gimn%C3%A1stica_de_Torrelavega"
+ },
+ {
+  "id": 6069,
+  "name": "Peña Deportiva",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://es.wikipedia.org/wiki/Sociedad_Cultural_y_Recreativa_Pe%C3%B1a_Deportiva"
+ },
+ {
+  "id": 6059,
+  "name": "UD Logroñés B",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UD_Logro%C3%B1%C3%A9s"
+ },
+ {
+  "id": 6106,
+  "name": "Karlbergs BK",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Karlbergs_BK"
+ },
+ {
+  "id": 6129,
+  "name": "Vevey-Sports",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/switzerland.html"
+ },
+ {
+  "id": 6154,
+  "name": "Karacabey Belediyespor",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Karacabey_Belediyespor"
+ },
+ {
+  "id": 6173,
+  "name": "Chornomorets Odesa",
+  "now": "#0A1F44/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa"
+ },
+ {
+  "id": 6184,
+  "name": "Zorya Luhansk",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+ },
+ {
+  "id": 6203,
+  "name": "Holyhead Hotspur",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Holyhead_Hotspur_F.C."
+ },
+ {
+  "id": 5142,
+  "name": "Korabi Peshkopi",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Korabi_Peshkopi"
+ },
+ {
+  "id": 5157,
+  "name": "BKMA-2 Yerevan",
+  "now": "#008000/#D4AF37",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_BKMA_Yerevan"
+ },
+ {
+  "id": 5184,
+  "name": "SV Ried II",
+  "now": "#008000/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SV_Ried"
+ },
+ {
+  "id": 5217,
+  "name": "Belshyna Babruysk",
+  "now": "#000000/#FF0000",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/belarus.html"
+ },
+ {
+  "id": 5211,
+  "name": "Smarhon",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Smorgon"
+ },
+ {
+  "id": 5244,
+  "name": "RRC Stockay-Warfusée",
+  "now": "#FF0000/#003399",
+  "confidence": "medium",
+  "source": "https://fr.wikipedia.org/wiki/Royal_Racing_Club_Stockay-Warfus%C3%A9e"
+ },
+ {
+  "id": 5260,
+  "name": "Jedinstvo Bihać",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Jedinstvo_Biha%C4%87"
+ },
+ {
+  "id": 5286,
+  "name": "Belasitsa Petrich",
+  "now": "#FFFFFF/#FF0000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/OFC_Belasitsa_Petrich"
+ },
+ {
+  "id": 5345,
+  "name": "Spartakos Kitiou",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Spartakos_Kitiou"
+ },
+ {
+  "id": 5365,
+  "name": "Thisted",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.colours-of-football.com/colours03/den/thisted/thisted_1.html"
+ },
+ {
+  "id": 5461,
+  "name": "FC Inter 2",
+  "now": "#003DA5/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Inter_Turku"
+ },
+ {
+  "id": 5515,
+  "name": "Angoulême Charente FC",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Angoul%C3%AAme_Charente_FC"
+ },
+ {
+  "id": 5505,
+  "name": "FC Montlouis",
+  "now": "#FFCC00/#000000",
+  "confidence": "high",
+  "source": "https://fr.wikipedia.org/wiki/Football_Club_de_Montlouis"
+ },
+ {
+  "id": 5487,
+  "name": "Paris 13 Atletico",
+  "now": "#00A94F/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Paris_13_Atletico"
+ },
+ {
+  "id": 5493,
+  "name": "VFC La Roche-sur-Yon",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://fr.wikipedia.org/wiki/Vend%C3%A9e_Foot_Club_La_Roche-sur-Yon"
+ },
+ {
+  "id": 5559,
+  "name": "FC St. Pauli II",
+  "now": "#5D3A28/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_St._Pauli"
+ },
+ {
+  "id": 5583,
+  "name": "VfL Bochum II",
+  "now": "#005CA9/#FFFFFF",
+  "confidence": "high",
+  "source": "https://teamcolorcodes.com/vfl-bochum-color-codes/"
+ },
+ {
+  "id": 5593,
+  "name": "PAOK B",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/PAOK_FC"
+ },
+ {
+  "id": 5628,
+  "name": "Grótta",
+  "now": "#0057B8/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/%C3%8D%C3%BEr%C3%B3ttaf%C3%A9lagi%C3%B0_Gr%C3%B3tta"
+ },
+ {
+  "id": 5656,
+  "name": "Guidonia Montecelio",
+  "now": "#003399/#FF0000",
+  "confidence": "medium",
+  "source": "https://it.wikipedia.org/wiki/Guidonia_Montecelio_1937_Football_Club"
+ },
+ {
+  "id": 5717,
+  "name": "Dainava Alytus",
+  "now": "#1E5BB8/#FF0000",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/lithuania.html"
+ },
+ {
+  "id": 5733,
+  "name": "Koeppchen Wormeldange",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Koeppchen_Wormeldange"
+ },
+ {
+  "id": 5757,
+  "name": "Tarxien Rainbows",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Tarxien_Rainbows_F.C."
+ },
+ {
+  "id": 5777,
+  "name": "Berane",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Berane"
+ },
+ {
+  "id": 5803,
+  "name": "FK Ohrid",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Ohrid"
+ },
+ {
+  "id": 5827,
+  "name": "Coagh United",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Coagh_United_F.C."
+ },
+ {
+  "id": 5844,
+  "name": "Bjarg",
+  "now": "#0057B8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/IL_Bjarg"
+ },
+ {
+  "id": 5863,
+  "name": "Stjørdals-Blink",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.stjordals-blink.no/next/p/64543/draktreglement"
+ },
+ {
+  "id": 5894,
+  "name": "AFS",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/AVS_Futebol_SAD"
+ },
+ {
+  "id": 5909,
+  "name": "CS Afumați",
+  "now": "#FFCC00/#003399",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CS_Afuma%C8%9Bi"
+ },
+ {
+  "id": 5937,
+  "name": "Mashuk-KMV",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Mashuk-KMV_Pyatigorsk"
+ },
+ {
+  "id": 5948,
+  "name": "SP Cailungo",
+  "now": "#FF0000/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/S.P._Cailungo"
+ },
+ {
+  "id": 5976,
+  "name": "Largs Thistle",
+  "now": "#D4AF37/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Largs_Thistle_F.C."
+ },
+ {
+  "id": 6010,
+  "name": "Slovan Ljubljana",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ND_Slovan"
+ },
+ {
+  "id": 6076,
+  "name": "Betis Deportivo",
+  "now": "#00954C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Real_Betis"
+ },
+ {
+  "id": 6049,
+  "name": "Girona B",
+  "now": "#CD1719/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.gironafc.cat/en/news/elegance-at-play-the-2025-2026-home-kit-is-presented"
+ },
+ {
+  "id": 6070,
+  "name": "Poblense",
+  "now": "#003399/#FF0000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UD_Poblense"
+ },
+ {
+  "id": 6021,
+  "name": "UD Ourense",
+  "now": "#E30613/#003399",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UD_Ourense"
+ },
+ {
+  "id": 6112,
+  "name": "Laholms FK",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Laholms_FK"
+ },
+ {
+  "id": 6130,
+  "name": "Young Boys II",
+  "now": "#FFCC00/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/BSC_Young_Boys"
+ },
+ {
+  "id": 6180,
+  "name": "Epitsentr",
+  "now": "#5B2A86/#000000",
+  "confidence": "high",
+  "source": "https://uk.wikipedia.org/wiki/%D0%95%D0%BF%D1%96%D1%86%D0%B5%D0%BD%D1%82%D1%80_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1)"
+ },
+ {
+  "id": 6215,
+  "name": "Afan Lido",
+  "now": "#FF0000/#000000",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/wales/afan_lido/afan_lido_1.html"
+ },
+ {
+  "id": 6212,
+  "name": "Holywell Town",
+  "now": "#FF0000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Holywell_Town_F.C."
+ },
+ {
+  "id": 5138,
+  "name": "KS Burreli",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/albania.html"
+ },
+ {
+  "id": 5176,
+  "name": "SW Bregenz",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/austria.html"
+ },
+ {
+  "id": 5218,
+  "name": "Dnyapro Mahilyow",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Dnyapro_Mogilev"
+ },
+ {
+  "id": 5228,
+  "name": "Tarpeda Zhodzina",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Torpedo-BelAZ_Zhodino"
+ },
+ {
+  "id": 5245,
+  "name": "RSC Habay-la-Neuve",
+  "now": "#DA020E/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/RSC_Habay-la-Neuve"
+ },
+ {
+  "id": 5273,
+  "name": "Kozara Gradiška",
+  "now": "#D32F2F/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Kozara_Gradi%C5%A1ka"
+ },
+ {
+  "id": 5288,
+  "name": "Chernomorets 919 Burgas",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Chernomorets_1919_Burgas"
+ },
+ {
+  "id": 5331,
+  "name": "AEZ Zakakiou",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AEZ_Zakakiou"
+ },
+ {
+  "id": 5346,
+  "name": "1.SK Prostějov",
+  "now": "#0073B4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://logotyp.us/logo/1-sk-prostejov/"
+ },
+ {
+  "id": 5434,
+  "name": "FC Elva",
+  "now": "#009639/#E30613",
+  "confidence": "medium",
+  "source": "https://www.fcelva.ee/about-fc-elva"
+ },
+ {
+  "id": 5462,
+  "name": "FC Jazz",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://globalsportsarchive.com/team/soccer/fc-jazz-pori/1776/"
+ },
+ {
+  "id": 5481,
+  "name": "AS Cannes",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/AS_Cannes"
+ },
+ {
+  "id": 5484,
+  "name": "FC Rouen 1899",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Rouen"
+ },
+ {
+  "id": 5508,
+  "name": "Racing CFF",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Racing_Club_de_France_Football"
+ },
+ {
+  "id": 5546,
+  "name": "Aragvi Dusheti",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://footystats.org/clubs/fc-aragvi-dusheti-673310"
+ },
+ {
+  "id": 5560,
+  "name": "FSV Schöningen",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://de.wikipedia.org/wiki/FSV_Sch%C3%B6ningen"
+ },
+ {
+  "id": 5565,
+  "name": "Werder Bremen II",
+  "now": "#1D9053/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SV_Werder_Bremen"
+ },
+ {
+  "id": 5594,
+  "name": "PAS Giannina",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/PAS_Giannina_(sports_club)"
+ },
+ {
+  "id": 5629,
+  "name": "Haukar",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Haukar_(men%27s_football)"
+ },
+ {
+  "id": 5658,
+  "name": "Inter U23",
+  "now": "#010E80/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Inter_Milan"
+ },
+ {
+  "id": 5695,
+  "name": "Vushtrria",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://sq.wikipedia.org/wiki/Klubi_Futbollistik_Vushtrria"
+ },
+ {
+  "id": 5718,
+  "name": "Ekranas Panevėžys",
+  "now": "#1E5BB8/#E30613",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Ekranas"
+ },
+ {
+  "id": 5758,
+  "name": "Valletta FC",
+  "now": "#FFFFFF/#DA020E",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Valletta_F.C."
+ },
+ {
+  "id": 5778,
+  "name": "Grbalj",
+  "now": "#DA020E/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/OFK_Grbalj"
+ },
+ {
+  "id": 5804,
+  "name": "FK Skopje",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://logotyp.us/logo/skopje/"
+ },
+ {
+  "id": 5828,
+  "name": "Dergview",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/nireland.html"
+ },
+ {
+  "id": 5845,
+  "name": "Brattvåg",
+  "now": "#FFDD00/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://www.fotball.no/fotballdata/klubb/hjem/?fiksId=1057"
+ },
+ {
+  "id": 5841,
+  "name": "Strømmen IF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Str%C3%B8mmen_IF"
+ },
+ {
+  "id": 5882,
+  "name": "Amarante",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://footystats.org/clubs/amarante-fc-4878"
+ },
+ {
+  "id": 5910,
+  "name": "CS Tunari",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://wikimili.com/en/CS_Tunari"
+ },
+ {
+  "id": 5949,
+  "name": "SP Domagnano",
+  "now": "#E30613/#FFDD00",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Domagnano"
+ },
+ {
+  "id": 5969,
+  "name": "Lochee United",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Lochee_United_F.C."
+ },
+ {
+  "id": 6011,
+  "name": "Tabor Sežana",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Tabor_Se%C5%BEana"
+ },
+ {
+  "id": 6087,
+  "name": "Calamocha",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Calamocha"
+ },
+ {
+  "id": 6090,
+  "name": "Guadalajara",
+  "now": "#663399/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CD_Guadalajara_(Spain)"
+ },
+ {
+  "id": 6017,
+  "name": "Pontevedra",
+  "now": "#800000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Pontevedra_CF"
+ },
+ {
+  "id": 6022,
+  "name": "Unionistas de Salamanca",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Unionistas_de_Salamanca_CF"
+ },
+ {
+  "id": 6107,
+  "name": "Piteå IF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://logotyp.us/logo/pitea/"
+ },
+ {
+  "id": 6131,
+  "name": "Zürich II",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/switzerland.html"
+ },
+ {
+  "id": 6156,
+  "name": "Karaman FK",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.sofascore.com/football/team/karaman-fk/81443"
+ },
+ {
+  "id": 6208,
+  "name": "Airbus UK Broughton",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Airbus_UK_Broughton_F.C."
+ },
+ {
+  "id": 6213,
+  "name": "Llandudno",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Llandudno_F.C."
+ },
+ {
+  "id": 5139,
+  "name": "KS Lushnja",
+  "now": "#FFDD00/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KS_Lushnja"
+ },
+ {
+  "id": 5219,
+  "name": "Dynama Brest",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Brest"
+ },
+ {
+  "id": 5229,
+  "name": "Vitsyebsk",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Vitebsk"
+ },
+ {
+  "id": 5238,
+  "name": "RSCA Futures",
+  "now": "#5C2D91/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RSCA_Futures"
+ },
+ {
+  "id": 5274,
+  "name": "Laktaši",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Lakta%C5%A1i"
+ },
+ {
+  "id": 5287,
+  "name": "CSKA Sofia II",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/PFC_CSKA_Sofia"
+ },
+ {
+  "id": 5313,
+  "name": "Hrvatski Dragovoljac",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/NK_Hrvatski_Dragovoljac"
+ },
+ {
+  "id": 5326,
+  "name": "Akritas Chlorakas",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Akritas_Chlorakas"
+ },
+ {
+  "id": 5347,
+  "name": "Artis Brno",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SK_Artis_Brno"
+ },
+ {
+  "id": 5435,
+  "name": "Maardu Linnameeskond",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://globalsportsarchive.com/team/soccer/maardu-linnameeskond/21373/"
+ },
+ {
+  "id": 5475,
+  "name": "JäPS",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.japs.fi/seura/"
+ },
+ {
+  "id": 5499,
+  "name": "AS Furiani Agliani",
+  "now": "#CE1126/#FFDD00",
+  "confidence": "high",
+  "source": "https://fr.wikipedia.org/wiki/Association_sportive_Furiani-Agliani"
+ },
+ {
+  "id": 5485,
+  "name": "FC Villefranche-Beaujolais",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Villefranche_Beaujolais"
+ },
+ {
+  "id": 5509,
+  "name": "SA Épinal",
+  "now": "#FFDD00/#0033A0",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SAS_%C3%89pinal"
+ },
+ {
+  "id": 3452,
+  "name": "FC Gareji Sagarejo",
+  "now": "#000000/#CE1126",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Gareji_Sagarejo"
+ },
+ {
+  "id": 5548,
+  "name": "Greuther Fürth",
+  "now": "#009933/#FFFFFF",
+  "confidence": "high",
+  "source": "https://teamcolorcodes.com/spvgg-greuther-furth-color-codes/"
+ },
+ {
+  "id": 5584,
+  "name": "Westfalia Rhynern",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Westfalia_Rhynern"
+ },
+ {
+  "id": 5605,
+  "name": "Ajka",
+  "now": "#FFFFFF/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Ajka"
+ },
+ {
+  "id": 5621,
+  "name": "HK",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://footystats.org/clubs/hk-kopavogur-3822"
+ },
+ {
+  "id": 5652,
+  "name": "Juventus Next Gen",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://teamcolorcodes.com/juventus-color-codes/"
+ },
+ {
+  "id": 5696,
+  "name": "FK Smiltene / BJSS",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Smiltene/BJSS"
+ },
+ {
+  "id": 5719,
+  "name": "FA Šiauliai B",
+  "now": "#FFDD00/#000000",
+  "confidence": "high",
+  "source": "https://balticfootballnews.com/siauliai/"
+ },
+ {
+  "id": 5754,
+  "name": "Vittoriosa Stars FC",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Vittoriosa_Stars_F.C."
+ },
+ {
+  "id": 5829,
+  "name": "Dollingstown",
+  "now": "#0A1F44/#1E5BB8",
+  "confidence": "high",
+  "source": "https://www.nifootballleague.com/all-clubs/dollingstown/"
+ },
+ {
+  "id": 5855,
+  "name": "Eidsvold Turn",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://snl.no/Eidsvold_Turnforening"
+ },
+ {
+  "id": 5853,
+  "name": "Træff",
+  "now": "#FFFFFF/#008000",
+  "confidence": "medium",
+  "source": "https://www.fotball.no/fotballdata/klubb/hjem/?fiksId=986"
+ },
+ {
+  "id": 5896,
+  "name": "Amarante FC",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://footystats.org/clubs/amarante-fc-4878"
+ },
+ {
+  "id": 5911,
+  "name": "CSC Dumbrăvița",
+  "now": "#FFFFFF/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CSC_Dumbr%C4%83vi%C8%9Ba"
+ },
+ {
+  "id": 5921,
+  "name": "Rodina Moscow",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.thesportsdb.com/team/143118-rodina-moscow"
+ },
+ {
+  "id": 5950,
+  "name": "SP La Fiorita",
+  "now": "#0033A0/#FFDD00",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SP_La_Fiorita"
+ },
+ {
+  "id": 5960,
+  "name": "Lossiemouth",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://lossiemouthfc.co.uk/"
+ },
+ {
+  "id": 5992,
+  "name": "OFK Malženice",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/OFK_Mal%C5%BEenice"
+ },
+ {
+  "id": 6031,
+  "name": "Águilas",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/%C3%81guilas_FC"
+ },
+ {
+  "id": 6088,
+  "name": "Calvo Sotelo Puertollano",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://es.wikipedia.org/wiki/Calvo_Sotelo_de_Puertollano_Club_de_F%C3%BAtbol"
+ },
+ {
+  "id": 6028,
+  "name": "Ibiza",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UD_Ibiza"
+ },
+ {
+  "id": 6041,
+  "name": "Rayo Cantabria",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Rayo_Cantabria"
+ },
+ {
+  "id": 6060,
+  "name": "Utebo",
+  "now": "#0033A0/#FFFFFF",
+  "confidence": "high",
+  "source": "https://es.wikipedia.org/wiki/Utebo_F%C3%BAtbol_Club"
+ },
+ {
+  "id": 6108,
+  "name": "Sollentuna FK",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Sollentuna_FK"
+ },
+ {
+  "id": 6144,
+  "name": "24 Erzincanspor",
+  "now": "#CE1126/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/24_Erzincanspor"
+ },
+ {
+  "id": 6157,
+  "name": "Kastamonuspor",
+  "now": "#CE1126/#000000",
+  "confidence": "medium",
+  "source": "https://tr.wikipedia.org/wiki/Kastamonuspor_(1942)"
+ },
+ {
+  "id": 6191,
+  "name": "Kolos-2 Kovalivka",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Kolos_Kovalivka"
+ },
+ {
+  "id": 6209,
+  "name": "Ammanford",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ammanford_A.F.C."
+ },
+ {
+  "id": 6221,
+  "name": "Llanelli Town",
+  "now": "#CE1126/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
+ },
+ {
+  "id": 5140,
+  "name": "KS Pogradeci",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KS_Pogradeci"
+ },
+ {
+  "id": 5185,
+  "name": "Wolfsberger AC II",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Wolfsberger_AC"
+ },
+ {
+  "id": 5220,
+  "name": "Dynama Minsk",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Dinamo_Minsk"
+ },
+ {
+  "id": 5246,
+  "name": "RU Tubize-Braine",
+  "now": "#FFFFFF/#D4AF37",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Royale_Union_Tubize-Braine"
+ },
+ {
+  "id": 5275,
+  "name": "Leotar",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Leotar"
+ },
+ {
+  "id": 5285,
+  "name": "Dunav Ruse",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Dunav_Ruse"
+ },
+ {
+  "id": 5334,
+  "name": "Anagennisi Deryneia",
+  "now": "#009639/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Anagennisi_Deryneia_FC"
+ },
+ {
+  "id": 5348,
+  "name": "Baník Ostrava B",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Ban%C3%ADk_Ostrava"
+ },
+ {
+  "id": 5436,
+  "name": "Nõmme Kalju II",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/N%C3%B5mme_Kalju_FC"
+ },
+ {
+  "id": 5474,
+  "name": "Jippo",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://mlsnextpro.miraheze.org/wiki/Jippo_Joensuu"
+ },
+ {
+  "id": 5530,
+  "name": "AS Saint-Priest",
+  "now": "#E30613/#D4AF37",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_Saint-Priest"
+ },
+ {
+  "id": 5506,
+  "name": "Feignies Aulnoye EFC",
+  "now": "#009639/#1E5BB8",
+  "confidence": "high",
+  "source": "https://fr.wikipedia.org/wiki/Entente_Feignies_Aulnoye_Football_Club"
+ },
+ {
+  "id": 5488,
+  "name": "SC Aubagne Air Bel",
+  "now": "#0A1F44/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/SC_Aubagne_Air_Bel"
+ },
+ {
+  "id": 5561,
+  "name": "Hamburger SV II",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Hamburger_SV"
+ },
+ {
+  "id": 5585,
+  "name": "Bruno's Magpies",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/F.C._Bruno%27s_Magpies"
+ },
+ {
+  "id": 5606,
+  "name": "BVSC-Zugló",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://hu.wikipedia.org/wiki/BVSC-Zugl%C3%B3"
+ },
+ {
+  "id": 5630,
+  "name": "Höttur/Huginn",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/%C3%8D%C3%BEr%C3%B3ttaf%C3%A9lagi%C3%B0_H%C3%B6ttur"
+ },
+ {
+  "id": 5653,
+  "name": "Ospitaletto Franciacorta",
+  "now": "#FF7900/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://it.wikipedia.org/wiki/Associazione_Calcio_Dilettantistica_Ospitaletto"
+ },
+ {
+  "id": 5736,
+  "name": "Marisca Mersch",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "medium",
+  "source": "https://www.les-sports.info/football-fc-marisca-mersch-resultats-identite-equ97462.html"
+ },
+ {
+  "id": 5756,
+  "name": "Żebbuġ Rangers",
+  "now": "#009639/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/%C5%BBebbu%C4%A1_Rangers_F.C."
+ },
+ {
+  "id": 5816,
+  "name": "Dundela",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Dundela_F.C."
+ },
+ {
+  "id": 5846,
+  "name": "Eik Tønsberg",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Eik_T%C3%B8nsberg"
+ },
+ {
+  "id": 5864,
+  "name": "Tromsdalen",
+  "now": "#E30613/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Tromsdalen_UIL"
+ },
+ {
+  "id": 5883,
+  "name": "Anadia",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://pt.wikipedia.org/wiki/Anadia_Futebol_Clube"
+ },
+ {
+  "id": 5912,
+  "name": "CSM Slatina",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CSM_Slatina_(football)"
+ },
+ {
+  "id": 5922,
+  "name": "Shinnik Yaroslavl",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/rus/shinnik/shinnik_1.html"
+ },
+ {
+  "id": 5951,
+  "name": "SP Tre Penne",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SP_Tre_Penne"
+ },
+ {
+  "id": 5977,
+  "name": "Newton Stewart",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Newton_Stewart_F.C."
+ },
+ {
+  "id": 5993,
+  "name": "Pohronie Žiar nad Hronom",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Pohronie"
+ },
+ {
+  "id": 6023,
+  "name": "Alcorcón",
+  "now": "#FFD700/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AD_Alcorc%C3%B3n"
+ },
+ {
+  "id": 6062,
+  "name": "Castellonense",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/UD_Castellonense"
+ },
+ {
+  "id": 6065,
+  "name": "Intercity",
+  "now": "#000000/#FFD700",
+  "confidence": "high",
+  "source": "https://cfintercity.com/el-cf-intercity-presenta-su-equipacion-oficial-para-la-temporada-25-26/"
+ },
+ {
+  "id": 6030,
+  "name": "Rayo Majadahonda",
+  "now": "#FFFFFF/#E30613",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CF_Rayo_Majadahonda"
+ },
+ {
+  "id": 6094,
+  "name": "Valladolid Promesas",
+  "now": "#732282/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Real_Valladolid_Promesas"
+ },
+ {
+  "id": 6113,
+  "name": "Tvååkers IF",
+  "now": "#E30613/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://www.svenskfotboll.se/widget-go-to/?flid=26110"
+ },
+ {
+  "id": 6145,
+  "name": "Adana 01",
+  "now": "#FF7900/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://tr.wikipedia.org/wiki/Adana_01_FK"
+ },
+ {
+  "id": 6138,
+  "name": "Keçiörengücü",
+  "now": "#800000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ankara_Ke%C3%A7i%C3%B6reng%C3%BCc%C3%BC_S.K."
+ },
+ {
+  "id": 6174,
+  "name": "Kremin Kremenchuk",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Kremin_Kremenchuk"
+ },
+ {
+  "id": 6216,
+  "name": "Baglan Dragons",
+  "now": "#E30613/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Baglan_Dragons_F.C."
+ },
+ {
+  "id": 6222,
+  "name": "Llantwit Major",
+  "now": "#0A1F44/#FFD700",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Llantwit_Major_A.F.C."
+ },
+ {
+  "id": 5143,
+  "name": "Luftëtari Gjirokastër",
+  "now": "#1E5BB8/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Luft%C3%ABtari_FC"
+ },
+ {
+  "id": 5203,
+  "name": "Dynama-2 Minsk",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Dinamo-2_Minsk"
+ },
+ {
+  "id": 5239,
+  "name": "RWDM Brussels",
+  "now": "#C8102E/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RWDM_Brussels_FC"
+ },
+ {
+  "id": 5276,
+  "name": "Ljubić Prnjavor",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Ljubi%C4%87_Prnjavor"
+ },
+ {
+  "id": 5289,
+  "name": "Etar Veliko Tarnovo",
+  "now": "#6F2DA8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SFC_Etar_Veliko_Tarnovo"
+ },
+ {
+  "id": 5304,
+  "name": "Jarun",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=5683"
+ },
+ {
+  "id": 5332,
+  "name": "APEA Akrotiriou",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/APEA_Akrotiri"
+ },
+ {
+  "id": 5349,
+  "name": "FK Příbram",
+  "now": "#009639/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_P%C5%99%C3%ADbram"
+ },
+ {
+  "id": 5437,
+  "name": "Tallinna FCI Levadia II",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FCI_Levadia_Tallinn"
+ },
+ {
+  "id": 5463,
+  "name": "JJK",
+  "now": "#1E5BB8/#C8102E",
+  "confidence": "high",
+  "source": "https://footystats.org/clubs/jjk-jyvaskyla-403"
+ },
+ {
+  "id": 5516,
+  "name": "Aviron Bayonnais",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Aviron_Bayonnais"
+ },
+ {
+  "id": 5535,
+  "name": "Fréjus Saint-Raphaël EFC",
+  "now": "#1E5BB8/#C8102E",
+  "confidence": "medium",
+  "source": "https://fr.wikipedia.org/wiki/%C3%89toile_Football_Club_Fr%C3%A9jus_Saint-Rapha%C3%ABl"
+ },
+ {
+  "id": 5489,
+  "name": "SM Caen",
+  "now": "#C8102E/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Stade_Malherbe_Caen"
+ },
+ {
+  "id": 5544,
+  "name": "Meshakhte Tkibuli",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Meshakhte_Tkibuli"
+ },
+ {
+  "id": 5562,
+  "name": "Hannover 96 II",
+  "now": "#C8102E/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Hannover_96"
+ },
+ {
+  "id": 5607,
+  "name": "Csákvári TK",
+  "now": "#FFCD00/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Aqvital_FC_Cs%C3%A1kv%C3%A1r"
+ },
+ {
+  "id": 5626,
+  "name": "ÍR",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/%C3%8DR_(men's_football)"
+ },
+ {
+  "id": 5659,
+  "name": "Scafatese",
+  "now": "#FFCD00/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Scafatese_Calcio_1922"
+ },
+ {
+  "id": 5710,
+  "name": "Hegelmann Litauen Kaunas",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Hegelmann"
+ },
+ {
+  "id": 5737,
+  "name": "Medernach",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://globalsportsarchive.com/team/soccer/fc-blo-waiss-medernach/21042/"
+ },
+ {
+  "id": 5755,
+  "name": "Zurrieq FC",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/%C5%BBurrieq_F.C."
+ },
+ {
+  "id": 5781,
+  "name": "Iskra Danilovgrad",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://sr.wikipedia.org/sr-el/%D0%A4%D0%9A_%D0%98%D1%81%D0%BA%D1%80%D0%B0_%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%D0%BE%D0%B2%D0%B3%D1%80%D0%B0%D0%B4"
+ },
+ {
+  "id": 5798,
+  "name": "Makedonija Skopje",
+  "now": "#FFCD00/#C8102E",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Makedonija_G.P."
+ },
+ {
+  "id": 5817,
+  "name": "H&W Welders",
+  "now": "#FFBF00/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/HW_Welders_FC"
+ },
+ {
+  "id": 5856,
+  "name": "Follo",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Follo_FK"
+ },
+ {
+  "id": 5884,
+  "name": "Atlético CP",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Clube_de_Portugal"
+ },
+ {
+  "id": 5913,
+  "name": "FC Voluntari",
+  "now": "#6A1B9A/#FFFFFF",
+  "confidence": "high",
+  "source": "https://footystats.org/clubs/fc-voluntari-6624"
+ },
+ {
+  "id": 5939,
+  "name": "Sibir Novosibirsk",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Sibir_Novosibirsk"
+ },
+ {
+  "id": 5952,
+  "name": "SS Folgore/Falciano",
+  "now": "#C8102E/#FFCD00",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SS_Folgore_Falciano_Calcio"
+ },
+ {
+  "id": 5961,
+  "name": "Rothes",
+  "now": "#F58025/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Rothes_FC"
+ },
+ {
+  "id": 6061,
+  "name": "Alcoyano",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CD_Alcoyano"
+ },
+ {
+  "id": 6032,
+  "name": "Celta Fortuna",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/RC_Celta_de_Vigo"
+ },
+ {
+  "id": 6029,
+  "name": "Juventud Torremolinos",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.terraceedition.com/home-haute/juventud-torremolinos-spain-football-photography-groundhopping"
+ },
+ {
+  "id": 6092,
+  "name": "Real Ávila",
+  "now": "#C8102E/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Real_%C3%81vila_CF"
+ },
+ {
+  "id": 6072,
+  "name": "Yeclano Deportivo",
+  "now": "#1E5BB8/#7A263A",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CD_Yeclano"
+ },
+ {
+  "id": 6146,
+  "name": "Afyonspor",
+  "now": "#6F2DA8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Afyonspor"
+ },
+ {
+  "id": 6158,
+  "name": "Kepezspor",
+  "now": "#30D5C8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.kepezspor.org/tuzugumuz/"
+ },
+ {
+  "id": 6181,
+  "name": "Kudrivka",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://pfl.ua/team/view/1544"
+ },
+ {
+  "id": 6194,
+  "name": "Bangor 1876",
+  "now": "#1E5BB8/#C8102E",
+  "confidence": "medium",
+  "source": "https://thefsa.org.uk/news/fans-launch-bangor-1876-fc/"
+ },
+ {
+  "id": 6204,
+  "name": "Mold Alexandra",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Mold_Alexandra_F.C."
+ },
+ {
+  "id": 5144,
+  "name": "Skënderbeu Korçë",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KF_Sk%C3%ABnderbeu_Kor%C3%A7%C3%AB"
+ },
+ {
+  "id": 5162,
+  "name": "Noah-2 Armavir",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://noah.am/en/media/we-present-noah-s-2025-26-season-jersey"
+ },
+ {
+  "id": 5230,
+  "name": "Beerschot VA",
+  "now": "#5C2D91/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/K_Beerschot_VA"
+ },
+ {
+  "id": 5256,
+  "name": "Sint-Truiden",
+  "now": "#FFDD00/#0047AB",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/K._Sint-Truidense_V.V."
+ },
+ {
+  "id": 5290,
+  "name": "Fratria Varna",
+  "now": "#7A263A/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Fratria"
+ },
+ {
+  "id": 5315,
+  "name": "Kustošija",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://hr.wikipedia.org/wiki/NK_Kusto%C5%A1ija_Zagreb"
+ },
+ {
+  "id": 5333,
+  "name": "ASIL Lysi",
+  "now": "#000000/#FFDD00",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/cyprus.html"
+ },
+ {
+  "id": 5350,
+  "name": "FK Ústí nad Labem",
+  "now": "#0047AB/#FFFFFF",
+  "confidence": "high",
+  "source": "https://football.fandom.com/wiki/FK_%C3%9Ast%C3%AD_nad_Labem"
+ },
+ {
+  "id": 5438,
+  "name": "Tallinna Flora II",
+  "now": "#006B3F/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Flora"
+ },
+ {
+  "id": 5500,
+  "name": "Biesheim ASC",
+  "now": "#0047AB/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/asc-biesheim-kits/"
+ },
+ {
+  "id": 5498,
+  "name": "Sochaux",
+  "now": "#FFDD00/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Sochaux-Montb%C3%A9liard"
+ },
+ {
+  "id": 5568,
+  "name": "Hertha BSC II",
+  "now": "#005CA9/#FFFFFF",
+  "confidence": "high",
+  "source": "https://encycolorpedia.com/teams/football/bundesliga/hertha-bsc"
+ },
+ {
+  "id": 5587,
+  "name": "Anagennisi Karditsas",
+  "now": "#FFDD00/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Anagennisi_Karditsa_F.C."
+ },
+ {
+  "id": 5608,
+  "name": "Diósgyőr",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+ },
+ {
+  "id": 5634,
+  "name": "Kári",
+  "now": "#0047AB/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Knattspyrnuf%C3%A9lagi%C3%B0_K%C3%A1ri"
+ },
+ {
+  "id": 5654,
+  "name": "Treviso",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Treviso_FBC_1993"
+ },
+ {
+  "id": 5721,
+  "name": "Hegelmann Litauen Kaunas B",
+  "now": "#0047AB/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.linkedin.com/company/fc-hegelmann-litauen"
+ },
+ {
+  "id": 5738,
+  "name": "Résidence Walferdange",
+  "now": "#0047AB/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.fcresidence.lu/"
+ },
+ {
+  "id": 5782,
+  "name": "Kom Podgorica",
+  "now": "#0047AB/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Kom"
+ },
+ {
+  "id": 5830,
+  "name": "Knockbreda",
+  "now": "#FFDD00/#000000",
+  "confidence": "high",
+  "source": "https://www.rsssf.org/colours/nireland.html"
+ },
+ {
+  "id": 5857,
+  "name": "Grorud",
+  "now": "#FFDD00/#0047AB",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/grorud-il-kits/"
+ },
+ {
+  "id": 5866,
+  "name": "Ullensaker/Kisa",
+  "now": "#FFDD00/#007A33",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Ullensaker/Kisa_IL"
+ },
+ {
+  "id": 5885,
+  "name": "Caldas",
+  "now": "#0047AB/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Caldas_S.C."
+ },
+ {
+  "id": 5928,
+  "name": "Sochi",
+  "now": "#FFFFFF/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/PFC_Sochi"
+ },
+ {
+  "id": 5953,
+  "name": "SS San Giovanni",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AS_San_Giovanni"
+ },
+ {
+  "id": 5962,
+  "name": "Strathspey Thistle",
+  "now": "#007FFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Strathspey_Thistle_F.C."
+ },
+ {
+  "id": 5994,
+  "name": "Slovan Bratislava B",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/slovakia/slovan_bratislava/slovan_bratislava_1.html"
+ },
+ {
+  "id": 6024,
+  "name": "Antequera",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.worldfootball.net/teams/antequera-cf/1/"
+ },
+ {
+  "id": 6063,
+  "name": "Cieza",
+  "now": "#0047AB/#FFFFFF",
+  "confidence": "high",
+  "source": "https://es.wikipedia.org/wiki/Club_Deportivo_Cieza"
+ },
+ {
+  "id": 6066,
+  "name": "La Nucía",
+  "now": "#E30613/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CF_La_Nuc%C3%ADa"
+ },
+ {
+  "id": 6018,
+  "name": "Real Avilés Industrial",
+  "now": "#FFFFFF/#0047AB",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Real_Avil%C3%A9s_Industrial_CF"
+ },
+ {
+  "id": 6095,
+  "name": "AFC Eskilstuna",
+  "now": "#0047AB/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/afc-eskilstuna-kits-t9713/"
+ },
+ {
+  "id": 6109,
+  "name": "Vasalund IF",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.thesportsdb.com/team/138265-vasalund"
+ },
+ {
+  "id": 6147,
+  "name": "Aksaray Belediyespor",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://tr.wikipedia.org/wiki/68_Aksaray_Belediyespor"
+ },
+ {
+  "id": 6159,
+  "name": "Kırklarelispor",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/K%C4%B1rklarelispor"
+ },
+ {
+  "id": 6195,
+  "name": "Brickfield Rangers",
+  "now": "#007A33/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://x.com/BrickfieldRFC"
+ },
+ {
+  "id": 5134,
+  "name": "Vllaznia Shkodër",
+  "now": "#E30613/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KF_Vllaznia"
+ },
+ {
+  "id": 5164,
+  "name": "Shirak-2 Gyumri",
+  "now": "#FF7900/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Shirak_SC"
+ },
+ {
+  "id": 5204,
+  "name": "Homyel-2",
+  "now": "#009639/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Gomel"
+ },
+ {
+  "id": 5241,
+  "name": "Crossing Schaerbeek",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Crossing_Schaerbeek"
+ },
+ {
+  "id": 5247,
+  "name": "SL16 Liège",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/SL16_FC"
+ },
+ {
+  "id": 5292,
+  "name": "Ludogorets Razgrad II",
+  "now": "#006738/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/PFC_Ludogorets_Razgrad"
+ },
+ {
+  "id": 5317,
+  "name": "Marsonia",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/NK_Marsonia"
+ },
+ {
+  "id": 5336,
+  "name": "Digenis Akritas Morphou",
+  "now": "#009639/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Digenis_Akritas_Morphou_FC"
+ },
+ {
+  "id": 5352,
+  "name": "Aarhus Fremad",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Aarhus_Fremad"
+ },
+ {
+  "id": 5440,
+  "name": "Viimsi JK",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Viimsi_JK"
+ },
+ {
+  "id": 5464,
+  "name": "KPV",
+  "now": "#E30613/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Kokkolan_Palloveikot"
+ },
+ {
+  "id": 5532,
+  "name": "Bourges FC",
+  "now": "#FFFFFF/#E30613",
+  "confidence": "medium",
+  "source": "https://fr.wikipedia.org/wiki/Bourges_Football_Club"
+ },
+ {
+  "id": 5521,
+  "name": "GSI Pontivy",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/GSI_Pontivy"
+ },
+ {
+  "id": 5511,
+  "name": "St Pryvé St Hilaire FC",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Saint-Pryv%C3%A9_Saint-Hilaire_FC"
+ },
+ {
+  "id": 5574,
+  "name": "1. FC Köln II",
+  "now": "#FFFFFF/#E30613",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln"
+ },
+ {
+  "id": 5569,
+  "name": "RSV Eintracht 1949",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://de.wikipedia.org/wiki/RSV_Eintracht_1949"
+ },
+ {
+  "id": 5595,
+  "name": "Athens Kallithea",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.versus.uk.com/articles/athens-kallithea-fc-and-kappa-release-24-25-home-kit/"
+ },
+ {
+  "id": 5610,
+  "name": "Gyirmót",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Gyirm%C3%B3t_FC_Gy%C5%91r"
+ },
+ {
+  "id": 5681,
+  "name": "2 Korriku",
+  "now": "#FFD700/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/KF_2_Korriku"
+ },
+ {
+  "id": 5831,
+  "name": "Lisburn Distillery",
+  "now": "#FFFFFF/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+ },
+ {
+  "id": 5847,
+  "name": "Jerv",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Jerv"
+ },
+ {
+  "id": 5873,
+  "name": "Chojniczanka Chojnice",
+  "now": "#FFD700/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Chojniczanka_Chojnice"
+ },
+ {
+  "id": 5916,
+  "name": "Steaua București",
+  "now": "#E30613/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CSA_Steaua_Bucure%C8%99ti_(football)"
+ },
+ {
+  "id": 5940,
+  "name": "Torpedo Miass",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1,_%D0%9C%D0%B8%D0%B0%D1%81%D1%81)"
+ },
+ {
+  "id": 5963,
+  "name": "Turriff United",
+  "now": "#F4C430/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Turriff_United_F.C."
+ },
+ {
+  "id": 5998,
+  "name": "ŠTK 1914 Šamorín",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_%C5%A0TK_1914_%C5%A0amor%C3%ADn"
+ },
+ {
+  "id": 6034,
+  "name": "Arosa",
+  "now": "#E30613/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Arosa_SC"
+ },
+ {
+  "id": 6013,
+  "name": "Coria",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://lafutbolteca.com/coria-club-de-futbol/"
+ },
+ {
+  "id": 6080,
+  "name": "Linares Deportivo",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Linares_Deportivo"
+ },
+ {
+  "id": 6083,
+  "name": "Recreativo de Huelva",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Recreativo_de_Huelva"
+ },
+ {
+  "id": 6096,
+  "name": "Assyriska FF",
+  "now": "#FFFFFF/#E30613",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Assyriska_FF"
+ },
+ {
+  "id": 6120,
+  "name": "Bavois",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Bavois"
+ },
+ {
+  "id": 6148,
+  "name": "Belediye Derincespor",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://www.thesportsdb.com/team/147639-belediye-derincespor"
+ },
+ {
+  "id": 6139,
+  "name": "Manisa FK",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Manisa_F.K."
+ },
+ {
+  "id": 6175,
+  "name": "Metalurh Zaporizhzhia",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Metalurh_Zaporizhzhia"
+ },
+ {
+  "id": 6217,
+  "name": "Caerau Ely",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Caerau_(Ely)_A.F.C."
+ },
+ {
+  "id": 6224,
+  "name": "Pontardawe Town",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Pontardawe_Town_A.F.C."
+ },
+ {
+  "id": 5222,
+  "name": "Islach",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Isloch_Minsk_Raion"
+ },
+ {
+  "id": 5242,
+  "name": "Excelsior Virton",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Royal_Excelsior_Virton"
+ },
+ {
+  "id": 5249,
+  "name": "Union Rochefortoise",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Union_Rochefortoise"
+ },
+ {
+  "id": 5262,
+  "name": "Radnik Hadžići",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Radnik_Had%C5%BEi%C4%87i"
+ },
+ {
+  "id": 5293,
+  "name": "Minyor Pernik",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Minyor_Pernik"
+ },
+ {
+  "id": 5337,
+  "name": "Doxa Katokopias",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Doxa_Katokopias_FC"
+ },
+ {
+  "id": 5355,
+  "name": "AB",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Akademisk_Boldklub"
+ },
+ {
+  "id": 5465,
+  "name": "KuPS Akatemia",
+  "now": "#FFD700/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kuopion_Palloseura"
+ },
+ {
+  "id": 5533,
+  "name": "Canet RFC",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "high",
+  "source": "https://fr.wikipedia.org/wiki/Canet_Roussillon_Football_Club"
+ },
+ {
+  "id": 5507,
+  "name": "Haguenau FCSR",
+  "now": "#C8102E/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FCSR_Haguenau"
+ },
+ {
+  "id": 5525,
+  "name": "Stade Briochin",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Stade_Briochin"
+ },
+ {
+  "id": 5566,
+  "name": "1. FC Magdeburg II",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/1._FC_Magdeburg"
+ },
+ {
+  "id": 5554,
+  "name": "SC Eltersdorf",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.bfv.de/vereine/sc-1926-eltersdorf"
+ },
+ {
+  "id": 5596,
+  "name": "Chania",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/AO_Chania_F.C."
+ },
+ {
+  "id": 5633,
+  "name": "Kormákur/Hvöt",
+  "now": "#EC008C/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.crwflags.com/fotw/flags/is@khvot.html"
+ },
+ {
+  "id": 5707,
+  "name": "Rīga FC",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.colours-of-football.com/colours03/latvia/riga_fc/riga_fc_1.html"
+ },
+ {
+  "id": 5724,
+  "name": "Neptūnas Klaipėda",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Nept%C5%ABnas"
+ },
+ {
+  "id": 5818,
+  "name": "Moyola Park",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Moyola_Park_F.C."
+ },
+ {
+  "id": 5858,
+  "name": "Junkeren",
+  "now": "#FFFFFF/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://www.fotball.no/fotballdata/klubb/hjem/?fiksId=1299"
+ },
+ {
+  "id": 5874,
+  "name": "KKS Kalisz",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KKS_1925_Kalisz"
+ },
+ {
+  "id": 5930,
+  "name": "Alania Vladikavkaz",
+  "now": "#C8102E/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Alania_Vladikavkaz_(2019)"
+ },
+ {
+  "id": 5941,
+  "name": "Tyumen",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Tyumen"
+ },
+ {
+  "id": 5965,
+  "name": "Bo'ness United",
+  "now": "#1E5BB8/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Bo%27ness_United_F.C."
+ },
+ {
+  "id": 5971,
+  "name": "University of Stirling",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/University_of_Stirling_F.C."
+ },
+ {
+  "id": 5997,
+  "name": "Tatran Liptovský Mikuláš",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/MFK_Tatran_Liptovsk%C3%BD_Mikul%C3%A1%C5%A1"
+ },
+ {
+  "id": 6012,
+  "name": "Athletic Club B",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+ },
+ {
+  "id": 6064,
+  "name": "Deportiva Minera",
+  "now": "#C8102E/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/CD_Minera"
+ },
+ {
+  "id": 6015,
+  "name": "Lugo",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CD_Lugo"
+ },
+ {
+  "id": 6054,
+  "name": "Reus Reddis",
+  "now": "#C8102E/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Reus_FC_Reddis"
+ },
+ {
+  "id": 6114,
+  "name": "Åtvidabergs FF",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/%C3%85tvidabergs_FF"
+ },
+ {
+  "id": 6116,
+  "name": "Biel-Bienne",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Biel-Bienne"
+ },
+ {
+  "id": 6149,
+  "name": "Beyoğlu Yeni Çarşı",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Beyo%C4%9Flu_Yeni_%C3%87ar%C5%9F%C4%B1_S.F."
+ },
+ {
+  "id": 6161,
+  "name": "Menemen FK",
+  "now": "#1E5BB8/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Menemen_F.K."
+ },
+ {
+  "id": 6176,
+  "name": "Minaj",
+  "now": "#008000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.colours-of-football.com/colours03/ukr/minaj/minaj_1.html"
+ },
+ {
+  "id": 6218,
+  "name": "Caerphilly Athletic",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/caerphilly-athletic-fc-kits/"
+ },
+ {
+  "id": 6225,
+  "name": "Pontypridd United",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Pontypridd_United_F.C."
+ },
+ {
+  "id": 5146,
+  "name": "CE Carroi",
+  "now": "#800080/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/CE_Carroi"
+ },
+ {
+  "id": 5166,
+  "name": "Urartu-2 Yerevan",
+  "now": "#E4002B/#0A1F44",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/fc-urartu-2023-24-home-kit/168610/"
+ },
+ {
+  "id": 5232,
+  "name": "Francs Borains Boussu",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Francs_Borains"
+ },
+ {
+  "id": 5250,
+  "name": "Union Saint-Gilloise U23",
+  "now": "#FFDD00/#0A47A9",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/royale-union-saint-gilloise-kits/"
+ },
+ {
+  "id": 5278,
+  "name": "Romanija Pale",
+  "now": "#FFFFFF/#0057B8",
+  "confidence": "medium",
+  "source": "https://hr.wikipedia.org/wiki/FK_Romanija_Pale"
+ },
+ {
+  "id": 5294,
+  "name": "Pirin Blagoevgrad",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/pirin-blagoevgrad-kits/"
+ },
+ {
+  "id": 5327,
+  "name": "EN Paralimni",
+  "now": "#7A263A/#6CACE4",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/cyprus/enosis/enosis_1.html"
+ },
+ {
+  "id": 5353,
+  "name": "B1893 København",
+  "now": "#FFFFFF/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Boldklubben_af_1893"
+ },
+ {
+  "id": 5454,
+  "name": "AB Argir",
+  "now": "#7A263A/#6CACE4",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Argja_B%C3%B3ltfelag"
+ },
+ {
+  "id": 5478,
+  "name": "MP",
+  "now": "#0033A0/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Mikkelin_Palloilijat"
+ },
+ {
+  "id": 5517,
+  "name": "Châteaubriant Voltigeurs",
+  "now": "#FFFFFF/#000000",
+  "confidence": "medium",
+  "source": "https://fr.wikipedia.org/wiki/Voltigeurs_castelbriantais"
+ },
+ {
+  "id": 5538,
+  "name": "Hauts Lyonnais",
+  "now": "#7A00CC/#6CACE4",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Hauts_Lyonnais"
+ },
+ {
+  "id": 5526,
+  "name": "Tarbes PF",
+  "now": "#E4002B/#7A00CC",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Tarbes_Pyr%C3%A9n%C3%A9es_Football"
+ },
+ {
+  "id": 5550,
+  "name": "1. FC Nürnberg II",
+  "now": "#C8102E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/1-fc-nurnberg-kits/"
+ },
+ {
+  "id": 5573,
+  "name": "SC Freiburg II",
+  "now": "#E2001A/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.scfreiburg.com/en/latest/news/club/2024-25/presenting-the-new-sc-freiburg-kits-for-the-2025/26-season/"
+ },
+ {
+  "id": 5597,
+  "name": "Egaleo",
+  "now": "#0057B8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Egaleo_F.C."
+ },
+ {
+  "id": 5612,
+  "name": "Kazincbarcika",
+  "now": "#FCD116/#0055A4",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kazincbarcikai_SC"
+ },
+ {
+  "id": 5622,
+  "name": "Leiknir Reykjavík",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Leiknir_Reykjav%C3%ADk"
+ },
+ {
+  "id": 5683,
+  "name": "Drenica",
+  "now": "#E4002B/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KF_Drenica"
+ },
+ {
+  "id": 5701,
+  "name": "Rīga FC-2",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.colours-of-football.com/colours03/latvia/riga_fc/riga_fc_1.html"
+ },
+ {
+  "id": 5725,
+  "name": "Tauras Tauragė",
+  "now": "#E4002B/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Tauras_Taurag%C4%97"
+ },
+ {
+  "id": 5741,
+  "name": "Yellow Boys Weiler-la-Tour",
+  "now": "#FFDD00/#000000",
+  "confidence": "high",
+  "source": "https://globalsportsarchive.com/team/soccer/fc-yellow-boys-weiler-la-tour/18518/"
+ },
+ {
+  "id": 5785,
+  "name": "Rudar Pljevlja",
+  "now": "#C8102E/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Rudar_Pljevlja"
+ },
+ {
+  "id": 5810,
+  "name": "Teteks Tetovo",
+  "now": "#0055A4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Teteks"
+ },
+ {
+  "id": 5819,
+  "name": "Newington",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.nifootballleague.com/all-clubs/newington/"
+ },
+ {
+  "id": 5859,
+  "name": "Kjelsås",
+  "now": "#005BAB/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kjels%C3%A5s_IL"
+ },
+ {
+  "id": 5878,
+  "name": "ŁKS Łódź II",
+  "now": "#FFFFFF/#E4002B",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/lks-lodz-2021-22-home-kit/"
+ },
+ {
+  "id": 5897,
+  "name": "SCU Torreense",
+  "now": "#7A263A/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/S.C.U._Torreense"
+ },
+ {
+  "id": 5917,
+  "name": "Chayka Peschanokopskoye",
+  "now": "#0057B8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.thesportsdb.com/team/138147-chayka-peschanokopskoye"
+ },
+ {
+  "id": 5924,
+  "name": "Ufa",
+  "now": "#2D1044/#ADDEC7",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Ufa"
+ },
+ {
+  "id": 5966,
+  "name": "Bonnyrigg Rose",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.historicalkits.co.uk/Scottish_Football_League/Bonnyrigg_Rose/Bonnyrigg_Rose.html"
+ },
+ {
+  "id": 5964,
+  "name": "Wick Academy",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/wick-academy-kits-t8271/"
+ },
+ {
+  "id": 5999,
+  "name": "Žilina",
+  "now": "#FFD100/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/M%C5%A0K_%C5%BDilina"
+ },
+ {
+  "id": 6085,
+  "name": "Atlético Albacete",
+  "now": "#FFFFFF/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Albacete"
+ },
+ {
+  "id": 6014,
+  "name": "Deportivo Fabril",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Deportivo_Fabril"
+ },
+ {
+  "id": 6050,
+  "name": "Manresa",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/CE_Manresa"
+ },
+ {
+  "id": 6093,
+  "name": "Salamanca CF UDS",
+  "now": "#6A1B9A/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/salamanca-cf-uds-kits/"
+ },
+ {
+  "id": 6111,
+  "name": "BK Olympic",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=6556"
+ },
+ {
+  "id": 6121,
+  "name": "Breitenrain",
+  "now": "#FFFFFF/#E30613",
+  "confidence": "medium",
+  "source": "https://www.rsssf.org/colours/switzerland.html"
+ },
+ {
+  "id": 6134,
+  "name": "Bodrum FK",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Bodrum_F.K."
+ },
+ {
+  "id": 6162,
+  "name": "Muğlaspor",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Mu%C4%9Flaspor"
+ },
+ {
+  "id": 6192,
+  "name": "Nyva Vinnytsia",
+  "now": "#FFDD00/#0057B8",
+  "confidence": "medium",
+  "source": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B2%D0%B0_(%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F)"
+ },
+ {
+  "id": 6199,
+  "name": "Caersws",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Caersws_F.C."
+ },
+ {
+  "id": 6206,
+  "name": "Porthmadog",
+  "now": "#E4002B/#000000",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/wales/porthmadog/porthmadog_1.html"
+ },
+ {
+  "id": 5147,
+  "name": "CE Principat Andorra",
+  "now": "#800080/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/CE_Principat"
+ },
+ {
+  "id": 5179,
+  "name": "ASK Voitsberg",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ASK_Voitsberg"
+ },
+ {
+  "id": 5192,
+  "name": "Qaradağ Lökbatan",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/qaradag-lokbatan-fk-kits/"
+ },
+ {
+  "id": 5252,
+  "name": "Gent",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KAA_Gent"
+ },
+ {
+  "id": 5248,
+  "name": "UR Namur",
+  "now": "#000000/#FFD700",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Union_Namur"
+ },
+ {
+  "id": 5295,
+  "name": "Spartak Pleven",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/OFC_Spartak_Pleven"
+ },
+ {
+  "id": 5306,
+  "name": "Orijent",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://hr.wikipedia.org/wiki/HNK_Orijent_1919"
+ },
+ {
+  "id": 5338,
+  "name": "Ethnikos Latsion",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Ethnikos_Latsion_FC"
+ },
+ {
+  "id": 5356,
+  "name": "Brabrand",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Brabrand_IF"
+ },
+ {
+  "id": 5446,
+  "name": "B36 Tórshavn II",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/B36_T%C3%B3rshavn"
+ },
+ {
+  "id": 5466,
+  "name": "OLS",
+  "now": "#FFCC00/#1E5BB8",
+  "confidence": "high",
+  "source": "https://fi.wikipedia.org/wiki/Oulun_Luistinseura_(jalkapallo)"
+ },
+ {
+  "id": 5501,
+  "name": "Colmar SR FA",
+  "now": "#008000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://fr.wikipedia.org/wiki/Stadium_Racing_Colmar"
+ },
+ {
+  "id": 5539,
+  "name": "Hyères FC",
+  "now": "#FFD700/#1E5BB8",
+  "confidence": "high",
+  "source": "https://fr.wikipedia.org/wiki/Hy%C3%A8res_Football_Club"
+ },
+ {
+  "id": 5527,
+  "name": "US Avranches MSM",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "high",
+  "source": "https://fr.wikipedia.org/wiki/Union_sportive_Avranches_Mont-Saint-Michel"
+ },
+ {
+  "id": 5557,
+  "name": "1. FC Phönix Lübeck",
+  "now": "#003399/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/1._FC_Ph%C3%B6nix_L%C3%BCbeck"
+ },
+ {
+  "id": 5577,
+  "name": "SC Paderborn 07 II",
+  "now": "#003399/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_Paderborn_07"
+ },
+ {
+  "id": 5598,
+  "name": "Hellas Syros",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Hellas_Syros_F.C."
+ },
+ {
+  "id": 5613,
+  "name": "Kecskemét",
+  "now": "#800080/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kecskem%C3%A9ti_TE"
+ },
+ {
+  "id": 5623,
+  "name": "Njarðvík",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Njar%C3%B0v%C3%ADk_(men's_football)"
+ },
+ {
+  "id": 5711,
+  "name": "TransInvest Širvintos",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_TransINVEST"
+ },
+ {
+  "id": 5744,
+  "name": "Birżebbuġa St. Peter's",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Bir%C5%BCebbu%C4%A1a_St._Peter's_F.C."
+ },
+ {
+  "id": 5792,
+  "name": "Jong Almere City",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Almere_City_FC"
+ },
+ {
+  "id": 5800,
+  "name": "Tikveš Kavadarci",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/GFK_Tikvesh"
+ },
+ {
+  "id": 5832,
+  "name": "Oxford Sunnyside",
+  "now": "#FFFFFF/#E30613",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Oxford_Sunnyside_F.C."
+ },
+ {
+  "id": 5848,
+  "name": "Kvik Halden",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Kvik_Halden_FK"
+ },
+ {
+  "id": 5875,
+  "name": "Olimpia Grudziądz",
+  "now": "#FFFFFF/#008000",
+  "confidence": "high",
+  "source": "https://www.olimpiagrudziadz.com/klub/"
+ },
+ {
+  "id": 5889,
+  "name": "Sporting Braga B",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/S.C._Braga"
+ },
+ {
+  "id": 5918,
+  "name": "Chelyabinsk",
+  "now": "#6CACE4/#FFFFFF",
+  "confidence": "high",
+  "source": "https://fc-chel.ru/media/news/futbolnyy-klub-chelyabinsk-novyy-logotip-novyy-stil/"
+ },
+ {
+  "id": 5942,
+  "name": "Veles Moscow",
+  "now": "#800000/#6CACE4",
+  "confidence": "high",
+  "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B5%D1%81_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1)"
+ },
+ {
+  "id": 5972,
+  "name": "Caledonian Braves",
+  "now": "#0A1F44/#FF6600",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Caledonian_Braves_F.C."
+ },
+ {
+  "id": 5979,
+  "name": "Borac Čačak",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_Borac_%C4%8Ca%C4%8Dak"
+ },
+ {
+  "id": 6000,
+  "name": "Beltinci",
+  "now": "#FFCE00/#1E5BB8",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/ND_Beltinci"
+ },
+ {
+  "id": 6073,
+  "name": "Atlético Antoniano",
+  "now": "#FFFFFF/#E30613",
+  "confidence": "medium",
+  "source": "http://lafutbolteca.com/club-atletico-antoniano/"
+ },
+ {
+  "id": 6078,
+  "name": "Don Benito",
+  "now": "#E30613/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/CD_Don_Benito"
+ },
+ {
+  "id": 6081,
+  "name": "Marbella",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Marbella_FC"
+ },
+ {
+  "id": 6055,
+  "name": "SD Logroñés",
+  "now": "#FFFFFF/#E30613",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SD_Logro%C3%B1%C3%A9s"
+ },
+ {
+  "id": 6097,
+  "name": "Enköpings SK",
+  "now": "#008000/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Enk%C3%B6pings_SK_FK"
+ },
+ {
+  "id": 6122,
+  "name": "Brühl",
+  "now": "#FFD700/#008000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_Br%C3%BChl"
+ },
+ {
+  "id": 6150,
+  "name": "Bucaspor 1928",
+  "now": "#FFD700/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Bucaspor_1928"
+ },
+ {
+  "id": 6163,
+  "name": "Nazillispor",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://tr.wikipedia.org/wiki/Nazillispor_(1984)"
+ },
+ {
+  "id": 6210,
+  "name": "Cambrian United",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Cambrian_United_F.C."
+ },
+ {
+  "id": 6226,
+  "name": "Pure Swansea",
+  "now": "#FF6600/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Pure_Swansea_F.C."
+ },
+ {
+  "id": 5224,
+  "name": "Minsk",
+  "now": "#E4002B/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Minsk"
+ },
+ {
+  "id": 5233,
+  "name": "Jong Genk",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KRC_Genk"
+ },
+ {
+  "id": 5251,
+  "name": "Zebra Elite Charleroi",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Royal_Charleroi_S.C."
+ },
+ {
+  "id": 5280,
+  "name": "Slavija Istočno Sarajevo",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Slavija_Sarajevo"
+ },
+ {
+  "id": 5296,
+  "name": "Vihren Sandanski",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/OFC_Vihren_Sandanski"
+ },
+ {
+  "id": 5339,
+  "name": "Halkanoras Idaliou",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Chalkanoras_Idaliou"
+ },
+ {
+  "id": 5357,
+  "name": "FC Helsingør",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/fc-helsingor-kits/"
+ },
+ {
+  "id": 5447,
+  "name": "B71 Sandur",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/B71_Sandoy"
+ },
+ {
+  "id": 5467,
+  "name": "PK Keski-Uusimaa",
+  "now": "#E4002B/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Pallokerho_Keski-Uusimaa"
+ },
+ {
+  "id": 5496,
+  "name": "Dijon",
+  "now": "#E4002B/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Dijon_FCO"
+ },
+ {
+  "id": 5540,
+  "name": "Istres FC",
+  "now": "#6A1B9A/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Istres_FC"
+ },
+ {
+  "id": 5512,
+  "name": "US Chantilly",
+  "now": "#009639/#E4002B",
+  "confidence": "high",
+  "source": "https://fr.wikipedia.org/wiki/Union_sportive_de_Chantilly"
+ },
+ {
+  "id": 5567,
+  "name": "BFC Preussen",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.worldfootball.net/teams/te223/bfc-preussen/"
+ },
+ {
+  "id": 5580,
+  "name": "Schalke 04 II",
+  "now": "#004D9E/#FFFFFF",
+  "confidence": "high",
+  "source": "https://schalke04.de/en/inside-en/original-colours-1904-new-third-kit/"
+ },
+ {
+  "id": 5599,
+  "name": "Ilioupoli",
+  "now": "#E4002B/#1E5BB8",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/GS_Ilioupolis"
+ },
+ {
+  "id": 5614,
+  "name": "Kőrösladány",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/K%C3%B6r%C3%B6slad%C3%A1nyi_MSK"
+ },
+ {
+  "id": 5624,
+  "name": "Selfoss",
+  "now": "#800000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Selfoss_(men%27s_football)"
+ },
+ {
+  "id": 5685,
+  "name": "Liria Prizren",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/KF_Liria_Prizren"
+ },
+ {
+  "id": 5708,
+  "name": "Rīgas FS",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_RFS"
+ },
+ {
+  "id": 5726,
+  "name": "Žalgiris B Vilnius",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FK_%C5%BDalgiris"
+ },
+ {
+  "id": 5745,
+  "name": "Fgura United",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Fgura_United_F.C."
+ },
+ {
+  "id": 5772,
+  "name": "Petrocub Hincesti",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.footballkitarchive.com/petrocub-hincesti-kits/"
+ },
+ {
+  "id": 5786,
+  "name": "Jong AZ",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "high",
+  "source": "https://teamcolorcodes.com/az-alkmaar-color-codes/"
+ },
+ {
+  "id": 5833,
+  "name": "Portstewart",
+  "now": "#6CACE4/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Portstewart_F.C."
+ },
+ {
+  "id": 5860,
+  "name": "Levanger",
+  "now": "#E4002B/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Levanger_FK"
+ },
+ {
+  "id": 5870,
+  "name": "Podbeskidzie",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.colours-of-football.com/colours03/pol/podbeskidzie/podbeskidzie_1.html"
+ },
+ {
+  "id": 5890,
+  "name": "União de Santarém",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Uni%C3%A3o_de_Santar%C3%A9m"
+ },
+ {
+  "id": 5919,
+  "name": "Chernomorets Novorossiysk",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+ },
+ {
+  "id": 5925,
+  "name": "Volga Ulyanovsk",
+  "now": "#FFD200/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Volga_Ulyanovsk"
+ },
+ {
+  "id": 5973,
+  "name": "Celtic B",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.celticfc.com/history/history-of-the-hoops/"
+ },
+ {
+  "id": 5980,
+  "name": "Dubočica Leskovac",
+  "now": "#E4002B/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/GFK_Dubo%C4%8Dica"
+ },
+ {
+  "id": 6001,
+  "name": "Bilje",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/ND_Bilje"
+ },
+ {
+  "id": 6035,
+  "name": "Atlético Astorga",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Astorga_F%C3%BAtbol_Club"
+ },
+ {
+  "id": 6047,
+  "name": "Ebro",
+  "now": "#1E5BB8/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.the-sports.org/football-soccer-cd-ebro-zaragoza-results-identity-equ55686.html"
+ },
+ {
+  "id": 6016,
+  "name": "Mérida",
+  "now": "#FFFFFF/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/M%C3%A9rida_AD"
+ },
+ {
+  "id": 6042,
+  "name": "Sestao River",
+  "now": "#000000/#009639",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Sestao_River_Club"
+ },
+ {
+  "id": 6098,
+  "name": "FBK Karlstad",
+  "now": "#1E5BB8/#000000",
+  "confidence": "medium",
+  "source": "https://www.national-football-teams.com/club/12580/2026_2/Fbk_Karlstad.html"
+ },
+ {
+  "id": 6123,
+  "name": "Cham",
+  "now": "#1E5BB8/#E4002B",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/SC_Cham"
+ },
+ {
+  "id": 6142,
+  "name": "Çorum FK",
+  "now": "#E4002B/#000000",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/corum-fk-kits-2025-26-t8245/"
+ },
+ {
+  "id": 6140,
+  "name": "Serik Belediyespor",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Serikspor"
+ },
+ {
+  "id": 6186,
+  "name": "Polissya-2 Zhytomyr",
+  "now": "#009639/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Polissya_Zhytomyr"
+ },
+ {
+  "id": 6219,
+  "name": "Cardiff Draconians",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Cardiff_Draconians_F.C."
+ },
+ {
+  "id": 6207,
+  "name": "Ruthin Town",
+  "now": "#0A1F44/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Ruthin_Town_F.C."
+ },
+ {
+  "id": 5173,
+  "name": "Austria Lustenau",
+  "now": "#009639/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.footballkitarchive.com/austria-lustenau-kits/"
+ },
+ {
+  "id": 5207,
+  "name": "Minsk-2",
+  "now": "#DA291C/#003399",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FC_Minsk-2"
+ },
+ {
+  "id": 5253,
+  "name": "Kortrijk",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/K.V._Kortrijk"
+ },
+ {
+  "id": 5270,
+  "name": "Borac Kozarska Dubica",
+  "now": "#000000/#DA291C",
+  "confidence": "medium",
+  "source": "https://www.thesportsdb.com/team/140751-Borac-Kozarska-Dubica"
+ },
+ {
+  "id": 5281,
+  "name": "Sloboda Mrkonjić Grad",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_Sloboda_Mrkonji%C4%87_Grad"
+ },
+ {
+  "id": 5297,
+  "name": "Yantra Gabrovo",
+  "now": "#009639/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.thesportsdb.com/team/140778-Yantra-Gabrovo"
+ },
+ {
+  "id": 5319,
+  "name": "Segesta",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=2627"
+ },
+ {
+  "id": 5358,
+  "name": "Fremad Amager",
+  "now": "#003399/#FFFFFF",
+  "confidence": "high",
+  "source": "https://da.wikipedia.org/wiki/Boldklubben_Fremad_Amager"
+ },
+ {
+  "id": 5479,
+  "name": "PK-35",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=3138"
+ },
+ {
+  "id": 5518,
+  "name": "Dinan Léhon FC",
+  "now": "#0A1F44/#FFDD00",
+  "confidence": "medium",
+  "source": "https://fr.wikipedia.org/wiki/Dinan_L%C3%A9hon_Football_Club"
+ },
+ {
+  "id": 5497,
+  "name": "Laval",
+  "now": "#FF6600/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Stade_Lavallois"
+ },
+ {
+  "id": 5490,
+  "name": "US Concarneau",
+  "now": "#003399/#DA291C",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/US_Concarneau"
+ },
+ {
+  "id": 5575,
+  "name": "Borussia Dortmund II",
+  "now": "#FDE500/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund"
+ },
+ {
+  "id": 5578,
+  "name": "SG Wattenscheid 09",
+  "now": "#000000/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/SG_Wattenscheid_09"
+ },
+ {
+  "id": 5600,
+  "name": "Kalamata",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.hellenicaworld.com/Greece/Sport/en/KalamataFC.html"
+ },
+ {
+  "id": 5615,
+  "name": "Mezőkövesd",
+  "now": "#FFDD00/#003399",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Mez%C5%91k%C3%B6vesdi_SE"
+ },
+ {
+  "id": 5703,
+  "name": "Rīgas FS-2",
+  "now": "#003399/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_RFS"
+ },
+ {
+  "id": 5727,
+  "name": "Alisontia Steinsel",
+  "now": "#003399/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.the-sports.org/football-soccer-fc-alisontia-steinsel-results-identity-equ85242.html"
+ },
+ {
+  "id": 5746,
+  "name": "Gudja United",
+  "now": "#003399/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Gudja_United_F.C."
+ },
+ {
+  "id": 5793,
+  "name": "Jong Sparta Rotterdam",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://teamcolorcodes.com/sparta-rotterdam-color-codes/"
+ },
+ {
+  "id": 5812,
+  "name": "Annagh United",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://www.annaghunited.co.uk/club-info/"
+ },
+ {
+  "id": 5820,
+  "name": "Queen's University Belfast",
+  "now": "#FFFFFF/#000000",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Queen's_University_Belfast_A.F.C."
+ },
+ {
+  "id": 5861,
+  "name": "Lørenskog",
+  "now": "#003399/#DA291C",
+  "confidence": "medium",
+  "source": "https://globalsportsarchive.com/team/soccer/lorenskog-if/20475/"
+ },
+ {
+  "id": 5876,
+  "name": "Podhale Nowy Targ",
+  "now": "#FFDD00/#003399",
+  "confidence": "high",
+  "source": "https://pl.wikipedia.org/wiki/Podhale_Nowy_Targ_(pi%C5%82ka_no%C5%BCna)"
+ },
+ {
+  "id": 5891,
+  "name": "Varzim",
+  "now": "#000000/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Varzim_S.C."
+ },
+ {
+  "id": 5931,
+  "name": "Dynamo Kirov",
+  "now": "#FFFFFF/#6CACE4",
+  "confidence": "medium",
+  "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1,_%D0%9A%D0%B8%D1%80%D0%BE%D0%B2)"
+ },
+ {
+  "id": 5926,
+  "name": "Yenisey Krasnoyarsk",
+  "now": "#DA291C/#003399",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/FC_Yenisey_Krasnoyarsk"
+ },
+ {
+  "id": 5967,
+  "name": "Civil Service Strollers",
+  "now": "#0A1F44/#DA291C",
+  "confidence": "medium",
+  "source": "https://www.eosfl.com/club-directory/it/2119755004"
+ },
+ {
+  "id": 5981,
+  "name": "FAP Priboj",
+  "now": "#003399/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/FK_FAP"
+ },
+ {
+  "id": 6002,
+  "name": "Bistrica",
+  "now": "#000000/#DA291C",
+  "confidence": "medium",
+  "source": "https://logotyp.us/logo/bistrica/"
+ },
+ {
+  "id": 6025,
+  "name": "Atlético Madrileño",
+  "now": "#DA291C/#FFFFFF",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrile%C3%B1o"
+ },
+ {
+  "id": 6033,
+  "name": "Eldense",
+  "now": "#004098/#A50044",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/CD_Eldense"
+ },
+ {
+  "id": 6082,
+  "name": "Mijas Las Lagunas",
+  "now": "#003399/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.mijas.es/portal/en/las-categorias-inferiores-del-cp-mijas-lagunas-estrenan-equipacion/"
+ },
+ {
+  "id": 6084,
+  "name": "Tamaraceite",
+  "now": "#003399/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.soccerwiki.org/squad.php?clubid=5384"
+ },
+ {
+  "id": 6124,
+  "name": "Grand-Saconnex",
+  "now": "#DA291C/#000000",
+  "confidence": "medium",
+  "source": "https://www.acgf.ch/association-cantonale-genevoise-de-football/association-acgf/clubs-acgf/club-acgf.aspx/v-877/"
+ },
+ {
+  "id": 6151,
+  "name": "Düzcespor",
+  "now": "#DA291C/#0A1F44",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/D%C3%BCzcespor"
+ },
+ {
+  "id": 6164,
+  "name": "Sincan Belediyesi Ankaraspor",
+  "now": "#003399/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://en.wikipedia.org/wiki/Ankaraspor"
+ },
+ {
+  "id": 6178,
+  "name": "Prykarpattya",
+  "now": "#009639/#FFFFFF",
+  "confidence": "medium",
+  "source": "https://www.thesportsdb.com/team/138448-prykarpattia-ivano-frankivsk"
+ },
+ {
+  "id": 6220,
+  "name": "Carmarthen Town",
+  "now": "#D4AF37/#000000",
+  "confidence": "high",
+  "source": "https://en.wikipedia.org/wiki/Carmarthen_Town_A.F.C."
+ },
+ {
+  "id": 6214,
+  "name": "Trefelin",
+  "now": "#DA291C/#000000",
+  "confidence": "high",
+  "source": "https://swanseabaynews.com/trefelin-dennis-the-menace-hoops-return-as-tref-go-back-to-their-roots-for-top-flight-bow/"
+ }
+]
