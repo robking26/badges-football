@@ -49156,12 +49156,17 @@
   "team": "APIA Leichhardt",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/APIA_Leichhardt_FC (sky blue and maroon)",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#800000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49169,12 +49174,17 @@
   "team": "Avondale FC",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Football Victoria 2026 NPL strip report (orange home kit); navy from crest",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#0A1F44",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49182,12 +49192,17 @@
   "team": "Bayswater City",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Club profiles (blue and white)",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49195,12 +49210,17 @@
   "team": "Brisbane City",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: simple.wikipedia.org/wiki/Brisbane_City_FC ('i Azzurri', blue jerseys)",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49208,12 +49228,17 @@
   "team": "Canberra Croatia",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Canberra_Croatia_FC (red, white, blue - Croatian)",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": "#1E5BB8"
+  }
  },
  {
   "action": "csv-add",
@@ -49221,12 +49246,17 @@
   "team": "Heidelberg United",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Heidelberg_United_FC (yellow and black, 'Bergers')",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49234,12 +49264,17 @@
   "team": "Marconi Stallions",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Marconi Stallions, sky blue (azzurro) & white",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49247,12 +49282,17 @@
   "team": "Melbourne Knights",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Melbourne Knights, Croatian red/white/blue",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": "#1E5BB8"
+  }
  },
  {
   "action": "csv-add",
@@ -49260,12 +49300,17 @@
   "team": "MetroStars",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: metrostars.com.au: Sicilian red & yellow",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49286,12 +49331,17 @@
   "team": "Olympic FC",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Olympic FC (Brisbane), red & white",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49299,12 +49349,17 @@
   "team": "Preston Lions",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Preston Lions (Makedonia, 'Reds'), red & yellow",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49312,12 +49367,17 @@
   "team": "South Melbourne",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: South Melbourne (Hellas), royal blue & white",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49325,12 +49385,17 @@
   "team": "Sydney Olympic",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Sydney Olympic, blue & white stripes",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49338,12 +49403,17 @@
   "team": "West Adelaide",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: West Adelaide (Hellas), blue & white",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49351,12 +49421,17 @@
   "team": "Wollongong Wolves",
   "country": "Australia",
   "league": "Australian Championship",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia/club: Wollongong Wolves, red/white/black",
+  "sourceType": "web_search",
   "source": "",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -49364,12 +49439,17 @@
   "team": "Adelaide City",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Adelaide_City_FC (black & white, 'Zebras/Black and Whites')",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49377,12 +49457,17 @@
   "team": "Adelaide Comets",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Adelaide_Comets_FC (black and blue)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49390,12 +49475,17 @@
   "team": "Adelaide Croatia Raiders",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: croatiaraiders.com.au / Wikipedia (red, white, blue - Croatian)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": "#1E5BB8"
+  }
  },
  {
   "action": "csv-add",
@@ -49403,12 +49493,17 @@
   "team": "Altona Magic",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Altona_Magic_SC (red and black, FK Vardar)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49416,12 +49511,17 @@
   "team": "Armadale SC",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Global Sports Archive / club profiles (black and red)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#E1091A",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49429,12 +49529,17 @@
   "team": "Belconnen United",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Belconnen_United_FC ('Blue Devils', white/blue)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49442,12 +49547,17 @@
   "team": "Blacktown City",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Blacktown_City_FC (red and white, black accents)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -49455,12 +49565,17 @@
   "team": "Brisbane Olympic",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Club/Greek heritage (blue and white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49468,12 +49583,17 @@
   "team": "Broadmeadow Magic",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Broadmeadow_Magic_FC (red and white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49481,12 +49601,17 @@
   "team": "Campbelltown City",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Campbelltown_City_SC ('Red Devils', red/white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49494,12 +49619,17 @@
   "team": "Canberra Olympic",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Canberra_Olympic_FC (blue and white, Greek)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49507,12 +49637,17 @@
   "team": "Charlestown Azzurri",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Global Sports Archive / club (sky blue and white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49520,12 +49655,17 @@
   "team": "Croydon FC",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Polonia Adelaide / Croydon Kings (Polish heritage, red and white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49533,12 +49673,17 @@
   "team": "Dandenong City",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Dandenong_City_SC (white and blue, Croatian)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49546,12 +49691,17 @@
   "team": "Devonport City",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Devonport_City_FC (blue and gold)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#D4AF37",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49559,12 +49709,17 @@
   "team": "Eastern Suburbs Brisbane",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Eastern Suburbs FC (East Brisbane) NPL Queensland kit (royal blue and white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49572,12 +49727,17 @@
   "team": "Edgeworth Eagles",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Edgeworth_FC (blue and white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49585,12 +49745,17 @@
   "team": "Floreat Athena",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Floreat_Athena_FC (blue and white, Hellenic)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49598,12 +49763,17 @@
   "team": "Glenorchy Knights",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: glenorchyknights.com (red/white/blue, Croatian heritage)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": "#1E5BB8"
+  }
  },
  {
   "action": "csv-add",
@@ -49611,12 +49781,17 @@
   "team": "Gold Coast Knights",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: gcknights.com.au (red, white & blue, Croatian)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": "#1E5BB8"
+  }
  },
  {
   "action": "csv-add",
@@ -49624,12 +49799,17 @@
   "team": "Gold Coast United",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Gold_Coast_United_FC (blue and gold)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#D4AF37",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49637,12 +49817,17 @@
   "team": "Green Gully",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Green_Gully_SC (green and white, Floriana)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49650,12 +49835,17 @@
   "team": "Gungahlin United",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Global Sports Archive / Wikipedia (black, white, yellow)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": "#FFD700"
+  }
  },
  {
   "action": "csv-add",
@@ -49663,12 +49853,17 @@
   "team": "Hume City",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Hume City FC / Football Kit Archive (red and white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49676,12 +49871,17 @@
   "team": "Kingborough Lions",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Club profiles (black and blue)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49689,12 +49889,17 @@
   "team": "Lambton Jaffas",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Lambton_Jaffas_FC (gold and black since 2018)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#D4AF37",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49702,12 +49907,17 @@
   "team": "Launceston City",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Launceston City FC (ex-Launceston Juventus, black & white)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49715,12 +49925,17 @@
   "team": "Lions FC",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikidata/Wikipedia: Queensland Lions FC, burnt orange & royal blue",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49728,12 +49943,17 @@
   "team": "Maitland FC",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia/maitlandfc.com.au: Magpies, black & white",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49741,12 +49961,17 @@
   "team": "Modbury Jets",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia/club history: Modbury Jets, royal blue & white",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49754,12 +49979,17 @@
   "team": "Monaro Panthers",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Global Sports Archive: Monaro Panthers, black & green",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#009639",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49780,12 +50010,17 @@
   "team": "New Lambton",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Club announcement (Facebook official): New Lambton navy/gold",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1F44",
+   "secondary": "#D4AF37",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49793,12 +50028,17 @@
   "team": "Oakleigh Cannons",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Oakleigh Cannons, blue & white",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49806,12 +50046,17 @@
   "team": "Olympic Kingsway",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Olympic Kingsway SC, blue & white",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49819,12 +50064,17 @@
   "team": "Peninsula Power",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia/kit: Peninsula Power, blue & white stripes with red",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": "#E1091A"
+  }
  },
  {
   "action": "csv-add",
@@ -49832,12 +50082,17 @@
   "team": "Perth RedStar",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Perth RedStar, red/black/white",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -49845,12 +50100,17 @@
   "team": "Perth SC",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: perthsc.com.au: Perth Azzurri, sky blue & white",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49858,12 +50118,17 @@
   "team": "Riverside Olympic",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia/club: Riverside Olympic, orange & blue (Roos)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#1E5BB8",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -49871,12 +50136,17 @@
   "team": "Rockdale Ilinden",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia/club: Rockdale Ilinden, red & black",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49884,12 +50154,17 @@
   "team": "Sorrento FC",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Sorrento FC (Sky Blues), sky blue & navy",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#0A1F44",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49897,12 +50172,17 @@
   "team": "South Hobart",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Global Sports Archive: South Hobart, white/red/blue",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": "#1E5BB8"
+  }
  },
  {
   "action": "csv-add",
@@ -49910,12 +50190,17 @@
   "team": "St Albans Saints",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: ozfootball/kit archive: St Albans Saints, blue & white",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49936,12 +50221,17 @@
   "team": "Stirling Macedonia",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia/club: Stirling Macedonia, red & yellow",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49949,12 +50239,17 @@
   "team": "Sutherland Sharks",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Global Sports Archive: Sutherland Sharks, light blue/blue",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49962,12 +50257,17 @@
   "team": "Sydney FC Youth",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: sydneyfc.com: Sydney FC, sky blue & navy",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#0A1F44",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49975,12 +50275,17 @@
   "team": "Tigers FC",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Tigers FC (Australia), orange & black (post-2022 rebrand)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -49988,12 +50293,17 @@
   "team": "Weston Workers Bears",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Weston Bears, black & white stripes",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -50001,12 +50311,17 @@
   "team": "Wynnum Wolves",
   "country": "Australia",
   "league": "National Premier Leagues",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Wynnum Wolves, black & white stripes",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/12/2026/Australia.html",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83167,12 +83482,17 @@
   "team": "Avatiu",
   "country": "Cook Islands",
   "league": "Round Cup",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Cook Islands colours: Avatiu, yellow shirt/blue",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/45/2026_2/Round_Cup.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83180,12 +83500,17 @@
   "team": "Matavera",
   "country": "Cook Islands",
   "league": "Round Cup",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Cook Islands colours: Matavera, grenat (maroon) & yellow",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/45/2026_2/Round_Cup.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#800000",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83193,12 +83518,17 @@
   "team": "Nikao",
   "country": "Cook Islands",
   "league": "Round Cup",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Cook Islands colours: Nikao, green/yellow/white",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/45/2026_2/Round_Cup.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFD700",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -83206,12 +83536,17 @@
   "team": "Puaikura",
   "country": "Cook Islands",
   "league": "Round Cup",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Puaikura FC nickname 'The Reds'",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/45/2026_2/Round_Cup.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83219,12 +83554,17 @@
   "team": "Titikaveka",
   "country": "Cook Islands",
   "league": "Round Cup",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Cook Islands colours: Titikaveka, blue & white hoops",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/45/2026_2/Round_Cup.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83358,12 +83698,17 @@
   "team": "Rewa",
   "country": "Fiji",
   "league": "Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Rewa F.C. (Delta Tigers, red and white)",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83389,12 +83734,17 @@
   "team": "Bua",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Bua FC, orange & white",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83402,12 +83752,17 @@
   "team": "Dreketi",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia: Dreketi FC, black & white stripes",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83415,12 +83770,17 @@
   "team": "Lami",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Fiji/Wikipedia: Lami FC, gold shirt & blue",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#D4AF37",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83428,12 +83788,17 @@
   "team": "Nadogo",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Nadogo F.C. (Green Hornets, olive green); RSSSF Fiji colours (green/green)",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83441,12 +83806,17 @@
   "team": "Naitasiri",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Fiji / Wikipedia (Tailevu-Naitasiri sky blue shirt, white shorts, blue socks)",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": "#0A1F44"
+  }
  },
  {
   "action": "csv-add",
@@ -83454,12 +83824,17 @@
   "team": "Navua B",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Navua F.C. (red shirt, blue shorts, white socks); B is reserve side",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#1E5BB8",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -83467,12 +83842,17 @@
   "team": "Northland Tailevu",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Tailevu North F.C. (Northland Tailevu, green and white); RSSSF green/white stripes",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83480,12 +83860,17 @@
   "team": "Rakiraki",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Fiji colours (Rakiraki maroon)",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#800000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83493,12 +83878,17 @@
   "team": "Savusavu",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Fiji colours (Savusavu white/black)",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83506,12 +83896,17 @@
   "team": "Seaqaqa",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Fiji colours (Seaqaqa navy blue/white)",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1F44",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83519,12 +83914,17 @@
   "team": "Tailevu Naitasiri",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Tailevu Naitasiri F.C. (sky blue shirt, white shorts, blue socks)",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": "#0A1F44"
+  }
  },
  {
   "action": "csv-add",
@@ -83532,12 +83932,17 @@
   "team": "Vatukoula",
   "country": "Fiji",
   "league": "Senior League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Vatukoula F.C. (orange shirt); RSSSF orange/black",
+  "sourceType": "web_search",
   "source": "https://www.fijifootball.com.fj/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83545,12 +83950,17 @@
   "team": "AS Magenta",
   "country": "New Caledonia",
   "league": "Super Ligue",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: AS Magenta nickname 'Les Canaris' (yellow); wikipedia/les-sports.info",
+  "sourceType": "web_search",
   "source": "https://www.fedcalfoot.com/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83558,12 +83968,17 @@
   "team": "AS Mont-Dore",
   "country": "New Caledonia",
   "league": "Super Ligue",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Club official (AS Mont-Dore 'rouge et noir', red and black)",
+  "sourceType": "web_search",
   "source": "https://www.fedcalfoot.com/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83571,12 +83986,17 @@
   "team": "AS Wetr",
   "country": "New Caledonia",
   "league": "Super Ligue",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia AS Wetr (blue and white)",
+  "sourceType": "web_search",
   "source": "https://www.fedcalfoot.com/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83597,12 +84017,17 @@
   "team": "Hienghène Sport",
   "country": "New Caledonia",
   "league": "Super Ligue",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Hienghène Sport nickname 'Les Bleus' (blue)",
+  "sourceType": "web_search",
   "source": "https://www.fedcalfoot.com/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83623,12 +84048,17 @@
   "team": "Kunié",
   "country": "New Caledonia",
   "league": "Super Ligue",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia AS Kunié (red and white)",
+  "sourceType": "web_search",
   "source": "https://www.fedcalfoot.com/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83636,12 +84066,17 @@
   "team": "Lössi",
   "country": "New Caledonia",
   "league": "Super Ligue",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: les-sports.info AS Lössi (orange and white)",
+  "sourceType": "web_search",
   "source": "https://www.fedcalfoot.com/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83649,12 +84084,17 @@
   "team": "Ne Drehu",
   "country": "New Caledonia",
   "league": "Super Ligue",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia SC Ne Drehu (orange and white)",
+  "sourceType": "web_search",
   "source": "https://www.fedcalfoot.com/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#F26722",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83662,12 +84102,17 @@
   "team": "Qanono",
   "country": "New Caledonia",
   "league": "Super Ligue",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia AS Qanono (red and blue)",
+  "sourceType": "web_search",
   "source": "https://www.fedcalfoot.com/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83675,12 +84120,17 @@
   "team": "Tiga Sport",
   "country": "New Caledonia",
   "league": "Super Ligue",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia AS Tiga Sport (red and white)",
+  "sourceType": "web_search",
   "source": "https://www.fedcalfoot.com/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83701,12 +84151,17 @@
   "team": "Island Bay United",
   "country": "New Zealand",
   "league": "Central League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Island Bay United AFC crest (Italian green/white/red heritage)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": "#E1091A"
+  }
  },
  {
   "action": "csv-add",
@@ -83714,12 +84169,17 @@
   "team": "Miramar Rangers",
   "country": "New Zealand",
   "league": "Central League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Miramar Rangers AFC (blue and black club kit/socks)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83727,12 +84187,17 @@
   "team": "Napier City Rovers",
   "country": "New Zealand",
   "league": "Central League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Napier City Rovers FC ('The Blues', blue with white)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83740,12 +84205,17 @@
   "team": "North Wellington",
   "country": "New Zealand",
   "league": "Central League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia North Wellington AFC (sky blue and claret/maroon)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#800000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83753,12 +84223,17 @@
   "team": "Petone",
   "country": "New Zealand",
   "league": "Central League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: petonefootball.org.nz / thecommunity.co.nz - navy playing tops",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1F44",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83766,12 +84241,17 @@
   "team": "Stop Out",
   "country": "New Zealand",
   "league": "Central League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: stopout.org.nz club history PDF - red and grey",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#808080",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83779,12 +84259,17 @@
   "team": "Waterside Karori",
   "country": "New Zealand",
   "league": "Central League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF / en.wikipedia.org/wiki/Waterside_Karori - black and white",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83792,12 +84277,17 @@
   "team": "Wellington Olympic",
   "country": "New Zealand",
   "league": "Central League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Wellington_Olympic_AFC - royal blue and white",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83805,12 +84295,17 @@
   "team": "Wellington Phoenix Reserves",
   "country": "New Zealand",
   "league": "Central League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: wellingtonphoenix.com - yellow and black",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83818,12 +84313,17 @@
   "team": "Western Suburbs",
   "country": "New Zealand",
   "league": "Central League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Western Suburbs FC (Porirua) - black and white",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83831,12 +84331,17 @@
   "team": "Auckland City",
   "country": "New Zealand",
   "league": "National League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Auckland City FC ('The Navy Blues', royal/navy blue and white)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1F44",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83844,12 +84349,17 @@
   "team": "Auckland United",
   "country": "New Zealand",
   "league": "National League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Auckland United FC branding (black and white)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83857,12 +84367,17 @@
   "team": "Birkenhead United",
   "country": "New Zealand",
   "league": "National League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Birkenhead United AFC ('Red and White army')",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83870,12 +84385,17 @@
   "team": "Cashmere Technical",
   "country": "New Zealand",
   "league": "National League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Cashmere Technical FC (blue playing top/shorts/socks)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83883,12 +84403,17 @@
   "team": "Christchurch United",
   "country": "New Zealand",
   "league": "National League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Christchurch United FC (blue and white)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83909,12 +84434,17 @@
   "team": "Eastern Suburbs",
   "country": "New Zealand",
   "league": "National League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Eastern Suburbs AFC (traditional blue and white hoops)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83922,12 +84452,17 @@
   "team": "Western Springs",
   "country": "New Zealand",
   "league": "National League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Western_Springs_AFC - green and white hoops",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83935,12 +84470,17 @@
   "team": "Bay Olympic",
   "country": "New Zealand",
   "league": "Northern League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Bay Olympic FC (blue and white)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83948,12 +84488,17 @@
   "team": "East Coast Bays",
   "country": "New Zealand",
   "league": "Northern League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia East Coast Bays AFC (royal blue shirts, white shorts, royal blue socks)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83961,12 +84506,17 @@
   "team": "Fencibles United",
   "country": "New Zealand",
   "league": "Northern League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Fencibles United AFC (red and navy blue with white trim)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#0A1F44",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -83974,12 +84524,17 @@
   "team": "Manurewa",
   "country": "New Zealand",
   "league": "Northern League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Manurewa AFC ('Blue & Golds', royal blue and gold/yellow)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#D4AF37",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -83987,12 +84542,17 @@
   "team": "Melville United",
   "country": "New Zealand",
   "league": "Northern League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Melville United AFC (red and white; some sources note blue/white)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84000,12 +84560,17 @@
   "team": "Tauranga City",
   "country": "New Zealand",
   "league": "Northern League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Tauranga_City_AFC - sky blue and white (The Blues)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84013,12 +84578,17 @@
   "team": "West Coast Rangers",
   "country": "New Zealand",
   "league": "Northern League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: westcoastrangers.co.nz - blue, grey, orange, black palette",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1F44",
+   "secondary": "#F26722",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -84026,12 +84596,17 @@
   "team": "Dunedin City Royals",
   "country": "New Zealand",
   "league": "Southern League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Dunedin City Royals FC (light blue and white)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84039,12 +84614,17 @@
   "team": "Ferrymead Bays",
   "country": "New Zealand",
   "league": "Southern League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Ferrymead Bays FC (navy blue and white)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1F44",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84052,12 +84632,17 @@
   "team": "Nelson Suburbs",
   "country": "New Zealand",
   "league": "Southern League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Nelson Suburbs FC (light blue)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84065,12 +84650,17 @@
   "team": "Nomads United",
   "country": "New Zealand",
   "league": "Southern League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Nomads United AFC (blue shirt, white shorts, red socks; red/white/blue)",
+  "sourceType": "web_search",
   "source": "https://www.nzfootball.co.nz/COMPETITIONS/National-League",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": "#E1091A"
+  }
  },
  {
   "action": "csv-add",
@@ -84130,12 +84720,17 @@
   "team": "Blue Kumuls Port Moresby",
   "country": "Papua New Guinea",
   "league": "Premier Soccer League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: inferred from club name 'Blue Kumuls'",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/143/2026_2/Premier_Soccer_League_1.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84156,12 +84751,17 @@
   "team": "Hekari United",
   "country": "Papua New Guinea",
   "league": "Premier Soccer League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/PNG_Hekari_FC - nickname 'The Red Army'",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/143/2026_2/Premier_Soccer_League_1.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84169,12 +84769,17 @@
   "team": "Lae City",
   "country": "Papua New Guinea",
   "league": "Premier Soccer League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Lae_City_F.C. - yellow with green edges, black",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/143/2026_2/Premier_Soccer_League_1.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#009639",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -84182,12 +84787,17 @@
   "team": "Lae City Dwellers",
   "country": "Papua New Guinea",
   "league": "Premier Soccer League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Lae City Dwellers = former name of Lae City FC (yellow/green/black)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/143/2026_2/Premier_Soccer_League_1.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#009639",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -84260,12 +84870,17 @@
   "team": "Kiwi",
   "country": "Samoa",
   "league": "National League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Vailima Kiwi FC (globalsportsarchive/national-football-teams) - red/white",
+  "sourceType": "web_search",
   "source": "https://www.footballsamoa.ws/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84299,12 +84914,17 @@
   "team": "Lupe o le Soaga",
   "country": "Samoa",
   "league": "National League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Lupe_o_le_Soaga_SC - green and white",
+  "sourceType": "web_search",
   "source": "https://www.footballsamoa.ws/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84403,12 +85023,17 @@
   "team": "Green Shield FC",
   "country": "Solomon Islands",
   "league": "S-League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: inferred from club name 'Green Shield FC'",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/de/old/leagues/170/2026_2/Solomon_Islands.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84468,12 +85093,17 @@
   "team": "Marist FC",
   "country": "Solomon Islands",
   "league": "S-League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: en.wikipedia.org/wiki/Marist_F.C. - blue and white",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/de/old/leagues/170/2026_2/Solomon_Islands.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84507,12 +85137,17 @@
   "team": "AS Central Sport",
   "country": "Tahiti",
   "league": "Ligue 1",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia A.S. Central Sport - inherited red & black colours from Stade Rennais",
+  "sourceType": "web_search",
   "source": "https://www.ftf.pf/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84520,12 +85155,17 @@
   "team": "AS Dragon",
   "country": "Tahiti",
   "league": "Ligue 1",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: les-sports.info AS Dragon (Tahiti) - blue and orange",
+  "sourceType": "web_search",
   "source": "https://www.ftf.pf/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#F26722",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84569,12 +85209,17 @@
   "team": "AS Pueu",
   "country": "Tahiti",
   "league": "Ligue 1",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: la1ere.franceinfo / les-sports.info AS Pueu - 'the whites and blues'",
+  "sourceType": "web_search",
   "source": "https://www.ftf.pf/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84667,12 +85312,17 @@
   "team": "Ha'amoko United",
   "country": "Tonga",
   "league": "Major League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Tonga colours - Ha'amoko United: white jersey, black shorts",
+  "sourceType": "web_search",
   "source": "https://www.tongafootball.to/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84706,12 +85356,17 @@
   "team": "Lotoha'apai United",
   "country": "Tonga",
   "league": "Major League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Tonga colours - Lotoha'apai United: marine blue & white jersey, white shorts",
+  "sourceType": "web_search",
   "source": "https://www.tongafootball.to/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1F44",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84732,12 +85387,17 @@
   "team": "Marist",
   "country": "Tonga",
   "league": "Major League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Tonga colours - Marist: sky blue with white edges jersey, white shorts",
+  "sourceType": "web_search",
   "source": "https://www.tongafootball.to/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84771,12 +85431,17 @@
   "team": "Popua",
   "country": "Tonga",
   "league": "Major League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: RSSSF Tonga colours - Popua: black with red shoulders jersey, black shorts",
+  "sourceType": "web_search",
   "source": "https://www.tongafootball.to/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#E1091A",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84849,12 +85514,17 @@
   "team": "Nauti",
   "country": "Tuvalu",
   "league": "A-Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia / Football Kit Archive Nauti FC - red and white kit",
+  "sourceType": "web_search",
   "source": "https://tnfa.tv/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84927,12 +85597,17 @@
   "team": "Amicale",
   "country": "Vanuatu",
   "league": "Vanuatu Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia Amicale F.C. - nickname 'Red Roosters', red colours",
+  "sourceType": "web_search",
   "source": "https://www.vff.vu/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84940,12 +85615,17 @@
   "team": "Erakor Golden Star",
   "country": "Vanuatu",
   "league": "Vanuatu Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Wikipedia / dailypost.vu Erakor Golden Star - yellow and black",
+  "sourceType": "web_search",
   "source": "https://www.vff.vu/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84966,12 +85646,17 @@
   "team": "Ifira Black Bird",
   "country": "Vanuatu",
   "league": "Vanuatu Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: Inferred from club name Ifira Black Bird - black primary",
+  "sourceType": "web_search",
   "source": "https://www.vff.vu/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -84979,12 +85664,17 @@
   "team": "Malampa Revivors",
   "country": "Vanuatu",
   "league": "Vanuatu Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: oceaniafootballcenter.org Malampa Revivors - blue and white main colours",
+  "sourceType": "web_search",
   "source": "https://www.vff.vu/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -85057,12 +85747,17 @@
   "team": "Tafea",
   "country": "Vanuatu",
   "league": "Vanuatu Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: worldfootball.net / Wikipedia Tafea FC - red",
+  "sourceType": "web_search",
   "source": "https://www.vff.vu/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E1091A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
