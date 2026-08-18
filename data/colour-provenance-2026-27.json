@@ -59740,12 +59740,17 @@
   "team": "AFC Whyteleafe",
   "country": "England",
   "league": "Isthmian League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.footballkitarchive.com/afc-whyteleafe-2025-26-home-kit/370249/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/isthmian-football-league-premier-division/1131",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59753,12 +59758,17 @@
   "team": "Brentwood Town",
   "country": "England",
   "league": "Isthmian League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Brentwood_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/isthmian-football-league-premier-division/1131",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#FFFFFF",
+   "tertiary": "#1E5BB8"
+  }
  },
  {
   "action": "csv-add",
@@ -59766,12 +59776,17 @@
   "team": "Burgess Hill Town",
   "country": "England",
   "league": "Isthmian League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Burgess_Hill_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/isthmian-football-league-premier-division/1131",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#008000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59779,12 +59794,17 @@
   "team": "Chatham Town",
   "country": "England",
   "league": "Isthmian League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.footballkitarchive.com/chatham-town-kits/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/isthmian-football-league-premier-division/1131",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59792,12 +59812,17 @@
   "team": "Cheshunt",
   "country": "England",
   "league": "Isthmian League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Cheshunt_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/isthmian-football-league-premier-division/1131",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFBF00",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59805,12 +59830,17 @@
   "team": "Leatherhead",
   "country": "England",
   "league": "Isthmian League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Leatherhead_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/isthmian-football-league-premier-division/1131",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#008000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59818,12 +59848,17 @@
   "team": "Maldon & Tiptree",
   "country": "England",
   "league": "Isthmian League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Maldon_%26_Tiptree_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/isthmian-football-league-premier-division/1131",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#DA291C",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59831,12 +59866,17 @@
   "team": "Stanway Rovers Community",
   "country": "England",
   "league": "Isthmian League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Stanway_Rovers_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/isthmian-football-league-premier-division/1131",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59844,12 +59884,17 @@
   "team": "Three Bridges",
   "country": "England",
   "league": "Isthmian League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Three_Bridges_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/isthmian-football-league-premier-division/1131",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFBF00",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59857,12 +59902,17 @@
   "team": "Wingate & Finchley",
   "country": "England",
   "league": "Isthmian League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Wingate_%26_Finchley_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/isthmian-football-league-premier-division/1131",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59870,12 +59920,17 @@
   "team": "AFC Telford United",
   "country": "England",
   "league": "National League North",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/AFC_Telford_United",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-north/176",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59883,12 +59938,17 @@
   "team": "Bedford Town",
   "country": "England",
   "league": "National League North",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Bedford_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-north/176",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59896,12 +59956,17 @@
   "team": "Harborough Town",
   "country": "England",
   "league": "National League North",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Harborough_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-north/176",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59909,12 +59974,17 @@
   "team": "Hednesford Town",
   "country": "England",
   "league": "National League North",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Hednesford_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-north/176",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59922,12 +59992,17 @@
   "team": "Merthyr Town",
   "country": "England",
   "league": "National League North",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.historicalkits.co.uk/Merthyr_Town/Merthyr_Town.htm",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-north/176",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59935,12 +60010,17 @@
   "team": "Southport",
   "country": "England",
   "league": "National League North",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.historicalkits.co.uk/Southport/Southport.htm",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-north/176",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#D4A017",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59948,12 +60028,17 @@
   "team": "Spalding United",
   "country": "England",
   "league": "National League North",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Spalding_United_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-north/176",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFBF00",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59961,12 +60046,17 @@
   "team": "AFC Totton",
   "country": "England",
   "league": "National League South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.afctotton.com/news/new-afc-totton-home-kit-202526-now-available",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-south/174",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59974,12 +60064,17 @@
   "team": "Dover Athletic",
   "country": "England",
   "league": "National League South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.colours-of-football.com/colours03/eng/dover_athletic/dover_athletic_1.html",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-south/174",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59987,12 +60082,17 @@
   "team": "Farnham Town",
   "country": "England",
   "league": "National League South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.footballkitarchive.com/farnham-town-kits/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-south/174",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#7A263A",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60000,12 +60100,17 @@
   "team": "Folkestone Invicta",
   "country": "England",
   "league": "National League South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Folkestone_Invicta_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-south/174",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFBF00",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60013,12 +60118,17 @@
   "team": "Walton & Hersham",
   "country": "England",
   "league": "National League South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Walton_%26_Hersham_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/national-league-south/174",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60026,12 +60136,17 @@
   "team": "Avro",
   "country": "England",
   "league": "Northern Premier League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Avro_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/northern-premier-league-premier-division/1111",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60039,12 +60154,17 @@
   "team": "FC United of Manchester",
   "country": "England",
   "league": "Northern Premier League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.footballkitarchive.com/fc-united-of-manchester-kits-t1661/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/northern-premier-league-premier-division/1111",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -60052,12 +60172,17 @@
   "team": "Gainsborough Trinity",
   "country": "England",
   "league": "Northern Premier League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/northern-premier-league-premier-division/1111",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60065,12 +60190,17 @@
   "team": "Leek Town",
   "country": "England",
   "league": "Northern Premier League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Leek_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/northern-premier-league-premier-division/1111",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60078,12 +60208,17 @@
   "team": "Quorn",
   "country": "England",
   "league": "Northern Premier League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Quorn_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/northern-premier-league-premier-division/1111",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60091,12 +60226,17 @@
   "team": "Stockton Town",
   "country": "England",
   "league": "Northern Premier League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://stocktontownfc.com/first-team/history/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/northern-premier-league-premier-division/1111",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60104,12 +60244,17 @@
   "team": "Warrington Rylands",
   "country": "England",
   "league": "Northern Premier League Premier Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Warrington_Rylands_1906_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/northern-premier-league-premier-division/1111",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60117,12 +60262,17 @@
   "team": "Alvechurch",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://southern-football-league.co.uk/team/Alvechurch/2293/2024/2025/P",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFBF00",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60130,12 +60280,17 @@
   "team": "Anstey Nomads",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://emmasgroundguide.co.uk/anstey-nomads-cropston-road/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60143,12 +60298,17 @@
   "team": "Banbury United",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Banbury_United_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFBF00",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60156,12 +60316,17 @@
   "team": "Bromsgrove Sporting",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://bromsgrovesporting.co.uk/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60169,12 +60334,17 @@
   "team": "Bury Town",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Bury_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60182,12 +60352,17 @@
   "team": "Halesowen Town",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Halesowen_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60195,12 +60370,17 @@
   "team": "Hitchin Town",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Hitchin_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#008000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60208,12 +60388,17 @@
   "team": "Leighton Town",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.footballkitarchive.com/leighton-town-fc-kits/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60221,12 +60406,17 @@
   "team": "Leiston",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Leiston_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60234,12 +60424,17 @@
   "team": "Needham Market",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://needhammarketfc.co.uk/brand-guidelines",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60247,12 +60442,17 @@
   "team": "Racing Club Warwick",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "model_knowledge (club identity: amber/black; no web source surfaced colours)",
+  "sourceType": "model_knowledge",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFBF00",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60260,12 +60460,17 @@
   "team": "Real Bedford",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Real_Bedford_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FF6600",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60273,12 +60478,17 @@
   "team": "Redditch United",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Redditch_United_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -60286,12 +60496,17 @@
   "team": "Stamford",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.footballwebpages.co.uk/stamford/club-information",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60299,12 +60514,17 @@
   "team": "Stourbridge",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Stourbridge_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60312,12 +60532,17 @@
   "team": "Stratford Town",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://southern-football-league.co.uk/team/StratfordTown/2263/2025/2026/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FF7F00",
+   "secondary": "#000080",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60325,12 +60550,17 @@
   "team": "Worcester City",
   "country": "England",
   "league": "Southern League Premier Division Central",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Worcester_City_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-central/11342",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60338,12 +60568,17 @@
   "team": "Basingstoke Town",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://btfc.co.uk/updates/retro/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60351,12 +60586,17 @@
   "team": "Berkhamsted",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.pitchero.com/clubs/berkhamstedfootballclub/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#32CD32",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60364,12 +60604,17 @@
   "team": "Chertsey Town",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://chertsey-town-fc.pendlesportswear.co.uk/replica-products/198913-chertsey-town-roma-ss-1/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60377,12 +60622,17 @@
   "team": "Chichester City",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Chichester_City_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60390,12 +60640,17 @@
   "team": "Chippenham Town",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.footballkitarchive.com/chippenham-town-kits/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60403,12 +60658,17 @@
   "team": "Evesham United",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://football.fandom.com/wiki/Evesham_United_F.C./Kit_history",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60416,12 +60676,17 @@
   "team": "Frome Town",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Frome_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60429,12 +60694,17 @@
   "team": "Gosport Borough",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Gosport_Borough_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60442,12 +60712,17 @@
   "team": "Hanwell Town",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Hanwell_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60455,12 +60730,17 @@
   "team": "Hanworth Villa",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Hanworth_Villa_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60468,12 +60748,17 @@
   "team": "Malvern Town",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Malvern_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#6CACE4",
+   "secondary": "#7A263A",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -60481,12 +60766,17 @@
   "team": "Plymouth Parkway",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Plymouth_Parkway_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#1E5BB8",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60494,12 +60784,17 @@
   "team": "Poole Town",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://football.fandom.com/wiki/Poole_Town_F.C./Kit_history",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60507,12 +60802,17 @@
   "team": "Sholing",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://sholingfc.co.uk/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -60520,12 +60820,17 @@
   "team": "Taunton Town",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.footballkitarchive.com/taunton-town-kits/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#800000",
+   "secondary": "#FFFFFF",
+   "tertiary": "#6CACE4"
+  }
  },
  {
   "action": "csv-add",
@@ -60533,12 +60838,17 @@
   "team": "Uxbridge",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.uxbridgefc.com/club-colours",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#DA291C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60546,12 +60856,17 @@
   "team": "Wimborne Town",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Wimborne_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60559,12 +60874,17 @@
   "team": "Yate Town",
   "country": "England",
   "league": "Southern League Premier Division South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://yatetownfc.co.uk/",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/england-amateur/southern-football-league-premier-division-south/11340",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1E5BB8",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
