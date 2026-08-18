@@ -56810,12 +56810,17 @@
   "team": "Valbona Bajram Curri",
   "country": "Albania",
   "league": "Kategoria e Parë",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/KF_Valbona",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/de/leagues/2/2026/Albania.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0033A0",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -57058,12 +57063,17 @@
   "team": "Mika Yerevan",
   "country": "Armenia",
   "league": "First League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Mika",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/10/2026_1/Armenia.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0033A0",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -57618,12 +57628,17 @@
   "team": "Şimal",
   "country": "Azerbaijan",
   "league": "First League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://globalsportsarchive.com/en/soccer/team/simal-fk/67772/",
+  "sourceType": "web_search",
   "source": "https://pfl.az/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000080",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -58023,12 +58038,17 @@
   "team": "Homyel",
   "country": "Belarus",
   "league": "Vysshaya Liga",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Gomel",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/19/2026_2/Belarus.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -58198,12 +58218,17 @@
   "team": "Club NXT Brugge",
   "country": "Belgium",
   "league": "Challenger Pro League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Club_NXT",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/20/2026_1/Provinciale_3.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0E4C92",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -58355,12 +58380,17 @@
   "team": "SK Beveren",
   "country": "Belgium",
   "league": "Challenger Pro League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/SK_Beveren",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/20/2026_1/Provinciale_3.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFE500",
+   "secondary": "#003399",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -58723,12 +58753,17 @@
   "team": "NK Travnik",
   "country": "Bosnia & Herzegovina",
   "league": "Prva Liga FBiH",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/NK_Travnik",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/26/2025_1/Bosnia_Herzegovina.html",
   "verification": "LAST_AVAILABLE_2025_26",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0055A5",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59027,12 +59062,17 @@
   "team": "Rudar Prijedor",
   "country": "Bosnia & Herzegovina",
   "league": "First League — Republika Srpska",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FK_Rudar_Prijedor",
+  "sourceType": "web_search",
   "source": "https://fsrs.org/sr-BA/takmicenja/prva-liga",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59233,12 +59273,17 @@
   "team": "Lokomotiv Gorna Oryahovitsa",
   "country": "Bulgaria",
   "league": "Vtora PF Liga",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Lokomotiv_Gorna_Oryahovitsa",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/31/2026_1/Bulgaria.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59470,12 +59515,17 @@
   "team": "Opatija",
   "country": "Croatia",
   "league": "Prva NL",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.footballkitarchive.com/nk-opatija-2023-24-home-kit/257918/",
+  "sourceType": "web_search",
   "source": "https://www.hnl.hr/news/31051/zavrsen-sredisnji-postupak-licenciranja-u-prvom-stupnju/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#87CEEB",
+   "secondary": "#FFFFFF",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -59501,12 +59551,17 @@
   "team": "Rudeš",
   "country": "Croatia",
   "league": "Prva NL",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/NK_Rude%C5%A1",
+  "sourceType": "web_search",
   "source": "https://www.hnl.hr/news/31051/zavrsen-sredisnji-postupak-licenciranja-u-prvom-stupnju/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#EE2523",
+   "secondary": "#2760B5",
+   "tertiary": "#FFFFFF"
+  }
  },
  {
   "action": "csv-add",
@@ -59759,12 +59814,17 @@
   "team": "Uskok",
   "country": "Croatia",
   "league": "Druga NL",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://hr.wikipedia.org/wiki/NK_Uskok_Klis",
+  "sourceType": "web_search",
   "source": "https://hns-cff.hr/natjecanja/supersport-druga-nl/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#0055A5",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -59960,12 +60020,17 @@
   "team": "Ayia Napa",
   "country": "Cyprus",
   "league": "Second Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.colours-of-football.com/colours03/cyprus/ayia_napa/ayia_napa_1.html",
+  "sourceType": "web_search",
   "source": "https://www.cfa.com.cy/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FF7F00",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -60117,12 +60182,17 @@
   "team": "Peyia 2014",
   "country": "Cyprus",
   "league": "Second Division",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Peyia_2014",
+  "sourceType": "web_search",
   "source": "https://www.cfa.com.cy/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD700",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -62463,12 +62533,17 @@
   "team": "Klubi 04",
   "country": "Finland",
   "league": "Ykkösliiga",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Klubi_04",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/66/2026/Finland.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#002F87",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -62476,12 +62551,17 @@
   "team": "KäPa",
   "country": "Finland",
   "league": "Ykkösliiga",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://kapylanpallo.fi/seura",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/66/2026/Finland.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -62561,12 +62641,17 @@
   "team": "Bourg-en-Bresse Péronnas 01",
   "country": "France",
   "league": "Ligue 3",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Football_Bourg-en-Bresse_P%C3%A9ronnas_01",
+  "sourceType": "web_search",
   "source": "https://www.fff.fr/article/17022-le-calendrier-2026-2027-est-servi.html",
   "verification": "VERIFIED_OFFICIAL",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0055A5",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -63523,12 +63608,17 @@
   "team": "GFA Rumilly Vallières",
   "country": "France",
   "league": "National 1 Groupe C",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/GFA_Rumilly-Valli%C3%A8res",
+  "sourceType": "web_search",
   "source": "https://news.footeo.com/2026/07/16/national-1-et-national-2-decouvrez-les-groupes-complets-pour-la-saison-2026-2027-5504",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#001A5C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -63536,12 +63626,17 @@
   "team": "GOAL FC",
   "country": "France",
   "league": "National 1 Groupe C",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://fr.wikipedia.org/wiki/Grand_Ouest_association_lyonnaise_Football_Club",
+  "sourceType": "web_search",
   "source": "https://news.footeo.com/2026/07/16/national-1-et-national-2-decouvrez-les-groupes-complets-pour-la-saison-2026-2027-5504",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFD700",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -64115,12 +64210,17 @@
   "team": "1. FC Kaiserslautern II",
   "country": "Germany",
   "league": "Regionalliga Südwest",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/1._FC_Kaiserslautern",
+  "sourceType": "web_search",
   "source": "https://regionalliga-suedwest.de/Spielbetrieb/Vereine/",
   "verification": "VERIFIED_OFFICIAL",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E4001C",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -64146,12 +64246,17 @@
   "team": "Mainz 05 II",
   "country": "Germany",
   "league": "Regionalliga Südwest",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://teamcolorcodes.com/1-fsv-mainz-05-color-codes/",
+  "sourceType": "web_search",
   "source": "https://regionalliga-suedwest.de/Spielbetrieb/Vereine/",
   "verification": "VERIFIED_OFFICIAL",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#C3141E",
+   "secondary": "#FFFFFF",
+   "tertiary": "#918F90"
+  }
  },
  {
   "action": "csv-add",
@@ -64424,12 +64529,17 @@
   "team": "Asteras Tripolis B",
   "country": "Greece",
   "league": "Super League 2 North",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Asteras_Tripolis_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/de/leagues/73/2026/Greece.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFD100",
+   "secondary": "#004A99",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -64797,12 +64907,17 @@
   "team": "FC Nagykanizsa",
   "country": "Hungary",
   "league": "NB II",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Nagykanizsa_FC",
+  "sourceType": "web_search",
   "source": "https://hlsz.hu/honved-ii",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#CE1126",
+   "secondary": "#003DA5",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -64962,12 +65077,17 @@
   "team": "Fjölnir",
   "country": "Iceland",
   "league": "1. deild",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Fj%C3%B6lnir",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/74/2026/Iceland.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#003DA5",
+   "secondary": "#FFD100",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -65181,12 +65301,17 @@
   "team": "KFG",
   "country": "Iceland",
   "league": "2. deild",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: (search)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/74/2026/Iceland.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0055A5",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -65596,12 +65721,17 @@
   "team": "Vado",
   "country": "Italy",
   "league": "Serie C Group B",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://it.wikipedia.org/wiki/Vado_Football_Club_1913",
+  "sourceType": "web_search",
   "source": "https://sport.sky.it/calcio/serie-c/calendario-risultati/girone-b",
   "verification": "PROVISIONAL_CURRENT_SOURCE",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FF0000",
+   "secondary": "#0000FF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -65936,12 +66066,17 @@
   "team": "Dinamo Ferizaj",
   "country": "Kosovo",
   "league": "First League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: (search)",
+  "sourceType": "web_search",
   "source": "https://www.ffk-kosova.com/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0055A5",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -66189,12 +66324,17 @@
   "team": "Leevon PFK",
   "country": "Latvia",
   "league": "Pirma Līga",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.footballkitarchive.com/leevon-ppk-kits/",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/102/2026_2/Latvia.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FF0000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -66470,12 +66610,17 @@
   "team": "Baltijos FA Vilnius",
   "country": "Lithuania",
   "league": "I Lyga",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Baltijos_Futbolo_Akademija",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/108/2026_2/A_Lyga.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#0055A5",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -66483,12 +66628,17 @@
   "team": "Be1 NFA Kaunas",
   "country": "Lithuania",
   "league": "I Lyga",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Be1_NFA",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/108/2026_2/A_Lyga.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#001F5B",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -66581,12 +66731,17 @@
   "team": "Kauno Žalgiris B",
   "country": "Lithuania",
   "league": "I Lyga",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.footballkitarchive.com/kauno-zalgiris-kits-t8761/",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/108/2026_2/A_Lyga.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#1CA256",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -66790,12 +66945,17 @@
   "team": "Mamer 32",
   "country": "Luxembourg",
   "league": "Division of Honour",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: (search)",
+  "sourceType": "web_search",
   "source": "https://www.flf.lu/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E30613",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -66857,12 +67017,17 @@
   "team": "Schifflange 95",
   "country": "Luxembourg",
   "league": "Division of Honour",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Schifflange_95",
+  "sourceType": "web_search",
   "source": "https://www.flf.lu/",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#008000",
+   "secondary": "#FFED00",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -67063,12 +67228,17 @@
   "team": "St. Andrews FC",
   "country": "Malta",
   "league": "Maltese Challenge League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.rsssf.org/colours/malta.html",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/117/2026_1/Malta.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FF0000",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -67373,12 +67543,17 @@
   "team": "CSF Balti",
   "country": "Moldova",
   "league": "Super Liga",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.worldfootball.net/teams/te168000/",
+  "sourceType": "web_search",
   "source": "https://www.rsssf.org/tablesm/mold2027.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0033A0",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -67404,12 +67579,17 @@
   "team": "Politehnica UTM Chisinau",
   "country": "Moldova",
   "league": "Super Liga",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Politehnica_UTM_Chi%C8%99in%C4%83u",
+  "sourceType": "web_search",
   "source": "https://www.rsssf.org/tablesm/mold2027.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -67827,12 +68007,17 @@
   "team": "Struga Trim-Lum",
   "country": "North Macedonia",
   "league": "First Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Struga",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/111/2026_1/North_Macedonia.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FF0000",
+   "secondary": "#FFFFFF",
+   "tertiary": "#0000FF"
+  }
  },
  {
   "action": "csv-add",
@@ -67956,12 +68141,17 @@
   "team": "Osogovo Kočani",
   "country": "North Macedonia",
   "league": "Second Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FK_Osogovo",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/111/2026_1/North_Macedonia.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFDD00",
+   "secondary": "#0033A0",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -67969,12 +68159,17 @@
   "team": "Pobeda Prilep",
   "country": "North Macedonia",
   "league": "Second Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.the-sports.org/football-soccer-fk-pobeda-prilep-results-identity-equ1018.html",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/111/2026_1/North_Macedonia.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FF0000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -67982,12 +68177,17 @@
   "team": "Sasa Makedonska Kamenica",
   "country": "North Macedonia",
   "league": "Second Football League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FK_Sasa",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/111/2026_1/North_Macedonia.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#009639",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -68471,12 +68671,17 @@
   "team": "Limavady United",
   "country": "Northern Ireland",
   "league": "NIFL Premiership",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Limavady_United_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/northern-ireland/premiership/200",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#4169E1",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -68484,12 +68689,17 @@
   "team": "Hødd Ulsteinvik",
   "country": "Norway",
   "league": "1. Divisjon",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/IL_H%C3%B8dd",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/old/leagues/138/2026_2/Eliteserien.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0055A5",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -68960,12 +69170,17 @@
   "team": "Trygg/Lade",
   "country": "Norway",
   "league": "2. divisjon Group 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/SK_Trygg/Lade",
+  "sourceType": "web_search",
   "source": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=206553",
   "verification": "VERIFIED_OFFICIAL",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#CC0000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -69333,12 +69548,17 @@
   "team": "Lusitânia Lourosa",
   "country": "Portugal",
   "league": "Liga 3",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Lusit%C3%A2nia_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.fpf.pt/Competi%C3%A7%C3%B5es/Futebol-Masculino/Liga-3",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFF00",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -69359,12 +69579,17 @@
   "team": "Sanjoanense",
   "country": "Portugal",
   "league": "Liga 3",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/A.D._Sanjoanense",
+  "sourceType": "web_search",
   "source": "https://www.fpf.pt/Competi%C3%A7%C3%B5es/Futebol-Masculino/Liga-3",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#000000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -69835,12 +70060,17 @@
   "team": "Sepsi OSK Sfântu Gheorghe",
   "country": "Romania",
   "league": "Liga II",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Sepsi_OSK_Sf%C3%A2ntu_Gheorghe",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/151/2025/Romania.html",
   "verification": "LAST_AVAILABLE_2025_26",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FF0000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -69974,12 +70204,17 @@
   "team": "Spartak Kostroma",
   "country": "Russia",
   "league": "Russian First League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B0%D1%80%D1%82%D0%B0%D0%BA_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1,_%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B0)",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/app.php/leagues/152/2026_1/Russia.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E30613",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -70522,12 +70757,17 @@
   "team": "San Marino Academy",
   "country": "San Marino",
   "league": "Campionato Sammarinese",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://it.wikipedia.org/wiki/San_Marino_Academy_2022-2023",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/app.php/leagues/159/2026_1/San_Marino.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0A1A5C",
+   "secondary": "#FFFFFF",
+   "tertiary": "#DA291C"
+  }
  },
  {
   "action": "csv-add",
@@ -70535,12 +70775,17 @@
   "team": "Virtus Acquaviva",
   "country": "San Marino",
   "league": "Campionato Sammarinese",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/AC_Virtus",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/app.php/leagues/159/2026_1/San_Marino.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#008000",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -70548,12 +70793,17 @@
   "team": "Banks O' Dee",
   "country": "Scotland",
   "league": "Highland League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Banks_o%27_Dee_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/scotland-amateur/highland-league/19653",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0055A5",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -70795,12 +71045,17 @@
   "team": "Tranent",
   "country": "Scotland",
   "league": "Lowland League East",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Tranent_F.C.",
+  "sourceType": "web_search",
   "source": "https://slfl.co.uk/lowland-league-table/",
   "verification": "VERIFIED_OFFICIAL",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#7A263A",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -71243,12 +71498,17 @@
   "team": "Stará Ľubovňa",
   "country": "Slovakia",
   "league": "2. Liga",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Star%C3%A1_%C4%BDubov%C5%88a_FC",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/168/0/Slovakia.html",
   "verification": "LAST_AVAILABLE_2025_26",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E30613",
+   "secondary": "#FFED00",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -71647,12 +71907,17 @@
   "team": "Real Unión",
   "country": "Spain",
   "league": "Primera Federación Group 1",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.colours-of-football.com/colours03/esp/irun/irun_1.html",
+  "sourceType": "web_search",
   "source": "https://rfef.es/es/noticias/calendarios-completos-primera-federacion-temporada-202627",
   "verification": "VERIFIED_OFFICIAL",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#000000",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -71984,12 +72249,17 @@
   "team": "Gernika",
   "country": "Spain",
   "league": "Segunda Federación Group 1",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/SD_Gernika_Club",
+  "sourceType": "web_search",
   "source": "https://rfef.es/es/noticias/cambio-en-la-composicion-de-grupos-de-segunda-federacion",
   "verification": "VERIFIED_OFFICIAL",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E30613",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -72087,12 +72357,17 @@
   "team": "Arnedo",
   "country": "Spain",
   "league": "Segunda Federación Group 2",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://es.wikipedia.org/wiki/Club_Deportivo_Arnedo",
+  "sourceType": "web_search",
   "source": "https://rfef.es/es/noticias/calendarios-completos-segunda-federacion-temporada-202627",
   "verification": "VERIFIED_OFFICIAL",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#004D98",
+   "secondary": "#A50044",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -72496,12 +72771,17 @@
   "team": "La Unión Atlético",
   "country": "Spain",
   "league": "Segunda Federación Group 3",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_La_Uni%C3%B3n_Atl%C3%A9tico",
+  "sourceType": "web_search",
   "source": "https://rfef.es/es/noticias/calendarios-completos-segunda-federacion-temporada-202627",
   "verification": "VERIFIED_OFFICIAL",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#005BAC",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -72671,12 +72951,17 @@
   "team": "Ciudad de Lucena",
   "country": "Spain",
   "league": "Segunda Federación Group 4",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://es.wikipedia.org/wiki/Club_Deportivo_Ciudad_de_Lucena",
+  "sourceType": "web_search",
   "source": "https://rfef.es/es/noticias/calendarios-completos-segunda-federacion-temporada-202627",
   "verification": "VERIFIED_OFFICIAL",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#87CEEB",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -73062,12 +73347,17 @@
   "team": "FC Arlanda",
   "country": "Sweden",
   "league": "Ettan Norra",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.svenskfotboll.se/widget-go-to/?flid=38811",
+  "sourceType": "web_search",
   "source": "https://www.svenskfotboll.se/serier-cuper/tabell-och-resultat/ettan-norra-2026/",
   "verification": "VERIFIED_OFFICIAL",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFFFFF",
+   "secondary": "#009639",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -73402,12 +73692,17 @@
   "team": "Basel II",
   "country": "Switzerland",
   "league": "Promotion League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Basel",
+  "sourceType": "web_search",
   "source": "https://www.football.ch/sfv/breitenfussball/erste-liga/promotion-league.aspx",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E30613",
+   "secondary": "#0055A5",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -73649,12 +73944,17 @@
   "team": "Bandırmaspor",
   "country": "Turkey",
   "league": "1. Lig",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Band%C4%B1rmaspor",
+  "sourceType": "web_search",
   "source": "https://www.tff.org/default.aspx?pageID=337",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#800020",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -74125,12 +74425,17 @@
   "team": "Kırşehir FK",
   "country": "Turkey",
   "league": "2. Lig",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://tr.wikipedia.org/wiki/K%C4%B1r%C5%9Fehir_Futbol_SK",
+  "sourceType": "web_search",
   "source": "https://www.tff.org/default.aspx?pageID=337",
   "verification": "PROVISIONAL_REQUIRES_VALIDATION",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#008000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -74506,12 +74811,17 @@
   "team": "Metalist 1925 Kharkiv",
   "country": "Ukraine",
   "league": "Ukrainian Premier League",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/FC_Metalist_1925_Kharkiv",
+  "sourceType": "web_search",
   "source": "https://www.national-football-teams.com/leagues/196/2026_1/Ukraine.html",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "high",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#FFE500",
+   "secondary": "#0B4EA2",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -74738,12 +75048,17 @@
   "team": "Buckley Town",
   "country": "Wales",
   "league": "Cymru North",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Buckley_Town_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/wales/cymru-north/13820",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#CC0000",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
@@ -74836,12 +75151,17 @@
   "team": "Guilsfield",
   "country": "Wales",
   "league": "Cymru North",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://www.colours-of-football.com/colours03/wales/guilsfield/guilsfield_1.html",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/wales/cymru-north/13820",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#E30613",
+   "secondary": "#FFFFFF",
+   "tertiary": "#000000"
+  }
  },
  {
   "action": "csv-add",
@@ -75271,12 +75591,17 @@
   "team": "Treowen Stars",
   "country": "Wales",
   "league": "Cymru South",
-  "colourSource": "neutral fallback (no colour data) — grey placeholder",
-  "sourceType": "user_csv",
+  "colourSource": "web_search: https://en.wikipedia.org/wiki/Treowen_Stars_F.C.",
+  "sourceType": "web_search",
   "source": "https://www.sofascore.com/football/tournament/wales/cymru-south/13821",
   "verification": "VERIFIED_CURRENT_SECONDARY",
-  "confidence": "none",
-  "verifiedAt": "2026-08-17"
+  "confidence": "medium",
+  "verifiedAt": "2026-08-17",
+  "colours": {
+   "primary": "#0000FF",
+   "secondary": "#FFFFFF",
+   "tertiary": null
+  }
  },
  {
   "action": "csv-add",
