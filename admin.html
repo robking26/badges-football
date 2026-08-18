@@ -61,9 +61,50 @@
   .keycell{ display:flex; gap:6px; align-items:center; }
   .muted{ color:var(--on-var); }
   .hidden{ display:none !important; }
-  .toast{ position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:var(--on); color:var(--surface); padding:10px 16px; border-radius:999px; font-size:13px; opacity:0; transition:opacity .2s; pointer-events:none; }
+  .toast{ position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:var(--on); color:var(--surface); padding:10px 16px; border-radius:999px; font-size:13px; opacity:0; transition:opacity .2s; pointer-events:none; z-index:60; }
   .toast.show{ opacity:1; }
   @media(max-width:640px){ th.hide-sm,td.hide-sm{ display:none; } }
+
+  /* tabs */
+  .tabs{ display:flex; gap:4px; margin-left:14px; background:var(--surface-3); border-radius:999px; padding:3px; }
+  .tab{ font:inherit; font-size:13px; font-weight:600; cursor:pointer; border:none; background:transparent; color:var(--on-var); padding:7px 14px; border-radius:999px; }
+  .tab.active{ background:var(--surface); color:var(--on); box-shadow:0 1px 3px rgba(0,0,0,.1); }
+
+  /* library manager */
+  .lib-toolbar{ display:flex; gap:12px; flex-wrap:wrap; align-items:flex-end; }
+  .lib-actionbar{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:14px; }
+  .chk{ display:flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:var(--on-var); white-space:nowrap; margin:0; padding-bottom:10px; }
+  .chk input{ width:auto; }
+  .pill.dirty{ background:#ffe08a; color:#4a3600; }
+  .swatches{ display:flex; gap:3px; }
+  .sw{ width:16px; height:16px; border-radius:4px; border:1px solid var(--outline-2); flex:0 0 auto; }
+  .badge-cell{ width:30px; height:30px; display:block; }
+  .badge-cell svg{ width:100%; height:100%; display:block; }
+  #lib-table td.namecell{ font-weight:500; }
+  #lib-table td .sub{ color:var(--on-var); font-size:12px; font-weight:400; }
+  tr.rowdirty{ background:#fffbe9; }
+
+  /* modal */
+  .modal-overlay{ position:fixed; inset:0; background:rgba(0,0,0,.4); display:flex; align-items:flex-start; justify-content:center; padding:5vh 16px; z-index:50; overflow:auto; }
+  .modal{ background:var(--surface); border-radius:18px; width:100%; max-width:520px; box-shadow:0 20px 60px rgba(0,0,0,.25); }
+  .modal-head{ display:flex; align-items:center; gap:10px; padding:18px 20px; border-bottom:1px solid var(--outline-2); }
+  .modal-head h2{ margin:0; font-size:17px; }
+  .modal-head .x{ margin-left:auto; border:none; background:transparent; font-size:22px; line-height:1; cursor:pointer; color:var(--on-var); }
+  .modal-body{ padding:18px 20px; }
+  .modal-foot{ display:flex; gap:8px; align-items:center; padding:14px 20px; border-top:1px solid var(--outline-2); flex-wrap:wrap; }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .colorrow{ display:flex; align-items:center; gap:8px; margin:8px 0; }
+  .colorrow label{ margin:0; flex:0 0 96px; font-size:12px; }
+  .colorrow input[type=color]{ width:40px; height:34px; padding:2px; border-radius:8px; flex:0 0 auto; cursor:pointer; }
+  .colorrow input[type=text]{ width:110px; flex:0 0 auto; font-family:'Roboto Mono',monospace; text-transform:uppercase; }
+  .colorrow .clear{ font:inherit; font-size:12px; border:none; background:transparent; color:var(--on-var); cursor:pointer; text-decoration:underline; }
+  .preview-badge{ width:72px; height:72px; margin-left:auto; }
+  .preview-badge svg{ width:100%; height:100%; }
+  .dupe-group{ border:1px solid var(--outline-2); border-radius:12px; padding:12px; margin-bottom:10px; }
+  .dupe-group .g-head{ font-weight:600; font-size:13px; margin-bottom:6px; }
+  .dupe-row{ display:flex; align-items:center; gap:8px; font-size:13px; padding:4px 0; }
+  .lgrow{ display:flex; align-items:center; gap:8px; padding:6px 0; border-bottom:1px solid var(--outline-2); }
+  .lgrow .lg-name{ flex:1; }
 </style>
 </head>
 <body>
@@ -92,13 +133,19 @@
     <div class="topbar">
       <div class="brand" style="margin:0;">
         <svg width="24" height="24" viewBox="0 0 18 18" fill="none"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#0F6B41" stroke="white" stroke-width="1.5"/></svg>
-        Admin — client accounts
+        Admin
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" id="tab-accounts" role="tab">Accounts</button>
+        <button class="tab" id="tab-library" role="tab">Library manager</button>
       </div>
       <div class="spacer"></div>
       <button class="btn ghost sm" id="admin-refresh">Refresh</button>
       <button class="btn ghost sm" id="admin-signout">Sign out</button>
     </div>
 
+    <!-- ============ ACCOUNTS VIEW ============ -->
+    <div id="view-accounts">
     <div id="store-banner" class="banner"></div>
 
     <!-- create -->
@@ -152,8 +199,53 @@
         </table>
       </div>
     </div>
+    </div><!-- /view-accounts -->
+
+    <!-- ============ LIBRARY MANAGER VIEW ============ -->
+    <div id="view-library" class="hidden">
+      <div id="lib-banner" class="banner"></div>
+
+      <div class="panel">
+        <div class="lib-toolbar">
+          <div class="f" style="flex:2;min-width:200px;">
+            <label for="lib-search">Search name</label>
+            <input id="lib-search" type="search" placeholder="Club name…" autocomplete="off">
+          </div>
+          <div class="f"><label for="lib-country">Country</label><select id="lib-country"></select></div>
+          <div class="f"><label for="lib-league">League</label><select id="lib-league"></select></div>
+          <div class="f" style="flex:0 0 auto;">
+            <label style="visibility:hidden;">.</label>
+            <label class="chk"><input type="checkbox" id="lib-grey"> Grey only</label>
+          </div>
+        </div>
+        <div class="lib-actionbar">
+          <span id="lib-count" class="muted"></span>
+          <span class="spacer" style="flex:1;"></span>
+          <span id="lib-dirty" class="pill hidden"></span>
+          <button class="btn ghost sm" id="lib-add">＋ Add club</button>
+          <button class="btn ghost sm" id="lib-dupes">Find duplicates</button>
+          <button class="btn ghost sm" id="lib-leagues">Manage leagues</button>
+          <button class="btn ghost sm" id="lib-discard" disabled>Discard</button>
+          <button class="btn sm" id="lib-save" disabled>Save to GitHub</button>
+        </div>
+      </div>
+
+      <div class="panel" style="padding:0;">
+        <div style="overflow-x:auto;">
+          <table id="lib-table">
+            <thead><tr>
+              <th style="width:44px;">Badge</th><th>Name</th><th class="hide-sm">Country</th><th>League</th><th style="width:96px;">Colours</th><th class="hide-sm">Status</th><th style="width:70px;"></th>
+            </tr></thead>
+            <tbody id="lib-rows"><tr><td colspan="7" class="muted" style="padding:18px;">Loading library…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div><!-- /view-library -->
   </div>
 </section>
+
+<!-- generic modal host -->
+<div id="modal-overlay" class="modal-overlay hidden"><div class="modal" id="modal-box"></div></div>
 
 <div id="toast" class="toast"></div>
 
@@ -388,6 +480,336 @@
 
   /* ---- init ---- */
   if(TOKEN) showApp(); else showLogin();
+})();
+</script>
+
+<script>
+/* ================= LIBRARY MANAGER ================= */
+(function(){
+  "use strict";
+  var $=function(s,r){ return (r||document).querySelector(s); };
+  function tok(){ try{ return sessionStorage.getItem('fba_admin_token'); }catch(e){ return null; } }
+  function toast(m){ var t=$('#toast'); t.textContent=m; t.classList.add('show'); clearTimeout(toast._t); toast._t=setTimeout(function(){ t.classList.remove('show'); },1800); }
+  var DRAFT_KEY='fba_lib_draft_v1';
+  var CF=[['major','Verified club'],['heuristic','Best-effort'],['national','National team'],['unclassified','Unclassified']];
+  var GREY={p:'#CCCCCC',s2:'#4D4D4D',t3:'#000000'};
+
+  var ORIG=null;         // Map id -> original JSON string
+  var WORK=[];           // working array of club objects
+  var byId=new Map();
+  var loaded=false, canCommit=false, BRANCH='main';
+  var uid=0;
+
+  /* ---------- badge svg (mirrors library.html) ---------- */
+  function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function badgeSVG(club){
+    var u='b'+(uid++);
+    var sf=club.sf,ss=club.ss,sh=club.sh,bs=club.bs;
+    return '<svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">'+
+      '<path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="'+sf+'" stroke="'+ss+'" stroke-width="1.5"/>'+
+      '<path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" stroke="url(#g'+u+')" stroke-width="1.5"/>'+
+      '<path d="M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V16.5V1.5Z" fill="'+sh+'" fill-opacity="0.2"/>'+
+      '<defs><linearGradient id="g'+u+'" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse">'+
+      '<stop offset="0.504635" stop-color="'+bs+'" stop-opacity="0.5"/><stop offset="1" stop-color="'+bs+'" stop-opacity="0.2"/></linearGradient></defs></svg>';
+  }
+
+  /* ---------- dirty tracking ---------- */
+  var FIELDS=['i','s','l','c','lg','cf','p','s2','t3','sf','ss','sh','bs'];
+  function sig(c){ var o={}; FIELDS.forEach(function(f){ o[f]=c[f]===undefined?null:c[f]; }); return JSON.stringify(o); }
+  function diff(){
+    var added=0,removed=0,modified=0; var seen=new Set();
+    WORK.forEach(function(c){ seen.add(c.i); var o=ORIG.get(c.i); if(o===undefined) added++; else if(o!==sig(c)) modified++; });
+    ORIG.forEach(function(_,id){ if(!seen.has(id)) removed++; });
+    return {added:added,removed:removed,modified:modified,total:added+removed+modified};
+  }
+  function markDirty(){
+    var d=diff(); var el=$('#lib-dirty');
+    if(d.total){ el.className='pill dirty'; el.classList.remove('hidden'); el.textContent=d.total+' pending ('+d.added+' new / '+d.modified+' edited / '+d.removed+' removed)'; }
+    else { el.classList.add('hidden'); }
+    $('#lib-save').disabled = !d.total; $('#lib-discard').disabled = !d.total;
+    try{ if(d.total) localStorage.setItem(DRAFT_KEY, JSON.stringify(WORK)); else localStorage.removeItem(DRAFT_KEY); }catch(e){}
+  }
+
+  /* ---------- load ---------- */
+  function reindex(){ byId=new Map(); WORK.forEach(function(c){ byId.set(c.i,c); }); }
+  function load(){
+    var b=$('#lib-banner'); b.className='banner'; b.textContent='Loading library…';
+    return fetch('/v1/admin/library',{headers:{Authorization:'Bearer '+tok()}})
+      .then(function(r){ if(r.status===401){ toast('Session expired'); throw new Error('401'); } return r.json(); })
+      .then(function(j){
+        ORIG=new Map(); j.clubs.forEach(function(c){ ORIG.set(c.i, sig(c)); });
+        canCommit=!!j.canCommit; BRANCH=j.branch||'main';
+        var draft=null; try{ draft=JSON.parse(localStorage.getItem(DRAFT_KEY)||'null'); }catch(e){}
+        if(draft && Array.isArray(draft) && draft.length){
+          WORK=draft; toast('Resumed unsaved draft');
+        } else { WORK=j.clubs.map(function(c){ return Object.assign({},c); }); }
+        reindex(); loaded=true;
+        if(!canCommit){ b.className='banner warn'; b.innerHTML='Editing works, but <b>saving is not configured</b>. Set <code>GITHUB_TOKEN</code> and <code>GITHUB_REPO</code> in the environment to enable “Save to GitHub”. Target branch: <code>'+esc(BRANCH)+'</code>.'; }
+        else { b.className='banner ok'; b.textContent='Connected — edits save to '+j.repo+' @ '+BRANCH+' on “Save to GitHub”.'; }
+        buildCountrySelect(); buildLeagueSelect(); render(); markDirty();
+      })
+      .catch(function(e){ if(String(e.message)!=='401'){ b.className='banner warn'; b.textContent='Could not load library.'; } });
+  }
+
+  /* ---------- filters ---------- */
+  function countries(){ var s=new Set(); WORK.forEach(function(c){ s.add(c.c); }); return Array.from(s).sort(); }
+  function leaguesOf(country){ var s=new Set(); WORK.forEach(function(c){ if(!country||c.c===country) s.add(c.lg); }); return Array.from(s).sort(); }
+  function buildCountrySelect(){
+    var sel=$('#lib-country'); var cur=sel.value;
+    sel.innerHTML='<option value="">All countries</option>'+countries().map(function(c){ return '<option>'+esc(c)+'</option>'; }).join('');
+    if(cur) sel.value=cur;
+  }
+  function buildLeagueSelect(){
+    var sel=$('#lib-league'); var cur=sel.value; var c=$('#lib-country').value;
+    sel.innerHTML='<option value="">All leagues</option>'+leaguesOf(c).map(function(l){ return '<option>'+esc(l)+'</option>'; }).join('');
+    if(cur && leaguesOf(c).indexOf(cur)>=0) sel.value=cur; else sel.value='';
+  }
+  function filtered(){
+    var q=$('#lib-search').value.trim().toLowerCase(), c=$('#lib-country').value, l=$('#lib-league').value, grey=$('#lib-grey').checked;
+    return WORK.filter(function(x){
+      if(c && x.c!==c) return false;
+      if(l && x.lg!==l) return false;
+      if(grey && !(x.p===GREY.p && x.s2===GREY.s2)) return false;
+      if(q && x.s.toLowerCase().indexOf(q)<0 && String(x.l||'').toLowerCase().indexOf(q)<0) return false;
+      return true;
+    });
+  }
+  var CAP=400;
+  function render(){
+    var list=filtered(); var tb=$('#lib-rows');
+    $('#lib-count').textContent='Showing '+Math.min(list.length,CAP).toLocaleString()+' of '+list.length.toLocaleString()+' matching · '+WORK.length.toLocaleString()+' total';
+    if(!list.length){ tb.innerHTML='<tr><td colspan="7" class="muted" style="padding:18px;">No clubs match.</td></tr>'; return; }
+    var rows=list.slice(0,CAP).map(function(c){
+      var isDirty=ORIG.get(c.i)!==sig(c) || ORIG.get(c.i)===undefined;
+      var cfLabel=(CF.find(function(x){return x[0]===c.cf;})||[c.cf,c.cf])[1];
+      return '<tr class="'+(isDirty?'rowdirty':'')+'" data-id="'+c.i+'">'+
+        '<td><span class="badge-cell">'+badgeSVG(c)+'</span></td>'+
+        '<td class="namecell">'+esc(c.s)+'<div class="sub">'+esc(c.l||'')+'</div></td>'+
+        '<td class="hide-sm">'+esc(c.c)+'</td>'+
+        '<td>'+esc(c.lg)+'</td>'+
+        '<td><div class="swatches"><span class="sw" style="background:'+c.sf+'" title="fill '+c.sf+'"></span><span class="sw" style="background:'+c.ss+'" title="stroke '+c.ss+'"></span><span class="sw" style="background:'+c.sh+'" title="shimmer '+c.sh+'"></span><span class="sw" style="background:'+c.bs+'" title="trim '+c.bs+'"></span></div></td>'+
+        '<td class="hide-sm"><span class="pill">'+esc(cfLabel)+'</span></td>'+
+        '<td><button class="btn ghost sm" data-edit="'+c.i+'">Edit</button></td></tr>';
+    }).join('');
+    if(list.length>CAP) rows+='<tr><td colspan="7" class="muted" style="padding:12px;">…'+(list.length-CAP).toLocaleString()+' more. Narrow the filters to see them.</td></tr>';
+    tb.innerHTML=rows;
+  }
+
+  /* ---------- modal helpers ---------- */
+  function openModal(html){ $('#modal-box').innerHTML=html; $('#modal-overlay').classList.remove('hidden'); }
+  function closeModal(){ $('#modal-overlay').classList.add('hidden'); $('#modal-box').innerHTML=''; }
+  $('#modal-overlay').addEventListener('click',function(e){ if(e.target===this) closeModal(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !$('#modal-overlay').classList.contains('hidden')) closeModal(); });
+
+  function colorRow(key,label,val,allowClear){
+    return '<div class="colorrow"><label>'+label+'</label>'+
+      '<input type="color" data-col="'+key+'" value="'+(val||'#000000')+'">'+
+      '<input type="text" data-hex="'+key+'" value="'+(val||'')+'" maxlength="7" placeholder="#RRGGBB">'+
+      (allowClear?'<button type="button" class="clear" data-clear="'+key+'">none</button>':'')+'</div>';
+  }
+  function optionList(items,cur){ return items.map(function(x){ return '<option'+(x===cur?' selected':'')+'>'+esc(x)+'</option>'; }).join(''); }
+
+  /* ---------- edit / add ---------- */
+  function editModal(club, isNew){
+    var c=Object.assign({},club);
+    var leagueOpts=leaguesOf(c.c);
+    if(leagueOpts.indexOf(c.lg)<0 && c.lg) leagueOpts=[c.lg].concat(leagueOpts);
+    var html=''+
+      '<div class="modal-head"><h2>'+(isNew?'Add club':'Edit club')+'</h2><button class="x" data-close>&times;</button></div>'+
+      '<div class="modal-body">'+
+        '<div class="grid2">'+
+          '<div><label>Short name</label><input id="m-s" value="'+esc(c.s||'')+'"></div>'+
+          '<div><label>Long name</label><input id="m-l" value="'+esc(c.l||'')+'"></div>'+
+        '</div>'+
+        '<div class="grid2" style="margin-top:12px;">'+
+          '<div><label>Country</label><input id="m-c" list="m-countries" value="'+esc(c.c||'')+'"><datalist id="m-countries">'+countries().map(function(x){return '<option>'+esc(x)+'</option>';}).join('')+'</datalist></div>'+
+          '<div><label>Status (confidence)</label><select id="m-cf">'+CF.map(function(x){return '<option value="'+x[0]+'"'+(x[0]===c.cf?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select></div>'+
+        '</div>'+
+        '<div style="margin-top:12px;"><label>League</label>'+
+          '<div style="display:flex;gap:8px;">'+
+            '<select id="m-lg" style="flex:1;"><option value="__new__">＋ New league…</option>'+optionList(leagueOpts,c.lg)+'</select>'+
+          '</div>'+
+          '<input id="m-lg-new" class="hidden" style="margin-top:6px;" placeholder="New league name">'+
+        '</div>'+
+        '<div style="display:flex;gap:16px;align-items:flex-start;margin-top:16px;">'+
+          '<div style="flex:1;">'+
+            colorRow('sf','Shield fill',c.sf)+
+            colorRow('ss','Shield stroke',c.ss)+
+            colorRow('sh','Shimmer',c.sh)+
+            colorRow('bs','Outer trim',c.bs)+
+            '<button type="button" class="btn ghost sm" id="m-simple" style="margin-top:4px;">Simple 2-tone</button>'+
+          '</div>'+
+          '<div class="preview-badge" id="m-preview">'+badgeSVG(c)+'</div>'+
+        '</div>'+
+      '</div>'+
+      '<div class="modal-foot">'+
+        (isNew?'':'<button class="btn danger sm" id="m-delete">Delete</button>'+'<button class="btn ghost sm" id="m-merge">Merge into…</button>')+
+        '<span class="spacer" style="flex:1;"></span>'+
+        '<button class="btn ghost sm" data-close>Cancel</button>'+
+        '<button class="btn sm" id="m-save">'+(isNew?'Add':'Save')+'</button>'+
+      '</div>';
+    openModal(html);
+    var box=$('#modal-box');
+    function cur(){ return { sf:$('[data-hex="sf"]',box).value, ss:$('[data-hex="ss"]',box).value, sh:$('[data-hex="sh"]',box).value, bs:$('[data-hex="bs"]',box).value }; }
+    function refreshPreview(){ var v=cur(); if(HEX(v.sf)&&HEX(v.ss)&&HEX(v.sh)&&HEX(v.bs)) $('#m-preview',box).innerHTML=badgeSVG(v); }
+    // colour sync
+    box.querySelectorAll('input[type=color]').forEach(function(inp){ inp.addEventListener('input',function(){ var k=inp.getAttribute('data-col'); $('[data-hex="'+k+'"]',box).value=inp.value.toUpperCase(); refreshPreview(); }); });
+    box.querySelectorAll('input[data-hex]').forEach(function(inp){ inp.addEventListener('input',function(){ var k=inp.getAttribute('data-hex'); var v=inp.value.trim(); if(HEX(v)) $('[data-col="'+k+'"]',box).value=v; refreshPreview(); }); });
+    box.querySelectorAll('[data-clear]').forEach(function(b){ b.addEventListener('click',function(){ var k=b.getAttribute('data-clear'); $('[data-hex="'+k+'"]',box).value=''; refreshPreview(); }); });
+    $('#m-simple',box).addEventListener('click',function(){ var f=$('[data-hex="sf"]',box).value, s=$('[data-hex="ss"]',box).value; $('[data-hex="sh"]',box).value=s; $('[data-col="sh"]',box).value=HEX(s)?s:'#000000'; $('[data-hex="bs"]',box).value=f; $('[data-col="bs"]',box).value=HEX(f)?f:'#000000'; refreshPreview(); });
+    var lgSel=$('#m-lg',box), lgNew=$('#m-lg-new',box);
+    lgSel.addEventListener('change',function(){ if(lgSel.value==='__new__'){ lgNew.classList.remove('hidden'); lgNew.focus(); } else lgNew.classList.add('hidden'); });
+    if(!c.lg){ lgSel.value='__new__'; lgNew.classList.remove('hidden'); }
+    box.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click',closeModal); });
+
+    $('#m-save',box).addEventListener('click',function(){
+      var v=cur();
+      if(!$('#m-s',box).value.trim()) return toast('Name required');
+      if(!$('#m-c',box).value.trim()) return toast('Country required');
+      var lg = lgSel.value==='__new__' ? lgNew.value.trim() : lgSel.value;
+      if(!lg) return toast('League required');
+      if(!(HEX(v.sf)&&HEX(v.ss)&&HEX(v.sh)&&HEX(v.bs))) return toast('All four colours must be #RRGGBB');
+      var rec={
+        i: isNew ? (WORK.reduce(function(m,x){return Math.max(m,x.i);},0)+1) : c.i,
+        s:$('#m-s',box).value.trim(), l:$('#m-l',box).value.trim()||$('#m-s',box).value.trim(),
+        c:$('#m-c',box).value.trim(), lg:lg, cf:$('#m-cf',box).value,
+        sf:v.sf.toUpperCase(), ss:v.ss.toUpperCase(), sh:v.sh.toUpperCase(), bs:v.bs.toUpperCase()
+      };
+      // derive semantic colours from render layers
+      rec.p=rec.sf; rec.s2=rec.ss; rec.t3=(rec.bs!==rec.sf && rec.bs!==rec.ss)?rec.bs:null;
+      if(isNew){ WORK.push(rec); } else { var ix=WORK.findIndex(function(x){return x.i===c.i;}); WORK[ix]=rec; }
+      reindex(); afterMutate(); closeModal(); toast(isNew?'Club added':'Saved to draft');
+    });
+    if(!isNew){
+      $('#m-delete',box).addEventListener('click',function(){ if(!confirm('Delete '+c.s+'? (draft only — commit to make it permanent)')) return; WORK=WORK.filter(function(x){return x.i!==c.i;}); reindex(); afterMutate(); closeModal(); toast('Deleted (draft)'); });
+      $('#m-merge',box).addEventListener('click',function(){ mergeModal(c); });
+    }
+  }
+  function HEX(v){ return /^#[0-9A-Fa-f]{6}$/.test(v); }
+
+  function afterMutate(){ buildCountrySelect(); buildLeagueSelect(); render(); markDirty(); }
+
+  /* ---------- merge ---------- */
+  function mergeModal(loser){
+    var cands=WORK.filter(function(x){ return x.i!==loser.i && x.c===loser.c; }).sort(function(a,b){ return a.s.localeCompare(b.s); });
+    var html='<div class="modal-head"><h2>Merge “'+esc(loser.s)+'”</h2><button class="x" data-close>&times;</button></div>'+
+      '<div class="modal-body"><p class="muted">Keep which club? “'+esc(loser.s)+'” will be removed and its record merged into the one you pick.</p>'+
+      '<label>Keep this club ('+esc(loser.c)+')</label><select id="mg-target">'+cands.map(function(x){return '<option value="'+x.i+'">'+esc(x.s)+' — '+esc(x.lg)+'</option>';}).join('')+'</select>'+
+      '<label class="chk" style="margin-top:12px;"><input type="checkbox" id="mg-colours"> Copy “'+esc(loser.s)+'”’s colours onto the kept club</label>'+
+      '</div><div class="modal-foot"><span class="spacer" style="flex:1;"></span><button class="btn ghost sm" data-close>Cancel</button><button class="btn sm" id="mg-go">Merge</button></div>';
+    openModal(html); var box=$('#modal-box');
+    box.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click',closeModal); });
+    if(!cands.length){ $('#mg-go',box).disabled=true; }
+    $('#mg-go',box).addEventListener('click',function(){
+      var tid=parseInt($('#mg-target',box).value,10); var keep=byId.get(tid); if(!keep) return;
+      if($('#mg-colours',box).checked){ ['p','s2','t3','sf','ss','sh','bs'].forEach(function(k){ keep[k]=loser[k]; }); keep.cf=loser.cf; }
+      WORK=WORK.filter(function(x){ return x.i!==loser.i; }); reindex(); afterMutate(); closeModal(); toast('Merged into '+keep.s);
+    });
+  }
+
+  /* ---------- manage leagues ---------- */
+  function leaguesModal(){
+    var country=$('#lib-country').value;
+    if(!country){ toast('Pick a country first'); return; }
+    function build(){
+      var map={}; WORK.forEach(function(c){ if(c.c===country) map[c.lg]=(map[c.lg]||0)+1; });
+      var names=Object.keys(map).sort();
+      return names.map(function(l){
+        return '<div class="lgrow"><span class="lg-name">'+esc(l)+' <span class="muted">('+map[l]+')</span></span>'+
+          '<button class="btn ghost sm" data-ren="'+esc(l)+'">Rename</button>'+
+          '<button class="btn danger sm" data-del="'+esc(l)+'">Remove</button></div>';
+      }).join('');
+    }
+    openModal('<div class="modal-head"><h2>Leagues — '+esc(country)+'</h2><button class="x" data-close>&times;</button></div>'+
+      '<div class="modal-body"><p class="muted">Rename updates every club in that league. Remove reassigns its clubs to “Other / Non-League”.</p>'+
+      '<div id="lg-list">'+build()+'</div></div>'+
+      '<div class="modal-foot"><span class="spacer" style="flex:1;"></span><button class="btn ghost sm" data-close>Done</button></div>');
+    var box=$('#modal-box');
+    box.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click',function(){ closeModal(); afterMutate(); }); });
+    box.addEventListener('click',function(e){
+      var rb=e.target.closest('[data-ren]'), db=e.target.closest('[data-del]');
+      if(rb){ var from=rb.getAttribute('data-ren'); var to=prompt('Rename league “'+from+'” to:',from); if(to && to.trim() && to.trim()!==from){ WORK.forEach(function(c){ if(c.c===country && c.lg===from) c.lg=to.trim(); }); reindex(); $('#lg-list',box).innerHTML=build(); markDirty(); toast('League renamed'); } }
+      if(db){ var lg=db.getAttribute('data-del'); if(confirm('Reassign all “'+lg+'” clubs to Other / Non-League?')){ WORK.forEach(function(c){ if(c.c===country && c.lg===lg) c.lg='Other / Non-League'; }); reindex(); $('#lg-list',box).innerHTML=build(); markDirty(); toast('League removed'); } }
+    });
+  }
+
+  /* ---------- find duplicates ---------- */
+  var STOP=new Set(['fc','afc','cf','cfc','sc','ac','as','ss','ssc','us','cd','cr','ca','ec','se','sd','ud','sk','sv','fk','nk','hnk','if','bk','kv','club','calcio','de','do','da','dos','das','del','e','i','clube','fdc']);
+  function slug(s){ return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,''); }
+  function core(s){ return slug(s).split('-').filter(function(t){ return t && !STOP.has(t) && !/^\d+$/.test(t); }).join('-'); }
+  function dupesModal(){
+    var country=$('#lib-country').value;
+    var groups=[]; var scope=WORK.filter(function(c){ return (!country||c.c===country) && !/national team/i.test(c.lg); });
+    var by={};
+    scope.forEach(function(c){ var k=c.c+'|'+core(c.s); if(!k.endsWith('|')){ (by[k]=by[k]||[]).push(c); } });
+    Object.keys(by).forEach(function(k){ if(by[k].length>1) groups.push(by[k]); });
+    var body = groups.length ? groups.map(function(g,gi){
+      return '<div class="dupe-group"><div class="g-head">'+esc(g[0].c)+' — '+g.length+' similar</div>'+
+        g.map(function(c){ return '<div class="dupe-row"><span class="badge-cell">'+badgeSVG(c)+'</span><b>'+esc(c.s)+'</b> <span class="muted">'+esc(c.lg)+'</span><span class="spacer" style="flex:1;"></span><button class="btn ghost sm" data-mergeid="'+c.i+'">Merge…</button></div>'; }).join('')+
+        '</div>';
+    }).join('') : '<p class="muted">No likely duplicates found'+(country?' in '+esc(country):'')+'.</p>';
+    openModal('<div class="modal-head"><h2>Possible duplicates'+(country?' — '+esc(country):' (all countries)')+'</h2><button class="x" data-close>&times;</button></div>'+
+      '<div class="modal-body">'+(country?'':'<p class="muted">Tip: pick a country filter to narrow this.</p>')+body+'</div>'+
+      '<div class="modal-foot"><span class="spacer" style="flex:1;"></span><button class="btn ghost sm" data-close>Close</button></div>');
+    var box=$('#modal-box');
+    box.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click',closeModal); });
+    box.addEventListener('click',function(e){ var b=e.target.closest('[data-mergeid]'); if(b){ var c=byId.get(parseInt(b.getAttribute('data-mergeid'),10)); if(c) mergeModal(c); } });
+  }
+
+  /* ---------- save ---------- */
+  function save(){
+    var d=diff(); if(!d.total){ toast('No changes'); return; }
+    var msg=prompt('Commit message:', 'Library Manager: '+d.added+' new, '+d.modified+' edited, '+d.removed+' removed');
+    if(msg===null) return;
+    var btn=$('#lib-save'); btn.disabled=true; btn.textContent='Saving…';
+    fetch('/v1/admin/library',{method:'POST',headers:{Authorization:'Bearer '+tok(),'Content-Type':'application/json'},body:JSON.stringify({clubs:WORK,message:msg})})
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok,status:r.status,j:j}; }); })
+      .then(function(res){
+        if(res.ok && res.j.committed){
+          ORIG=new Map(); WORK.forEach(function(c){ ORIG.set(c.i,sig(c)); });
+          try{ localStorage.removeItem(DRAFT_KEY); }catch(e){}
+          markDirty(); render();
+          openModal('<div class="modal-head"><h2>Saved ✓</h2><button class="x" data-close>&times;</button></div><div class="modal-body"><p>Committed <code>'+res.j.commit.sha.slice(0,7)+'</code> to <b>'+esc(res.j.commit.branch)+'</b>. Vercel will redeploy shortly.</p>'+(res.j.commit.url?'<p><a href="'+res.j.commit.url+'" target="_blank" rel="noopener">View commit on GitHub →</a></p>':'')+'</div><div class="modal-foot"><span class="spacer" style="flex:1;"></span><button class="btn sm" data-close>Done</button></div>');
+          $('#modal-box').querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click',closeModal); });
+        } else {
+          toast(res.j.message||'Save failed');
+          if(res.status===503) alert(res.j.message||'Saving is not configured.');
+        }
+      })
+      .catch(function(){ toast('Save request failed'); })
+      .then(function(){ btn.textContent='Save to GitHub'; markDirty(); });
+  }
+
+  function discard(){ if(!confirm('Discard all unsaved changes?')) return; try{ localStorage.removeItem(DRAFT_KEY); }catch(e){} loaded=false; load(); toast('Discarded'); }
+
+  /* ---------- wiring ---------- */
+  document.addEventListener('click',function(e){
+    var eb=e.target.closest('[data-edit]'); if(eb){ var c=byId.get(parseInt(eb.getAttribute('data-edit'),10)); if(c) editModal(c,false); }
+  });
+  function bind(){
+    $('#lib-search').addEventListener('input',render);
+    $('#lib-country').addEventListener('change',function(){ buildLeagueSelect(); render(); });
+    $('#lib-league').addEventListener('change',render);
+    $('#lib-grey').addEventListener('change',render);
+    $('#lib-add').addEventListener('click',function(){ var c=$('#lib-country').value; editModal({s:'',l:'',c:c||'',lg:'',cf:'heuristic',p:GREY.p,s2:GREY.s2,t3:GREY.t3,sf:GREY.p,ss:GREY.s2,sh:GREY.s2,bs:GREY.p},true); });
+    $('#lib-dupes').addEventListener('click',dupesModal);
+    $('#lib-leagues').addEventListener('click',leaguesModal);
+    $('#lib-save').addEventListener('click',save);
+    $('#lib-discard').addEventListener('click',discard);
+  }
+
+  /* ---------- tabs ---------- */
+  function showTab(which){
+    var acc=which==='accounts';
+    $('#tab-accounts').classList.toggle('active',acc); $('#tab-library').classList.toggle('active',!acc);
+    $('#view-accounts').classList.toggle('hidden',!acc); $('#view-library').classList.toggle('hidden',acc);
+    if(!acc && !loaded){ bind(); load(); }
+  }
+  $('#tab-accounts').addEventListener('click',function(){ showTab('accounts'); });
+  $('#tab-library').addEventListener('click',function(){ showTab('library'); });
+
+  // warn on unsaved leave
+  window.addEventListener('beforeunload',function(e){ if(loaded && diff().total){ e.preventDefault(); e.returnValue=''; } });
 })();
 </script>
 </body>

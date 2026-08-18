@@ -19,6 +19,7 @@ const coverage       = require('../lib/routes/coverage.js');
 const adminLogin     = require('../lib/routes/admin-login.js');
 const adminAccounts  = require('../lib/routes/admin-accounts.js');
 const adminUsage     = require('../lib/routes/admin-usage.js');
+const adminLibrary   = require('../lib/routes/admin-library.js');
 
 module.exports = (req, res) => {
   req.query = req.query || {};
@@ -41,6 +42,7 @@ module.exports = (req, res) => {
     case 'admin-login':     return adminLogin(req, res);
     case 'admin-accounts':  return adminAccounts(req, res);
     case 'admin-usage':     return adminUsage(req, res);
+    case 'admin-library':   return adminLibrary(req, res);
     default:
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
       res.status(404).json({ error: 'not_found', message: 'Unknown endpoint. See /v1 for the API index.' });
