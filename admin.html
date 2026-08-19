@@ -240,6 +240,7 @@
           <button class="btn ghost sm" id="lib-add">＋ Add club</button>
           <button class="btn ghost sm" id="lib-dupes">Find duplicates</button>
           <button class="btn ghost sm" id="lib-leagues">Manage leagues</button>
+          <button class="btn ghost sm" id="lib-reload" title="Reload the latest data committed to the repository">Reload from server</button>
           <button class="btn ghost sm" id="lib-discard" disabled>Discard</button>
           <button class="btn sm" id="lib-save" disabled>Save to GitHub</button>
         </div>
@@ -553,11 +554,14 @@
     if(d.total){ el.className='pill dirty'; el.classList.remove('hidden'); el.textContent=d.total+' pending ('+d.added+' new / '+d.modified+' edited / '+d.removed+' removed)'; }
     else { el.classList.add('hidden'); }
     $('#lib-save').disabled = !d.total; $('#lib-discard').disabled = !d.total;
-    try{ if(d.total) localStorage.setItem(DRAFT_KEY, JSON.stringify(WORK)); else localStorage.removeItem(DRAFT_KEY); }catch(e){}
+    try{ if(d.total) localStorage.setItem(DRAFT_KEY, JSON.stringify({baseSig:BASESIG, clubs:WORK})); else localStorage.removeItem(DRAFT_KEY); }catch(e){}
   }
 
   /* ---------- load ---------- */
   function reindex(){ byId=new Map(); WORK.forEach(function(c){ byId.set(c.i,c); }); }
+  // cheap signature of the whole dataset, to detect the server changing under a draft
+  function dataSig(arr){ var s=arr.map(sig).join('|'); var h=5381; for(var i=0;i<s.length;i++){ h=((h<<5)+h+s.charCodeAt(i))|0; } return arr.length+':'+(h>>>0).toString(36); }
+  var BASESIG=null; // server signature this session's WORK is based on
   function load(){
     var b=$('#lib-banner'); b.className='banner'; b.textContent='Loading library…';
     return fetch('/v1/admin/library',{headers:{Authorization:'Bearer '+tok()}})
@@ -565,10 +569,18 @@
       .then(function(j){
         ORIG=new Map(); j.clubs.forEach(function(c){ ORIG.set(c.i, sig(c)); });
         canCommit=!!j.canCommit; BRANCH=j.branch||'main';
+        var serverSig=dataSig(j.clubs);
+        var fromServer=function(){ WORK=j.clubs.map(function(c){ return Object.assign({},c); }); BASESIG=serverSig; };
         var draft=null; try{ draft=JSON.parse(localStorage.getItem(DRAFT_KEY)||'null'); }catch(e){}
-        if(draft && Array.isArray(draft) && draft.length){
-          WORK=draft; toast('Resumed unsaved draft');
-        } else { WORK=j.clubs.map(function(c){ return Object.assign({},c); }); }
+        var draftClubs = draft && (Array.isArray(draft)?draft:draft.clubs);
+        var draftBase  = draft && !Array.isArray(draft) ? draft.baseSig : null;
+        if(draftClubs && draftClubs.length){
+          if(draftBase && draftBase!==serverSig){
+            if(confirm('The library was updated on the server since your unsaved draft in this browser.\n\nOK  = load the latest server version (discard your draft)\nCancel = keep your draft (saving may overwrite the newer server changes)')){
+              fromServer(); try{ localStorage.removeItem(DRAFT_KEY); }catch(e){}
+            } else { WORK=draftClubs; BASESIG=draftBase; toast('Kept your draft — may be stale'); }
+          } else { WORK=draftClubs; if(BASESIG===null)BASESIG=serverSig; toast('Resumed unsaved draft'); }
+        } else { fromServer(); }
         reindex(); loaded=true;
         if(!canCommit){ b.className='banner warn'; b.innerHTML='Editing works, but <b>saving is not configured</b>. Set <code>GITHUB_TOKEN</code> and <code>GITHUB_REPO</code> in the environment to enable “Save to GitHub”. Target branch: <code>'+esc(BRANCH)+'</code>.'; }
         else { b.className='banner ok'; b.innerHTML='Connected — edits save to <b>'+esc(j.repo)+'</b> @ '+esc(BRANCH)+' on “Save to GitHub”. <b>'+(j.published||0).toLocaleString()+'</b> of '+j.clubs.length.toLocaleString()+' clubs are callable in the client API.'; }
@@ -837,6 +849,7 @@
       .then(function(res){
         if(res.ok && res.j.committed){
           ORIG=new Map(); WORK.forEach(function(c){ ORIG.set(c.i,sig(c)); });
+          BASESIG=dataSig(WORK); // server now equals WORK
           try{ localStorage.removeItem(DRAFT_KEY); }catch(e){}
           markDirty(); render();
           openModal('<div class="modal-head"><h2>Saved ✓</h2><button class="x" data-close>&times;</button></div><div class="modal-body"><p>Committed <code>'+res.j.commit.sha.slice(0,7)+'</code> to <b>'+esc(res.j.commit.branch)+'</b>. Vercel will redeploy shortly.</p>'+(res.j.commit.url?'<p><a href="'+res.j.commit.url+'" target="_blank" rel="noopener">View commit on GitHub →</a></p>':'')+'</div><div class="modal-foot"><span class="spacer" style="flex:1;"></span><button class="btn sm" data-close>Done</button></div>');
@@ -871,6 +884,7 @@
     $('#lib-pub-view').addEventListener('click',function(){ var f=filtered(); if(confirm('Mark all '+f.length+' filtered club(s) as callable in the API?')) setPubFor(f,true); });
     $('#lib-unpub-view').addEventListener('click',function(){ var f=filtered(); if(confirm('Hide all '+f.length+' filtered club(s) from the API?')) setPubFor(f,false); });
     $('#lib-save').addEventListener('click',save);
+    $('#lib-reload').addEventListener('click',function(){ if(diff().total && !confirm('Reload the latest data from the server? Your '+diff().total+' unsaved change(s) will be discarded.')) return; try{ localStorage.removeItem(DRAFT_KEY); }catch(e){} BASESIG=null; loaded=false; load(); toast('Reloaded from server'); });
     $('#lib-discard').addEventListener('click',discard);
   }
 
