@@ -12,15 +12,13 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z' fill='%2300c853' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
 <style>
   :root{
-    --bg:#faf9f6; --surface:#ffffff; --raised:#f2f0ea; --sunken:#efede6;
+    --bg:#faf9f6; --surface:#ffffff; --raised:#f2f0ea;
     --hair:rgba(20,22,24,.11); --hair-soft:rgba(20,22,24,.07);
     --ink:#121316; --sec:#54565e; --mut:#86888f;
-    /* vivid, high-contrast green — fills/highlights use --acc; small green text uses --acc-deep */
     --acc:#00c853; --acc-h:#00b84b; --acc-ink:#07140c; --acc-deep:#0a7a3b; --acc-soft:rgba(0,200,83,.13);
-    /* phone / betting ui (dark, premium) */
     --p-bg:#0c0e14; --p-card:#171b25; --p-raised:#222735; --p-hair:rgba(255,255,255,.09);
     --p-ink:#f3f5f9; --p-sec:#99a0b0; --p-mut:#6b7283; --p-acc:#c9ff3c; --p-acc-ink:#0c0e14;
-    --r-tag:8px; --r-ctl:12px; --r-card:18px; --r-panel:24px;
+    --r-ctl:12px; --r-card:16px; --r-panel:24px;
     --sh-sm:0 1px 2px rgba(20,22,24,.06); --sh-md:0 14px 40px rgba(20,22,24,.09); --sh-lg:0 40px 90px rgba(20,22,24,.16);
     --ease:cubic-bezier(.22,1,.36,1); --maxw:1200px;
   }
@@ -30,73 +28,64 @@
     font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; font-size:16px; line-height:1.55;
     -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a{ color:inherit; text-decoration:none; }
-  h1,h2,h3{ margin:0; font-family:'Bricolage Grotesque','Inter',sans-serif; font-weight:800; letter-spacing:-.025em; line-height:1; }
+  h1,h2{ margin:0; font-family:'Bricolage Grotesque','Inter',sans-serif; font-weight:800; letter-spacing:-.035em; line-height:.92; }
   p{ margin:0; }
   svg{ display:block; }
   .mono{ font-family:'JetBrains Mono',ui-monospace,Menlo,monospace; font-feature-settings:"tnum" 1; }
   .wrap{ width:100%; max-width:var(--maxw); margin:0 auto; padding:0 28px; }
   .ico{ width:18px; height:18px; flex:0 0 auto; stroke:currentColor; stroke-width:1.6; fill:none; stroke-linecap:round; stroke-linejoin:round; }
   .cr img, .crimg{ width:100%; height:100%; display:block; object-fit:contain; }
-  .disp{ font-family:'Bricolage Grotesque','Inter',sans-serif; }
 
   /* buttons */
   .btn{ display:inline-flex; align-items:center; justify-content:center; gap:9px; font:inherit; font-size:15px; font-weight:600;
-    cursor:pointer; white-space:nowrap; height:48px; padding:0 22px; border-radius:var(--r-ctl); border:1px solid transparent;
-    transition:background .16s var(--ease), border-color .16s var(--ease), color .16s var(--ease), box-shadow .16s var(--ease), transform .08s var(--ease); }
-  .btn:active{ transform:translateY(1px); }
+    cursor:pointer; white-space:nowrap; height:50px; padding:0 24px; border-radius:var(--r-ctl); border:1px solid transparent;
+    transition:background .16s var(--ease), border-color .16s var(--ease), color .16s var(--ease), box-shadow .16s var(--ease), transform .12s var(--ease); }
   .btn .ico{ width:18px; height:18px; }
   .btn-primary{ background:var(--acc); color:var(--acc-ink); font-weight:700; box-shadow:0 6px 18px rgba(0,200,83,.28); }
-  .btn-primary:hover{ background:var(--acc-h); box-shadow:0 10px 26px rgba(0,200,83,.38); transform:translateY(-1px); }
+  .btn-primary:hover{ background:var(--acc-h); box-shadow:0 12px 30px rgba(0,200,83,.4); transform:translateY(-2px); }
   .btn-primary:active{ transform:translateY(0); }
   .btn-secondary{ background:var(--surface); color:var(--ink); border-color:var(--hair); }
-  .btn-secondary:hover{ background:var(--raised); }
+  .btn-secondary:hover{ background:var(--raised); transform:translateY(-2px); }
   .btn-ghost{ background:transparent; color:var(--sec); padding:0 12px; }
   .btn-ghost:hover{ color:var(--ink); }
-  .btn-sm{ height:40px; font-size:14px; padding:0 16px; }
+  .btn-sm{ height:42px; font-size:14px; padding:0 18px; }
   .btn-block{ width:100%; }
 
   /* nav */
-  .nav{ position:sticky; top:0; z-index:60; background:rgba(250,249,246,.8); backdrop-filter:saturate(1.3) blur(14px); border-bottom:1px solid transparent; transition:border-color .2s; }
+  .nav{ position:sticky; top:0; z-index:60; background:rgba(250,249,246,.82); backdrop-filter:saturate(1.3) blur(14px); border-bottom:1px solid transparent; transition:border-color .2s; }
   .nav.scrolled{ border-bottom-color:var(--hair); }
-  .nav-in{ display:flex; align-items:center; gap:22px; height:70px; }
+  .nav-in{ display:flex; align-items:center; gap:22px; height:72px; }
   .brand{ display:flex; align-items:center; gap:10px; font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:21px; letter-spacing:-.03em; }
   .brand .mk{ width:26px; height:26px; }
-  .nav-links{ display:flex; align-items:center; gap:4px; margin-left:10px; }
-  .nav-links a{ position:relative; color:var(--sec); font-size:14.5px; font-weight:500; padding:8px 4px; margin:0 8px; transition:color .18s var(--ease); }
+  .nav-links{ display:flex; align-items:center; margin-left:12px; }
+  .nav-links a{ position:relative; color:var(--sec); font-size:14.5px; font-weight:500; padding:8px 4px; margin:0 10px; transition:color .18s var(--ease); }
   .nav-links a::after{ content:""; position:absolute; left:0; right:100%; bottom:2px; height:2px; background:var(--acc); border-radius:2px; transition:right .28s var(--ease); }
-  .nav-links a:hover{ color:var(--ink); }
-  .nav-links a:hover::after{ right:0; }
+  .nav-links a:hover{ color:var(--ink); } .nav-links a:hover::after{ right:0; }
   .nav-sp{ flex:1; }
   .nav-right{ display:flex; align-items:center; gap:8px; }
 
-  .section{ padding:112px 0; }
-  .eyebrow{ display:inline-flex; align-items:center; gap:9px; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:500; color:var(--acc-deep); text-transform:uppercase; letter-spacing:.04em; }
-  .eyebrow .pip{ width:7px; height:7px; border-radius:2px; background:var(--acc); box-shadow:0 0 0 0 var(--acc); animation:pip 2.4s var(--ease) infinite; }
-  @keyframes pip{ 0%{box-shadow:0 0 0 0 rgba(0,200,83,.5)} 70%,100%{box-shadow:0 0 0 7px rgba(0,200,83,0)} }
-  .sec-head{ max-width:42rem; }
-  .sec-head h2{ font-size:clamp(34px,4.6vw,56px); margin-top:18px; letter-spacing:-.035em; }
-  .sec-head p{ margin-top:18px; font-size:18px; color:var(--sec); line-height:1.5; }
-
   /* hero */
-  .hero{ padding:72px 0 60px; }
-  .hero-grid{ display:grid; grid-template-columns:1.02fr .98fr; gap:40px; align-items:center; }
-  .hero h1{ margin-top:22px; font-size:clamp(52px,7.4vw,92px); letter-spacing:-.045em; line-height:.9; }
+  .hero{ padding:60px 0 72px; }
+  .hero-grid{ display:grid; grid-template-columns:1.04fr .96fr; gap:40px; align-items:center; }
+  .eyebrow{ display:inline-flex; align-items:center; gap:9px; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:500; color:var(--acc-deep); text-transform:uppercase; letter-spacing:.05em; }
+  .eyebrow .pip{ width:7px; height:7px; border-radius:2px; background:var(--acc); animation:pip 2.4s var(--ease) infinite; }
+  @keyframes pip{ 0%{box-shadow:0 0 0 0 rgba(0,200,83,.5)} 70%,100%{box-shadow:0 0 0 7px rgba(0,200,83,0)} }
+  .hero h1{ margin-top:22px; font-size:clamp(54px,7.6vw,96px); letter-spacing:-.05em; }
   .hero h1 .u{ position:relative; white-space:nowrap; }
-  .hero h1 .u::after{ content:""; position:absolute; left:-.02em; right:-.02em; bottom:.06em; height:.11em; background:var(--acc); border-radius:3px; z-index:-1; opacity:.9; }
+  .hero h1 .u::after{ content:""; position:absolute; left:-.02em; right:-.02em; bottom:.06em; height:.12em; background:var(--acc); border-radius:3px; z-index:-1; }
   .hero .sub{ margin-top:26px; font-size:19px; line-height:1.5; color:var(--sec); max-width:33rem; }
   .hero-actions{ margin-top:32px; display:flex; gap:12px; flex-wrap:wrap; }
   .req{ margin-top:26px; display:inline-flex; align-items:center; gap:11px; background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-ctl); padding:11px 14px; box-shadow:var(--sh-sm); }
   .req .m{ font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:700; color:var(--acc-ink); background:var(--acc); padding:2px 8px; border-radius:6px; }
   .req code{ font-family:'JetBrains Mono',monospace; font-size:13.5px; color:var(--sec); }
 
-  /* phone stage */
+  /* phone */
   .stage{ position:relative; perspective:1800px; display:flex; justify-content:center; align-items:center; min-height:640px; }
-  .stage::before{ content:""; position:absolute; width:380px; height:380px; right:4%; top:50%; transform:translateY(-50%);
-    background:radial-gradient(closest-side, var(--acc-soft), transparent 70%); z-index:0; }
-  .phone{ position:relative; z-index:1; width:308px; height:632px; border-radius:46px; background:#05060a;
-    padding:11px; box-shadow:var(--sh-lg); transform:rotateY(-21deg) rotateX(5deg) rotate(1.5deg); transform-style:preserve-3d;
-    transition:transform .5s var(--ease); }
-  .stage:hover .phone{ transform:rotateY(-13deg) rotateX(3deg) rotate(1deg); }
+  .stage::before{ content:""; position:absolute; width:420px; height:420px; right:2%; top:50%; transform:translateY(-50%); background:radial-gradient(closest-side, var(--acc-soft), transparent 70%); z-index:0; }
+  .phone{ position:relative; z-index:1; width:308px; height:632px; border-radius:46px; background:#05060a; padding:11px; box-shadow:var(--sh-lg);
+    transform:rotateY(-21deg) rotateX(5deg) rotate(1.5deg); transform-style:preserve-3d; transition:transform .5s var(--ease); animation:float 6s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{ translate:0 0 } 50%{ translate:0 -12px } }
+  .stage:hover .phone{ transform:rotateY(-12deg) rotateX(3deg) rotate(1deg); }
   .phone::after{ content:""; position:absolute; inset:0; border-radius:46px; box-shadow:inset 0 0 0 2px rgba(255,255,255,.07), inset 0 2px 1px rgba(255,255,255,.14); pointer-events:none; }
   .screen{ width:100%; height:100%; border-radius:36px; background:var(--p-bg); overflow:hidden; display:flex; flex-direction:column; color:var(--p-ink); }
   .notch{ height:26px; display:flex; align-items:center; justify-content:center; position:relative; }
@@ -115,7 +104,6 @@
   .mcard .comp .live{ color:var(--p-acc); font-family:'JetBrains Mono',monospace; }
   .mteam{ display:flex; align-items:center; gap:9px; margin:7px 0; }
   .mteam .cr{ width:22px; height:22px; flex:0 0 auto; }
-  .mteam .cr svg{ width:100%; height:100%; }
   .mteam .tn{ font-size:13px; font-weight:500; color:var(--p-ink); }
   .mteam .od{ margin-left:auto; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:500; background:var(--p-raised); color:var(--p-ink); padding:5px 9px; border-radius:8px; min-width:46px; text-align:center; }
   .mteam .od.hot{ background:var(--p-acc); color:var(--p-acc-ink); }
@@ -123,71 +111,39 @@
   .p-slip .s-l{ font-size:11px; color:var(--p-mut); }
   .p-slip .s-l b{ display:block; font-family:'JetBrains Mono',monospace; font-size:14px; color:var(--p-ink); font-weight:500; }
   .p-slip .s-b{ margin-left:auto; background:var(--p-acc); color:var(--p-acc-ink); font-weight:700; font-size:13px; padding:10px 16px; border-radius:11px; }
-  .chip-float{ position:absolute; z-index:2; left:-30px; bottom:72px; background:var(--surface); border:1px solid var(--hair); border-radius:14px; box-shadow:var(--sh-md); padding:11px 13px; display:flex; align-items:center; gap:10px; }
-  .chip-float .cr{ width:30px; height:30px; } .chip-float .cr svg{ width:100%; height:100%; }
+  .chip-float{ position:absolute; z-index:2; left:-26px; bottom:74px; background:var(--surface); border:1px solid var(--hair); border-radius:14px; box-shadow:var(--sh-md); padding:11px 13px; display:flex; align-items:center; gap:10px; animation:float 6s ease-in-out infinite .4s; }
+  .chip-float .cr{ width:30px; height:30px; }
   .chip-float .t{ font-size:12px; color:var(--mut); } .chip-float .t b{ display:block; font-size:13.5px; color:var(--ink); font-weight:600; }
 
-  /* in-context showcase */
-  .showcase{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
-  .lcard{ background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-card); padding:18px; box-shadow:var(--sh-sm); }
-  .lcard .top{ display:flex; align-items:center; justify-content:space-between; font-size:11.5px; color:var(--mut); margin-bottom:14px; }
-  .lrow{ display:flex; align-items:center; gap:10px; margin:9px 0; }
-  .lrow .cr{ width:26px; height:26px; flex:0 0 auto; } .lrow .cr svg{ width:100%; height:100%; }
-  .lrow .tn{ font-size:14px; font-weight:500; }
-  .lrow .od{ margin-left:auto; font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--ink); background:var(--raised); padding:5px 10px; border-radius:8px; }
-  .lrow .od.hot{ background:var(--acc); color:var(--acc-ink); font-weight:600; }
-  /* mini league table */
-  .ltable{ background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-card); overflow:hidden; box-shadow:var(--sh-sm); }
-  .ltable .tr{ display:grid; grid-template-columns:28px 1fr auto; align-items:center; gap:12px; padding:12px 18px; border-bottom:1px solid var(--hair-soft); }
-  .ltable .tr:last-child{ border-bottom:0; }
-  .ltable .tr .pos{ font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--mut); }
-  .ltable .tr .tm{ display:flex; align-items:center; gap:11px; font-size:14.5px; font-weight:500; }
-  .ltable .tr .tm .cr{ width:24px; height:24px; } .ltable .tr .tm .cr svg{ width:100%; height:100%; }
-  .ltable .tr .pts{ font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--sec); }
-  .ltable .tr.lead{ background:var(--acc-soft); } .ltable .tr.lead .pts{ color:var(--acc); font-weight:600; }
+  /* motion band */
+  .band{ padding:40px 0 48px; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); background:var(--surface); overflow:hidden; }
+  .marquee{ overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent); mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent); }
+  .marquee-track{ display:flex; gap:40px; width:max-content; animation:marq 52s linear infinite; }
+  .marquee.rev .marquee-track{ animation-direction:reverse; }
+  .marquee:hover .marquee-track{ animation-play-state:paused; }
+  .m-cr{ width:44px; height:44px; flex:0 0 auto; opacity:.8; transition:opacity .2s var(--ease), transform .2s var(--ease); }
+  .m-cr:hover{ opacity:1; transform:translateY(-4px) scale(1.1); }
+  @keyframes marq{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
+  .band-mid{ text-align:center; padding:46px 0 42px; }
+  .band-mid h2{ font-size:clamp(32px,4.4vw,52px); }
+  .band-mid p{ margin:18px auto 0; font-size:18px; color:var(--sec); max-width:40rem; line-height:1.5; }
+  .stats{ margin-top:36px; display:flex; justify-content:center; gap:clamp(28px,6vw,72px); flex-wrap:wrap; }
+  .stat{ text-align:center; }
+  .stat .num{ font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:clamp(40px,5vw,58px); letter-spacing:-.04em; line-height:1; }
+  .stat:first-child .num{ color:var(--acc); }
+  .stat .lbl{ margin-top:8px; font-size:14px; color:var(--sec); }
 
-  /* feature */
-  .feature{ display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; padding:64px 0; }
-  .feature + .feature{ border-top:1px solid var(--hair); }
-  .feature h2{ font-size:clamp(28px,3.6vw,42px); margin-top:16px; letter-spacing:-.03em; }
-  .feature p.lead{ margin-top:18px; font-size:17px; color:var(--sec); line-height:1.5; }
-  .flist{ margin-top:24px; display:flex; flex-direction:column; gap:14px; }
-  .flist .li{ display:flex; gap:12px; align-items:flex-start; font-size:15.5px; }
-  .flist .li .mk{ width:16px; height:18px; margin-top:1px; flex:0 0 auto; color:var(--acc); }
-  .feature.rev .copy{ order:2; }
-
-  .code{ background:#0e1016; border:1px solid var(--hair); border-radius:var(--r-card); overflow:hidden; box-shadow:var(--sh-md); }
-  .code-bar{ display:flex; align-items:center; gap:8px; padding:12px 16px; border-bottom:1px solid rgba(255,255,255,.08); }
-  .code-bar .dots{ display:flex; gap:6px; } .code-bar .dots i{ width:10px; height:10px; border-radius:50%; background:#2a2e38; display:block; }
-  .code-bar .u{ font-family:'JetBrains Mono',monospace; font-size:12.5px; color:#6b7283; margin-left:4px; }
-  .code pre{ margin:0; padding:18px 20px; font-family:'JetBrains Mono',monospace; font-size:13px; line-height:1.95; color:#e8eaf0; overflow-x:auto; }
-  .code .c{ color:#6b7283; } .code .s{ color:#c9ff3c; } .code .g{ color:#ffb86b; }
-
-  /* quickstart */
-  .steps{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--hair-soft); border:1px solid var(--hair); border-radius:var(--r-card); overflow:hidden; box-shadow:var(--sh-sm); }
-  .step{ background:var(--surface); padding:30px 26px; }
-  .step .n{ font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--acc); }
-  .step h3{ margin-top:14px; font-size:19px; font-family:'Bricolage Grotesque',sans-serif; font-weight:700; }
-  .step p{ margin-top:8px; font-size:14.5px; color:var(--sec); line-height:1.5; }
-  .step code{ font-family:'JetBrains Mono',monospace; font-size:12.5px; color:var(--acc); background:var(--acc-soft); padding:1px 6px; border-radius:5px; }
-
-  .stats{ display:grid; grid-template-columns:repeat(4,1fr); gap:28px; }
-  .stat .num{ font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:clamp(42px,5.2vw,64px); letter-spacing:-.04em; line-height:1; }
-  .stat.lead-stat .num{ color:var(--acc); }
-  .stat .lbl{ margin-top:8px; font-size:14.5px; color:var(--sec); }
-
-  .osp{ border:1px solid var(--hair); border-radius:var(--r-panel); padding:40px; display:flex; align-items:center; gap:28px; flex-wrap:wrap; background:var(--surface); box-shadow:var(--sh-sm); }
-  .osp .mk{ width:46px; height:46px; flex:0 0 auto; }
-  .osp .txt{ flex:1; min-width:240px; }
-  .osp h2{ font-size:clamp(24px,3vw,32px); }
-  .osp p{ margin-top:10px; font-size:16px; color:var(--sec); }
-  .osp .actions{ display:flex; gap:10px; flex-wrap:wrap; }
-
-  .cta{ text-align:center; }
-  .cta h2{ font-size:clamp(42px,6.4vw,84px); letter-spacing:-.045em; line-height:.92; }
-  .cta h2 .u{ color:var(--acc); }
-  .cta p{ margin:22px auto 0; font-size:18px; color:var(--sec); max-width:32rem; }
-  .cta .actions{ margin-top:32px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  /* cta + footer */
+  .cta-wrap{ padding:88px 0; }
+  .cta-block{ background:var(--acc); border-radius:var(--r-panel); padding:76px 40px; text-align:center; box-shadow:0 30px 70px rgba(0,200,83,.32); }
+  .cta-block h2{ font-size:clamp(40px,6vw,78px); color:var(--acc-ink); }
+  .cta-block h2 .u{ color:var(--surface); }
+  .cta-block p{ margin:22px auto 0; font-size:18px; color:rgba(7,20,12,.74); max-width:30rem; }
+  .cta-block .actions{ margin-top:32px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .cta-block .btn-primary{ background:var(--acc-ink); color:#fff; box-shadow:0 10px 24px rgba(0,0,0,.28); }
+  .cta-block .btn-primary:hover{ background:#000; }
+  .cta-block .btn-secondary{ background:rgba(255,255,255,.16); color:var(--acc-ink); border-color:rgba(7,20,12,.22); }
+  .cta-block .btn-secondary:hover{ background:rgba(255,255,255,.3); }
 
   footer{ border-top:1px solid var(--hair); padding:44px 0 36px; background:var(--surface); }
   .foot-top{ display:flex; justify-content:space-between; gap:24px; flex-wrap:wrap; align-items:center; }
@@ -202,8 +158,8 @@
   .modal{ width:100%; max-width:450px; background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-panel); overflow:hidden; box-shadow:var(--sh-lg); animation:rise .24s var(--ease); }
   @keyframes rise{ from{ opacity:0; transform:translateY(10px);} to{ opacity:1; transform:none;} }
   .modal-head{ padding:26px 26px 0; display:flex; justify-content:space-between; align-items:flex-start; }
-  .modal-head h3{ font-size:23px; }
-  .modal-head .x{ background:transparent; border:0; color:var(--mut); cursor:pointer; padding:4px; margin:-4px; border-radius:var(--r-tag); }
+  .modal-head h3{ margin:0; font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:23px; letter-spacing:-.02em; }
+  .modal-head .x{ background:transparent; border:0; color:var(--mut); cursor:pointer; padding:4px; margin:-4px; border-radius:8px; }
   .modal-head .x:hover{ color:var(--ink); background:var(--raised); }
   .modal-sub{ padding:9px 26px 0; font-size:14.5px; color:var(--sec); }
   .modal-body{ padding:22px 26px 26px; }
@@ -220,49 +176,26 @@
   .keybox button:hover{ color:var(--ink); }
   .banner{ display:none; background:var(--acc-soft); color:var(--acc-deep); text-align:center; font-size:13.5px; padding:10px 16px; border-bottom:1px solid var(--hair); }
   .banner.show{ display:block; }
-  /* scroll reveal */
-  .js .anim{ opacity:0; transform:translateY(22px); transition:opacity .7s var(--ease), transform .7s var(--ease); }
+
+  /* motion */
+  .reveal{ opacity:0; transform:translateY(12px); }
+  .js .anim{ opacity:0; transform:translateY(24px); transition:opacity .7s var(--ease), transform .7s var(--ease); }
   .js .anim.in{ opacity:1; transform:none; }
 
-  /* crest marquee */
-  .marquee{ overflow:hidden; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); background:var(--surface); padding:22px 0;
-    -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent); mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent); }
-  .marquee-track{ display:flex; gap:36px; width:max-content; animation:marq 48s linear infinite; }
-  .marquee:hover .marquee-track{ animation-play-state:paused; }
-  .marquee .m-cr{ width:38px; height:38px; flex:0 0 auto; opacity:.82; transition:opacity .2s var(--ease), transform .2s var(--ease); }
-  .marquee .m-cr:hover{ opacity:1; transform:translateY(-3px) scale(1.08); }
-  .marquee .m-cr img{ width:100%; height:100%; display:block; }
-  @keyframes marq{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
-
-  /* green colour-block CTA */
-  .cta-block{ background:var(--acc); border-radius:var(--r-panel); padding:76px 40px; text-align:center; box-shadow:0 30px 70px rgba(0,200,83,.32); }
-  .cta-block h2{ color:var(--acc-ink); }
-  .cta-block h2 .u{ color:var(--surface); }
-  .cta-block p{ color:rgba(7,20,12,.74); }
-  .cta-block .btn-primary{ background:var(--acc-ink); color:#fff; box-shadow:0 10px 24px rgba(0,0,0,.28); }
-  .cta-block .btn-primary:hover{ background:#000; transform:translateY(-1px); }
-  .cta-block .btn-secondary{ background:rgba(255,255,255,.16); color:var(--acc-ink); border-color:rgba(7,20,12,.22); }
-  .cta-block .btn-secondary:hover{ background:rgba(255,255,255,.3); }
-
-  .reveal{ opacity:0; transform:translateY(10px); }
-
   @media (max-width:960px){
-    .hero-grid{ grid-template-columns:1fr; gap:36px; }
-    .stage{ min-height:0; padding:12px 0 0; }
+    .hero-grid{ grid-template-columns:1fr; gap:34px; }
+    .stage{ min-height:0; padding:10px 0 0; }
     .phone{ transform:rotateY(-12deg) rotateX(3deg) rotate(1deg) scale(.92); }
     .chip-float{ left:0; }
-    .showcase{ grid-template-columns:1fr; max-width:420px; }
-    .feature{ grid-template-columns:1fr; gap:30px; padding:48px 0; }
-    .feature.rev .copy{ order:0; } .feature .visual{ order:2; }
-    .steps{ grid-template-columns:1fr; } .stats{ grid-template-columns:1fr 1fr; gap:34px 24px; }
   }
   @media (max-width:620px){
-    .section{ padding:72px 0; } .hero{ padding:44px 0 32px; }
-    .nav-links{ display:none; } .nav-right .btn-ghost{ display:none; }
-    .hero h1{ font-size:clamp(44px,13vw,60px); }
-    .phone{ transform:none; width:280px; height:574px; } .stage::before{ display:none; } .chip-float{ display:none; }
+    .hero{ padding:40px 0 48px; } .nav-links{ display:none; } .nav-right .btn-ghost{ display:none; }
+    .hero h1{ font-size:clamp(46px,14vw,64px); }
+    .phone{ transform:none; width:280px; height:574px; animation:none; } .stage::before{ display:none; } .chip-float{ display:none; }
+    .cta-wrap{ padding:60px 0; } .cta-block{ padding:56px 24px; }
+    .stats{ gap:24px 36px; }
   }
-  @media (prefers-reduced-motion:reduce){ *{ scroll-behavior:auto; } .reveal,.js .anim{ opacity:1; transform:none; } .phone,.stage:hover .phone{ transition:none; } .marquee-track{ animation:none; } .eyebrow .pip{ animation:none; } }
+  @media (prefers-reduced-motion:reduce){ *{ scroll-behavior:auto; } .reveal,.js .anim{ opacity:1; transform:none; } .phone,.chip-float{ animation:none; } .stage:hover .phone{ transition:none; } .marquee-track{ animation:none; } .eyebrow .pip{ animation:none; } }
 </style>
 <script>document.documentElement.className='js';</script>
 </head>
@@ -277,7 +210,6 @@
     </a>
     <nav class="nav-links">
       <a href="integrate.html">Docs</a>
-      <a href="coverage.html">Coverage</a>
       <a href="demo.html">Live demo</a>
       <a href="https://github.com/robking26/badges-football" target="_blank" rel="noopener">GitHub</a>
     </nav>
@@ -291,13 +223,13 @@
 
 <main id="top">
 
-  <!-- HERO -->
+  <!-- 1 — HERO -->
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="reveal">
         <span class="eyebrow"><span class="pip"></span>Open-source football identity API</span>
         <h1>The crest for <span class="u">every</span> team</h1>
-        <p class="sub">One consistent, independently-designed identity for thousands of clubs — resolved by slug or the team ID your data provider already uses. Built to drop straight into match cards, tables and bet slips.</p>
+        <p class="sub">One consistent, independently-designed identity for thousands of clubs — resolved by slug or your data provider's team ID, as SVG or PNG.</p>
         <div class="hero-actions">
           <button class="btn btn-primary" data-open="key">
             <svg class="ico" viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.6 7.6a5 5 0 1 1-7.1 7.1 5 5 0 0 1 7.1-7.1zm0 0L15 8m0 0l3 3m-3-3l2-2"/></svg>
@@ -315,10 +247,7 @@
             <div class="notch"></div>
             <div class="p-head"><span class="plogo"><i></i> matchday</span><span class="bal">£50.00</span></div>
             <div class="p-tabs"><span class="on">Football</span><span>In-play</span><span>Bets</span></div>
-            <div class="p-body">
-              <div class="p-lbl">Top matches</div>
-              <div id="p-cards"></div>
-            </div>
+            <div class="p-body"><div class="p-lbl">Top matches</div><div id="p-cards"></div></div>
             <div class="p-slip"><div class="s-l">2 selections<b>£10 → £42.90</b></div><div class="s-b">Place bet</div></div>
           </div>
         </div>
@@ -326,141 +255,25 @@
     </div>
   </section>
 
-  <!-- CREST MARQUEE -->
-  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marq"></div></div>
-
-  <!-- IN-CONTEXT SHOWCASE -->
-  <section class="section" id="showcase" style="padding-top:72px;">
-    <div class="wrap">
-      <div class="sec-head" style="margin-bottom:44px;">
-        <span class="eyebrow"><span class="pip"></span>In your product</span>
-        <h2>Built to be seen, not stored in a table</h2>
-        <p>The same crest system reads cleanly wherever team identity shows up — coupons, league tables, event cards, bet slips. Here it is dropped straight into real components.</p>
-      </div>
-      <div class="showcase">
-        <div class="lcard">
-          <div class="top"><span>Premier League</span><span class="mono">Today 20:00</span></div>
-          <div class="lrow" id="s1a"></div>
-          <div class="lrow" id="s1b"></div>
-        </div>
-        <div class="ltable" id="stable"></div>
-        <div class="lcard">
-          <div class="top"><span>Serie A</span><span class="mono">Live 62'</span></div>
-          <div class="lrow" id="s2a"></div>
-          <div class="lrow" id="s2b"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FEATURES -->
-  <section class="section" style="padding-top:0;">
-    <div class="wrap">
-      <div class="feature">
-        <div class="copy">
-          <span class="eyebrow"><span class="pip"></span>Drop-in</span>
-          <h2>Resolve by slug or your provider's ID</h2>
-          <p class="lead">Your feed already knows the team. Ask for its crest by slug, by Badges ID, or by the team ID your sports-data provider uses — the API maps that identity to the asset and returns SVG or PNG.</p>
-          <div class="flist">
-            <div class="li"><svg class="mk" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="currentColor"/></svg> SVG and PNG, served from the edge</div>
-            <div class="li"><svg class="mk" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="currentColor"/></svg> Colour metadata returned for theming</div>
-          </div>
-        </div>
-        <div class="visual">
-          <div class="code">
-            <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span><span class="u">badges.football/v1</span></div>
-<pre><span class="c"># by team slug</span>
-GET /v1/badge/<span class="s">liverpool-fc</span>.svg
-
-<span class="c"># by your provider's team id</span>
-GET /v1/badge?provider=<span class="s">opta</span>&team_id=<span class="s">…</span>
-
-<span class="c"># colours as JSON, for theming</span>
-GET /v1/club/<span class="s">liverpool-fc</span></pre>
-          </div>
-        </div>
-      </div>
-
-      <div class="feature rev">
-        <div class="copy">
-          <span class="eyebrow"><span class="pip"></span>Plays with your licensing</span>
-          <h2>A fallback beneath licensed artwork</h2>
-          <p class="lead">Already licensed official artwork for a competition? Keep showing it. Where you have none — the long tail of smaller leagues and teams — these crests fill the gap, so people see an identity instead of an empty placeholder.</p>
-          <div class="flist">
-            <div class="li"><svg class="mk" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="currentColor"/></svg> One visual system from the top flight to the long tail</div>
-            <div class="li"><svg class="mk" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="currentColor"/></svg> Keep the licensed assets you already have</div>
-          </div>
-        </div>
-        <div class="visual">
-          <div class="lcard" style="padding:22px;">
-            <div class="top"><span>Coverage</span><span class="mono">slug · provider id</span></div>
-            <div class="lrow"><span class="cr" id="f1"></span><span class="tn">Licensed asset available</span><span class="od">official</span></div>
-            <div class="lrow"><span class="cr" id="f2"></span><span class="tn">No licensed asset</span><span class="od hot">badges</span></div>
-            <div class="lrow"><span class="cr" id="f3"></span><span class="tn">No licensed asset</span><span class="od hot">badges</span></div>
-            <div style="margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--mut);text-align:center;">licensedAsset <b style="color:var(--acc)">??</b> badgesAsset</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- QUICKSTART -->
-  <section class="section" id="start" style="background:var(--surface); border-top:1px solid var(--hair); border-bottom:1px solid var(--hair);">
-    <div class="wrap">
-      <div class="sec-head" style="margin-bottom:44px;">
-        <span class="eyebrow"><span class="pip"></span>Quickstart</span>
-        <h2>Rendered crest in three steps</h2>
-      </div>
-      <div class="steps">
-        <div class="step"><div class="n">01</div><h3>Get a free key</h3><p>Create one with your email, or test anything first with the public <code>key=demo</code>.</p></div>
-        <div class="step"><div class="n">02</div><h3>Request a badge</h3><p>Call <code>/v1/badge/{slug}.svg</code> with your key as <code>?key=</code> or the <code>x-api-key</code> header.</p></div>
-        <div class="step"><div class="n">03</div><h3>Render it</h3><p>Drop the URL into an <code>&lt;img&gt;</code>, or inline the SVG. No build step, no asset pipeline.</p></div>
-      </div>
-      <div class="code" style="margin-top:22px;max-width:780px;">
-        <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span><span class="u">index.html</span></div>
-<pre>&lt;img src=<span class="s">"https://badges.football/v1/badge/liverpool-fc.svg?key=demo"</span>
-     width=<span class="s">"48"</span> height=<span class="s">"48"</span> alt=<span class="s">"Liverpool FC"</span>&gt;</pre>
-      </div>
-    </div>
-  </section>
-
-  <!-- STATS -->
-  <section class="section" style="padding:88px 0;">
-    <div class="wrap">
+  <!-- 2 — MOTION BAND -->
+  <section class="band">
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqA"></div></div>
+    <div class="wrap band-mid anim">
+      <h2>One system. Every badge.</h2>
+      <p>The same independently-designed crest everywhere team identity shows up — match cards, tables, bet slips — pulled live from the API by slug or provider ID.</p>
       <div class="stats">
-        <div class="stat lead-stat"><div class="num">6,900+</div><div class="lbl">Teams in the library</div></div>
+        <div class="stat"><div class="num">6,900+</div><div class="lbl">Teams</div></div>
         <div class="stat"><div class="num">172</div><div class="lbl">Countries</div></div>
         <div class="stat"><div class="num">340+</div><div class="lbl">Leagues</div></div>
-        <div class="stat"><div class="num">1</div><div class="lbl">Visual system</div></div>
-      </div>
-      <p style="margin-top:24px;font-size:13.5px;color:var(--mut);max-width:48em;">Coverage is curated and grows over time — newly added teams become callable as they're published.</p>
-    </div>
-  </section>
-
-  <!-- OPEN SOURCE -->
-  <section class="section" id="open" style="padding-top:0;">
-    <div class="wrap">
-      <div class="osp">
-        <svg class="mk" viewBox="0 0 18 18" fill="none"><path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#00c853" stroke="#ffffff" stroke-width="1.2"/></svg>
-        <div class="txt">
-          <h2>Open source, end to end</h2>
-          <p>The API, the dataset and this site are on GitHub under the MIT license. Read it, fork it, run your own, or send a fix back.</p>
-        </div>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/robking26/badges-football" target="_blank" rel="noopener">
-            <svg class="ico" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3.1-.3 6.3-1.5 6.3-6.8a5.3 5.3 0 0 0-1.5-3.7 4.9 4.9 0 0 0-.1-3.7s-1.2-.3-3.9 1.5a13.4 13.4 0 0 0-7 0C6.1.4 4.9.7 4.9.7a4.9 4.9 0 0 0-.1 3.7 5.3 5.3 0 0 0-1.5 3.7c0 5.3 3.2 6.5 6.3 6.8a3.4 3.4 0 0 0-1 2.6V22"/></svg>
-            View on GitHub
-          </a>
-          <a class="btn btn-secondary" href="LICENSE">MIT license</a>
-        </div>
       </div>
     </div>
+    <div class="marquee rev" aria-hidden="true"><div class="marquee-track" id="marqB"></div></div>
   </section>
 
-  <!-- FINAL CTA -->
-  <section class="section" style="padding-top:0;">
+  <!-- 3 — CTA -->
+  <section class="cta-wrap">
     <div class="wrap">
-      <div class="cta cta-block anim">
+      <div class="cta-block anim">
         <h2>Put a crest on <span class="u">every</span> team</h2>
         <p>Create a free key with your email and make your first call in the next minute.</p>
         <div class="actions">
@@ -518,36 +331,16 @@ GET /v1/club/<span class="s">liverpool-fc</span></pre>
 (function(){
   "use strict";
   // Crests are pulled live from the API — the exact asset the database serves.
-  // A crest request can occasionally be rejected (e.g. an edge bot-challenge on a
-  // burst of parallel loads); retry a few times with backoff so it doesn't stick
-  // as a broken image. Global because it's referenced from the inline onerror.
-  window.crRetry = function(img){
-    var n = (img.__t || 0) + 1; img.__t = n;
-    if (n > 3) return;                                   // give up quietly
-    var base = img.__b || (img.__b = img.getAttribute('src'));
-    setTimeout(function(){ img.setAttribute('src', base + '&_r=' + n); }, 220 * n);
-  };
-  // Bump BADGE_V whenever curated badge colours change, so these previews fetch
-  // the new render instead of a cached one. (The API cache is revalidatable, so
-  // previews also self-heal within the hour even without a bump.)
-  var BADGE_V = '20261223b';
+  window.crRetry = function(img){ var n=(img.__t||0)+1; img.__t=n; if(n>3) return;
+    var base=img.__b||(img.__b=img.getAttribute('src')); setTimeout(function(){ img.setAttribute('src', base+'&_r='+n); }, 220*n); };
+  var BADGE_V='20261223b';
   function cr(t){ return '<img class="crimg" loading="lazy" decoding="async" alt="'+t.n+' crest" onerror="crRetry(this)" src="/v1/badge/'+t.s+'.svg?key=demo&v='+BADGE_V+'">'; }
   var T={
-    ars:{n:"Arsenal",s:"arsenal-fc"},
-    liv:{n:"Liverpool",s:"liverpool-fc"},
-    mci:{n:"Man City",s:"manchester-city"},
-    che:{n:"Chelsea",s:"chelsea-fc"},
-    tot:{n:"Spurs",s:"tottenham-hotspur"},
-    new:{n:"Newcastle",s:"newcastle-united"},
-    bar:{n:"Barcelona",s:"fc-barcelona"},
-    rma:{n:"Real Madrid",s:"real-madrid"},
-    atm:{n:"Atlético",s:"atletico-madrid"},
-    int:{n:"Inter",s:"inter-milan"},
-    juv:{n:"Juventus",s:"juventus-fc"},
-    mil:{n:"Milan",s:"ac-milan"},
-    nap:{n:"Napoli",s:"ssc-napoli"},
-    bay:{n:"Bayern",s:"bayern-munich"},
-    dor:{n:"Dortmund",s:"borussia-dortmund"}
+    ars:{n:"Arsenal",s:"arsenal-fc"}, liv:{n:"Liverpool",s:"liverpool-fc"}, mci:{n:"Man City",s:"manchester-city"},
+    che:{n:"Chelsea",s:"chelsea-fc"}, tot:{n:"Spurs",s:"tottenham-hotspur"}, new:{n:"Newcastle",s:"newcastle-united"},
+    bar:{n:"Barcelona",s:"fc-barcelona"}, rma:{n:"Real Madrid",s:"real-madrid"}, atm:{n:"Atlético",s:"atletico-madrid"},
+    int:{n:"Inter",s:"inter-milan"}, juv:{n:"Juventus",s:"juventus-fc"}, mil:{n:"Milan",s:"ac-milan"},
+    nap:{n:"Napoli",s:"ssc-napoli"}, bay:{n:"Bayern",s:"bayern-munich"}, dor:{n:"Dortmund",s:"borussia-dortmund"}
   };
 
   // phone match cards
@@ -566,61 +359,38 @@ GET /v1/club/<span class="s">liverpool-fc</span></pre>
   })();
   (function(){ var e=document.getElementById('chip-cr'); if(e) e.innerHTML=cr(T.liv); })();
 
-  // showcase light cards
-  function row(id,c,od,hot){ var e=document.getElementById(id); if(e) e.innerHTML='<span class="cr">'+cr(c)+'</span><span class="tn">'+c.n+'</span><span class="od'+(hot?' hot':'')+'">'+od+'</span>'; }
-  row('s1a',T.mci,'1.72',true); row('s1b',T.che,'4.50',false);
-  row('s2a',T.nap,'2.40',false); row('s2b',T.mil,'2.90',true);
-  (function(){ var e=document.getElementById('f1'); if(e)e.innerHTML=cr(T.ars);
-    var g=document.getElementById('f2'); if(g)g.innerHTML=cr(T.dor);
-    var h=document.getElementById('f3'); if(h)h.innerHTML=cr(T.atm); })();
-  // mini league table
+  // marquees — live crests, two rows moving opposite ways
   (function(){
-    var el=document.getElementById('stable'); if(!el) return;
-    var L=[['01',T.liv,'38'],['02',T.ars,'35'],['03',T.mci,'34'],['04',T.tot,'29'],['05',T.new,'27']];
-    el.innerHTML='<div class="tr" style="border-bottom:1px solid var(--hair);background:var(--sunken)"><span class="pos">#</span><span class="tm" style="font-size:12px;color:var(--mut);font-weight:500">Premier League</span><span class="pts" style="color:var(--mut)">Pts</span></div>'
-      + L.map(function(r,i){ return '<div class="tr'+(i===0?' lead':'')+'"><span class="pos">'+r[0]+'</span><span class="tm"><span class="cr">'+cr(r[1])+'</span>'+r[1].n+'</span><span class="pts">'+r[2]+'</span></div>'; }).join('');
-  })();
-
-  // crest marquee — a flowing river of live crests (duplicated for a seamless loop)
-  (function(){
-    var el=document.getElementById('marq'); if(!el) return;
     var row=[T.ars,T.liv,T.mci,T.che,T.tot,T.new,T.bar,T.rma,T.atm,T.int,T.juv,T.mil,T.nap,T.bay,T.dor];
-    var one=row.map(function(t){ return '<span class="m-cr" title="'+t.n+'">'+cr(t)+'</span>'; }).join('');
-    el.innerHTML=one+one; // two copies; track animates -50%
+    function build(arr){ var one=arr.map(function(t){ return '<span class="m-cr" title="'+t.n+'">'+cr(t)+'</span>'; }).join(''); return one+one; }
+    var a=document.getElementById('marqA'), b=document.getElementById('marqB');
+    if(a) a.innerHTML=build(row);
+    if(b) b.innerHTML=build(row.slice().reverse());
   })();
 
   var nav=document.getElementById('nav');
   window.addEventListener('scroll', function(){ nav.classList.toggle('scrolled', window.scrollY>6); }, {passive:true});
 
-  // hero reveals on load (above the fold)
+  // hero reveal on load
   requestAnimationFrame(function(){ document.querySelectorAll('.reveal').forEach(function(el,i){
-    el.style.transition='opacity .6s var(--ease) '+(i*80)+'ms, transform .6s var(--ease) '+(i*80)+'ms';
+    el.style.transition='opacity .6s var(--ease) '+(i*90)+'ms, transform .6s var(--ease) '+(i*90)+'ms';
     requestAnimationFrame(function(){ el.style.opacity=1; el.style.transform='none'; }); }); });
 
-  // scroll-reveal for below-the-fold blocks + count-up for stats
+  // scroll reveal + stat count-up
   (function(){
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-    var sel='#showcase .sec-head,.showcase .lcard,.ltable,#start .sec-head,.steps,.steps + .code,.stats,.osp,.cta-block,.feature .copy,.feature .visual';
-    var items=[].slice.call(document.querySelectorAll(sel));
-    items.forEach(function(el){ el.classList.add('anim'); });
-    function countUp(root){
-      root.querySelectorAll('.num').forEach(function(n){
-        if(n.__done) return; n.__done=1; var txt=n.textContent.trim();
-        var m=txt.match(/^([^\d]*)([\d,]+)(.*)$/); if(!m){ return; }
-        var pre=m[1], target=parseInt(m[2].replace(/,/g,''),10), suf=m[3];
-        if(reduce||!target){ return; }
-        var t0=null, dur=1100;
-        function step(ts){ if(!t0)t0=ts; var p=Math.min((ts-t0)/dur,1); var e=1-Math.pow(1-p,3);
-          n.textContent=pre+Math.round(target*e).toLocaleString('en-US')+suf;
-          if(p<1) requestAnimationFrame(step); }
-        requestAnimationFrame(step);
-      });
-    }
-    if(!('IntersectionObserver' in window) || reduce){ items.forEach(function(el){ el.classList.add('in'); }); return; }
-    var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); if(en.target.classList.contains('stats')) countUp(en.target); io.unobserve(en.target); } }); }, {threshold:0.16, rootMargin:'0px 0px -8% 0px'});
+    var items=[].slice.call(document.querySelectorAll('.anim'));
+    function countUp(root){ root.querySelectorAll('.num').forEach(function(n){ if(n.__done) return; n.__done=1;
+      var txt=n.textContent.trim(), m=txt.match(/^([^\d]*)([\d,]+)(.*)$/); if(!m) return;
+      var pre=m[1], target=parseInt(m[2].replace(/,/g,''),10), suf=m[3]; if(reduce||!target) return;
+      var t0=null; function step(ts){ if(!t0)t0=ts; var p=Math.min((ts-t0)/1100,1), e=1-Math.pow(1-p,3);
+        n.textContent=pre+Math.round(target*e).toLocaleString('en-US')+suf; if(p<1) requestAnimationFrame(step); } requestAnimationFrame(step); }); }
+    if(!('IntersectionObserver' in window) || reduce){ items.forEach(function(el){ el.classList.add('in'); if(el.querySelector('.num')) countUp(el); }); return; }
+    var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); if(en.target.querySelector('.num')) countUp(en.target); io.unobserve(en.target); } }); }, {threshold:0.2, rootMargin:'0px 0px -8% 0px'});
     items.forEach(function(el){ io.observe(el); });
   })();
 
+  // signup dialog
   var overlay=document.getElementById('overlay'), form=document.getElementById('key-form'),
       out=document.getElementById('key-out'), err=document.getElementById('key-err'), submit=document.getElementById('key-submit');
   function open(){ form.style.display=''; out.classList.remove('show'); err.classList.remove('show'); submit.disabled=false; submit.textContent='Create my key'; overlay.classList.add('open'); document.body.style.overflow='hidden'; setTimeout(function(){ var e=document.getElementById('k-email'); if(e) e.focus(); },60); }
