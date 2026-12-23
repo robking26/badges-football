@@ -494,7 +494,11 @@ GET /v1/club/<span class="s">liverpool-fc</span></pre>
     var base = img.__b || (img.__b = img.getAttribute('src'));
     setTimeout(function(){ img.setAttribute('src', base + '&_r=' + n); }, 220 * n);
   };
-  function cr(t){ return '<img class="crimg" loading="lazy" decoding="async" alt="'+t.n+' crest" onerror="crRetry(this)" src="/v1/badge/'+t.s+'.svg?key=demo">'; }
+  // Bump BADGE_V whenever curated badge colours change, so these previews fetch
+  // the new render instead of a cached one. (The API cache is revalidatable, so
+  // previews also self-heal within the hour even without a bump.)
+  var BADGE_V = '20261223b';
+  function cr(t){ return '<img class="crimg" loading="lazy" decoding="async" alt="'+t.n+' crest" onerror="crRetry(this)" src="/v1/badge/'+t.s+'.svg?key=demo&v='+BADGE_V+'">'; }
   var T={
     ars:{n:"Arsenal",s:"arsenal-fc"},
     liv:{n:"Liverpool",s:"liverpool-fc"},
