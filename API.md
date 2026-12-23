@@ -12,7 +12,7 @@ team IDs your sports-data provider already uses.
 - **Format:** SVG (`image/svg+xml`) — scales losslessly to any size
 - **CORS:** enabled (`Access-Control-Allow-Origin: *`) so browsers/apps can fetch or `<img>`-embed
 - **Teams:** 6,900+ in the catalogue across 172 countries (published coverage is curated and grows over time)
-- **License:** free for non-commercial use ([PolyForm Noncommercial 1.0.0](LICENSE)); source-available
+- **License:** open source ([MIT](LICENSE)) — free to use, including commercially
 
 > Badges provides independently created visual identifiers using its own
 > design system. It is not affiliated with, endorsed by, or licensed from any
@@ -29,7 +29,7 @@ Every data/image endpoint needs an API key. Pass it any of three ways:
 | Header | `x-api-key: YOUR_KEY` |
 | Bearer | `Authorization: Bearer YOUR_KEY` |
 
-- **Free self-serve keys.** Create a key instantly with `POST /v1/signup` (`{ "email": "you@example.com" }`), or from the website. Keys are free for non-commercial use, each with its own plan, rate limit and metering.
+- **Free self-serve keys.** Create a key instantly with `POST /v1/signup` (`{ "email": "you@example.com" }`), or from the website. Keys are free, each with its own plan, rate limit and metering.
 - **Public demo key:** `demo` (works out of the box for testing; heavily rate
   limited). Disable in production with `FBA_DISABLE_DEMO=1`.
 - For `<img>` embeds (which can't send headers) use the `?key=` query param.
