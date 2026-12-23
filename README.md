@@ -4,9 +4,8 @@ An open API that returns one consistent, independently-designed crest for
 thousands of football teams — by slug, by Badges ID, or by the team ID your
 data provider already uses — as SVG or PNG.
 
-**Free for non-commercial use.** Source-available under the
-[PolyForm Noncommercial 1.0.0](LICENSE) license. For commercial use, get in
-touch first.
+**Open source** under the [MIT](LICENSE) license — free to use, modify and
+redistribute, including commercially.
 
 - Live site: https://badges.football
 - Docs: https://badges.football/integrate.html
@@ -77,9 +76,7 @@ for configuration.
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE) — free for any non-commercial purpose
-(personal, academic, charitable, evaluation). Read and modify the source. For
-commercial use, contact the maintainers first.
+[MIT](LICENSE) — free to use, modify and redistribute, including commercially.
 
 The website design follows the [unslop](https://github.com/heydamir/unslop)
 method by Damir Sokolovsky (CC BY 4.0).
