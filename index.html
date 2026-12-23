@@ -2,326 +2,594 @@
 <html lang="en" class="no-js">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>badges.football — the crest for every team</title>
-<meta name="description" content="An open API that returns one consistent, independently-designed crest for thousands of football teams — by slug or your data provider's team ID, as SVG or PNG. Open source, with a free self-serve key.">
-<meta name="theme-color" content="#faf9f6">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>badges.football — every team, an identity</title>
+<meta name="description" content="Independent football identities, built for the entire game. One consistent visual system for thousands of teams — with or without licensed artwork. SVG and PNG by slug or provider ID.">
+<meta name="theme-color" content="#080B14">
+<meta property="og:title" content="badges.football — Every team. An identity.">
+<meta property="og:description" content="Independent football identities, built for the entire game. Keep what you have. Complete what you don't.">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z' fill='%230b5cff' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
 <style>
   :root{
-    --bg:#faf9f6; --surface:#ffffff; --raised:#f2f0ea;
-    --hair:rgba(20,22,24,.11); --hair-soft:rgba(20,22,24,.07);
-    --ink:#121316; --sec:#54565e; --mut:#86888f;
-    --acc:#0b5cff; --acc-h:#0a4fe0; --acc-ink:#ffffff; --acc-deep:#0a46cc; --acc-soft:rgba(11,92,255,.12);
-    --p-bg:#0c0e14; --p-card:#171b25; --p-raised:#222735; --p-hair:rgba(255,255,255,.09);
-    --p-ink:#f3f5f9; --p-sec:#99a0b0; --p-mut:#6b7283; --p-acc:#c9ff3c; --p-acc-ink:#0c0e14;
-    --r-ctl:12px; --r-card:16px; --r-panel:24px;
-    --sh-sm:0 1px 2px rgba(20,22,24,.06); --sh-md:0 14px 40px rgba(20,22,24,.09); --sh-lg:0 40px 90px rgba(20,22,24,.16);
-    --ease:cubic-bezier(.22,1,.36,1); --maxw:1200px;
+    --blue:#0b5cff; --blue-600:#0a4fe0; --blue-700:#0a46cc; --blue-ink:#07132e;
+    --midnight:#080B14; --midnight-2:#0d111c; --card:#121725; --card-2:#1a2032; --hair-d:rgba(255,255,255,.12);
+    --ink:#0c0f17; --offwhite:#F5F5F3; --paper:#FCFCFA; --steel:#9299A6; --steel-d:#5b616e; --white:#fff;
+    --hair:rgba(12,15,23,.13); --hair-2:rgba(12,15,23,.08); --blue-soft:rgba(11,92,255,.12);
+    --club:#0b5cff; --club2:#ffffff; --club3:#0b5cff; --club-ink:#ffffff;
+    --d-xl:clamp(52px,12.5vw,176px); --d-l:clamp(40px,8vw,108px); --d-m:clamp(30px,5.2vw,66px);
+    --ease:cubic-bezier(.2,0,0,1); --enter:cubic-bezier(.16,1,.3,1); --cine:cubic-bezier(.65,0,.35,1); --pop:cubic-bezier(.34,1.5,.64,1);
+    --maxw:1280px; --pad:20px;
   }
   *{ box-sizing:border-box; }
-  html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
-  body{ margin:0; background:var(--bg); color:var(--ink);
-    font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; font-size:16px; line-height:1.55;
-    -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+  html{ -webkit-text-size-adjust:100%; }
+  html.js [data-reveal]{ opacity:0; }
+  body{ margin:0; background:var(--paper); color:var(--ink); font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; font-size:16px; line-height:1.55; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a{ color:inherit; text-decoration:none; }
-  h1,h2{ margin:0; font-family:'Bricolage Grotesque','Inter',sans-serif; font-weight:800; letter-spacing:-.035em; line-height:.92; }
-  p{ margin:0; }
   svg{ display:block; }
-  .mono{ font-family:'JetBrains Mono',ui-monospace,Menlo,monospace; font-feature-settings:"tnum" 1; }
-  .wrap{ width:100%; max-width:var(--maxw); margin:0 auto; padding:0 28px; }
-  .ico{ width:18px; height:18px; flex:0 0 auto; stroke:currentColor; stroke-width:1.6; fill:none; stroke-linecap:round; stroke-linejoin:round; }
-  .cr img, .crimg{ width:100%; height:100%; display:block; object-fit:contain; }
+  ::selection{ background:var(--blue); color:#fff; }
+  .wrap{ width:100%; max-width:var(--maxw); margin:0 auto; padding:0 var(--pad); }
+  .disp{ font-family:'Archivo',sans-serif; font-weight:800; letter-spacing:-.03em; line-height:.92; text-transform:uppercase; margin:0; }
+  .mono{ font-family:'JetBrains Mono',ui-monospace,monospace; font-feature-settings:"tnum" 1; }
+  .eyebrow{ font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--steel-d); display:inline-flex; align-items:center; gap:9px; }
+  .eyebrow::before{ content:""; width:16px; height:2px; background:var(--blue); display:inline-block; }
+  .ico{ width:18px; height:18px; flex:0 0 auto; stroke:currentColor; stroke-width:1.7; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  .crest svg,.crest img{ width:100%; height:100%; display:block; }
 
   /* buttons */
-  .btn{ display:inline-flex; align-items:center; justify-content:center; gap:9px; font:inherit; font-size:15px; font-weight:600;
-    cursor:pointer; white-space:nowrap; height:50px; padding:0 24px; border-radius:var(--r-ctl); border:1px solid transparent;
-    transition:background .16s var(--ease), border-color .16s var(--ease), color .16s var(--ease), box-shadow .16s var(--ease), transform .12s var(--ease); }
-  .btn .ico{ width:18px; height:18px; }
-  .btn-primary{ background:var(--acc); color:var(--acc-ink); font-weight:700; box-shadow:0 6px 18px rgba(11,92,255,.28); }
-  .btn-primary:hover{ background:var(--acc-h); box-shadow:0 12px 30px rgba(11,92,255,.4); transform:translateY(-2px); }
-  .btn-primary:active{ transform:translateY(0); }
-  .btn-secondary{ background:var(--surface); color:var(--ink); border-color:var(--hair); }
-  .btn-secondary:hover{ background:var(--raised); transform:translateY(-2px); }
-  .btn-ghost{ background:transparent; color:var(--sec); padding:0 12px; }
-  .btn-ghost:hover{ color:var(--ink); }
-  .btn-sm{ height:42px; font-size:14px; padding:0 18px; }
-  .btn-block{ width:100%; }
+  .btn{ display:inline-flex; align-items:center; justify-content:center; gap:9px; font:inherit; font-size:15px; font-weight:600; cursor:pointer; white-space:nowrap; height:52px; padding:0 26px; border:1px solid transparent; border-radius:2px; transition:background .22s var(--ease),color .22s var(--ease),border-color .22s var(--ease),transform .14s var(--ease); }
+  .btn-primary{ background:var(--blue); color:#fff; }
+  .btn-primary:hover{ background:var(--blue-600); transform:translateY(-2px); }
+  .btn-line{ background:transparent; color:currentColor; border-color:currentColor; }
+  .btn-line:hover{ background:currentColor; }
+  .btn-line.on-dark:hover{ color:var(--midnight); } .btn-line.on-light:hover{ color:var(--paper); }
+  .btn-sm{ height:44px; font-size:14px; padding:0 18px; }
+  .btn-fill-ink{ background:var(--ink); color:#fff; } .btn-fill-ink:hover{ background:#000; transform:translateY(-2px); }
 
   /* nav */
-  .nav{ position:sticky; top:0; z-index:60; background:rgba(250,249,246,.82); backdrop-filter:saturate(1.3) blur(14px); border-bottom:1px solid transparent; transition:border-color .2s; }
-  .nav.scrolled{ border-bottom-color:var(--hair); }
-  .nav-in{ display:flex; align-items:center; gap:22px; height:72px; }
-  .brand{ display:flex; align-items:center; gap:10px; font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:21px; letter-spacing:-.03em; }
-  .brand .mk{ width:26px; height:26px; }
-  .nav-links{ display:flex; align-items:center; margin-left:12px; }
-  .nav-links a{ position:relative; color:var(--sec); font-size:14.5px; font-weight:500; padding:8px 4px; margin:0 10px; transition:color .18s var(--ease); }
-  .nav-links a::after{ content:""; position:absolute; left:0; right:100%; bottom:2px; height:2px; background:var(--acc); border-radius:2px; transition:right .28s var(--ease); }
-  .nav-links a:hover{ color:var(--ink); } .nav-links a:hover::after{ right:0; }
+  .nav{ position:fixed; top:0; left:0; right:0; z-index:80; height:66px; display:flex; align-items:center; transition:background .3s var(--ease),border-color .3s var(--ease),color .3s; color:var(--white); }
+  .nav.light{ color:var(--ink); }
+  .nav.solid{ background:rgba(8,11,20,.72); backdrop-filter:saturate(1.3) blur(16px); border-bottom:1px solid var(--hair-d); }
+  .nav.solid.light{ background:rgba(252,252,250,.82); border-bottom:1px solid var(--hair); }
+  .nav-in{ display:flex; align-items:center; gap:20px; width:100%; max-width:var(--maxw); margin:0 auto; padding:0 var(--pad); }
+  .brand{ display:flex; align-items:center; gap:10px; font-family:'Archivo',sans-serif; font-weight:800; font-size:19px; letter-spacing:-.02em; }
+  .brand .mk{ width:24px; height:24px; }
+  .nav-links{ display:flex; align-items:center; gap:4px; margin-left:14px; }
+  .nav-links a{ position:relative; font-size:13.5px; font-weight:500; padding:8px 11px; opacity:.74; transition:opacity .2s; }
+  .nav-links a:hover{ opacity:1; }
   .nav-sp{ flex:1; }
-  .nav-right{ display:flex; align-items:center; gap:8px; }
+  .nav-right{ display:flex; align-items:center; gap:10px; }
+  .nav-right .lk{ font-size:13.5px; font-weight:500; opacity:.74; } .nav-right .lk:hover{ opacity:1; }
+  .burger{ display:none; width:44px; height:44px; align-items:center; justify-content:center; background:none; border:0; color:inherit; cursor:pointer; margin-right:-10px; }
+  .burger svg{ width:24px; height:24px; stroke:currentColor; stroke-width:1.8; }
 
-  /* hero */
-  .hero{ padding:60px 0 72px; }
-  .hero-grid{ display:grid; grid-template-columns:1.04fr .96fr; gap:40px; align-items:center; }
-  .eyebrow{ display:inline-flex; align-items:center; gap:9px; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:500; color:var(--acc-deep); text-transform:uppercase; letter-spacing:.05em; }
-  .eyebrow .pip{ width:7px; height:7px; border-radius:2px; background:var(--acc); animation:pip 2.4s var(--ease) infinite; }
-  @keyframes pip{ 0%{box-shadow:0 0 0 0 rgba(11,92,255,.5)} 70%,100%{box-shadow:0 0 0 7px rgba(11,92,255,0)} }
-  .hero h1{ margin-top:22px; font-size:clamp(54px,7.6vw,96px); letter-spacing:-.05em; }
-  .hero h1 .u{ position:relative; white-space:nowrap; }
-  .hero h1 .u::after{ content:""; position:absolute; left:-.02em; right:-.02em; bottom:.06em; height:.12em; background:var(--acc); border-radius:3px; z-index:-1; }
-  .hero .sub{ margin-top:26px; font-size:19px; line-height:1.5; color:var(--sec); max-width:33rem; }
-  .hero-actions{ margin-top:32px; display:flex; gap:12px; flex-wrap:wrap; }
-  .req{ margin-top:26px; display:inline-flex; align-items:center; gap:11px; background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-ctl); padding:11px 14px; box-shadow:var(--sh-sm); }
-  .req .m{ font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:700; color:var(--acc-ink); background:var(--acc); padding:2px 8px; border-radius:6px; }
-  .req code{ font-family:'JetBrains Mono',monospace; font-size:13.5px; color:var(--sec); }
+  /* mobile menu */
+  .msheet{ position:fixed; inset:0; z-index:90; background:var(--midnight); color:#fff; display:none; flex-direction:column; padding:calc(env(safe-area-inset-top) + 18px) var(--pad) 28px; }
+  .msheet.open{ display:flex; }
+  .msheet-top{ display:flex; align-items:center; height:48px; }
+  .msheet-top .x{ margin-left:auto; background:none; border:0; color:#fff; cursor:pointer; }
+  .msheet nav{ margin-top:18px; display:flex; flex-direction:column; }
+  .msheet nav a{ font-family:'Archivo',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:-.02em; font-size:34px; padding:12px 0; border-bottom:1px solid var(--hair-d); }
+  .msheet .mcta{ margin-top:auto; display:flex; flex-direction:column; gap:10px; }
 
-  /* phone */
-  .stage{ position:relative; perspective:1800px; display:flex; justify-content:center; align-items:center; min-height:640px; }
-  .stage::before{ content:""; position:absolute; width:420px; height:420px; right:2%; top:50%; transform:translateY(-50%); background:radial-gradient(closest-side, var(--acc-soft), transparent 70%); z-index:0; }
-  .phone{ position:relative; z-index:1; width:308px; height:632px; border-radius:46px; background:#05060a; padding:11px; box-shadow:var(--sh-lg);
-    transform:rotateY(-21deg) rotateX(5deg) rotate(1.5deg); transform-style:preserve-3d; transition:transform .5s var(--ease); animation:float 6s ease-in-out infinite; }
-  @keyframes float{ 0%,100%{ translate:0 0 } 50%{ translate:0 -12px } }
-  .stage:hover .phone{ transform:rotateY(-12deg) rotateX(3deg) rotate(1deg); }
-  .phone::after{ content:""; position:absolute; inset:0; border-radius:46px; box-shadow:inset 0 0 0 2px rgba(255,255,255,.07), inset 0 2px 1px rgba(255,255,255,.14); pointer-events:none; }
-  .screen{ width:100%; height:100%; border-radius:36px; background:var(--p-bg); overflow:hidden; display:flex; flex-direction:column; color:var(--p-ink); }
-  .notch{ height:26px; display:flex; align-items:center; justify-content:center; position:relative; }
-  .notch::before{ content:""; width:92px; height:20px; background:#05060a; border-radius:0 0 14px 14px; position:absolute; top:0; }
-  .p-head{ display:flex; align-items:center; gap:9px; padding:4px 16px 12px; }
-  .p-head .plogo{ display:flex; align-items:center; gap:7px; font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:15px; letter-spacing:-.02em; }
-  .p-head .plogo i{ width:16px; height:16px; border-radius:5px; background:var(--p-acc); display:block; }
-  .p-head .bal{ margin-left:auto; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:500; background:var(--p-raised); color:var(--p-ink); padding:5px 10px; border-radius:999px; }
-  .p-tabs{ display:flex; gap:18px; padding:0 16px 12px; border-bottom:1px solid var(--p-hair); }
-  .p-tabs span{ font-size:12.5px; color:var(--p-mut); padding-bottom:9px; }
-  .p-tabs span.on{ color:var(--p-ink); font-weight:600; box-shadow:0 2px 0 var(--p-acc); }
-  .p-body{ padding:14px 14px 0; overflow:hidden; flex:1; }
-  .p-lbl{ font-size:11px; color:var(--p-mut); text-transform:uppercase; letter-spacing:.06em; margin:0 2px 10px; }
-  .mcard{ background:var(--p-card); border:1px solid var(--p-hair); border-radius:15px; padding:12px; margin-bottom:11px; }
-  .mcard .comp{ display:flex; align-items:center; gap:7px; font-size:10.5px; color:var(--p-mut); margin-bottom:10px; }
-  .mcard .comp .live{ color:var(--p-acc); font-family:'JetBrains Mono',monospace; }
-  .mteam{ display:flex; align-items:center; gap:9px; margin:7px 0; }
-  .mteam .cr{ width:22px; height:22px; flex:0 0 auto; }
-  .mteam .tn{ font-size:13px; font-weight:500; color:var(--p-ink); }
-  .mteam .od{ margin-left:auto; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:500; background:var(--p-raised); color:var(--p-ink); padding:5px 9px; border-radius:8px; min-width:46px; text-align:center; }
-  .mteam .od.hot{ background:var(--p-acc); color:var(--p-acc-ink); }
-  .p-slip{ margin-top:auto; background:var(--p-card); border-top:1px solid var(--p-hair); padding:12px 14px 16px; display:flex; align-items:center; gap:10px; }
-  .p-slip .s-l{ font-size:11px; color:var(--p-mut); }
-  .p-slip .s-l b{ display:block; font-family:'JetBrains Mono',monospace; font-size:14px; color:var(--p-ink); font-weight:500; }
-  .p-slip .s-b{ margin-left:auto; background:var(--p-acc); color:var(--p-acc-ink); font-weight:700; font-size:13px; padding:10px 16px; border-radius:11px; }
-  .chip-float{ position:absolute; z-index:2; left:-26px; bottom:74px; background:var(--surface); border:1px solid var(--hair); border-radius:14px; box-shadow:var(--sh-md); padding:11px 13px; display:flex; align-items:center; gap:10px; animation:float 6s ease-in-out infinite .4s; }
-  .chip-float .cr{ width:30px; height:30px; }
-  .chip-float .t{ font-size:12px; color:var(--mut); } .chip-float .t b{ display:block; font-size:13.5px; color:var(--ink); font-weight:600; }
+  /* section scaffolding */
+  section{ position:relative; }
+  .dark{ background:var(--midnight); color:#fff; }
+  .blue{ background:var(--blue); color:#fff; }
+  .light{ background:var(--paper); color:var(--ink); }
+  .pad-y{ padding:clamp(72px,11vw,150px) 0; }
+  .lede{ font-size:clamp(17px,2.2vw,21px); line-height:1.5; color:var(--steel-d); max-width:34rem; }
+  .dark .lede,.blue .lede{ color:rgba(255,255,255,.72); }
+  .shead{ display:flex; flex-direction:column; gap:20px; }
 
-  /* motion band */
-  .band{ padding:40px 0 48px; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); background:var(--surface); overflow:hidden; }
-  .marquee{ overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent); mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent); }
-  .marquee-track{ display:flex; gap:40px; width:max-content; animation:marq 52s linear infinite; }
-  .marquee.rev .marquee-track{ animation-direction:reverse; }
-  .marquee:hover .marquee-track{ animation-play-state:paused; }
-  .m-cr{ width:44px; height:44px; flex:0 0 auto; opacity:.8; transition:opacity .2s var(--ease), transform .2s var(--ease); }
-  .m-cr:hover{ opacity:1; transform:translateY(-4px) scale(1.1); }
-  @keyframes marq{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
-  .band-mid{ text-align:center; padding:46px 0 42px; }
-  .band-mid h2{ font-size:clamp(32px,4.4vw,52px); }
-  .band-mid p{ margin:18px auto 0; font-size:18px; color:var(--sec); max-width:40rem; line-height:1.5; }
-  .stats{ margin-top:36px; display:flex; justify-content:center; gap:clamp(28px,6vw,72px); flex-wrap:wrap; }
-  .stat{ text-align:center; }
-  .stat .num{ font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:clamp(40px,5vw,58px); letter-spacing:-.04em; line-height:1; }
-  .stat:first-child .num{ color:var(--acc); }
-  .stat .lbl{ margin-top:8px; font-size:14px; color:var(--sec); }
+  /* reveal */
+  [data-reveal]{ transform:translateY(22px); transition:opacity .8s var(--enter),transform .8s var(--enter); }
+  [data-reveal].in{ opacity:1; transform:none; }
 
-  /* cta + footer */
-  .cta-wrap{ padding:88px 0; }
-  .cta-block{ background:var(--acc); border-radius:var(--r-panel); padding:76px 40px; text-align:center; box-shadow:0 30px 70px rgba(11,92,255,.34); }
-  .cta-block h2{ font-size:clamp(40px,6vw,78px); color:#fff; }
-  .cta-block h2 .u{ color:#fff; text-decoration:underline; text-decoration-thickness:.085em; text-underline-offset:.14em; text-decoration-color:rgba(255,255,255,.55); }
-  .cta-block p{ margin:22px auto 0; font-size:18px; color:rgba(255,255,255,.85); max-width:30rem; }
-  .cta-block .actions{ margin-top:32px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
-  .cta-block .btn-primary{ background:#fff; color:var(--acc); box-shadow:0 10px 24px rgba(0,0,0,.18); }
-  .cta-block .btn-primary:hover{ background:rgba(255,255,255,.9); }
-  .cta-block .btn-secondary{ background:rgba(255,255,255,.14); color:#fff; border-color:rgba(255,255,255,.34); }
-  .cta-block .btn-secondary:hover{ background:rgba(255,255,255,.26); }
+  /* ===== HERO / IdentityUniverse ===== */
+  .hero{ position:relative; min-height:100svh; min-height:100vh; overflow:hidden; background:var(--midnight); color:#fff; }
+  .hero .env{ position:absolute; inset:0; z-index:0; background:radial-gradient(60% 58% at 78% 50%, color-mix(in srgb, var(--club) 26%, transparent), transparent 72%); transition:background 1.1s var(--cine); }
+  .hero .grain{ position:absolute; inset:0; z-index:0; opacity:.5; background-image:radial-gradient(rgba(255,255,255,.04) 1px, transparent 1px); background-size:4px 4px; pointer-events:none; }
+  .hero-grid{ position:relative; z-index:2; width:100%; max-width:var(--maxw); margin:0 auto; padding:0 var(--pad); min-height:100svh; min-height:100vh; display:grid; grid-template-columns:1fr; align-content:center; gap:24px; }
+  .hero-copy{ display:flex; flex-direction:column; gap:24px; }
+  .hero h1{ font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:-.04em; line-height:.9; font-size:clamp(46px,8.4vw,104px); margin:0; }
+  .hero h1 .l2{ color:var(--blue); }
+  .hero .sub{ font-size:clamp(16px,2.1vw,20px); color:rgba(255,255,255,.76); max-width:32rem; }
+  .hero-cta{ display:flex; gap:12px; flex-wrap:wrap; }
+  .hero-meta{ display:flex; gap:22px; flex-wrap:wrap; color:rgba(255,255,255,.5); }
+  .hero-meta b{ color:#fff; font-weight:600; }
 
-  footer{ border-top:1px solid var(--hair); padding:44px 0 36px; background:var(--surface); }
-  .foot-top{ display:flex; justify-content:space-between; gap:24px; flex-wrap:wrap; align-items:center; }
-  .foot-links{ display:flex; gap:20px; flex-wrap:wrap; font-size:14.5px; }
-  .foot-links a{ color:var(--sec); } .foot-links a:hover{ color:var(--ink); }
-  .foot-legal{ margin-top:26px; padding-top:20px; border-top:1px solid var(--hair-soft); font-size:12px; color:var(--mut); line-height:1.65; max-width:64em; }
-  .foot-legal .cc{ display:block; margin-top:8px; } .foot-legal a{ color:var(--mut); text-decoration:underline; }
+  .hero-stage-col{ position:relative; }
+  .stage{ position:absolute; inset:0; z-index:0; pointer-events:none; }
+  .orbit{ position:absolute; border-radius:3px; filter:drop-shadow(0 18px 36px rgba(0,0,0,.5)); will-change:transform; }
+  .orbit .crest{ width:100%; height:100%; }
+  .pedestal{ position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:min(300px,80%); aspect-ratio:1; display:grid; place-items:center; z-index:1; }
+  .pedestal .frame{ position:absolute; inset:2%; z-index:0; pointer-events:none; }
+  .pedestal .pbadge{ position:relative; width:64%; aspect-ratio:1; filter:drop-shadow(0 30px 60px rgba(0,0,0,.55)); transition:opacity .55s var(--cine),transform .7s var(--cine); }
+  .pedestal .ptag{ position:absolute; bottom:5%; left:50%; transform:translateX(-50%); white-space:nowrap; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; color:rgba(255,255,255,.72); text-transform:uppercase; }
+  .scrollcue{ position:absolute; left:var(--pad); bottom:22px; z-index:3; display:flex; align-items:center; gap:10px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:rgba(255,255,255,.5); }
+  .scrollcue .ar{ width:20px; height:20px; animation:bob 1.8s var(--ease) infinite; }
+  @keyframes bob{ 0%,100%{ transform:translateY(0) } 50%{ transform:translateY(5px) } }
+  @keyframes drift0{ 0%,100%{ transform:translate(0,0) rotate(-4deg) } 50%{ transform:translate(0,-26px) rotate(3deg) } }
+  @keyframes drift1{ 0%,100%{ transform:translate(0,0) rotate(5deg) } 50%{ transform:translate(14px,-18px) rotate(-3deg) } }
+  @keyframes drift2{ 0%,100%{ transform:translate(0,0) rotate(-2deg) } 50%{ transform:translate(-12px,-22px) rotate(4deg) } }
+
+  /* ===== KINETIC: colours of football ===== */
+  .kin{ min-height:92svh; display:grid; place-items:center; overflow:hidden; text-align:center; }
+  .kin .stageword{ position:relative; width:100%; max-width:var(--maxw); padding:0 var(--pad); }
+  .kin .word{ font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:-.04em; line-height:.86; font-size:clamp(60px,15vw,230px); color:#fff; }
+  .kin .step{ position:absolute; inset:0; display:grid; place-items:center; opacity:0; }
+  .kin .step .word.outline{ color:transparent; -webkit-text-stroke:2px #fff; }
+  .kin .finalline{ display:grid; gap:0; }
+  .kin .finalline .word:nth-child(2){ color:var(--blue); }
+  .kin .macro{ position:absolute; inset:0; overflow:hidden; opacity:0; }
+  .kin .macro .crest{ position:absolute; width:150%; aspect-ratio:1; left:-25%; top:-25%; }
+
+  /* ===== fixture / fallback demo ===== */
+  .fx{ background:var(--midnight-2); border:1px solid var(--hair-d); border-radius:4px; overflow:hidden; }
+  .fx-head{ display:flex; align-items:center; gap:10px; padding:14px 16px; border-bottom:1px solid var(--hair-d); color:rgba(255,255,255,.6); font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
+  .fx-head .dot{ width:8px; height:8px; border-radius:50%; background:var(--blue); }
+  .fx-row{ display:flex; align-items:center; gap:14px; padding:13px 16px; border-bottom:1px solid rgba(255,255,255,.06); }
+  .fx-row:last-child{ border-bottom:0; }
+  .fx-slot{ width:34px; height:34px; flex:0 0 auto; position:relative; }
+  .fx-slot .crest,.fx-slot .holder{ position:absolute; inset:0; transition:opacity .45s var(--ease),transform .45s var(--pop); }
+  .fx-slot .crest{ opacity:0; transform:scale(.6); }
+  .fx-slot.show-badge .crest{ opacity:1; transform:none; } .fx-slot.show-badge .holder{ opacity:0; }
+  .fx-slot.show-official .official{ opacity:1; } .fx-slot.show-official .missing{ opacity:0; }
+  .holder.missing svg{ color:rgba(255,255,255,.22); } .holder.official svg{ color:rgba(255,255,255,.5); }
+  .fx-nm{ display:flex; flex-direction:column; gap:5px; flex:1 1 auto; min-width:0; }
+  .fx-nm b{ font-weight:600; font-size:14px; color:#fff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .fx-nm .src{ font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.05em; text-transform:uppercase; color:var(--steel); }
+  .fx-slot.show-badge ~ .fx-nm .src .b, .fx-nm .src .b{ color:var(--blue); }
+  .fx-od{ display:flex; gap:6px; }
+  .fx-od span{ min-width:40px; text-align:center; font-family:'JetBrains Mono',monospace; font-size:12px; padding:6px 8px; border-radius:3px; background:var(--card-2); color:#fff; }
+  .toggle{ display:inline-flex; background:var(--card); border:1px solid var(--hair-d); border-radius:3px; padding:4px; gap:4px; }
+  .toggle button{ font:inherit; font-size:12.5px; font-weight:600; color:rgba(255,255,255,.6); background:none; border:0; border-radius:2px; padding:9px 14px; cursor:pointer; transition:background .2s,color .2s; white-space:nowrap; }
+  .toggle button.on{ background:var(--blue); color:#fff; }
+
+  /* ===== construction / selector ===== */
+  .cons{ position:relative; width:100%; aspect-ratio:1/1; max-width:420px; margin:0 auto; display:grid; place-items:center; }
+  .cons .grid{ position:absolute; inset:0; background-image:linear-gradient(var(--hair-d) 1px,transparent 1px),linear-gradient(90deg,var(--hair-d) 1px,transparent 1px); background-size:11.1% 11.1%; opacity:.5; }
+  .cons .guide{ position:absolute; inset:0; }
+  .cons .bwrap{ position:relative; width:64%; aspect-ratio:1; }
+  .cons .layer{ position:absolute; inset:0; opacity:0; transition:opacity .5s var(--ease); }
+  .cons.s1 .l-sil,.cons.s2 .l-sil{ opacity:1; } .cons.s2 .l-pat{ opacity:1; } .cons.s3 .l-full{ opacity:1; }
+  .cons .coord{ position:absolute; font-family:'JetBrains Mono',monospace; font-size:10px; color:var(--blue); background:rgba(11,92,255,.12); padding:2px 6px; border-radius:2px; }
+  .swatches{ display:flex; gap:10px; flex-wrap:wrap; }
+  .swatch{ display:flex; align-items:center; gap:9px; font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--steel); }
+  .swatch i{ width:26px; height:26px; border-radius:2px; border:1px solid var(--hair); display:block; }
+  .dark .swatch i{ border-color:var(--hair-d); } .dark .swatch{ color:var(--steel); }
+  .chips{ display:flex; gap:8px; flex-wrap:wrap; }
+  .chip{ font:inherit; font-size:13px; font-weight:500; padding:8px 13px; border-radius:2px; border:1px solid var(--hair-d); background:none; color:rgba(255,255,255,.72); cursor:pointer; transition:all .2s; }
+  .chip:hover{ color:#fff; } .chip.on{ background:#fff; color:var(--midnight); border-color:#fff; }
+  .meta-row{ display:flex; gap:28px; flex-wrap:wrap; }
+  .meta-row .mi{ display:flex; flex-direction:column; gap:3px; }
+  .meta-row .mi .k{ font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--steel); }
+  .meta-row .mi .v{ font-size:16px; font-weight:600; }
+
+  /* ===== montage ===== */
+  .mont{ min-height:92svh; overflow:hidden; display:grid; place-items:center; }
+  .mont .frame{ position:absolute; inset:0; display:grid; place-items:center; opacity:0; transition:opacity .5s var(--ease); padding:var(--pad); }
+  .mont .frame.on{ opacity:1; }
+  .mont .f-badge{ width:min(280px,54vw); aspect-ratio:1; filter:drop-shadow(0 30px 60px rgba(0,0,0,.4)); }
+  .mont .f-macro{ position:absolute; width:150%; aspect-ratio:1; left:-25%; top:-25%; }
+  .mont .f-duo{ display:flex; gap:clamp(16px,4vw,54px); align-items:center; }
+  .mont .f-duo .crest{ width:min(190px,38vw); aspect-ratio:1; }
+  .mont .f-word{ font-family:'Archivo',sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:-.04em; font-size:clamp(40px,9vw,120px); text-align:center; line-height:.9; }
+  .mont .f-lockup{ display:flex; flex-direction:column; align-items:center; gap:22px; }
+  .mont .f-lockup .crest{ width:min(150px,34vw); aspect-ratio:1; }
+
+  /* ===== coverage ===== */
+  .stats{ display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(16px,3vw,40px); }
+  .stat .n{ font-family:'Archivo',sans-serif; font-weight:800; font-size:clamp(44px,7vw,92px); letter-spacing:-.04em; line-height:1; }
+  .stat:first-child .n{ color:var(--blue); }
+  .stat .l{ margin-top:8px; font-size:14px; color:var(--steel-d); }
+  .cols{ display:flex; gap:14px; overflow:hidden; height:clamp(300px,42vw,440px); -webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent); mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent); }
+  .col{ flex:1 1 0; min-width:0; display:flex; flex-direction:column; gap:14px; will-change:transform; }
+  .col .crest{ width:100%; aspect-ratio:1; }
+
+  /* ===== product contexts + size ramp ===== */
+  .ctx-tabs{ display:flex; gap:8px; flex-wrap:wrap; }
+  .ctx-tabs button{ font:inherit; font-size:13.5px; font-weight:500; padding:9px 15px; border-radius:2px; border:1px solid var(--hair); background:none; color:var(--steel-d); cursor:pointer; transition:all .2s; }
+  .ctx-tabs button.on{ background:var(--ink); color:#fff; border-color:var(--ink); }
+  .ctx-stage{ position:relative; background:var(--midnight); border-radius:4px; min-height:clamp(320px,38vw,420px); overflow:hidden; display:grid; place-items:center; padding:22px; }
+  .ctx-view{ position:absolute; inset:0; opacity:0; transition:opacity .35s var(--ease); display:grid; place-items:center; padding:22px; pointer-events:none; }
+  .ctx-view.on{ opacity:1; pointer-events:auto; }
+  .ramp{ display:flex; align-items:flex-end; gap:clamp(12px,3vw,30px); flex-wrap:wrap; }
+  .ramp .u{ display:flex; flex-direction:column; align-items:center; gap:8px; }
+  .ramp .u .crest{ display:block; }
+  .ramp .u .lab{ font-family:'JetBrains Mono',monospace; font-size:10px; color:var(--steel); }
+
+  /* mock UIs (product contexts) */
+  .mock{ width:100%; max-width:440px; color:#fff; font-size:13px; }
+  .mck-card{ background:var(--card); border:1px solid var(--hair-d); border-radius:6px; padding:14px; }
+  .mck-row{ display:flex; align-items:center; gap:10px; padding:9px 0; border-bottom:1px solid rgba(255,255,255,.07); }
+  .mck-row:last-child{ border-bottom:0; }
+  .mck-row .crest{ width:26px; height:26px; flex:0 0 auto; }
+  .mck-row .tn{ flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .mck-row .od{ font-family:'JetBrains Mono',monospace; background:var(--card-2); padding:5px 9px; border-radius:3px; min-width:42px; text-align:center; }
+  .mck-row .pos{ width:20px; color:var(--steel); font-family:'JetBrains Mono',monospace; }
+  .mck-board{ background:#05070d; border:1px solid var(--hair-d); border-radius:6px; padding:18px; display:flex; align-items:center; justify-content:center; gap:18px; }
+  .mck-board .crest{ width:52px; height:52px; } .mck-board .sc{ font-family:'Archivo',sans-serif; font-weight:800; font-size:40px; letter-spacing:.02em; }
+  .mck-board .vs{ color:var(--steel); font-family:'JetBrains Mono',monospace; font-size:11px; }
+
+  /* ===== API resolver ===== */
+  .pipe{ display:flex; flex-direction:column; gap:12px; }
+  .pstep{ display:flex; align-items:center; gap:14px; padding:14px 16px; border:1px solid var(--hair-d); border-radius:3px; background:var(--card); opacity:.4; transform:translateX(-6px); transition:opacity .4s var(--ease),transform .4s var(--ease),border-color .4s; }
+  .pstep.on{ opacity:1; transform:none; border-color:rgba(11,92,255,.5); }
+  .pstep .num{ font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--blue); width:26px; }
+  .pstep .crest{ width:30px; height:30px; } .pstep .big{ font-family:'JetBrains Mono',monospace; font-size:13px; }
+  .pstep .sub{ font-size:12px; color:var(--steel); }
+  .code{ background:#05070d; border:1px solid var(--hair-d); border-radius:4px; padding:16px 18px; overflow:auto; }
+  .code pre{ margin:0; font-family:'JetBrains Mono',monospace; font-size:12.5px; line-height:1.7; color:#cdd6e6; white-space:pre; }
+  .code .k{ color:#6aa3ff; } .code .s{ color:#7ee0a3; } .code .c{ color:#5b6676; }
+
+  /* ===== faq ===== */
+  .faq details{ border-top:1px solid var(--hair); padding:4px 0; }
+  .faq details[open]{ } .faq summary{ list-style:none; cursor:pointer; display:flex; align-items:center; gap:14px; padding:20px 0; font-family:'Archivo',sans-serif; font-weight:600; font-size:clamp(17px,2.4vw,22px); letter-spacing:-.01em; }
+  .faq summary::-webkit-details-marker{ display:none; }
+  .faq summary .pl{ margin-left:auto; width:20px; height:20px; position:relative; flex:0 0 auto; }
+  .faq summary .pl::before,.faq summary .pl::after{ content:""; position:absolute; background:var(--blue); transition:transform .3s var(--ease); }
+  .faq summary .pl::before{ left:9px; top:2px; width:2px; height:16px; } .faq summary .pl::after{ left:2px; top:9px; width:16px; height:2px; }
+  .faq details[open] summary .pl::before{ transform:scaleY(0); }
+  .faq .ans{ padding:0 0 22px; max-width:46rem; color:var(--steel-d); }
+
+  /* footer */
+  footer{ background:var(--midnight); color:#fff; padding:64px 0 40px; }
+  .foot-grid{ display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:30px; }
+  .foot-grid h4{ font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--steel); margin:0 0 14px; font-weight:500; }
+  .foot-grid a{ display:block; font-size:14px; color:rgba(255,255,255,.76); padding:5px 0; } .foot-grid a:hover{ color:#fff; }
+  .foot-legal{ margin-top:48px; padding-top:22px; border-top:1px solid var(--hair-d); font-size:12px; color:var(--steel); line-height:1.7; max-width:68rem; }
+  .foot-legal a{ color:var(--steel); text-decoration:underline; }
 
   /* dialog */
-  .overlay{ position:fixed; inset:0; z-index:100; display:none; align-items:center; justify-content:center; padding:20px; background:rgba(20,22,24,.42); backdrop-filter:blur(3px); }
+  .overlay{ position:fixed; inset:0; z-index:100; display:none; align-items:center; justify-content:center; padding:20px; background:rgba(8,11,20,.6); backdrop-filter:blur(4px); }
   .overlay.open{ display:flex; }
-  .modal{ width:100%; max-width:450px; background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-panel); overflow:hidden; box-shadow:var(--sh-lg); animation:rise .24s var(--ease); }
-  @keyframes rise{ from{ opacity:0; transform:translateY(10px);} to{ opacity:1; transform:none;} }
-  .modal-head{ padding:26px 26px 0; display:flex; justify-content:space-between; align-items:flex-start; }
-  .modal-head h3{ margin:0; font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:23px; letter-spacing:-.02em; }
-  .modal-head .x{ background:transparent; border:0; color:var(--mut); cursor:pointer; padding:4px; margin:-4px; border-radius:8px; }
-  .modal-head .x:hover{ color:var(--ink); background:var(--raised); }
-  .modal-sub{ padding:9px 26px 0; font-size:14.5px; color:var(--sec); }
-  .modal-body{ padding:22px 26px 26px; }
-  .field{ margin-bottom:15px; } .field label{ display:block; font-size:13px; color:var(--sec); margin-bottom:7px; }
-  .field input{ width:100%; font:inherit; font-size:15px; color:var(--ink); background:var(--bg); border:1px solid var(--hair); border-radius:var(--r-ctl); padding:12px 14px; outline:none; transition:border-color .15s, box-shadow .15s; }
-  .field input::placeholder{ color:var(--mut); }
-  .field input:focus{ border-color:var(--acc); box-shadow:0 0 0 3px var(--acc-soft); }
-  .note{ font-size:12.5px; color:var(--mut); line-height:1.6; margin-top:14px; } .note a{ color:var(--acc-deep); font-weight:500; }
+  .modal{ width:100%; max-width:450px; background:var(--paper); color:var(--ink); border-radius:6px; overflow:hidden; box-shadow:0 40px 90px rgba(0,0,0,.4); animation:rise .24s var(--enter); }
+  @keyframes rise{ from{ opacity:0; transform:translateY(10px) } to{ opacity:1; transform:none } }
+  .modal-head{ padding:24px 24px 0; display:flex; justify-content:space-between; align-items:flex-start; }
+  .modal-head h3{ margin:0; font-family:'Archivo',sans-serif; font-weight:800; font-size:23px; }
+  .modal-head .x{ background:none; border:0; color:var(--steel-d); cursor:pointer; padding:4px; }
+  .modal-sub{ padding:8px 24px 0; font-size:14.5px; color:var(--steel-d); }
+  .modal-body{ padding:20px 24px 24px; }
+  .field{ margin-bottom:14px; } .field label{ display:block; font-size:13px; color:var(--steel-d); margin-bottom:7px; }
+  .field input{ width:100%; font:inherit; font-size:15px; background:#fff; border:1px solid var(--hair); border-radius:3px; padding:12px 14px; outline:none; }
+  .field input:focus{ border-color:var(--blue); box-shadow:0 0 0 3px var(--blue-soft); }
+  .note{ font-size:12.5px; color:var(--steel); line-height:1.6; margin-top:12px; } .note a{ color:var(--blue-700); }
   .err{ display:none; font-size:13.5px; color:#c0392b; margin:0 0 12px; } .err.show{ display:block; }
   .keyout{ display:none; } .keyout.show{ display:block; }
-  .keybox{ display:flex; align-items:center; gap:8px; background:var(--bg); border:1px solid var(--hair); border-radius:var(--r-ctl); padding:11px 13px; }
-  .keybox code{ font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--acc-deep); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }
-  .keybox button{ border:1px solid var(--hair); background:var(--surface); color:var(--sec); border-radius:7px; padding:7px 11px; font:inherit; font-size:12px; cursor:pointer; }
-  .keybox button:hover{ color:var(--ink); }
-  .banner{ display:none; background:var(--acc-soft); color:var(--acc-deep); text-align:center; font-size:13.5px; padding:10px 16px; border-bottom:1px solid var(--hair); }
-  .banner.show{ display:block; }
+  .keybox{ display:flex; align-items:center; gap:8px; background:#fff; border:1px solid var(--hair); border-radius:3px; padding:11px 13px; }
+  .keybox code{ font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--blue-700); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }
+  .keybox button{ border:1px solid var(--hair); background:var(--paper); border-radius:3px; padding:7px 11px; font:inherit; font-size:12px; cursor:pointer; }
 
-  /* motion */
-  .reveal{ opacity:0; transform:translateY(12px); }
-  .js .anim{ opacity:0; transform:translateY(24px); transition:opacity .7s var(--ease), transform .7s var(--ease); }
-  .js .anim.in{ opacity:1; transform:none; }
-
-  @media (max-width:960px){
-    .hero-grid{ grid-template-columns:1fr; gap:34px; }
-    .stage{ min-height:0; padding:10px 0 0; }
-    .phone{ transform:rotateY(-12deg) rotateX(3deg) rotate(1deg) scale(.92); }
-    .chip-float{ left:0; }
+  /* responsive */
+  @media (min-width:860px){
+    .nav-right .burger{ display:none; }
+    .hero-grid{ grid-template-columns:1.06fr .9fr; align-items:center; gap:48px; }
+    .hero-copy{ gap:26px; }
+    .hero-stage-col{ height:min(600px,74vh); }
+    .fx-layout{ grid-template-columns:1.25fr .78fr !important; align-items:start !important; }
+    .cons-layout{ grid-template-columns:1fr 1fr !important; align-items:center !important; }
+    .cov-layout{ grid-template-columns:.92fr 1.08fr !important; align-items:center !important; }
+    .dev-layout{ grid-template-columns:1fr 1fr !important; align-items:start !important; }
   }
-  @media (max-width:620px){
-    .hero{ padding:40px 0 48px; } .nav-links{ display:none; } .nav-right .btn-ghost{ display:none; }
-    .hero h1{ font-size:clamp(46px,14vw,64px); }
-    .phone{ transform:none; width:280px; height:574px; animation:none; } .stage::before{ display:none; } .chip-float{ display:none; }
-    .cta-wrap{ padding:60px 0; } .cta-block{ padding:56px 24px; }
-    .stats{ gap:24px 36px; }
+  @media (max-width:859px){
+    .nav-links,.nav-right .lk,.nav-right .btn{ display:none; }
+    .burger{ display:flex; }
+    .hero-grid{ min-height:auto; padding:96px var(--pad) 72px; gap:22px; }
+    .hero-stage-col{ height:280px; order:-1; }
+    .stage{ display:none; }
+    .pedestal{ width:min(250px,66%); }
+    .foot-grid{ grid-template-columns:1fr 1fr; gap:26px; }
+    .cols{ height:360px; }
   }
-  @media (prefers-reduced-motion:reduce){ *{ scroll-behavior:auto; } .reveal,.js .anim{ opacity:1; transform:none; } .phone,.chip-float{ animation:none; } .stage:hover .phone{ transition:none; } .marquee-track{ animation:none; } .eyebrow .pip{ animation:none; } }
+  @media (max-width:520px){
+    .stats{ grid-template-columns:1fr; gap:18px; text-align:left; }
+    .foot-grid{ grid-template-columns:1fr; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{ scroll-behavior:auto !important; }
+    [data-reveal]{ opacity:1 !important; transform:none !important; transition:none !important; }
+    .orbit,.scrollcue .ar{ animation:none !important; }
+    .col{ transform:none !important; }
+  }
 </style>
 <script>document.documentElement.className='js';</script>
 </head>
 <body>
-<div class="banner" id="banner">That page needs a key — grab a free one below, or try the public demo key.</div>
 
+<!-- NAV -->
 <header class="nav" id="nav">
-  <div class="wrap nav-in">
-    <a class="brand" href="#top">
-      <svg class="mk" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/><path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0b5cff" stroke="#FFFFFF" stroke-width="1.5"/><path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" stroke="url(#LGn)" stroke-width="1.5"/><path d="M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V1.5Z" fill="#FFFFFF" fill-opacity="0.2"/><defs><linearGradient id="LGn" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.5" stop-color="#0b5cff" stop-opacity="0.5"/><stop offset="1" stop-color="#0b5cff" stop-opacity="0.2"/></linearGradient></defs></svg>
-      badges.football
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="badges.football home">
+      <span class="mk" id="nav-mk"></span> badges.football
     </a>
     <nav class="nav-links">
-      <a href="integrate.html">Docs</a>
+      <a href="#how">How it works</a>
+      <a href="coverage.html">Coverage</a>
+      <a href="integrate.html">Developers</a>
       <a href="demo.html">Live demo</a>
-      <a href="https://github.com/robking26/badges-football" target="_blank" rel="noopener">GitHub</a>
     </nav>
     <div class="nav-sp"></div>
     <div class="nav-right">
-      <a class="btn btn-ghost btn-sm" href="library.html">Sign in</a>
-      <button class="btn btn-primary btn-sm" data-open="key">Get a free key</button>
+      <a class="lk" href="library.html">Sign in</a>
+      <button class="btn btn-primary btn-sm" data-open="key">Talk to us</button>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     </div>
   </div>
 </header>
 
+<!-- MOBILE MENU -->
+<div class="msheet" id="msheet">
+  <div class="msheet-top">
+    <span class="brand"><span class="mk" id="msheet-mk"></span> badges.football</span>
+    <button class="x" id="msheet-x" aria-label="Close menu"><svg class="ico" viewBox="0 0 24 24" style="width:26px;height:26px"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+  </div>
+  <nav>
+    <a href="#how" data-mclose>How it works</a>
+    <a href="coverage.html">Coverage</a>
+    <a href="integrate.html">Developers</a>
+    <a href="demo.html">Live demo</a>
+    <a href="library.html">Sign in</a>
+  </nav>
+  <div class="mcta">
+    <button class="btn btn-primary btn-block" data-open="key" style="width:100%">Talk to us</button>
+  </div>
+</div>
+
 <main id="top">
 
-  <!-- 1 — HERO -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="reveal">
-        <span class="eyebrow"><span class="pip"></span>Open-source football identity API</span>
-        <h1>The crest for <span class="u">every</span> team</h1>
-        <p class="sub">One consistent, independently-designed identity for thousands of clubs — resolved by slug or your data provider's team ID, as SVG or PNG.</p>
-        <div class="hero-actions">
-          <button class="btn btn-primary" data-open="key">
-            <svg class="ico" viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.6 7.6a5 5 0 1 1-7.1 7.1 5 5 0 0 1 7.1-7.1zm0 0L15 8m0 0l3 3m-3-3l2-2"/></svg>
-            Get a free key
-          </button>
-          <a class="btn btn-secondary" href="integrate.html">Read the docs</a>
+  <!-- 02 — HERO / IDENTITY UNIVERSE -->
+  <section class="hero" id="hero" data-nav="dark">
+    <div class="env" id="hero-env"></div>
+    <div class="grain"></div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-reveal style="color:rgba(255,255,255,.6)">The colours of football</p>
+        <h1 data-reveal data-reveal-d="80">Every team.<br><span class="l2">An identity.</span></h1>
+        <p class="sub" data-reveal data-reveal-d="160">Independent football identities, built for the entire game. One consistent visual system for thousands of teams — with or without licensed artwork.</p>
+        <div class="hero-cta" data-reveal data-reveal-d="240">
+          <a class="btn btn-primary" href="#how">Explore the system</a>
+          <button class="btn btn-line on-dark" data-open="key">Talk to us</button>
         </div>
-        <div class="req"><span class="m">GET</span><code>/v1/badge/liverpool-fc.svg</code></div>
+        <div class="hero-meta mono" data-reveal data-reveal-d="300">
+          <span><b>818+</b> teams</span><span><b>37</b> countries</span><span><b>SVG · PNG</b> delivery</span>
+        </div>
       </div>
+      <div class="hero-stage-col" aria-hidden="true">
+        <div class="stage" id="hero-stage"></div>
+        <div class="pedestal" id="pedestal">
+          <svg class="frame" viewBox="0 0 100 100" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="0.6"><path d="M4 22V6a2 2 0 0 1 2-2h16M78 4h16a2 2 0 0 1 2 2v16M96 78v16a2 2 0 0 1-2 2H78M22 96H6a2 2 0 0 1-2-2V78"/></svg>
+          <div class="pbadge crest" id="ped-badge"></div>
+          <div class="ptag mono" id="ped-tag"></div>
+        </div>
+      </div>
+    </div>
+    <div class="scrollcue"><svg class="ar ico" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg> Scroll</div>
+  </section>
 
-      <div class="reveal stage">
-        <div class="chip-float"><span class="cr" id="chip-cr"></span><span class="t">Resolved<b>liverpool-fc.svg</b></span></div>
-        <div class="phone">
-          <div class="screen">
-            <div class="notch"></div>
-            <div class="p-head"><span class="plogo"><i></i> matchday</span><span class="bal">£50.00</span></div>
-            <div class="p-tabs"><span class="on">Football</span><span>In-play</span><span>Bets</span></div>
-            <div class="p-body"><div class="p-lbl">Top matches</div><div id="p-cards"></div></div>
-            <div class="p-slip"><div class="s-l">2 selections<b>£10 → £42.90</b></div><div class="s-b">Place bet</div></div>
+  <!-- 03 — KINETIC STATEMENT -->
+  <section class="kin dark" id="kinetic" data-nav="dark">
+    <div class="stageword" id="kin-stage" aria-hidden="true">
+      <div class="macro" id="kin-macro"><div class="crest" id="kin-macro-crest"></div></div>
+      <div class="step" data-k="0"><div class="word">Every</div></div>
+      <div class="step" data-k="1"><div class="word">Team.</div></div>
+      <div class="step" data-k="2"><div class="word outline">An</div></div>
+      <div class="step" data-k="3"><div class="word outline">Identity.</div></div>
+      <div class="step" data-k="4"><div class="finalline"><div class="word">Every</div><div class="word">Team.</div><div class="word">An&nbsp;ID.</div></div></div>
+    </div>
+    <h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">The colours of football — every team, an identity.</h2>
+  </section>
+
+  <!-- 04 — LICENSING PROBLEM / FALLBACK -->
+  <section class="light pad-y" id="how" data-nav="light">
+    <div class="wrap">
+      <div class="shead" data-reveal style="max-width:46rem">
+        <p class="eyebrow">01 — The problem</p>
+        <h2 class="disp" style="font-size:var(--d-m)">Football doesn't stop where licensing does.</h2>
+        <p class="lede">Most football products cover more teams than their licensed artwork supports. The result is a patchwork: official crests where you have rights, blanks and grey placeholders everywhere else. Badges fills the gaps with one consistent independent identity.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr;gap:28px;margin-top:40px" class="fx-layout">
+        <div class="fx" data-reveal data-reveal-d="80">
+          <div class="fx-head"><span class="dot"></span> Fixtures · match centre</div>
+          <div id="fx-rows"></div>
+        </div>
+        <div data-reveal data-reveal-d="140" style="display:flex;flex-direction:column;gap:18px;justify-content:center">
+          <div class="toggle" id="fx-toggle" role="tablist">
+            <button data-mode="0" class="on">Licensed only</button>
+            <button data-mode="1">+ Badges fallback</button>
+            <button data-mode="2">Fully independent</button>
+          </div>
+          <p class="mono" id="fx-caption" style="font-size:12.5px;color:var(--steel-d);letter-spacing:.02em;max-width:30rem;line-height:1.7"></p>
+          <p class="note" style="margin:0;max-width:30rem">Resolution is customer-side: <code class="mono" style="color:var(--blue-700)">licensedAsset ?? badgesAsset</code>. Official artwork stays exactly as you hold it; independent identities only appear where artwork is missing. Nothing morphs — sources are swapped, never disguised.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 — BUILT FROM THE COLOURS -->
+  <section class="dark pad-y" id="construction" data-nav="dark">
+    <div class="wrap">
+      <div class="shead" data-reveal style="max-width:46rem">
+        <p class="eyebrow">02 — The system</p>
+        <h2 class="disp" style="font-size:var(--d-m)">Built from the colours of the game.</h2>
+        <p class="lede">Every identity is assembled from canonical team data: club colour metadata drives a consistent badge geometry and pattern. Same system, every team — rendered identically, forever.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr;gap:40px;margin-top:44px;align-items:center" class="cons-layout">
+        <div data-reveal>
+          <div class="cons s3" id="cons">
+            <div class="grid"></div>
+            <div class="bwrap">
+              <div class="layer l-sil crest" id="cons-sil"></div>
+              <div class="layer l-pat crest" id="cons-pat"></div>
+              <div class="layer l-full crest" id="cons-full"></div>
+            </div>
+            <span class="coord" style="top:8%;left:8%">4,0.75</span>
+            <span class="coord" style="bottom:8%;right:8%">14,17.25</span>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 2 — MOTION BAND -->
-  <section class="band">
-    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqA"></div></div>
-    <div class="wrap band-mid anim">
-      <h2>One system. Every badge.</h2>
-      <p>The same independently-designed crest everywhere team identity shows up — match cards, tables, bet slips — pulled live from the API by slug or provider ID.</p>
-      <div class="stats">
-        <div class="stat"><div class="num">6,900+</div><div class="lbl">Teams</div></div>
-        <div class="stat"><div class="num">172</div><div class="lbl">Countries</div></div>
-        <div class="stat"><div class="num">340+</div><div class="lbl">Leagues</div></div>
-      </div>
-    </div>
-    <div class="marquee rev" aria-hidden="true"><div class="marquee-track" id="marqB"></div></div>
-  </section>
-
-  <!-- 3 — CTA -->
-  <section class="cta-wrap">
-    <div class="wrap">
-      <div class="cta-block anim">
-        <h2>Put a crest on <span class="u">every</span> team</h2>
-        <p>Create a free key with your email and make your first call in the next minute.</p>
-        <div class="actions">
-          <button class="btn btn-primary" data-open="key">Get a free key</button>
-          <a class="btn btn-secondary" href="demo.html">See the live demo</a>
+        <div data-reveal data-reveal-d="100" style="display:flex;flex-direction:column;gap:24px">
+          <div class="chips" id="cons-chips"></div>
+          <div class="meta-row" id="cons-meta"></div>
+          <div class="swatches" id="cons-sw"></div>
+          <p class="note" style="margin:0;color:var(--steel);max-width:32rem">Rendered live from the published dataset — the exact SVG the API delivers. Geometry and colour divisions are never altered to suit the surrounding brand.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 — MONTAGE -->
+  <section class="mont dark" id="montage" data-nav="dark" aria-label="Identity montage">
+    <div style="position:absolute;inset:0" id="mont-stage" aria-hidden="true"></div>
+    <div class="wrap" style="position:relative;z-index:3;align-self:start;padding-top:40px">
+      <p class="eyebrow" data-reveal style="color:rgba(255,255,255,.6)">03 — The colours of football</p>
+    </div>
+  </section>
+
+  <!-- 07 — COVERAGE -->
+  <section class="light pad-y" id="coverage" data-nav="light">
+    <div class="wrap">
+      <div style="display:grid;grid-template-columns:1fr;gap:36px" class="cov-layout">
+        <div class="shead" data-reveal style="max-width:40rem">
+          <p class="eyebrow">04 — The entire game</p>
+          <h2 class="disp" style="font-size:var(--d-m)">One visual system.<br>The entire game.</h2>
+          <p class="lede">Verified, published coverage today — growing continuously. Explore exactly which teams, countries and competitions are live.</p>
+          <div class="stats" data-reveal data-reveal-d="80" style="margin-top:8px">
+            <div class="stat"><div class="n" data-count="818">818</div><div class="l">Published teams</div></div>
+            <div class="stat"><div class="n" data-count="37">37</div><div class="l">Countries</div></div>
+            <div class="stat"><div class="n" data-count="44">44</div><div class="l">Competitions</div></div>
+          </div>
+          <div style="margin-top:8px"><a class="btn btn-fill-ink" href="coverage.html">Check coverage</a></div>
+        </div>
+        <div class="cols" id="cov-cols" data-reveal data-reveal-d="120" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 — PRODUCT CONTEXTS -->
+  <section class="light pad-y" id="product" data-nav="light" style="border-top:1px solid var(--hair)">
+    <div class="wrap">
+      <div class="shead" data-reveal style="max-width:46rem">
+        <p class="eyebrow">05 — Made for your product</p>
+        <h2 class="disp" style="font-size:var(--d-m)">One asset. Every context.</h2>
+        <p class="lede">The same identity holds up from a 16-pixel table row to a stadium scoreboard. Pixel-identical across every surface in your product.</p>
+      </div>
+      <div style="margin-top:36px;display:flex;flex-direction:column;gap:20px">
+        <div class="ctx-tabs" data-reveal id="ctx-tabs">
+          <button class="on" data-ctx="0">Sportsbook</button>
+          <button data-ctx="1">League table</button>
+          <button data-ctx="2">Scoreboard</button>
+          <button data-ctx="3">Size ramp</button>
+        </div>
+        <div class="ctx-stage" data-reveal data-reveal-d="60" id="ctx-stage"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 — DEVELOPER -->
+  <section class="dark pad-y" id="developers" data-nav="dark">
+    <div class="wrap">
+      <div class="shead" data-reveal style="max-width:46rem">
+        <p class="eyebrow">06 — One integration</p>
+        <h2 class="disp" style="font-size:var(--d-m)">One integration. Every identity.</h2>
+        <p class="lede">Resolve by canonical slug or your data provider's team ID. One request returns a crisp SVG or PNG — no asset pipeline to build.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr;gap:34px;margin-top:40px" class="dev-layout">
+        <div data-reveal>
+          <div class="pipe" id="pipe">
+            <div class="pstep" data-s="0"><span class="num">01</span><div><div class="big">providerTeamId: 8650</div><div class="sub">Your data feed</div></div></div>
+            <div class="pstep" data-s="1"><span class="num">02</span><div><div class="big">→ liverpool-fc</div><div class="sub">Canonical team record</div></div></div>
+            <div class="pstep" data-s="2"><span class="num">03</span><div class="crest" id="pipe-crest" style="width:30px;height:30px"></div><div><div class="big">badge asset</div><div class="sub">From the published dataset</div></div></div>
+            <div class="pstep" data-s="3"><span class="num">04</span><div><div class="big">GET /v1/badge/liverpool-fc.svg</div><div class="sub">Delivered identity · SVG or PNG</div></div></div>
+          </div>
+        </div>
+        <div data-reveal data-reveal-d="100" style="display:flex;flex-direction:column;gap:14px">
+          <div class="code"><pre><span class="c">// Resolve by slug — SVG</span>
+<span class="k">GET</span> https://badges.football/v1/badge/<span class="s">liverpool-fc</span>.svg?key=<span class="s">demo</span>
+
+<span class="c">// Drop-in &lt;img&gt;, scales to any size</span>
+&lt;img src=<span class="s">"/v1/badge/ssc-napoli.svg?key=demo"</span>
+     alt=<span class="s">"SSC Napoli"</span> width=<span class="s">"48"</span>&gt;
+
+<span class="c">// Customer-side fallback</span>
+<span class="k">const</span> src = licensed[id] ?? badges(id)</pre></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary btn-sm" data-open="key">Get a free key</button><a class="btn btn-line on-dark btn-sm" href="integrate.html">Read the docs</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 — FAQ -->
+  <section class="light pad-y" id="faq" data-nav="light">
+    <div class="wrap" style="max-width:920px">
+      <div class="shead" data-reveal style="margin-bottom:12px">
+        <p class="eyebrow">07 — Questions</p>
+        <h2 class="disp" style="font-size:var(--d-m)">Good to know.</h2>
+      </div>
+      <div class="faq" data-reveal>
+        <details><summary>Are these official club crests?<span class="pl"></span></summary><div class="ans">No. Badges are independent visual identifiers created from club colour metadata and a consistent design system — not reproductions of official crests. They're not affiliated with, endorsed by, or licensed from any club, league or governing body.</div></details>
+        <details><summary>Can we keep our existing licensed artwork?<span class="pl"></span></summary><div class="ans">Yes. Badges is designed to sit alongside artwork you already hold the rights to. Keep official assets where you have them; use the corresponding independent identity only where artwork is missing. You decide the resolution order.</div></details>
+        <details><summary>How do we map teams?<span class="pl"></span></summary><div class="ans">Resolve by canonical team slug or by your data provider's team ID. Consistent identifiers mean the same team always returns the same identity.</div></details>
+        <details><summary>What formats are delivered?<span class="pl"></span></summary><div class="ans">Crisp SVG for interface use at any scale, plus PNG where raster is required. The asset is identical across every size and context.</div></details>
+        <details><summary>Does using independent badges remove IP obligations?<span class="pl"></span></summary><div class="ans">No. Independent identities avoid reproducing official crests, but you remain responsible for your own use of team and competition names and any other rights in your product.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13 — CLOSING -->
+  <section class="blue pad-y" id="closing" data-nav="blue" style="text-align:center;overflow:hidden">
+    <div style="position:absolute;inset:0;z-index:0;opacity:.14" id="close-stage" aria-hidden="true"></div>
+    <div class="wrap" style="position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:26px">
+      <h2 class="disp" data-reveal style="font-size:var(--d-l);color:#fff">Give football<br>its identity.</h2>
+      <p data-reveal data-reveal-d="80" style="font-size:clamp(17px,2.2vw,21px);color:rgba(255,255,255,.86);max-width:30rem">Keep what you have. Complete what you don't. One integration, every identity.</p>
+      <div data-reveal data-reveal-d="140" style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+        <button class="btn" style="background:#fff;color:var(--blue)" data-open="key">Talk to us</button>
+        <a class="btn btn-line on-light" href="coverage.html">Explore coverage</a>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
+<!-- FOOTER -->
+<footer data-nav="dark">
   <div class="wrap">
-    <div class="foot-top">
-      <a class="brand" href="#top" style="font-size:18px;">
-        <svg class="mk" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:22px;height:22px;"><path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/><path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0b5cff" stroke="#FFFFFF" stroke-width="1.5"/><path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" stroke="url(#LGf)" stroke-width="1.5"/><path d="M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V1.5Z" fill="#FFFFFF" fill-opacity="0.2"/><defs><linearGradient id="LGf" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.5" stop-color="#0b5cff" stop-opacity="0.5"/><stop offset="1" stop-color="#0b5cff" stop-opacity="0.2"/></linearGradient></defs></svg>
-        badges.football
-      </a>
-      <div class="foot-links">
-        <a href="integrate.html">Docs</a><a href="coverage.html">Coverage</a><a href="demo.html">Live demo</a>
-        <a href="https://github.com/robking26/badges-football" target="_blank" rel="noopener">GitHub</a><a href="LICENSE">License</a><a href="library.html">Sign in</a>
+    <div class="foot-grid">
+      <div>
+        <span class="brand" style="font-size:20px"><span class="mk" id="foot-mk"></span> badges.football</span>
+        <p style="margin-top:14px;color:var(--steel);font-size:13.5px;max-width:24rem">Independent football identities, built for the entire game.</p>
       </div>
+      <div><h4>Product</h4><a href="#how">How it works</a><a href="coverage.html">Coverage</a><a href="demo.html">Live demo</a><a href="#product">Applications</a></div>
+      <div><h4>Developers</h4><a href="integrate.html">Documentation</a><a href="#developers">API</a><a href="library.html">Sign in</a><button class="btn" style="all:unset;cursor:pointer;color:rgba(255,255,255,.76);font-size:14px;padding:5px 0;display:block" data-open="key">Get a key</button></div>
+      <div><h4>Company</h4><a href="https://github.com/robking26/badges-football" target="_blank" rel="noopener">GitHub</a><a href="LICENSE">License</a><button class="btn" style="all:unset;cursor:pointer;color:rgba(255,255,255,.76);font-size:14px;padding:5px 0;display:block" data-open="key">Talk to us</button></div>
     </div>
     <p class="foot-legal">
-      badges.football provides independently created visual identifiers using its own design system, rather than reproductions of official club crests. Not affiliated with, endorsed by, or licensed from any club, league, governing body or data provider; team and provider names are used for identification only. The betting interface shown is an illustrative mock-up, not a real product.
-      <span class="cc">Open source under the MIT license. Website design follows the <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">unslop</a> method. © <span id="year"></span> badges.football</span>
+      badges.football provides independently created visual identifiers using its own design system, rather than reproductions of official club crests. Not affiliated with, endorsed by, or licensed from any club, league, governing body or data provider; team and provider names are used for identification only. Independent identities are not a substitute for licences you may require for other elements of your product. Any official-artwork comparisons shown on this page use clearly-labelled placeholders, not real club crests.
+      <br><br>Open source under the MIT license. Website design follows the <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">unslop</a> method. © <span id="year"></span> badges.football
     </p>
   </div>
 </footer>
 
-<!-- GET A FREE KEY -->
+<!-- DIALOG -->
 <div class="overlay" id="overlay">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="key-title">
-    <div class="modal-head"><h3 id="key-title">Get a free key</h3><button class="x" id="key-close" aria-label="Close"><svg class="ico" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div>
-    <p class="modal-sub">Create a key instantly and start calling the API.</p>
+    <div class="modal-head"><h3 id="key-title">Let's talk</h3><button class="x" id="key-close" aria-label="Close"><svg class="ico" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div>
+    <p class="modal-sub">Create a free key instantly, or start a conversation about coverage and integration.</p>
     <div class="modal-body">
       <form id="key-form">
-        <div style="position:absolute;left:-9999px;" aria-hidden="true"><label for="k-web">Website</label><input type="text" id="k-web" name="company_website" tabindex="-1" autocomplete="off"></div>
+        <div style="position:absolute;left:-9999px" aria-hidden="true"><label for="k-web">Website</label><input type="text" id="k-web" name="company_website" tabindex="-1" autocomplete="off"></div>
         <p class="err" id="key-err"></p>
         <div class="field"><label for="k-email">Email</label><input type="email" id="k-email" placeholder="you@example.com" required></div>
-        <div class="field"><label for="k-label">Project name <span style="color:var(--mut)">(optional)</span></label><input type="text" id="k-label" placeholder="My football app"></div>
-        <button type="submit" class="btn btn-primary btn-block" id="key-submit">Create my key</button>
-        <p class="note">Your key authenticates API calls. We store your email only to issue and manage the key.</p>
+        <div class="field"><label for="k-label">Project <span style="color:var(--steel)">(optional)</span></label><input type="text" id="k-label" placeholder="Your football product"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%" id="key-submit">Create my key</button>
+        <p class="note">We store your email only to issue and manage your key. Prefer a conversation? Reply to the welcome email and we'll pick it up.</p>
       </form>
       <div class="keyout" id="key-out">
         <div class="field"><label>Your API key</label><div class="keybox"><code id="key-value"></code><button type="button" id="key-copy">Copy</button></div></div>
-        <p class="note">Store this safely. Pass it as <code>?key=…</code> or the <code>x-api-key</code> header. Start with the <a href="integrate.html">docs</a> or the <a href="demo.html">live demo</a>.</p>
-        <button type="button" class="btn btn-secondary btn-block" id="key-done" style="margin-top:6px;">Done</button>
+        <p class="note">Pass it as <code>?key=…</code> or the <code>x-api-key</code> header. Start with the <a href="integrate.html">docs</a> or the <a href="demo.html">live demo</a>.</p>
+        <button type="button" class="btn btn-line on-light" style="width:100%;color:var(--ink);margin-top:6px" id="key-done">Done</button>
       </div>
     </div>
   </div>
@@ -330,89 +598,291 @@
 <script>
 (function(){
   "use strict";
-  // Crests are pulled live from the API — the exact asset the database serves.
-  window.crRetry = function(img){ var n=(img.__t||0)+1; img.__t=n; if(n>3) return;
-    var base=img.__b||(img.__b=img.getAttribute('src')); setTimeout(function(){ img.setAttribute('src', base+'&_r='+n); }, 220*n); };
-  var BADGE_V='20261223b';
-  function cr(t){ return '<img class="crimg" loading="lazy" decoding="async" alt="'+t.n+' crest" onerror="crRetry(this)" src="/v1/badge/'+t.s+'.svg?key=demo&v='+BADGE_V+'">'; }
-  var T={
-    ars:{n:"Arsenal",s:"arsenal-fc"}, liv:{n:"Liverpool",s:"liverpool-fc"}, mci:{n:"Man City",s:"manchester-city"},
-    che:{n:"Chelsea",s:"chelsea-fc"}, tot:{n:"Spurs",s:"tottenham-hotspur"}, new:{n:"Newcastle",s:"newcastle-united"},
-    bar:{n:"Barcelona",s:"fc-barcelona"}, rma:{n:"Real Madrid",s:"real-madrid"}, atm:{n:"Atlético",s:"atletico-madrid"},
-    int:{n:"Inter",s:"inter-milan"}, juv:{n:"Juventus",s:"juventus-fc"}, mil:{n:"Milan",s:"ac-milan"},
-    nap:{n:"Napoli",s:"ssc-napoli"}, bay:{n:"Bayern",s:"bayern-munich"}, dor:{n:"Dortmund",s:"borussia-dortmund"}
-  };
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var hidden = false;
+  document.addEventListener('visibilitychange', function(){ hidden = document.hidden; });
 
-  // phone match cards
+  /* ---------- badge renderer (same geometry + data the API uses) ---------- */
+  var OUT='M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z';
+  var INN='M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z';
+  var SHM='M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V1.5Z';
+  var uid=0;
+  function badge(c){ var g='g'+(uid++);
+    return '<svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+(c.n||'')+' crest">'
+      +'<path d="'+OUT+'" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>'
+      +'<path d="'+INN+'" fill="'+c.sf+'" stroke="'+c.ss+'" stroke-width="1.5"/>'
+      +'<path d="'+OUT+'" stroke="url(#'+g+')" stroke-width="1.5"/>'
+      +'<path d="'+SHM+'" fill="'+c.sh+'" fill-opacity="0.2"/>'
+      +'<defs><linearGradient id="'+g+'" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.5" stop-color="'+c.bs+'" stop-opacity="0.5"/><stop offset="1" stop-color="'+c.bs+'" stop-opacity="0.2"/></linearGradient></defs></svg>'; }
+  function silhouette(fill){ return '<svg viewBox="0 0 18 18" fill="none"><path d="'+OUT+'" fill="'+fill+'"/></svg>'; }
+  function brandMark(){ return '<svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%"><path d="'+OUT+'" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/><path d="'+INN+'" fill="#0b5cff" stroke="#FFFFFF" stroke-width="1.5"/><path d="'+SHM+'" fill="#FFFFFF" fill-opacity="0.2"/></svg>'; }
+
+  /* ---------- real data ---------- */
+  function fx(a){ return {s:a[0],n:a[1],c:a[2],lg:a[3],sf:a[4],ss:a[5],sh:a[6],bs:a[7]}; }
+  function px(a){ return {s:a[0],n:a[1],sf:a[2],ss:a[3],sh:a[4],bs:a[5]}; }
+  var FEAT=[["blackburn-rovers","Blackburn Rovers","England","Championship","#FFFFFF","#0134D0","#0134D0","#0134D0"],["liverpool-fc","Liverpool FC","England","Premier League","#D10022","#FFFFFF","#FFFFFF","#D10022"],["fc-barcelona","FC Barcelona","Spain","La Liga","#0A85FF","#C01B5D","#C01B5D","#FFC800"],["inter-milan","Inter Milan","Italy","Serie A","#1A66A8","#000000","#000000","#CFB013"],["borussia-dortmund","Borussia Dortmund","Germany","Bundesliga","#FDF105","#000000","#000000","#FDF105"],["ssc-napoli","SSC Napoli","Italy","Serie A","#0080FF","#FFFFFF","#FFFFFF","#0080FF"],["ajax","Ajax","Netherlands","Eredivisie","#FFFFFF","#D2122E","#D2122E","#BDCDFF"],["celtic-fc","Celtic FC","Scotland","Scottish Premiership","#009933","#FFFFFF","#FFFFFF","#009933"],["sl-benfica","SL Benfica","Portugal","Primeira Liga","#FF0000","#FFFFFF","#FFFFFF","#FF0000"],["boca-juniors","Boca Juniors","Argentina","Liga Profesional","#F4B324","#0A3D7A","#0A3D7A","#F4B324"],["arsenal-fc","Arsenal FC","England","Premier League","#EF0107","#FFFFFF","#FFFFFF","#9C824A"],["juventus-fc","Juventus FC","Italy","Serie A","#FCFCFC","#0A0909","#0A0909","#0A0909"]].map(fx);
+  var POOL=[["as-roma","AS Roma","#FFB22E","#9E142B","#9E142B","#FFB22E"],["austria-vienna","Austria Vienna","#441678","#FFFFFF","#FFFFFF","#441678"],["deportivo-cali","Deportivo Cali","#055907","#FFFFFF","#FFFFFF","#055907"],["djurgardens-if","Djurgardens IF","#33B9F2","#002454","#002454","#33B9F2"],["fc-midtjylland","FC Midtjylland","#E4002B","#000000","#000000","#E4002B"],["fc-sion","FC Sion","#EC1F00","#FFFFFF","#FFFFFF","#EC1F00"],["galatasaray-sk","Galatasaray SK","#FFAE00","#FF0000","#FF0000","#FFAE00"],["guarani","Guarani","#FFD200","#000000","#000000","#FFD200"],["incheon-united","Incheon United","#0033FF","#000000","#000000","#F6C628"],["legia-warszawa","Legia Warszawa","#FF0000","#FFFFFF","#FFFFFF","#08610E"],["omonia-nicosia","Omonia Nicosia","#147800","#FFFFFF","#FFFFFF","#147800"],["rsc-anderlecht","RSC Anderlecht","#FFFFFF","#660099","#660099","#660099"],["sc-cambuur-leeuwarden","SC Cambuur","#F0E913","#1000F7","#1000F7","#F0E913"],["spartak-moscow","Spartak Moscow","#DD0019","#FFFFFF","#FFFFFF","#DD0019"],["sv-ried","SV Ried","#007C4F","#000000","#000000","#007C4F"],["zaglebie-lubin","Zaglebie Lubin","#ED7300","#FFFFFF","#FFFFFF","#059600"],["ac-milan","AC Milan","#B50909","#050505","#050505","#B50909"],["ac-sparta-praha","AC Sparta Praha","#B31616","#0C18C9","#0C18C9","#DEA335"],["al-hilal","Al Hilal","#0000FF","#FFFFFF","#FFFFFF","#0000FF"],["atletico-madrid","Atletico Madrid","#CF321F","#FFFFFF","#FFFFFF","#212B61"],["caykur-rizespor","Caykur Rizespor","#187A2F","#042FBF","#042FBF","#187A2F"],["chicago-fire-fc","Chicago Fire FC","#AF2626","#0A174A","#0A174A","#8A8D8F"],["fc-porto","FC Porto","#0037EB","#FFFFFF","#FFFFFF","#0037EB"],["hapoel-tel-aviv","Hapoel Tel Aviv","#FF0000","#FFFFFF","#FFFFFF","#FF0000"],["heart-of-midlothian-fc","Heart of Midlothian","#660000","#FFFFFF","#FFFFFF","#660000"],["ik-start","IK Start","#333399","#FFFFFF","#FFFFFF","#333399"],["malmo-ff","Malmo FF","#81C0FF","#FFFFFF","#FFFFFF","#81C0FF"],["new-england-revolution","New England Revolution","#0A2141","#D80016","#D80016","#0A2141"],["pohang-steelers","Pohang Steelers","#FF0000","#000000","#000000","#FF0000"],["sc-braga","SC Braga","#E80C0C","#FFFFFF","#FFFFFF","#E80C0C"],["vancouver-whitecaps-fc","Vancouver Whitecaps","#00245E","#9DC2EA","#9DC2EA","#00245E"],["as-monaco","AS Monaco","#FF0000","#FFFFFF","#FFFFFF","#FF0000"],["cd-universidad-catolica","U. Catolica","#FFFFFF","#0379E5","#0379E5","#E30000"],["cs-emelec","CS Emelec","#0404D3","#E2E2E2","#E2E2E2","#010137"],["fc-luzern","FC Luzern","#154281","#FFFFFF","#FFFFFF","#154281"],["maccabi-tel-aviv","Maccabi Tel Aviv","#123163","#FFFF00","#FFFF00","#123163"],["nk-osijek","NK Osijek","#3456A1","#78B3E3","#78B3E3","#EDEDED"],["santos-fc","Santos FC","#FFFFFF","#000000","#000000","#000000"],["sk-slavia-prague","SK Slavia Prague","#B80707","#FFFFFF","#FFFFFF","#B80707"],["stade-rennais-fc","Stade Rennais","#E13327","#000000","#000000","#E13327"],["ujpest-fc","Ujpest FC","#6A3E93","#FFFFFF","#FFFFFF","#6A3E93"],["1-fc-koln","1. FC Koln","#ED1C23","#FFFFFF","#FFFFFF","#ED1C23"],["al-ittihad","Al Ittihad","#F9DC00","#111111","#111111","#F9DC00"],["aris-thessaloniki","Aris Thessaloniki","#FCD112","#000000","#000000","#FCD112"],["atletico-nacional","Atletico Nacional","#3BBD68","#FFFFFF","#FFFFFF","#3BBD68"],["brondby-if","Brondby IF","#FFFF00","#072F67","#072F67","#FFFF00"],["ca-penarol","CA Penarol","#000000","#FCF81F","#FCF81F","#000000"],["bragantino","Bragantino","#D50031","#FFFFFF","#FFFFFF","#012055"]].map(px);
+
+  /* ---------- helpers ---------- */
+  function $(s,r){ return (r||document).querySelector(s); }
+  function $$(s,r){ return [].slice.call((r||document).querySelectorAll(s)); }
+  function setHTML(el,h){ if(el) el.innerHTML=h; }
+  function clubEnv(el,c){ el.style.setProperty('--club',c.sf); el.style.setProperty('--club2',c.ss); el.style.setProperty('--club3',c.bs); }
+
+  // brand marks
+  setHTML($('#nav-mk'),brandMark()); setHTML($('#msheet-mk'),brandMark()); setHTML($('#foot-mk'),brandMark());
+
+  /* ---------- reveal ---------- */
   (function(){
-    var el=document.getElementById('p-cards'); if(!el) return;
-    var M=[
-      {comp:'Premier League',live:'20:00',h:T.ars,a:T.liv,ho:'2.10',ao:'3.40',hot:'a'},
-      {comp:'La Liga',live:"LIVE 71'",h:T.bar,a:T.rma,ho:'1.95',ao:'3.80',hot:'h'},
-      {comp:'Serie A',live:'19:45',h:T.int,a:T.juv,ho:'2.25',ao:'3.10',hot:''}
+    var els=$$('[data-reveal]');
+    if(reduce || !('IntersectionObserver' in window)){ els.forEach(function(e){ e.classList.add('in'); e.style.opacity=1; }); return; }
+    var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ var d=+(en.target.getAttribute('data-reveal-d')||0); setTimeout(function(){ en.target.classList.add('in'); en.target.style.opacity=1; }, d); io.unobserve(en.target); } }); },{threshold:0.14,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  })();
+
+  /* ---------- nav theme by section + scroll solidity ---------- */
+  (function(){
+    var nav=$('#nav'); var sections=$$('[data-nav]');
+    function onScroll(){ nav.classList.toggle('solid', window.scrollY>12); }
+    window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ var t=en.target.getAttribute('data-nav'); nav.classList.toggle('light', t==='light'); } }); },{rootMargin:'-60px 0px -90% 0px',threshold:0});
+      sections.forEach(function(s){ io.observe(s); });
+    }
+  })();
+
+  /* ---------- HERO: pedestal cycling + orbit ---------- */
+  (function(){
+    var stage=$('#hero-stage'), ped=$('#ped-badge'), tag=$('#ped-tag'), env=$('#hero-env'), hero=$('#hero');
+    // orbit badges
+    var orbitSet=[POOL[16],POOL[22],POOL[0],POOL[19],POOL[6],POOL[44],POOL[30],POOL[9]];
+    var spots=[[2,14,66,0],[80,6,72,1],[90,42,56,2],[0,50,56,1],[10,84,64,0],[76,84,70,2],[52,2,50,1],[96,72,48,0]];
+    if(!reduce){
+      var html='';
+      for(var i=0;i<spots.length;i++){ var sp=spots[i], c=orbitSet[i%orbitSet.length];
+        var op=0.32+(sp[2]/100)*0.5;
+        html+='<div class="orbit" style="left:'+sp[0]+'%;top:'+sp[1]+'%;width:'+sp[2]+'px;height:'+sp[2]+'px;opacity:'+op.toFixed(2)+';animation:drift'+sp[3]+' '+(9+i%5)+'s ease-in-out infinite '+(i*0.4)+'s"><div class="crest">'+badge(c)+'</div></div>';
+      }
+      stage.innerHTML=html;
+    }
+    var fi=0;
+    function show(c){ clubEnv(hero,c); setHTML(ped,badge(c)); tag.textContent=c.n+' · '+c.c; }
+    show(FEAT[1]); // Liverpool first
+    if(!reduce){
+      var iv=setInterval(function(){ if(hidden) return; fi=(fi+1)%FEAT.length; var c=FEAT[fi];
+        ped.style.opacity=0; ped.style.transform='scale(.92) rotateY(18deg)';
+        setTimeout(function(){ show(c); ped.style.opacity=1; ped.style.transform='none'; },420);
+      },4200);
+    }
+  })();
+
+  /* ---------- KINETIC sequence ---------- */
+  (function(){
+    var stage=$('#kin-stage'); if(!stage) return;
+    var steps=$$('.step',stage), macro=$('#kin-macro'), mc=$('#kin-macro-crest');
+    setHTML(mc, silhouette('#0b5cff'));
+    function setStep(i){ steps.forEach(function(s,k){ s.style.opacity = k===i?1:0; }); macro.style.opacity = i===3.5?1:0; }
+    if(reduce){ steps.forEach(function(s){ s.style.opacity=0; }); steps[4].style.opacity=1; return; }
+    var seq=[[0,0],[1,850],[2,1700],[3,2550],['m',3400],[4,4500]], timers=[], running=false;
+    function run(){ if(running) return; running=true; timers.forEach(clearTimeout); timers=[];
+      seq.forEach(function(st){ timers.push(setTimeout(function(){ if(st[0]==='m'){ macro.style.opacity=1; setTimeout(function(){macro.style.opacity=0;},700); } else setStep(st[0]); }, st[1])); });
+    }
+    function stop(){ running=false; timers.forEach(clearTimeout); }
+    setStep(4);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting && !hidden){ running=false; run(); } else stop(); }); },{threshold:0.5}).observe(stage);
+    }
+  })();
+
+  /* ---------- FALLBACK fixture demo ---------- */
+  (function(){
+    var rows=$('#fx-rows'), cap=$('#fx-caption'); if(!rows) return;
+    // 6 rows: some "licensed" (placeholder), some missing; all have a badges identity
+    var teams=[FEAT[1],FEAT[10],POOL[16],FEAT[4],POOL[22],FEAT[5]];
+    var licensed=[true,true,false,false,true,false]; // which have official artwork rights
+    var ods=[['2.10','3.40','3.60'],['1.75','3.80','4.50'],['2.40','3.10','3.00'],['1.95','3.50','4.00'],['2.80','3.30','2.55'],['2.20','3.25','3.40']];
+    var html='';
+    for(var i=0;i<teams.length;i++){ var t=teams[i];
+      var holder = licensed[i]
+        ? '<span class="holder official"><svg class="ico" viewBox="0 0 24 24" style="width:100%;height:100%"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 12l2 2 4-4"/></svg></span>'
+        : '<span class="holder missing"><svg class="ico" viewBox="0 0 24 24" style="width:100%;height:100%"><rect x="3" y="3" width="18" height="18" rx="4" stroke-dasharray="3 3"/><path d="M8 15l2.5-3 2 2.2 1.5-1.8L17 15"/></svg></span>';
+      html+='<div class="fx-row"><span class="fx-slot" data-lic="'+(licensed[i]?1:0)+'"><span class="crest">'+badge(t)+'</span>'+holder+'</span>'
+        +'<span class="fx-nm"><b>'+t.n+'</b><span class="src" data-src></span></span>'
+        +'<span class="fx-od"><span>'+ods[i][0]+'</span><span>'+ods[i][1]+'</span><span>'+ods[i][2]+'</span></span></div>';
+    }
+    rows.innerHTML=html;
+    var slots=$$('.fx-slot',rows), srcs=$$('[data-src]',rows);
+    var caps=[
+      'LICENSED ONLY — official artwork where you hold rights. The rest of the game is blank or generic.',
+      'LICENSED + BADGES — official artwork stays; independent identities fill only the missing positions.',
+      'FULLY INDEPENDENT — one consistent visual system across every team, licence or not.'
     ];
-    el.innerHTML=M.map(function(m){
-      return '<div class="mcard"><div class="comp">'+m.comp+' · <span class="live">'+m.live+'</span></div>'
-        +'<div class="mteam"><span class="cr">'+cr(m.h)+'</span><span class="tn">'+m.h.n+'</span><span class="od'+(m.hot==='h'?' hot':'')+'">'+m.ho+'</span></div>'
-        +'<div class="mteam"><span class="cr">'+cr(m.a)+'</span><span class="tn">'+m.a.n+'</span><span class="od'+(m.hot==='a'?' hot':'')+'">'+m.ao+'</span></div></div>';
-    }).join('');
+    function apply(mode){
+      slots.forEach(function(sl,i){ var lic=sl.getAttribute('data-lic')==='1';
+        sl.classList.remove('show-badge','show-official');
+        var src='—', srcClass='';
+        if(mode==='0'){ if(lic){ sl.classList.add('show-official'); src='OFFICIAL'; } else { src='MISSING'; } }
+        else if(mode==='1'){ if(lic){ sl.classList.add('show-official'); src='OFFICIAL'; } else { sl.classList.add('show-badge'); src='<span class="b" style="color:var(--blue)">BADGES</span>'; } }
+        else { sl.classList.add('show-badge'); src='<span class="b" style="color:var(--blue)">BADGES</span>'; }
+        srcs[i].innerHTML=src;
+      });
+      cap.textContent=caps[+mode];
+    }
+    var tg=$('#fx-toggle');
+    tg.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return;
+      $$('button',tg).forEach(function(x){ x.classList.remove('on'); }); b.classList.add('on'); apply(b.getAttribute('data-mode')); });
+    apply('0');
+    if(!reduce && 'IntersectionObserver' in window){
+      var once=false;
+      new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting && !once){ once=true;
+        setTimeout(function(){ tg.children[1].click(); }, 900); } }); },{threshold:0.4}).observe(rows);
+    }
   })();
-  (function(){ var e=document.getElementById('chip-cr'); if(e) e.innerHTML=cr(T.liv); })();
 
-  // marquees — live crests, two rows moving opposite ways
+  /* ---------- CONSTRUCTION + selector ---------- */
   (function(){
-    var row=[T.ars,T.liv,T.mci,T.che,T.tot,T.new,T.bar,T.rma,T.atm,T.int,T.juv,T.mil,T.nap,T.bay,T.dor];
-    function build(arr){ var one=arr.map(function(t){ return '<span class="m-cr" title="'+t.n+'">'+cr(t)+'</span>'; }).join(''); return one+one; }
-    var a=document.getElementById('marqA'), b=document.getElementById('marqB');
-    if(a) a.innerHTML=build(row);
-    if(b) b.innerHTML=build(row.slice().reverse());
+    var cons=$('#cons'), chips=$('#cons-chips'), meta=$('#cons-meta'), sw=$('#cons-sw');
+    var sil=$('#cons-sil'), pat=$('#cons-pat'), full=$('#cons-full');
+    if(!cons) return;
+    var sel=0, timer=null;
+    function patternLayer(c){ // silhouette in club primary + shimmer division in secondary
+      return '<svg viewBox="0 0 18 18" fill="none"><path d="'+INN+'" fill="'+c.sf+'"/><path d="'+SHM+'" fill="'+c.ss+'" fill-opacity="0.9"/></svg>'; }
+    function render(i,play){ sel=i; var c=FEAT[i];
+      clubEnv(cons,c);
+      setHTML(sil, silhouette('rgba(255,255,255,.14)'));
+      setHTML(pat, patternLayer(c));
+      setHTML(full, badge(c));
+      meta.innerHTML='<div class="mi"><span class="k">Team</span><span class="v">'+c.n+'</span></div>'
+        +'<div class="mi"><span class="k">Country</span><span class="v">'+c.c+'</span></div>'
+        +'<div class="mi"><span class="k">Competition</span><span class="v">'+c.lg+'</span></div>';
+      sw.innerHTML=[['Primary',c.sf],['Secondary',c.ss],['Detail',c.bs]].map(function(p){ return '<span class="swatch"><i style="background:'+p[1]+'"></i>'+p[1].toUpperCase()+'</span>'; }).join('');
+      $$('.chip',chips).forEach(function(ch,k){ ch.classList.toggle('on',k===i); });
+      if(play && !reduce){ cons.classList.remove('s1','s2','s3'); void cons.offsetWidth; cons.classList.add('s1');
+        setTimeout(function(){ cons.classList.remove('s1'); cons.classList.add('s2'); },620);
+        setTimeout(function(){ cons.classList.remove('s2'); cons.classList.add('s3'); },1240);
+      } else { cons.classList.remove('s1','s2'); cons.classList.add('s3'); }
+    }
+    chips.innerHTML=FEAT.map(function(c,i){ return '<button class="chip'+(i===0?' on':'')+'" data-i="'+i+'">'+c.n+'</button>'; }).join('');
+    chips.addEventListener('click',function(e){ var b=e.target.closest('.chip'); if(!b) return; if(timer){clearInterval(timer);timer=null;} render(+b.getAttribute('data-i'),true); });
+    render(0,false);
+    if(!reduce && 'IntersectionObserver' in window){
+      var started=false;
+      new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting && !started){ started=true; render(0,true);
+        timer=setInterval(function(){ if(hidden) return; render((sel+1)%FEAT.length,true); },3600);
+      } }); },{threshold:0.4}).observe(cons);
+    }
   })();
 
-  var nav=document.getElementById('nav');
-  window.addEventListener('scroll', function(){ nav.classList.toggle('scrolled', window.scrollY>6); }, {passive:true});
-
-  // hero reveal on load
-  requestAnimationFrame(function(){ document.querySelectorAll('.reveal').forEach(function(el,i){
-    el.style.transition='opacity .6s var(--ease) '+(i*90)+'ms, transform .6s var(--ease) '+(i*90)+'ms';
-    requestAnimationFrame(function(){ el.style.opacity=1; el.style.transform='none'; }); }); });
-
-  // scroll reveal + stat count-up
+  /* ---------- MONTAGE ---------- */
   (function(){
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-    var items=[].slice.call(document.querySelectorAll('.anim'));
-    function countUp(root){ root.querySelectorAll('.num').forEach(function(n){ if(n.__done) return; n.__done=1;
-      var txt=n.textContent.trim(), m=txt.match(/^([^\d]*)([\d,]+)(.*)$/); if(!m) return;
-      var pre=m[1], target=parseInt(m[2].replace(/,/g,''),10), suf=m[3]; if(reduce||!target) return;
-      var t0=null; function step(ts){ if(!t0)t0=ts; var p=Math.min((ts-t0)/1100,1), e=1-Math.pow(1-p,3);
-        n.textContent=pre+Math.round(target*e).toLocaleString('en-US')+suf; if(p<1) requestAnimationFrame(step); } requestAnimationFrame(step); }); }
-    if(!('IntersectionObserver' in window) || reduce){ items.forEach(function(el){ el.classList.add('in'); if(el.querySelector('.num')) countUp(el); }); return; }
-    var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); if(en.target.querySelector('.num')) countUp(en.target); io.unobserve(en.target); } }); }, {threshold:0.2, rootMargin:'0px 0px -8% 0px'});
-    items.forEach(function(el){ io.observe(el); });
+    var stage=$('#mont-stage'); if(!stage) return;
+    function colorBg(c){ return c.sf.toUpperCase()==='#FFFFFF'||c.sf.toUpperCase()==='#FCFCFC'||c.sf.toUpperCase()==='#F5F5F3' ? c.bs : c.sf; }
+    // Build a set of composition frames
+    var frames=[];
+    frames.push('<div class="frame" style="background:#080B14"><div class="f-badge crest">'+badge(FEAT[1])+'</div></div>');
+    frames.push('<div class="frame" style="background:#0b5cff"><div class="f-macro crest">'+silhouette('rgba(255,255,255,.14)')+'</div><div class="f-badge crest" style="position:relative">'+badge(FEAT[4])+'</div></div>');
+    frames.push('<div class="frame" style="overflow:hidden;background:'+colorBg(FEAT[2])+'"><div class="f-macro crest">'+badge(FEAT[2])+'</div></div>');
+    frames.push('<div class="frame" style="background:'+colorBg(FEAT[9])+'"><div class="f-badge crest">'+badge(FEAT[9])+'</div></div>');
+    frames.push('<div class="frame" style="background:#080B14"><div class="f-duo"><div class="crest">'+badge(FEAT[5])+'</div><div class="crest">'+badge(POOL[22])+'</div></div></div>');
+    frames.push('<div class="frame" style="background:'+colorBg(FEAT[8])+'"><div class="f-macro crest">'+silhouette('rgba(255,255,255,.12)')+'</div><div class="f-badge crest" style="position:relative">'+badge(FEAT[8])+'</div></div>');
+    frames.push('<div class="frame" style="background:#F5F5F3;color:#0b5cff"><div class="f-word">The colours<br>of football</div></div>');
+    frames.push('<div class="frame" style="background:#080B14"><div class="f-lockup"><div class="crest">'+badge(FEAT[7])+'</div><div class="f-word" style="font-size:clamp(28px,6vw,64px);color:#fff">Every team.<br>An identity.</div></div></div>');
+    stage.innerHTML=frames.join('');
+    var fr=$$('.frame',stage), idx=0, timer=null;
+    function show(i){ fr.forEach(function(f,k){ f.classList.toggle('on',k===i); }); }
+    if(reduce){ show(0); return; }
+    show(0);
+    function start(){ if(timer) return; timer=setInterval(function(){ if(hidden) return; idx=(idx+1)%fr.length; show(idx); },1500); }
+    function stop(){ clearInterval(timer); timer=null; }
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting && !hidden) start(); else stop(); }); },{threshold:0.35}).observe(stage);
+    } else start();
   })();
 
-  // signup dialog
-  var overlay=document.getElementById('overlay'), form=document.getElementById('key-form'),
-      out=document.getElementById('key-out'), err=document.getElementById('key-err'), submit=document.getElementById('key-submit');
-  function open(){ form.style.display=''; out.classList.remove('show'); err.classList.remove('show'); submit.disabled=false; submit.textContent='Create my key'; overlay.classList.add('open'); document.body.style.overflow='hidden'; setTimeout(function(){ var e=document.getElementById('k-email'); if(e) e.focus(); },60); }
-  function close(){ overlay.classList.remove('open'); document.body.style.overflow=''; }
-  document.addEventListener('click', function(e){ var o=e.target.closest('[data-open="key"]'); if(o){ e.preventDefault(); open(); } });
-  document.getElementById('key-close').addEventListener('click', close);
-  document.getElementById('key-done').addEventListener('click', close);
-  overlay.addEventListener('click', function(e){ if(e.target===overlay) close(); });
-  document.addEventListener('keydown', function(e){ if(e.key==='Escape' && overlay.classList.contains('open')) close(); });
-  form.addEventListener('submit', function(e){
-    e.preventDefault(); err.classList.remove('show');
-    var email=(document.getElementById('k-email').value||'').trim(), label=(document.getElementById('k-label').value||'').trim(), hp=(document.getElementById('k-web').value||'');
-    submit.disabled=true; submit.textContent='Creating…';
-    fetch('/v1/signup', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ email:email, label:label, company_website:hp }) })
-      .then(function(r){ return r.json().then(function(j){ return { ok:r.ok, j:j }; }); })
-      .then(function(res){ if(res.ok && res.j.key){ document.getElementById('key-value').textContent=res.j.key; form.style.display='none'; out.classList.add('show'); }
-        else { err.textContent=(res.j && res.j.message) || 'Could not create a key. Try again.'; err.classList.add('show'); submit.disabled=false; submit.textContent='Create my key'; } })
-      .catch(function(){ err.textContent='Network error — try again.'; err.classList.add('show'); submit.disabled=false; submit.textContent='Create my key'; });
-  });
-  document.getElementById('key-copy').addEventListener('click', function(){ var v=document.getElementById('key-value').textContent, b=this; try{ navigator.clipboard.writeText(v); b.textContent='Copied'; setTimeout(function(){ b.textContent='Copy'; },1400); }catch(e){} });
-  try{ if(/[?&]locked=1/.test(location.search)) document.getElementById('banner').classList.add('show'); }catch(e){}
-  document.getElementById('year').textContent=new Date().getFullYear();
+  /* ---------- COVERAGE columns + count-up ---------- */
+  (function(){
+    var cols=$('#cov-cols'); if(!cols) return;
+    var N = window.innerWidth<640?3:(window.innerWidth<1000?4:6);
+    var html='';
+    for(var cI=0;cI<N;cI++){
+      var items='';
+      for(var r=0;r<9;r++){ var c=POOL[(cI*9+r*2)%POOL.length]; items+='<div class="crest">'+badge(c)+'</div>'; }
+      var dir = cI%2? 'reverse':'normal'; var dur=28+cI*4;
+      html+='<div class="col" style="animation:covscroll '+dur+'s linear infinite '+dir+'">'+items+items+'</div>';
+    }
+    cols.innerHTML=html;
+    // keyframes injected once
+    var st=document.createElement('style'); st.textContent='@keyframes covscroll{from{transform:translateY(0)}to{transform:translateY(-50%)}}@media (prefers-reduced-motion:reduce){.col{animation:none!important}}'; document.head.appendChild(st);
+    // count up
+    var nums=$$('[data-count]');
+    function countUp(n){ if(n.__d) return; n.__d=1; var t=+n.getAttribute('data-count'); if(reduce){ n.textContent=t.toLocaleString(); return; }
+      var t0=null; function step(ts){ if(!t0)t0=ts; var p=Math.min((ts-t0)/1100,1), e=1-Math.pow(1-p,3); n.textContent=Math.round(t*e).toLocaleString(); if(p<1) requestAnimationFrame(step); } requestAnimationFrame(step); }
+    if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ countUp(en.target); io.unobserve(en.target); } }); },{threshold:0.6}); nums.forEach(function(n){ io.observe(n); }); }
+    else nums.forEach(countUp);
+  })();
+
+  /* ---------- PRODUCT contexts ---------- */
+  (function(){
+    var tabs=$('#ctx-tabs'), stage=$('#ctx-stage'); if(!stage) return;
+    var feat=FEAT[1]; // one asset across contexts
+    function row(c,od,pos){ return '<div class="mck-row">'+(pos!=null?'<span class="pos">'+pos+'</span>':'')+'<span class="crest">'+badge(c)+'</span><span class="tn">'+c.n+'</span>'+(od?'<span class="od">'+od+'</span>':'')+'</div>'; }
+    var sb='<div class="mock mck-card"><div style="color:var(--steel);font-family:\'JetBrains Mono\',monospace;font-size:10px;letter-spacing:.08em;margin-bottom:8px">PREMIER LEAGUE · 20:00</div>'
+      +row(FEAT[1],'2.10')+row(FEAT[10],'3.40')+'<div style="margin-top:10px;display:flex;gap:8px"><span class="od" style="flex:1;text-align:center;background:var(--blue)">Bet £10</span></div></div>';
+    var tbl='<div class="mock mck-card">'+[FEAT[1],FEAT[10],POOL[16],FEAT[5]].map(function(c,i){return row(c, (28-i*2)+' pts', i+1);}).join('')+'</div>';
+    var board='<div class="mock mck-board"><div class="crest">'+badge(FEAT[1])+'</div><div style="text-align:center"><div class="sc">2 — 1</div><div class="vs">90:00 · FT</div></div><div class="crest">'+badge(FEAT[10])+'</div></div>';
+    var ramp='<div class="ramp">'+[16,24,32,48,96].map(function(s){ return '<div class="u"><span class="crest" style="width:'+s+'px;height:'+s+'px">'+badge(feat)+'</span><span class="lab">'+s+'px</span></div>'; }).join('')+'</div>';
+    var views=[sb,tbl,board,ramp];
+    stage.innerHTML=views.map(function(v,i){ return '<div class="ctx-view'+(i===0?' on':'')+'">'+v+'</div>'; }).join('');
+    var vs=$$('.ctx-view',stage);
+    tabs.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return;
+      $$('button',tabs).forEach(function(x){x.classList.remove('on');}); b.classList.add('on');
+      var i=+b.getAttribute('data-ctx'); vs.forEach(function(v,k){ v.classList.toggle('on',k===i); }); });
+  })();
+
+  /* ---------- DEV pipe + closing ---------- */
+  (function(){
+    setHTML($('#pipe-crest'), badge(FEAT[1]));
+    var pipe=$('#pipe'); if(pipe){ var steps=$$('.pstep',pipe);
+      function play(){ steps.forEach(function(s,i){ setTimeout(function(){ s.classList.add('on'); }, reduce?0:i*260); }); }
+      if(reduce){ steps.forEach(function(s){s.classList.add('on');}); }
+      else if('IntersectionObserver' in window){ var once=false; new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting&&!once){ once=true; play(); } }); },{threshold:0.4}).observe(pipe); } else play();
+    }
+    // closing bg macro
+    var cs=$('#close-stage'); if(cs) setHTML(cs,'<div style="position:absolute;width:70%;aspect-ratio:1;right:-10%;top:-10%">'+silhouette('#fff')+'</div><div style="position:absolute;width:50%;aspect-ratio:1;left:-8%;bottom:-14%">'+silhouette('#fff')+'</div>');
+  })();
+
+  /* ---------- mobile menu ---------- */
+  (function(){
+    var sheet=$('#msheet'), burger=$('#burger');
+    function open(){ sheet.classList.add('open'); burger.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
+    function close(){ sheet.classList.remove('open'); burger.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+    burger.addEventListener('click',open); $('#msheet-x').addEventListener('click',close);
+    $$('#msheet a').forEach(function(a){ a.addEventListener('click',close); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+  })();
+
+  /* ---------- signup dialog ---------- */
+  (function(){
+    var overlay=$('#overlay'), form=$('#key-form'), out=$('#key-out'), err=$('#key-err'), submit=$('#key-submit');
+    function open(){ form.style.display=''; out.classList.remove('show'); err.classList.remove('show'); submit.disabled=false; submit.textContent='Create my key'; overlay.classList.add('open'); document.body.style.overflow='hidden'; setTimeout(function(){ var e=$('#k-email'); if(e) e.focus(); },60); }
+    function close(){ overlay.classList.remove('open'); document.body.style.overflow=''; }
+    document.addEventListener('click',function(e){ var o=e.target.closest('[data-open="key"]'); if(o){ e.preventDefault(); open(); } });
+    $('#key-close').addEventListener('click',close); $('#key-done').addEventListener('click',close);
+    overlay.addEventListener('click',function(e){ if(e.target===overlay) close(); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&overlay.classList.contains('open')) close(); });
+    form.addEventListener('submit',function(e){ e.preventDefault(); err.classList.remove('show');
+      var email=($('#k-email').value||'').trim(), label=($('#k-label').value||'').trim(), hp=($('#k-web').value||'');
+      submit.disabled=true; submit.textContent='Creating…';
+      fetch('/v1/signup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,label:label,company_website:hp})})
+        .then(function(r){ return r.json().then(function(j){ return {ok:r.ok,j:j}; }); })
+        .then(function(res){ if(res.ok&&res.j.key){ $('#key-value').textContent=res.j.key; form.style.display='none'; out.classList.add('show'); }
+          else { err.textContent=(res.j&&res.j.message)||'Could not create a key. Try again.'; err.classList.add('show'); submit.disabled=false; submit.textContent='Create my key'; } })
+        .catch(function(){ err.textContent='Network error — try again.'; err.classList.add('show'); submit.disabled=false; submit.textContent='Create my key'; });
+    });
+    $('#key-copy').addEventListener('click',function(){ var v=$('#key-value').textContent,b=this; try{ navigator.clipboard.writeText(v); b.textContent='Copied'; setTimeout(function(){b.textContent='Copy';},1400);}catch(e){} });
+  })();
+
+  $('#year').textContent=new Date().getFullYear();
 })();
 </script>
 </body>
