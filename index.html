@@ -485,7 +485,16 @@ GET /v1/club/<span class="s">liverpool-fc</span></pre>
 (function(){
   "use strict";
   // Crests are pulled live from the API — the exact asset the database serves.
-  function cr(t){ return '<img class="crimg" loading="lazy" decoding="async" alt="'+t.n+' crest" src="/v1/badge/'+t.s+'.svg?key=demo">'; }
+  // A crest request can occasionally be rejected (e.g. an edge bot-challenge on a
+  // burst of parallel loads); retry a few times with backoff so it doesn't stick
+  // as a broken image. Global because it's referenced from the inline onerror.
+  window.crRetry = function(img){
+    var n = (img.__t || 0) + 1; img.__t = n;
+    if (n > 3) return;                                   // give up quietly
+    var base = img.__b || (img.__b = img.getAttribute('src'));
+    setTimeout(function(){ img.setAttribute('src', base + '&_r=' + n); }, 220 * n);
+  };
+  function cr(t){ return '<img class="crimg" loading="lazy" decoding="async" alt="'+t.n+' crest" onerror="crRetry(this)" src="/v1/badge/'+t.s+'.svg?key=demo">'; }
   var T={
     ars:{n:"Arsenal",s:"arsenal-fc"},
     liv:{n:"Liverpool",s:"liverpool-fc"},
