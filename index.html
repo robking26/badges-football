@@ -9,13 +9,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z' fill='%2300c853' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z' fill='%230b5cff' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
 <style>
   :root{
     --bg:#faf9f6; --surface:#ffffff; --raised:#f2f0ea;
     --hair:rgba(20,22,24,.11); --hair-soft:rgba(20,22,24,.07);
     --ink:#121316; --sec:#54565e; --mut:#86888f;
-    --acc:#00c853; --acc-h:#00b84b; --acc-ink:#07140c; --acc-deep:#0a7a3b; --acc-soft:rgba(0,200,83,.13);
+    --acc:#0b5cff; --acc-h:#0a4fe0; --acc-ink:#ffffff; --acc-deep:#0a46cc; --acc-soft:rgba(11,92,255,.12);
     --p-bg:#0c0e14; --p-card:#171b25; --p-raised:#222735; --p-hair:rgba(255,255,255,.09);
     --p-ink:#f3f5f9; --p-sec:#99a0b0; --p-mut:#6b7283; --p-acc:#c9ff3c; --p-acc-ink:#0c0e14;
     --r-ctl:12px; --r-card:16px; --r-panel:24px;
@@ -41,8 +41,8 @@
     cursor:pointer; white-space:nowrap; height:50px; padding:0 24px; border-radius:var(--r-ctl); border:1px solid transparent;
     transition:background .16s var(--ease), border-color .16s var(--ease), color .16s var(--ease), box-shadow .16s var(--ease), transform .12s var(--ease); }
   .btn .ico{ width:18px; height:18px; }
-  .btn-primary{ background:var(--acc); color:var(--acc-ink); font-weight:700; box-shadow:0 6px 18px rgba(0,200,83,.28); }
-  .btn-primary:hover{ background:var(--acc-h); box-shadow:0 12px 30px rgba(0,200,83,.4); transform:translateY(-2px); }
+  .btn-primary{ background:var(--acc); color:var(--acc-ink); font-weight:700; box-shadow:0 6px 18px rgba(11,92,255,.28); }
+  .btn-primary:hover{ background:var(--acc-h); box-shadow:0 12px 30px rgba(11,92,255,.4); transform:translateY(-2px); }
   .btn-primary:active{ transform:translateY(0); }
   .btn-secondary{ background:var(--surface); color:var(--ink); border-color:var(--hair); }
   .btn-secondary:hover{ background:var(--raised); transform:translateY(-2px); }
@@ -69,7 +69,7 @@
   .hero-grid{ display:grid; grid-template-columns:1.04fr .96fr; gap:40px; align-items:center; }
   .eyebrow{ display:inline-flex; align-items:center; gap:9px; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:500; color:var(--acc-deep); text-transform:uppercase; letter-spacing:.05em; }
   .eyebrow .pip{ width:7px; height:7px; border-radius:2px; background:var(--acc); animation:pip 2.4s var(--ease) infinite; }
-  @keyframes pip{ 0%{box-shadow:0 0 0 0 rgba(0,200,83,.5)} 70%,100%{box-shadow:0 0 0 7px rgba(0,200,83,0)} }
+  @keyframes pip{ 0%{box-shadow:0 0 0 0 rgba(11,92,255,.5)} 70%,100%{box-shadow:0 0 0 7px rgba(11,92,255,0)} }
   .hero h1{ margin-top:22px; font-size:clamp(54px,7.6vw,96px); letter-spacing:-.05em; }
   .hero h1 .u{ position:relative; white-space:nowrap; }
   .hero h1 .u::after{ content:""; position:absolute; left:-.02em; right:-.02em; bottom:.06em; height:.12em; background:var(--acc); border-radius:3px; z-index:-1; }
@@ -135,15 +135,15 @@
 
   /* cta + footer */
   .cta-wrap{ padding:88px 0; }
-  .cta-block{ background:var(--acc); border-radius:var(--r-panel); padding:76px 40px; text-align:center; box-shadow:0 30px 70px rgba(0,200,83,.32); }
-  .cta-block h2{ font-size:clamp(40px,6vw,78px); color:var(--acc-ink); }
-  .cta-block h2 .u{ color:var(--surface); }
-  .cta-block p{ margin:22px auto 0; font-size:18px; color:rgba(7,20,12,.74); max-width:30rem; }
+  .cta-block{ background:var(--acc); border-radius:var(--r-panel); padding:76px 40px; text-align:center; box-shadow:0 30px 70px rgba(11,92,255,.34); }
+  .cta-block h2{ font-size:clamp(40px,6vw,78px); color:#fff; }
+  .cta-block h2 .u{ color:#fff; text-decoration:underline; text-decoration-thickness:.085em; text-underline-offset:.14em; text-decoration-color:rgba(255,255,255,.55); }
+  .cta-block p{ margin:22px auto 0; font-size:18px; color:rgba(255,255,255,.85); max-width:30rem; }
   .cta-block .actions{ margin-top:32px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
-  .cta-block .btn-primary{ background:var(--acc-ink); color:#fff; box-shadow:0 10px 24px rgba(0,0,0,.28); }
-  .cta-block .btn-primary:hover{ background:#000; }
-  .cta-block .btn-secondary{ background:rgba(255,255,255,.16); color:var(--acc-ink); border-color:rgba(7,20,12,.22); }
-  .cta-block .btn-secondary:hover{ background:rgba(255,255,255,.3); }
+  .cta-block .btn-primary{ background:#fff; color:var(--acc); box-shadow:0 10px 24px rgba(0,0,0,.18); }
+  .cta-block .btn-primary:hover{ background:rgba(255,255,255,.9); }
+  .cta-block .btn-secondary{ background:rgba(255,255,255,.14); color:#fff; border-color:rgba(255,255,255,.34); }
+  .cta-block .btn-secondary:hover{ background:rgba(255,255,255,.26); }
 
   footer{ border-top:1px solid var(--hair); padding:44px 0 36px; background:var(--surface); }
   .foot-top{ display:flex; justify-content:space-between; gap:24px; flex-wrap:wrap; align-items:center; }
@@ -205,7 +205,7 @@
 <header class="nav" id="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#top">
-      <svg class="mk" viewBox="0 0 18 18" fill="none"><path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#00c853" stroke="#faf9f6" stroke-width="1.5"/></svg>
+      <svg class="mk" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/><path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0b5cff" stroke="#FFFFFF" stroke-width="1.5"/><path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" stroke="url(#LGn)" stroke-width="1.5"/><path d="M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V1.5Z" fill="#FFFFFF" fill-opacity="0.2"/><defs><linearGradient id="LGn" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.5" stop-color="#0b5cff" stop-opacity="0.5"/><stop offset="1" stop-color="#0b5cff" stop-opacity="0.2"/></linearGradient></defs></svg>
       badges.football
     </a>
     <nav class="nav-links">
@@ -289,7 +289,7 @@
   <div class="wrap">
     <div class="foot-top">
       <a class="brand" href="#top" style="font-size:18px;">
-        <svg class="mk" viewBox="0 0 18 18" fill="none" style="width:22px;height:22px;"><path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#00c853" stroke="#ffffff" stroke-width="1.5"/></svg>
+        <svg class="mk" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:22px;height:22px;"><path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/><path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0b5cff" stroke="#FFFFFF" stroke-width="1.5"/><path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" stroke="url(#LGf)" stroke-width="1.5"/><path d="M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V1.5Z" fill="#FFFFFF" fill-opacity="0.2"/><defs><linearGradient id="LGf" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.5" stop-color="#0b5cff" stop-opacity="0.5"/><stop offset="1" stop-color="#0b5cff" stop-opacity="0.2"/></linearGradient></defs></svg>
         badges.football
       </a>
       <div class="foot-links">
