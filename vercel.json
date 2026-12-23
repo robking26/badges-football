@@ -2,33 +2,96 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "functions": {
-    "api/main.js": { "includeFiles": "api/_data/**" }
+    "api/main.js": {
+      "includeFiles": "api/_data/**"
+    }
   },
   "rewrites": [
-    { "source": "/v1", "destination": "/api/main?ep=root" },
-    { "source": "/v1/clubs", "destination": "/api/main?ep=clubs" },
-    { "source": "/v1/providers", "destination": "/api/main?ep=providers" },
-    { "source": "/v1/account", "destination": "/api/main?ep=account" },
-    { "source": "/v1/login", "destination": "/api/main?ep=login" },
-    { "source": "/v1/lead", "destination": "/api/main?ep=lead" },
-    { "source": "/v1/badge", "destination": "/api/main?ep=badge" },
-    { "source": "/v1/badge/:slug", "destination": "/api/main?ep=badge&slug=:slug" },
-    { "source": "/v1/club/:slug", "destination": "/api/main?ep=club&slug=:slug" },
-    { "source": "/v1/teams/resolve", "destination": "/api/main?ep=teams-resolve" },
-    { "source": "/v1/coverage", "destination": "/api/main?ep=coverage" },
-    { "source": "/v1/mappings", "destination": "/api/main?ep=mappings" },
-    { "source": "/v1/mappings/import", "destination": "/api/main?ep=mappings-import" },
-    { "source": "/v1/admin/login", "destination": "/api/main?ep=admin-login" },
-    { "source": "/v1/admin/accounts", "destination": "/api/main?ep=admin-accounts" },
-    { "source": "/v1/admin/usage", "destination": "/api/main?ep=admin-usage" },
-    { "source": "/v1/admin/library", "destination": "/api/main?ep=admin-library" }
+    {
+      "source": "/v1",
+      "destination": "/api/main?ep=root"
+    },
+    {
+      "source": "/v1/clubs",
+      "destination": "/api/main?ep=clubs"
+    },
+    {
+      "source": "/v1/providers",
+      "destination": "/api/main?ep=providers"
+    },
+    {
+      "source": "/v1/account",
+      "destination": "/api/main?ep=account"
+    },
+    {
+      "source": "/v1/signup",
+      "destination": "/api/main?ep=signup"
+    },
+    {
+      "source": "/v1/login",
+      "destination": "/api/main?ep=login"
+    },
+    {
+      "source": "/v1/lead",
+      "destination": "/api/main?ep=lead"
+    },
+    {
+      "source": "/v1/badge",
+      "destination": "/api/main?ep=badge"
+    },
+    {
+      "source": "/v1/badge/:slug",
+      "destination": "/api/main?ep=badge&slug=:slug"
+    },
+    {
+      "source": "/v1/club/:slug",
+      "destination": "/api/main?ep=club&slug=:slug"
+    },
+    {
+      "source": "/v1/teams/resolve",
+      "destination": "/api/main?ep=teams-resolve"
+    },
+    {
+      "source": "/v1/coverage",
+      "destination": "/api/main?ep=coverage"
+    },
+    {
+      "source": "/v1/mappings",
+      "destination": "/api/main?ep=mappings"
+    },
+    {
+      "source": "/v1/mappings/import",
+      "destination": "/api/main?ep=mappings-import"
+    },
+    {
+      "source": "/v1/admin/login",
+      "destination": "/api/main?ep=admin-login"
+    },
+    {
+      "source": "/v1/admin/accounts",
+      "destination": "/api/main?ep=admin-accounts"
+    },
+    {
+      "source": "/v1/admin/usage",
+      "destination": "/api/main?ep=admin-usage"
+    },
+    {
+      "source": "/v1/admin/library",
+      "destination": "/api/main?ep=admin-library"
+    }
   ],
   "headers": [
     {
       "source": "/clubs-api.json",
       "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "*" },
-        { "key": "Cache-Control", "value": "public, max-age=300" }
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300"
+        }
       ]
     }
   ]
