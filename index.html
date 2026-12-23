@@ -35,6 +35,7 @@
   .mono{ font-family:'JetBrains Mono',ui-monospace,Menlo,monospace; font-feature-settings:"tnum" 1; }
   .wrap{ width:100%; max-width:var(--maxw); margin:0 auto; padding:0 28px; }
   .ico{ width:18px; height:18px; flex:0 0 auto; stroke:currentColor; stroke-width:1.6; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  .cr img, .crimg{ width:100%; height:100%; display:block; object-fit:contain; }
   .disp{ font-family:'Bricolage Grotesque','Inter',sans-serif; }
 
   /* buttons */
@@ -483,33 +484,25 @@ GET /v1/club/<span class="s">liverpool-fc</span></pre>
 <script>
 (function(){
   "use strict";
-  function badgeSVG(c, uid){
-    return '<svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">'
-      + '<path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/><path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="'+c.sf+'" stroke="'+c.ss+'" stroke-width="1.5"/>'
-      + '<path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" stroke="url(#g'+uid+')" stroke-width="1.5"/>'
-      + '<path d="M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V16.5V1.5Z" fill="'+c.sh+'" fill-opacity="0.2"/>'
-      + '<defs><linearGradient id="g'+uid+'" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse">'
-      + '<stop offset="0.504635" stop-color="'+c.bs+'" stop-opacity="0.5"/><stop offset="1" stop-color="'+c.bs+'" stop-opacity="0.2"/>'
-      + '</linearGradient></defs></svg>';
-  }
+  // Crests are pulled live from the API — the exact asset the database serves.
+  function cr(t){ return '<img class="crimg" loading="lazy" decoding="async" alt="'+t.n+' crest" src="/v1/badge/'+t.s+'.svg?key=demo">'; }
   var T={
-    ars:{n:"Arsenal",sf:"#EF0107",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#9C824A"},
-    liv:{n:"Liverpool",sf:"#D10022",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#00A499"},
-    mci:{n:"Man City",sf:"#84BBFF",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#84BBFF"},
-    che:{n:"Chelsea",sf:"#004793",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#004793"},
-    tot:{n:"Spurs",sf:"#FFFFFF",ss:"#001C58",sh:"#001C58",bs:"#001C58"},
-    new:{n:"Newcastle",sf:"#000000",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#000000"},
-    bar:{n:"Barcelona",sf:"#0A85FF",ss:"#C01B5D",sh:"#C01B5D",bs:"#FFC800"},
-    rma:{n:"Real Madrid",sf:"#FFFFFF",ss:"#004996",sh:"#004996",bs:"#004996"},
-    atm:{n:"Atlético",sf:"#CF321F",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#212B61"},
-    int:{n:"Inter",sf:"#1A66A8",ss:"#000000",sh:"#000000",bs:"#CFB013"},
-    juv:{n:"Juventus",sf:"#FCFCFC",ss:"#0A0909",sh:"#0A0909",bs:"#0A0909"},
-    mil:{n:"Milan",sf:"#B50909",ss:"#050505",sh:"#050505",bs:"#B50909"},
-    nap:{n:"Napoli",sf:"#0080FF",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#0080FF"},
-    bay:{n:"Bayern",sf:"#DB072D",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#3D77FF"},
-    dor:{n:"Dortmund",sf:"#FDF105",ss:"#000000",sh:"#000000",bs:"#FDF105"}
+    ars:{n:"Arsenal",s:"arsenal-fc"},
+    liv:{n:"Liverpool",s:"liverpool-fc"},
+    mci:{n:"Man City",s:"manchester-city"},
+    che:{n:"Chelsea",s:"chelsea-fc"},
+    tot:{n:"Spurs",s:"tottenham-hotspur"},
+    new:{n:"Newcastle",s:"newcastle-united"},
+    bar:{n:"Barcelona",s:"fc-barcelona"},
+    rma:{n:"Real Madrid",s:"real-madrid"},
+    atm:{n:"Atlético",s:"atletico-madrid"},
+    int:{n:"Inter",s:"inter-milan"},
+    juv:{n:"Juventus",s:"juventus-fc"},
+    mil:{n:"Milan",s:"ac-milan"},
+    nap:{n:"Napoli",s:"ssc-napoli"},
+    bay:{n:"Bayern",s:"bayern-munich"},
+    dor:{n:"Dortmund",s:"borussia-dortmund"}
   };
-  var U=0; function cr(c){ return badgeSVG(c,'u'+(U++)); }
 
   // phone match cards
   (function(){
