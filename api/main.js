@@ -6,6 +6,7 @@
 const root           = require('../lib/routes/root.js');
 const clubs          = require('../lib/routes/clubs.js');
 const account        = require('../lib/routes/account.js');
+const signup         = require('../lib/routes/signup.js');
 const providers      = require('../lib/routes/providers.js');
 const login          = require('../lib/routes/login.js');
 const lead           = require('../lib/routes/lead.js');
@@ -30,6 +31,7 @@ module.exports = (req, res) => {
     case 'root':            return root(req, res);
     case 'clubs':           return clubs(req, res);
     case 'account':         return account(req, res);
+    case 'signup':          return signup(req, res);
     case 'providers':       return providers(req, res);
     case 'login':           return login(req, res);
     case 'lead':            return lead(req, res);

@@ -3,346 +3,259 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>badges.football — Independent football team identity API</title>
-<meta name="description" content="Independent football identity infrastructure. One consistent visual system for every football team across hundreds of competitions — delivered by API as SVG &amp; PNG, mapped to the data-provider IDs your product already uses. Use standalone or as the fallback beneath your licensed assets.">
-<meta name="keywords" content="football badge API, football team badge API, football team identity API, football API team images, sportsbook football badges, football team image API, football crest API, football data provider mapping">
+<title>badges.football — open football crest API</title>
+<meta name="description" content="An open API that returns one consistent, independently-designed crest for thousands of football teams — by slug or your data provider's team ID, as SVG or PNG. Free for non-commercial use, with a self-serve key.">
+<meta name="keywords" content="football badge API, football crest API, open football API, football team identity API, SVG football badges, provider ID mapping">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z' fill='%230F6B41' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E">
 <style>
-/* ============================================================
-   Footy Badge API — landing page
-   Google Material Design 3 (light). Flow modelled on a modern
-   iGaming SaaS: hero -> trust -> alternating feature blocks ->
-   how it works -> stats -> pricing -> FAQ -> CTA.
-   Icons are inline Material SVGs (no icon-font dependency).
-   ============================================================ */
-:root{
-  --md-surface:                #FDFDF8;
-  --md-surface-dim:            #EFF2EC;
-  --md-surface-container-low:  #F5F7F0;
-  --md-surface-container:      #EDF1E9;
-  --md-surface-container-high: #E6EAE1;
-  --md-on-surface:             #191D17;
-  --md-on-surface-variant:     #43483E;
-  --md-outline:                #74796E;
-  --md-outline-variant:        #C3C8BB;
+  :root{
+    --bg:#fafaf9; --surface:#ffffff; --raised:#f3f3f1;
+    --hair:rgba(22,24,28,.10); --hair-soft:rgba(22,24,28,.06);
+    --ink:#16181c; --sec:#4a4e57; --mut:#767a82;
+    --acc:#0f6b41; --acc-ink:#0c5836; --acc-soft:rgba(15,107,65,.09);
+    --r-tag:6px; --r-ctl:9px; --r-card:14px; --r-panel:18px;
+    --sh-sm:0 1px 2px rgba(0,0,0,.05); --sh-lg:0 10px 30px rgba(0,0,0,.07);
+    --ease:cubic-bezier(.22,1,.36,1);
+    --maxw:1140px;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body{ margin:0; background:var(--bg); color:var(--ink);
+    font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+    font-size:16px; line-height:1.55; letter-spacing:-.006em;
+    -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+  a{ color:inherit; text-decoration:none; }
+  h1,h2,h3{ margin:0; font-weight:500; letter-spacing:-.02em; line-height:1.08; }
+  p{ margin:0; }
+  svg{ display:block; }
+  .mono{ font-family:'JetBrains Mono',ui-monospace,Menlo,monospace; font-feature-settings:"tnum" 1; }
+  .wrap{ width:100%; max-width:var(--maxw); margin:0 auto; padding:0 24px; }
+  .ico{ width:18px; height:18px; flex:0 0 auto; stroke:currentColor; stroke-width:1.5; fill:none;
+    stroke-linecap:round; stroke-linejoin:round; }
 
-  --md-primary:                #0F6B41;
-  --md-primary-hover:          #0B5836;
-  --md-on-primary:             #FFFFFF;
-  --md-primary-container:      #A6F2C6;
-  --md-on-primary-container:   #00210F;
+  /* buttons — radius by size, not pills */
+  .btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    font:inherit; font-size:14px; font-weight:500; cursor:pointer; white-space:nowrap;
+    height:44px; padding:0 18px; border-radius:var(--r-ctl); border:1px solid transparent;
+    transition:background .16s var(--ease), border-color .16s var(--ease), color .16s var(--ease); }
+  .btn .ico{ width:17px; height:17px; }
+  .btn-primary{ background:var(--acc); color:#fff; }
+  .btn-primary:hover{ background:var(--acc-ink); }
+  .btn-secondary{ background:var(--surface); color:var(--ink); border-color:var(--hair); }
+  .btn-secondary:hover{ background:var(--raised); }
+  .btn-ghost{ background:transparent; color:var(--sec); padding:0 10px; }
+  .btn-ghost:hover{ color:var(--ink); }
+  .btn-sm{ height:36px; padding:0 14px; }
+  .btn-block{ width:100%; }
 
-  --md-secondary:              #8A6412;
-  --md-secondary-container:    #FBE1A0;
-  --md-on-secondary-container: #2A1D00;
+  /* nav */
+  .nav{ position:sticky; top:0; z-index:50; background:rgba(250,250,249,.86);
+    backdrop-filter:saturate(1.2) blur(10px); border-bottom:1px solid transparent; transition:border-color .2s; }
+  .nav.scrolled{ border-bottom-color:var(--hair); }
+  .nav-in{ display:flex; align-items:center; gap:18px; height:60px; }
+  .brand{ display:flex; align-items:center; gap:9px; font-weight:600; font-size:16px; letter-spacing:-.01em; }
+  .brand .shield{ width:24px; height:24px; }
+  .nav-links{ display:flex; align-items:center; gap:4px; margin-left:8px; }
+  .nav-links a{ color:var(--sec); font-size:14px; padding:7px 10px; border-radius:var(--r-tag); transition:color .15s, background .15s; }
+  .nav-links a:hover{ color:var(--ink); background:var(--raised); }
+  .nav-sp{ flex:1; }
+  .nav-right{ display:flex; align-items:center; gap:6px; }
 
-  --md-error:                  #904A43;
-  --md-error-container:        #FFDAD5;
-  --md-on-error-container:     #3B0907;
+  /* section rhythm */
+  .section{ padding:96px 0; }
+  .eyebrow{ display:inline-flex; align-items:center; gap:8px; font-size:13px; color:var(--mut); }
+  .eyebrow .shield{ width:14px; height:14px; }
+  .sec-head{ max-width:40em; }
+  .sec-head h2{ font-size:clamp(27px,3.3vw,34px); margin-top:14px; }
+  .sec-head p{ margin-top:14px; font-size:17px; color:var(--sec); }
 
-  --md-scrim:                  rgba(20,25,20,.45);
-  --state: currentColor;
+  /* hero */
+  .hero{ padding:72px 0 64px; }
+  .hero-grid{ display:grid; grid-template-columns:1.04fr .96fr; gap:64px; align-items:center; }
+  .hero h1{ margin-top:20px; font-size:clamp(40px,5.4vw,62px); line-height:1.03; }
+  .hero .sub{ margin-top:22px; font-size:19px; line-height:1.5; color:var(--sec); max-width:33rem; }
+  .hero-actions{ margin-top:30px; display:flex; gap:10px; flex-wrap:wrap; }
+  .req{ margin-top:26px; display:flex; align-items:center; gap:10px; max-width:33rem;
+    background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-ctl); padding:11px 13px; }
+  .req .m{ font-size:11px; font-weight:500; color:var(--acc-ink); background:var(--acc-soft); padding:2px 7px; border-radius:var(--r-tag); }
+  .req code{ font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--sec); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 
-  --elev-1: 0 1px 2px rgba(0,0,0,.10), 0 1px 3px 1px rgba(0,0,0,.05);
-  --elev-2: 0 1px 2px rgba(0,0,0,.10), 0 2px 6px 2px rgba(0,0,0,.07);
-  --elev-3: 0 4px 8px 3px rgba(0,0,0,.07), 0 1px 3px rgba(0,0,0,.10);
+  /* crest wall — the one bright element */
+  .wall{ background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-panel); box-shadow:var(--sh-lg); overflow:hidden; }
+  .wall-bar{ display:flex; align-items:center; gap:8px; padding:12px 16px; border-bottom:1px solid var(--hair-soft); }
+  .wall-bar .cap{ font-size:12px; color:var(--mut); }
+  .wall-bar .live{ margin-left:auto; display:flex; align-items:center; gap:6px; font-size:11px; color:var(--mut); }
+  
+  .wall-grid{ display:grid; grid-template-columns:repeat(4,1fr); }
+  .wall-cell{ aspect-ratio:1; display:flex; align-items:center; justify-content:center; padding:18px;
+    border-right:1px solid var(--hair-soft); border-bottom:1px solid var(--hair-soft); }
+  .wall-cell:nth-child(4n){ border-right:0; }
+  .wall-cell svg{ width:100%; height:100%; max-width:60px; }
+  .wall-cell.big{ grid-column:span 2; grid-row:span 2; }
+  .wall-cell.big svg{ max-width:118px; }
 
-  --r-xs: 8px; --r-s: 12px; --r-m: 16px; --r-l: 28px; --r-full: 999px;
-  --maxw: 1120px;
-}
-*{ box-sizing:border-box; }
-html{ scroll-behavior:smooth; }
-body{
-  margin:0; background:var(--md-surface-dim); color:var(--md-on-surface);
-  font-family:'Roboto',system-ui,-apple-system,'Segoe UI',sans-serif;
-  line-height:1.5; -webkit-font-smoothing:antialiased; overflow-x:hidden;
-}
-a{ color:inherit; text-decoration:none; }
-h1,h2,h3{ margin:0; }
-p{ margin:0; }
-svg{ display:block; }
-.wrap{ width:100%; max-width:var(--maxw); margin:0 auto; padding:0 24px; }
-.msym{ width:1em; height:1em; font-size:20px; fill:currentColor; display:inline-block; flex:0 0 auto; vertical-align:-.15em; }
+  /* open band */
+  .band{ border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); background:var(--surface); }
+  .band-in{ display:grid; grid-template-columns:repeat(3,1fr); }
+  .fact{ padding:28px 28px; border-right:1px solid var(--hair-soft); }
+  .fact:last-child{ border-right:0; }
+  .fact .ico{ color:var(--mut); margin-bottom:12px; }
+  .fact h3{ font-size:16px; font-weight:500; }
+  .fact p{ margin-top:5px; font-size:14px; color:var(--sec); }
 
-/* ---- buttons ---- */
-.btn{
-  position:relative; isolation:isolate; overflow:hidden;
-  display:inline-flex; align-items:center; justify-content:center; gap:8px;
-  font:inherit; font-weight:500; font-size:14px; letter-spacing:.01em; cursor:pointer;
-  height:40px; padding:0 24px; border-radius:var(--r-full); border:none;
-  transition:box-shadow .18s ease, background .18s ease;
-}
-.btn .msym{ font-size:18px; }
-.btn::after{ content:""; position:absolute; inset:0; z-index:-1; background:var(--state); opacity:0; transition:opacity .15s; }
-.btn:hover::after{ opacity:.08; }
-.btn:active::after{ opacity:.12; }
-.btn--filled{ background:var(--md-primary); color:var(--md-on-primary); --state:#fff; }
-.btn--filled:hover{ box-shadow:var(--elev-1); }
-.btn--tonal{ background:var(--md-primary-container); color:var(--md-on-primary-container); --state:var(--md-on-primary-container); }
-.btn--tonal:hover{ box-shadow:var(--elev-1); }
-.btn--outlined{ background:transparent; color:var(--md-primary); border:1px solid var(--md-outline); --state:var(--md-primary); }
-.btn--text{ background:transparent; color:var(--md-primary); padding:0 12px; --state:var(--md-primary); }
-.btn--block{ width:100%; }
+  /* feature rows */
+  .feature{ display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; padding:60px 0; }
+  .feature + .feature{ border-top:1px solid var(--hair); }
+  .feature h2{ font-size:clamp(24px,2.8vw,30px); margin-top:14px; }
+  .feature p.lead{ margin-top:16px; font-size:16.5px; color:var(--sec); }
+  .flist{ margin-top:20px; display:flex; flex-direction:column; gap:12px; }
+  .flist .li{ display:flex; gap:11px; align-items:flex-start; font-size:15px; color:var(--ink); }
+  .flist .li .shield{ width:15px; height:17px; margin-top:2px; flex:0 0 auto; color:var(--mut); }
+  .feature.rev .copy{ order:2; }
 
-/* ---- top app bar ---- */
-.appbar{ position:sticky; top:0; z-index:50; background:var(--md-surface-dim); }
-.appbar.scrolled{ background:var(--md-surface); box-shadow:var(--elev-1); }
-.appbar-inner{ display:flex; align-items:center; height:64px; gap:12px; }
-.brand{ display:flex; align-items:center; gap:10px; font-weight:700; font-size:18px; color:var(--md-on-surface); }
-.brand .logo{ width:30px; height:30px; }
-.appbar-spacer{ flex:1; }
-.appbar-nav{ display:flex; align-items:center; gap:4px; }
-.appbar-nav .navlink{ font-size:14px; font-weight:500; color:var(--md-on-surface-variant); padding:8px 12px; border-radius:var(--r-full); }
-.appbar-nav .navlink:hover{ color:var(--md-on-surface); background:var(--md-surface-container-high); }
+  /* code card */
+  .code{ background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-card); overflow:hidden; box-shadow:var(--sh-sm); }
+  .code-bar{ display:flex; align-items:center; gap:8px; padding:11px 15px; border-bottom:1px solid var(--hair-soft); }
+  .code-bar .m{ font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:500; color:#fff; background:var(--acc); padding:2px 8px; border-radius:var(--r-tag); }
+  .code-bar .u{ font-family:'JetBrains Mono',monospace; font-size:12.5px; color:var(--mut); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .code pre{ margin:0; padding:16px 18px; font-family:'JetBrains Mono',monospace; font-size:12.5px; line-height:1.9; color:var(--ink); overflow-x:auto; }
+  .code .c{ color:var(--mut); }
+  .code .s{ color:var(--acc-ink); }
+  .code .k{ color:#8a5a00; }
 
-/* ---- section rhythm ---- */
-.section{ padding:72px 0; }
-.kicker{ font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--md-primary); }
-.h2{ font-size:clamp(26px,3.4vw,36px); font-weight:500; letter-spacing:-.02em; line-height:1.15; }
-.sec-head{ text-align:center; max-width:42em; margin:0 auto 44px; }
-.sec-head .kicker{ margin-bottom:12px; }
-.sec-head p{ margin-top:14px; font-size:16.5px; color:var(--md-on-surface-variant); }
+  /* compare */
+  .compare{ background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-card); padding:18px; display:flex; flex-direction:column; gap:12px; box-shadow:var(--sh-sm); }
+  .crow{ display:flex; align-items:center; gap:13px; padding:15px; border-radius:var(--r-ctl); border:1px solid var(--hair); }
+  .crow .cm{ width:36px; height:36px; border-radius:var(--r-tag); display:flex; align-items:center; justify-content:center; flex:0 0 auto; background:var(--raised); color:var(--mut); }
+  .crow.good{ border-color:var(--acc); background:var(--acc-soft); }
+  .crow.good .cm{ background:var(--acc); color:#fff; }
+  .crow .ct{ font-size:14.5px; font-weight:500; }
+  .crow .cs{ font-size:13px; color:var(--sec); margin-top:2px; }
+  .crow .tag{ margin-left:auto; font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--mut); }
+  .crow.good .tag{ color:var(--acc-ink); }
+  .resolve{ margin-top:4px; font-family:'JetBrains Mono',monospace; font-size:12.5px; text-align:center; color:var(--mut); }
+  .resolve b{ color:var(--acc-ink); font-weight:500; }
 
-/* ---- hero ---- */
-.hero{ padding:60px 0 44px; }
-.hero-grid{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
-.chip-assist{ display:inline-flex; align-items:center; gap:7px; height:32px; padding:0 14px; border-radius:var(--r-xs);
-  border:1px solid var(--md-outline-variant); background:var(--md-surface); color:var(--md-on-surface-variant); font-size:13px; font-weight:500; }
-.chip-assist .msym{ font-size:18px; color:var(--md-primary); }
-.hero h1{ margin-top:22px; font-size:clamp(36px,5vw,52px); font-weight:500; line-height:1.08; letter-spacing:-.015em; }
-.hero-sub{ margin-top:20px; font-size:18px; color:var(--md-on-surface-variant); max-width:31em; }
-.hero-cta{ margin-top:30px; display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
-.hero-fine{ margin-top:18px; font-size:13px; color:var(--md-on-surface-variant); display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
-.hero-fine .dot{ width:3px; height:3px; border-radius:50%; background:var(--md-outline); }
+  /* quickstart */
+  .steps{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--hair-soft); border:1px solid var(--hair); border-radius:var(--r-card); overflow:hidden; }
+  .step{ background:var(--surface); padding:26px 24px; }
+  .step .n{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--mut); }
+  .step h3{ margin-top:12px; font-size:17px; font-weight:500; }
+  .step p{ margin-top:7px; font-size:14.5px; color:var(--sec); }
+  .step code{ font-family:'JetBrains Mono',monospace; font-size:12.5px; color:var(--acc-ink); background:var(--acc-soft); padding:1px 6px; border-radius:var(--r-tag); }
 
-/* ---- lobby grid (badges shown small, with club names) ---- */
-.lobby-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
-.lobby-grid .gtile{ background:var(--md-surface-container); border-radius:var(--r-s); padding:16px 8px 12px; display:flex; flex-direction:column; align-items:center; gap:10px; text-align:center; transition:background .15s; }
-.lobby-grid .gtile:hover{ background:var(--md-surface-container-high); }
-.lobby-grid .gbadge{ width:44px; height:44px; filter:drop-shadow(0 2px 4px rgba(0,0,0,.12)); }
-.lobby-grid .gbadge svg{ width:100%; height:100%; }
-.lobby-grid .gname{ font-size:11px; font-weight:500; line-height:1.2; color:var(--md-on-surface-variant); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  /* stats */
+  .stats{ display:grid; grid-template-columns:repeat(4,1fr); gap:28px; }
+  .stat .num{ font-family:'JetBrains Mono',monospace; font-size:34px; font-weight:500; letter-spacing:-.02em; }
+  .stat.lead-stat .num{ color:var(--acc-ink); }
+  .stat .lbl{ margin-top:4px; font-size:14px; color:var(--sec); }
 
-/* ---- trust strip ---- */
-.trust{ padding:8px 0 8px; }
-.trust .label{ text-align:center; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--md-on-surface-variant); margin-bottom:16px; }
-.trust .row{ display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
-.trust .pill{ display:inline-flex; align-items:center; gap:7px; font-size:14px; font-weight:500; color:var(--md-on-surface-variant); background:var(--md-surface); border:1px solid var(--md-outline-variant); padding:8px 14px; border-radius:var(--r-full); }
-.trust .pill .msym{ font-size:16px; color:var(--md-primary); }
+  /* open-source panel */
+  .osp{ background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-panel); padding:40px; display:grid; grid-template-columns:1.1fr 1fr; gap:40px; align-items:center; box-shadow:var(--sh-sm); }
+  .osp h2{ font-size:clamp(24px,2.8vw,30px); }
+  .osp p{ margin-top:14px; font-size:16px; color:var(--sec); }
+  .osp .actions{ margin-top:22px; display:flex; gap:10px; flex-wrap:wrap; }
+  .lic{ background:var(--raised); border:1px solid var(--hair-soft); border-radius:var(--r-card); padding:20px; }
+  .lic .lrow{ display:flex; gap:10px; align-items:flex-start; font-size:14px; padding:7px 0; }
+  .lic .lrow .shield{ width:14px; height:16px; margin-top:2px; color:var(--mut); flex:0 0 auto; }
+  .lic .lrow b{ font-weight:500; }
 
-/* ---- alternating feature blocks ---- */
-.feature-row{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; padding:48px 0; }
-.feature-row > *{ min-width:0; }
-.feature-row + .feature-row{ border-top:1px solid var(--md-outline-variant); }
-.feature-row .kicker{ margin-bottom:14px; }
-.feature-row h2{ font-size:clamp(24px,3vw,32px); font-weight:500; letter-spacing:-.02em; line-height:1.15; }
-.feature-row p{ margin-top:16px; font-size:16.5px; color:var(--md-on-surface-variant); }
-.feature-list{ margin-top:20px; display:flex; flex-direction:column; gap:11px; }
-.feature-list .li{ display:flex; align-items:center; gap:10px; font-size:15px; }
-.feature-list .li .msym{ font-size:19px; color:var(--md-primary); }
-.feature-row--rev .feature-copy{ order:2; }
+  /* final cta */
+  .cta{ text-align:center; max-width:34rem; margin:0 auto; }
+  .cta h2{ font-size:clamp(26px,3.2vw,36px); }
+  .cta p{ margin-top:14px; font-size:17px; color:var(--sec); }
+  .cta .actions{ margin-top:26px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
 
-/* visual card wrapper */
-.visual-card{ background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--r-l); padding:24px; box-shadow:var(--elev-1); }
+  /* footer */
+  footer{ border-top:1px solid var(--hair); background:var(--surface); padding:36px 0; }
+  .foot-top{ display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; align-items:center; }
+  .foot-links{ display:flex; gap:18px; flex-wrap:wrap; font-size:14px; }
+  .foot-links a{ color:var(--sec); }
+  .foot-links a:hover{ color:var(--ink); }
+  .foot-legal{ margin-top:22px; padding-top:18px; border-top:1px solid var(--hair-soft); font-size:12px; color:var(--mut); line-height:1.6; max-width:62em; }
+  .foot-legal .cc{ margin-top:8px; }
 
-/* compare card */
-.compare{ display:flex; flex-direction:column; gap:12px; }
-.compare .crow{ display:flex; align-items:center; gap:14px; padding:16px; border-radius:var(--r-m); border:1px solid var(--md-outline-variant); }
-.compare .crow .cmark{ width:40px; height:40px; border-radius:var(--r-full); display:flex; align-items:center; justify-content:center; flex:0 0 auto; }
-.compare .crow .cmark .msym{ font-size:22px; }
-.compare .bad .cmark{ background:var(--md-error-container); color:var(--md-on-error-container); }
-.compare .good .cmark{ background:var(--md-primary-container); color:var(--md-on-primary-container); }
-.compare .ctitle{ font-size:15px; font-weight:600; }
-.compare .csub{ font-size:13px; color:var(--md-on-surface-variant); margin-top:2px; }
-.compare .bad .ctitle{ text-decoration:line-through; text-decoration-color:var(--md-outline); color:var(--md-on-surface-variant); }
-.compare .good{ border-color:var(--md-primary); }
+  /* dialog */
+  .overlay{ position:fixed; inset:0; z-index:100; display:none; align-items:center; justify-content:center; padding:20px; background:rgba(22,24,28,.4); }
+  .overlay.open{ display:flex; }
+  .modal{ width:100%; max-width:440px; background:var(--surface); border:1px solid var(--hair); border-radius:var(--r-panel); box-shadow:var(--sh-lg); overflow:hidden; animation:rise .24s var(--ease); }
+  @keyframes rise{ from{ opacity:0; transform:translateY(8px);} to{ opacity:1; transform:none;} }
+  .modal-head{ padding:24px 24px 0; display:flex; justify-content:space-between; align-items:flex-start; }
+  .modal-head h3{ font-size:20px; }
+  .modal-head .x{ background:transparent; border:0; color:var(--mut); cursor:pointer; padding:4px; margin:-4px; border-radius:var(--r-tag); }
+  .modal-head .x:hover{ color:var(--ink); background:var(--raised); }
+  .modal-sub{ padding:8px 24px 0; font-size:14px; color:var(--sec); }
+  .modal-body{ padding:20px 24px 24px; }
+  .field{ margin-bottom:14px; }
+  .field label{ display:block; font-size:13px; color:var(--sec); margin-bottom:6px; }
+  .field input{ width:100%; font:inherit; font-size:15px; color:var(--ink); background:var(--surface);
+    border:1px solid var(--hair); border-radius:var(--r-ctl); padding:11px 13px; outline:none; transition:border-color .15s, box-shadow .15s; }
+  .field input::placeholder{ color:var(--mut); }
+  .field input:focus{ border-color:var(--acc); box-shadow:0 0 0 3px var(--acc-soft); }
+  .note{ font-size:12.5px; color:var(--mut); line-height:1.55; margin-top:12px; }
+  .note a{ color:var(--acc-ink); }
+  .err{ display:none; font-size:13px; color:#c0392b; margin:0 0 12px; }
+  .err.show{ display:block; }
+  .keyout{ display:none; }
+  .keyout.show{ display:block; }
+  .keybox{ display:flex; align-items:center; gap:8px; background:var(--raised); border:1px solid var(--hair); border-radius:var(--r-ctl); padding:10px 12px; }
+  .keybox code{ font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--ink); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }
+  .keybox button{ border:0; background:var(--surface); border:1px solid var(--hair); color:var(--sec); border-radius:var(--r-tag); padding:6px 10px; font:inherit; font-size:12px; cursor:pointer; }
+  .keybox button:hover{ color:var(--ink); }
 
-/* code card */
-.codecard{ background:var(--md-surface-container-low); border:1px solid var(--md-outline-variant); border-radius:var(--r-m); overflow:hidden; }
-.codecard .cbar{ display:flex; align-items:center; gap:8px; padding:12px 16px; border-bottom:1px solid var(--md-outline-variant); background:var(--md-surface); }
-.codecard .cbar .method{ font-family:'Roboto Mono',monospace; font-size:12px; font-weight:500; color:var(--md-on-primary); background:var(--md-primary); padding:2px 8px; border-radius:var(--r-xs); }
-.codecard .cbar .u{ font-family:'Roboto Mono',monospace; font-size:12.5px; color:var(--md-on-surface-variant); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-.codecard .cbody{ padding:16px 18px; font-family:'Roboto Mono',monospace; font-size:12.5px; line-height:1.85; color:var(--md-on-surface); overflow-x:auto; }
-.codecard .cbody .muted{ color:var(--md-on-surface-variant); }
-.codecard .cbody .ok{ color:var(--md-primary); font-weight:500; }
-.codecard .cbody .key{ color:var(--md-secondary); }
+  /* banner */
+  .banner{ display:none; background:var(--acc-soft); color:var(--acc-ink); text-align:center; font-size:13.5px; padding:9px 16px; }
+  .banner.show{ display:block; }
 
-/* ---- how it works ---- */
-.steps{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; counter-reset:step; }
-.step{ background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--r-m); padding:26px; }
-.step .num{ width:40px; height:40px; border-radius:var(--r-full); background:var(--md-primary-container); color:var(--md-on-primary-container); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:17px; margin-bottom:16px; }
-.step h3{ font-size:17px; font-weight:500; }
-.step p{ margin-top:6px; font-size:14.5px; color:var(--md-on-surface-variant); }
-.step code{ font-family:'Roboto Mono',monospace; font-size:12.5px; color:var(--md-primary); background:var(--md-surface-container); padding:1px 6px; border-radius:6px; }
-
-/* ---- stats band ---- */
-.statsband{ background:var(--md-surface); border-top:1px solid var(--md-outline-variant); border-bottom:1px solid var(--md-outline-variant); padding:48px 0; }
-.marquee{ overflow:hidden; position:relative; }
-.statsband .marquee{ margin-bottom:40px; }
-.marquee::before,.marquee::after{ content:""; position:absolute; top:0; bottom:0; width:64px; z-index:2; pointer-events:none; }
-.marquee::before{ left:0; background:linear-gradient(90deg,var(--md-surface),transparent); }
-.marquee::after{ right:0; background:linear-gradient(270deg,var(--md-surface),transparent); }
-.marquee-track{ display:flex; gap:36px; width:max-content; animation:scroll 36s linear infinite; }
-.marquee:hover .marquee-track{ animation-play-state:paused; }
-.marquee-track .m-badge{ width:46px; height:46px; }
-@keyframes scroll{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
-.stats-row{ display:grid; grid-template-columns:repeat(4,1fr); gap:20px; text-align:center; }
-.stat .num{ font-size:38px; font-weight:500; letter-spacing:-.02em; color:var(--md-primary); }
-.stat .lbl{ margin-top:4px; font-size:13.5px; color:var(--md-on-surface-variant); }
-
-/* ---- pricing ---- */
-.plans{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; align-items:stretch; }
-.plan{ position:relative; display:flex; flex-direction:column; background:var(--md-surface); border:1px solid var(--md-outline-variant); border-radius:var(--r-l); padding:30px 26px; }
-.plan.pop{ border:2px solid var(--md-primary); box-shadow:var(--elev-2); }
-.plan .pop-tag{ position:absolute; top:-13px; left:24px; display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:600; letter-spacing:.02em; color:var(--md-on-primary); background:var(--md-primary); padding:5px 12px; border-radius:var(--r-full); }
-.plan .pop-tag .msym{ font-size:14px; }
-.plan .pname{ font-size:14px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--md-primary); }
-.plan .role{ margin-top:4px; font-size:13px; color:var(--md-on-surface-variant); }
-.plan .price{ margin-top:16px; display:flex; align-items:baseline; gap:5px; }
-.plan .price .amt{ font-size:42px; font-weight:500; letter-spacing:-.02em; }
-.plan .price .per{ font-size:14px; color:var(--md-on-surface-variant); }
-.plan .pfeat{ list-style:none; padding:0; margin:22px 0 24px; display:flex; flex-direction:column; gap:12px; }
-.plan .pfeat li{ display:flex; gap:10px; align-items:center; font-size:14.5px; }
-.plan .pfeat li .msym{ font-size:19px; color:var(--md-primary); }
-.plan .buy{ margin-top:auto; }
-.pricing-note{ text-align:center; margin-top:24px; font-size:13px; color:var(--md-on-surface-variant); }
-
-/* ---- FAQ ---- */
-.faq{ max-width:760px; margin:0 auto; }
-.faq-item{ border-bottom:1px solid var(--md-outline-variant); }
-.faq-item summary{ list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px 4px; font-size:16px; font-weight:500; }
-.faq-item summary::-webkit-details-marker{ display:none; }
-.faq-item summary .chev{ transition:transform .2s ease; color:var(--md-on-surface-variant); }
-.faq-item[open] summary .chev{ transform:rotate(180deg); }
-.faq-item .ans{ padding:0 4px 20px; font-size:15px; color:var(--md-on-surface-variant); max-width:62ch; }
-
-/* ---- final CTA ---- */
-.cta-band{ background:var(--md-primary-container); border-radius:var(--r-l); padding:52px 40px; text-align:center; }
-.cta-band h2{ font-size:clamp(24px,3.2vw,34px); font-weight:500; letter-spacing:-.02em; color:var(--md-on-primary-container); }
-.cta-band p{ margin:14px auto 26px; font-size:16.5px; color:var(--md-on-primary-container); opacity:.85; max-width:34em; }
-.cta-band .row{ display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
-
-/* ---- footer ---- */
-footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-variant); padding:32px 0; }
-.foot-grid{ display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; font-size:13px; color:var(--md-on-surface-variant); }
-.foot-right{ display:flex; align-items:center; gap:20px; flex-wrap:wrap; }
-.foot-access{ display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:500; color:var(--md-primary); padding:7px 13px; border-radius:var(--r-full); border:1px solid var(--md-outline-variant); transition:background .15s; }
-.foot-access:hover{ background:var(--acc-soft, rgba(15,107,65,.09)); }
-.foot-access .msym{ font-size:16px; }
-.pw-error{ display:none; font-size:13px; color:var(--md-error); margin:0 0 14px; }
-.pw-error.show{ display:block; }
-.foot-legal{ margin-top:14px; font-size:11.5px; color:var(--md-on-surface-variant); line-height:1.55; max-width:60em; }
-
-/* ---- dialog ---- */
-.overlay{ position:fixed; inset:0; z-index:100; display:none; align-items:center; justify-content:center; padding:20px; background:var(--md-scrim); }
-.overlay.open{ display:flex; }
-.modal{ width:100%; max-width:420px; background:var(--md-surface); border-radius:var(--r-l); box-shadow:var(--elev-3); overflow:hidden; animation:rise .22s ease; }
-@keyframes rise{ from{ opacity:0; transform:translateY(12px);} to{ opacity:1; transform:none;} }
-.modal-head{ padding:26px 26px 0; }
-.modal-head .mrow{ display:flex; justify-content:space-between; align-items:flex-start; }
-.modal-head h3{ font-size:22px; font-weight:500; }
-.modal-head .x{ background:transparent; border:0; color:var(--md-on-surface-variant); cursor:pointer; padding:6px; border-radius:var(--r-full); position:relative; overflow:hidden; }
-.modal-head .x:hover{ background:var(--md-surface-container-high); }
-.modal-head .msub{ margin-top:8px; font-size:14px; color:var(--md-on-surface-variant); }
-.modal-body{ padding:20px 26px 24px; }
-.plan-pick{ display:flex; align-items:center; justify-content:space-between; gap:10px; background:var(--md-primary-container); border-radius:var(--r-s); padding:12px 15px; margin-bottom:18px; }
-.plan-pick .pp-l{ font-size:13px; color:var(--md-on-primary-container); opacity:.85; }
-.plan-pick .pp-r{ font-weight:600; color:var(--md-on-primary-container); }
-.plan-pick .pp-r span{ font-weight:400; opacity:.85; font-size:13px; }
-.field{ margin-bottom:14px; }
-.field label{ display:block; font-size:12.5px; font-weight:500; color:var(--md-on-surface-variant); margin-bottom:6px; }
-.field input{ width:100%; font:inherit; font-size:15px; color:var(--md-on-surface); background:var(--md-surface); border:1px solid var(--md-outline); border-radius:var(--r-xs); padding:12px 13px; outline:none; transition:border-color .15s, box-shadow .15s; }
-.field input::placeholder{ color:var(--md-on-surface-variant); opacity:.7; }
-.field input:focus{ border-color:var(--md-primary); box-shadow:0 0 0 1px var(--md-primary); }
-.field-row{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-.card-block{ border:1px solid var(--md-outline-variant); border-radius:var(--r-s); padding:14px; margin-bottom:16px; background:var(--md-surface-container-low); }
-.card-block .cb-head{ display:flex; align-items:center; gap:7px; font-size:12.5px; font-weight:500; color:var(--md-on-surface-variant); margin-bottom:12px; }
-.card-block .cb-head .msym{ font-size:18px; }
-.demo-note{ display:flex; gap:8px; align-items:flex-start; font-size:12px; color:var(--md-on-surface-variant); margin-bottom:16px; line-height:1.5; }
-.demo-note .msym{ font-size:16px; color:var(--md-secondary); flex:0 0 auto; }
-.modal-foot{ font-size:12.5px; color:var(--md-on-surface-variant); text-align:center; margin-top:14px; }
-.modal-foot a{ color:var(--md-primary); font-weight:500; cursor:pointer; }
-
-/* ---- locked banner ---- */
-.locked-banner{ display:none; background:var(--md-secondary-container); color:var(--md-on-secondary-container); text-align:center; font-size:13.5px; font-weight:500; padding:10px 16px; }
-.locked-banner .msym{ font-size:16px; vertical-align:-3px; margin-right:4px; }
-.locked-banner.show{ display:block; }
-
-/* ---- responsive ---- */
-@media (max-width:900px){
-  .hero-grid{ grid-template-columns:1fr; gap:40px; }
-  .hero-visual{ max-width:440px; margin:0 auto; width:100%; }
-  .feature-row{ grid-template-columns:1fr; gap:28px; padding:40px 0; }
-  .feature-row--rev .feature-copy{ order:0; }
-  .feature-row .feature-visual{ order:2; }
-  .steps{ grid-template-columns:1fr; }
-  .stats-row{ grid-template-columns:1fr 1fr; gap:28px 20px; }
-  .plans{ grid-template-columns:1fr; max-width:420px; margin:0 auto; }
-  .plan.pop{ order:-1; }
-}
-@media (max-width:560px){
-  .hero{ padding:40px 0 24px; }
-  .section{ padding:56px 0; }
-  .appbar-inner{ gap:8px; }
-  .brand{ font-size:15px; white-space:nowrap; }
-  .brand .logo{ width:26px; height:26px; }
-  .appbar-nav .navlink{ display:none; }
-  .appbar-nav .btn--text{ display:none; }
-  .hero-cta .btn{ flex:1; }
-}
-@media (prefers-reduced-motion: reduce){
-  .marquee-track{ animation:none; }
-  *{ scroll-behavior:auto; }
-}
-
-/* --- B2B repositioning additions (reuse existing tokens) --- */
-.field select, .field textarea{ width:100%; font:inherit; font-size:15px; color:var(--md-on-surface); background:var(--md-surface); border:1px solid var(--md-outline); border-radius:var(--r-xs); padding:12px 13px; outline:none; transition:border-color .15s, box-shadow .15s; }
-.field select:focus, .field textarea:focus{ border-color:var(--md-primary); box-shadow:0 0 0 1px var(--md-primary); }
-.field textarea{ resize:vertical; min-height:56px; }
-.crow.neutral .cmark{ background:var(--md-surface-container-high); color:var(--md-on-surface-variant); }
-.crow .ctag{ margin-left:auto; font-size:11px; font-weight:600; color:var(--md-on-surface-variant); background:var(--md-surface-container-high); padding:3px 9px; border-radius:var(--r-full); white-space:nowrap; }
-.crow.good .ctag{ color:var(--md-on-primary-container); background:var(--md-primary-container); }
-.resolve-code{ margin-top:16px; font-family:'Roboto Mono',monospace; font-size:13px; text-align:center; color:var(--md-on-surface-variant); }
-.resolve-code b{ color:var(--md-primary); font-weight:500; }
-.disclaimer{ margin-top:14px; font-size:12px; color:var(--md-on-surface-variant); line-height:1.5; }
-.plan .dim-ic{ width:40px; height:40px; border-radius:var(--r-full); background:var(--md-primary-container); color:var(--md-on-primary-container); display:flex; align-items:center; justify-content:center; margin-bottom:14px; }
-.plan .dim-ic .msym{ font-size:22px; }
-.model-cta{ text-align:center; margin-top:28px; display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
-.thanks{ text-align:center; padding:14px 4px 6px; }
-.thanks .tick{ width:52px; height:52px; border-radius:var(--r-full); background:var(--md-primary-container); color:var(--md-on-primary-container); display:inline-flex; align-items:center; justify-content:center; margin-bottom:12px; }
-.thanks .tick .msym{ font-size:28px; }
-.thanks h3{ font-size:19px; font-weight:500; }
-.thanks p{ margin-top:8px; font-size:14px; color:var(--md-on-surface-variant); }
+  @media (max-width:900px){
+    .hero-grid{ grid-template-columns:1fr; gap:40px; }
+    .wall{ max-width:460px; }
+    .band-in{ grid-template-columns:1fr; }
+    .fact{ border-right:0; border-bottom:1px solid var(--hair-soft); }
+    .fact:last-child{ border-bottom:0; }
+    .feature{ grid-template-columns:1fr; gap:28px; padding:44px 0; }
+    .feature.rev .copy{ order:0; }
+    .feature .visual{ order:2; }
+    .steps{ grid-template-columns:1fr; }
+    .stats{ grid-template-columns:1fr 1fr; gap:28px 20px; }
+    .osp{ grid-template-columns:1fr; gap:28px; padding:28px; }
+  }
+  @media (max-width:620px){
+    .section{ padding:64px 0; }
+    .nav-right .btn-ghost{ display:none; }
+    .brand{ font-size:15px; }
+    .hero{ padding:48px 0 40px; }
+    .nav-links{ display:none; }
+    .hero h1{ font-size:38px; }
+  }
+  @media (prefers-reduced-motion:reduce){ *{ animation:none !important; scroll-behavior:auto; } }
 </style>
 </head>
 <body>
-<div class="locked-banner" id="locked-banner"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6zm3 11c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>The team library is access-controlled — sign in with your client account, or talk to us.</div>
+<div class="banner" id="banner">That page needs a key. Create a free one below, or try the public demo key.</div>
 
-<header class="appbar" id="appbar">
-  <div class="wrap appbar-inner">
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
     <a class="brand" href="#top">
-      <svg class="logo" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0F6B41" stroke="white" stroke-width="1.5"/>
-        <path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" stroke="url(#bg1)" stroke-width="1.5"/>
-        <path d="M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V16.5V1.5Z" fill="white" fill-opacity="0.2"/>
-        <defs><linearGradient id="bg1" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.5" stop-color="#8A6412" stop-opacity="0.6"/><stop offset="1" stop-color="#8A6412" stop-opacity="0.2"/></linearGradient></defs>
+      <svg class="shield" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0f6b41" stroke="#fafaf9" stroke-width="1.5"/>
       </svg>
       badges.football
     </a>
-    <div class="appbar-spacer"></div>
-    <nav class="appbar-nav">
-      <a class="navlink" href="#coverage">Product</a>
-      <a class="navlink" href="#how">How it works</a>
-      <a class="navlink" href="#api">API</a>
-      <a class="navlink" href="coverage.html">Coverage check</a>
-      <a class="navlink" href="demo.html">Live demo</a>
-      <a class="navlink" href="integrate.html">Docs</a>
-      <a class="navlink" href="library.html">Sign in</a>
-      <button class="btn btn--filled" data-open="contact" data-ev="cta_nav">Talk to us</button>
+    <nav class="nav-links">
+      <a href="integrate.html">Docs</a>
+      <a href="coverage.html">Coverage</a>
+      <a href="demo.html">Live demo</a>
+      <a href="https://github.com/robking26/badges-football" target="_blank" rel="noopener">GitHub</a>
     </nav>
+    <div class="nav-sp"></div>
+    <div class="nav-right">
+      <a class="btn btn-ghost btn-sm" href="library.html">Sign in</a>
+      <button class="btn btn-primary btn-sm" data-open="key">Get a free key</button>
+    </div>
   </div>
 </header>
 
@@ -351,107 +264,122 @@ footer{ background:var(--md-surface); border-top:1px solid var(--md-outline-vari
   <!-- HERO -->
   <section class="hero">
     <div class="wrap hero-grid">
-      <div>
-        <span class="chip-assist"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg> Independent football identity infrastructure</span>
-        <h1>Every football team, one consistent visual identity.</h1>
-        <p class="hero-sub">Thousands of teams across hundreds of competitions, delivered through one API in a single, consistent visual system. Use Badges throughout your product — or as the fallback beneath your existing licensed artwork.</p>
-        <div class="hero-cta">
-          <button class="btn btn--filled" data-open="contact" data-ev="cta_hero"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg> Talk to us</button>
-          <a class="btn btn--text" href="demo.html" data-ev="live_demo">See the live demo</a>
+      <div class="reveal">
+        <span class="eyebrow">
+          <svg class="shield" viewBox="0 0 18 18" fill="none"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#0f6b41"/></svg>
+          Open API · free for non-commercial use
+        </span>
+        <h1>One consistent crest for every football team</h1>
+        <p class="sub">An open API that returns an independently-designed identity for thousands of clubs — by slug or the team ID your data provider already uses, as SVG or PNG.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-open="key">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.6 7.6a5 5 0 1 1-7.1 7.1 5 5 0 0 1 7.1-7.1zm0 0L15 8m0 0l3 3m-3-3l2-2"/></svg>
+            Get a free key
+          </button>
+          <a class="btn btn-secondary" href="integrate.html">Read the docs</a>
         </div>
-        <div class="hero-fine">SVG &amp; PNG <span class="dot"></span> one API <span class="dot"></span> works standalone or alongside licensed assets</div>
+        <div class="req">
+          <span class="m">GET</span>
+          <code>/v1/badge/liverpool-fc.svg</code>
+        </div>
       </div>
 
-      <div class="hero-visual">
-        <div class="visual-card"><div class="lobby-grid" id="hero-grid"></div></div>
+      <div class="reveal">
+        <div class="wall">
+          <div class="wall-bar">
+            <span class="cap mono">every team · one system</span>
+            <span class="live mono">svg · any size</span>
+          </div>
+          <div class="wall-grid" id="wall"></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- TRUST -->
-  <section class="trust">
-    <div class="wrap">
-      <div class="label">Built for commercial football products</div>
-      <div class="row">
-        <span class="pill"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Sportsbooks</span>
-        <span class="pill"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Sports-data providers</span>
-        <span class="pill"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Fantasy &amp; prediction</span>
-        <span class="pill"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Live scores &amp; results</span>
-        <span class="pill"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Sports media</span>
-        <span class="pill"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Football games</span>
+  <!-- OPEN BAND -->
+  <section class="band">
+    <div class="wrap band-in">
+      <div class="fact">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 15a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 0v3M6 10V7a6 6 0 0 1 12 0v3m-13 0h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2z"/></svg>
+        <h3>Free for non-commercial use</h3>
+        <p>Use it in side projects, research, prototypes and community tools at no cost.</p>
+      </div>
+      <div class="fact">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3.1-.3 6.3-1.5 6.3-6.8a5.3 5.3 0 0 0-1.5-3.7 4.9 4.9 0 0 0-.1-3.7s-1.2-.3-3.9 1.5a13.4 13.4 0 0 0-7 0C6.1.4 4.9.7 4.9.7a4.9 4.9 0 0 0-.1 3.7 5.3 5.3 0 0 0-1.5 3.7c0 5.3 3.2 6.5 6.3 6.8a3.4 3.4 0 0 0-1 2.6V22"/></svg>
+        <h3>Source available on GitHub</h3>
+        <p>The API, the dataset format and this site are open to read, fork and build on.</p>
+      </div>
+      <div class="fact">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M13 2L4.1 12.7a1 1 0 0 0 .8 1.6H11l-1 7.7 8.9-10.7a1 1 0 0 0-.8-1.6H12l1-7.7z"/></svg>
+        <h3>Self-serve key in seconds</h3>
+        <p>Create a key with an email and start calling the API right away. No sales step.</p>
       </div>
     </div>
   </section>
 
-  <!-- FEATURES (alternating blocks) -->
-  <section class="section" id="coverage" style="padding-bottom:32px;">
+  <!-- FEATURES -->
+  <section class="section" style="padding-bottom:40px;">
     <div class="wrap">
 
-      <div class="feature-row">
-        <div class="feature-copy">
-          <div class="kicker">Consistent by design</div>
-          <h2>One visual language across your football coverage</h2>
-          <p>Official artwork pulled from different sources creates uneven, inconsistent coverage. Every Badges team follows the same underlying visual system — so grids, coupons, event cards and results stay coherent across competitions, countries and data sources.</p>
-          <div class="feature-list">
-            <div class="li"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> One consistent system, every team</div>
-            <div class="li"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Team-specific colour, crisp at any size</div>
+      <div class="feature">
+        <div class="copy">
+          <span class="eyebrow"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#0f6b41"/></svg> Consistent by design</span>
+          <h2>One visual language across your whole table</h2>
+          <p class="lead">Official artwork pulled from many sources looks uneven. Every crest here follows the same underlying system, so a league table, a coupon or a results list stays coherent from the top division down to the long tail.</p>
+          <div class="flist">
+            <div class="li"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="currentColor"/></svg> One system for every team, crisp at any size</div>
+            <div class="li"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="currentColor"/></svg> Each club's own colours, drawn from its identity</div>
           </div>
         </div>
-        <div class="feature-visual">
-          <div class="visual-card" style="padding:22px 0;"><div class="marquee"><div class="marquee-track" id="marquee"></div></div></div>
+        <div class="visual">
+          <div class="wall"><div class="wall-grid" id="wall2" style="grid-template-columns:repeat(5,1fr)"></div></div>
         </div>
       </div>
 
-      <div class="feature-row feature-row--rev" id="fallback">
-        <div class="feature-copy">
-          <div class="kicker">Works with your licensing</div>
-          <h2>The fallback beneath your licensed assets</h2>
-          <p>Already licensed official artwork for a major competition? Keep showing it. Where you have no official asset — the long tail of smaller competitions and teams — Badges fills the gap automatically, so users see a team identity instead of an empty placeholder. You don’t have to choose between official artwork and Badges.</p>
-          <div class="feature-list">
-            <div class="li"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Extend coverage across far more of your inventory</div>
-            <div class="li"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Keep the licensed assets you already have</div>
+      <div class="feature rev">
+        <div class="copy">
+          <span class="eyebrow"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#0f6b41"/></svg> Drop-in</span>
+          <h2>Resolve a team by slug or your provider's ID</h2>
+          <p class="lead">Your feed already knows the team. Ask for its crest by slug, by Badges ID, or by the team ID your sports-data provider uses — the API maps that identity to the asset and returns SVG or PNG.</p>
+          <div class="flist">
+            <div class="li"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="currentColor"/></svg> SVG and PNG, served from the edge</div>
+            <div class="li"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="currentColor"/></svg> Colour metadata returned for theming</div>
           </div>
         </div>
-        <div class="feature-visual">
-          <div class="visual-card compare">
+        <div class="visual">
+          <div class="code">
+            <div class="code-bar"><span class="m">GET</span><span class="u">badges.football/v1/badge/…</span></div>
+<pre><span class="c"># by team slug</span>
+GET /v1/badge/<span class="s">liverpool-fc</span>.svg
+
+<span class="c"># by your provider's team id</span>
+GET /v1/badge?provider=<span class="s">opta</span>&team_id=<span class="s">…</span>
+
+<span class="c"># colours as JSON, for theming</span>
+GET /v1/club/<span class="s">liverpool-fc</span></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="copy">
+          <span class="eyebrow"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#0f6b41"/></svg> Works with your licensing</span>
+          <h2>A fallback beneath your licensed artwork</h2>
+          <p class="lead">Already licensed official artwork for a competition? Keep showing it. Where you have none — the long tail of smaller leagues and teams — these crests fill the gap, so people see an identity instead of an empty placeholder.</p>
+        </div>
+        <div class="visual">
+          <div class="compare">
             <div class="crow good">
-              <div class="cmark"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
-              <div><div class="ctitle">Licensed asset available</div><div class="csub">Keep displaying your official artwork</div></div>
-              <span class="ctag">official</span>
+              <div class="cm"><svg class="ico" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div>
+              <div><div class="ct">Licensed asset available</div><div class="cs">Keep displaying your official artwork</div></div>
+              <span class="tag">official</span>
             </div>
-            <div class="crow neutral">
-              <div class="cmark"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3H5c-1.1 0-2 .9-2 2v4h2V5h4V3zm10 0h-4v2h4v4h2V5c0-1.1-.9-2-2-2zM5 15H3v4c0 1.1.9 2 2 2h4v-2H5v-4zm14 4h-4v2h4c1.1 0 2-.9 2-2v-4h-2v4z"/></svg></div>
-              <div><div class="ctitle">No licensed asset</div><div class="csub">Badges fills the gap automatically</div></div>
-              <span class="ctag">fallback</span>
+            <div class="crow">
+              <div class="cm"><svg class="ico" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2m10 0h2a2 2 0 0 1 2 2v2m0 10v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/></svg></div>
+              <div><div class="ct">No licensed asset</div><div class="cs">A consistent crest fills the gap</div></div>
+              <span class="tag">fallback</span>
             </div>
-            <div class="resolve-code"><b>licensedAsset</b> ?? <b>badgesAsset</b></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="feature-row" id="api">
-        <div class="feature-copy">
-          <div class="kicker">Drop-in</div>
-          <h2>Resolve any team to a consistent asset</h2>
-          <p>Your feed already knows the team. Request its Badges asset by slug, by Badges ID, or by the team ID your sports-data provider already uses — Badges maps that identity to the visual asset and returns SVG or PNG.</p>
-          <div class="feature-list">
-            <div class="li"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> SVG &amp; PNG, CDN-served</div>
-            <div class="li"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Colour metadata for theming</div>
-          </div>
-        </div>
-        <div class="feature-visual">
-          <div class="codecard">
-            <div class="cbar"><span class="method">GET</span> <span class="u">badges.football/v1/badge/…</span></div>
-            <div class="cbody">
-<span class="muted"># by team slug</span><br>
-GET <span class="url">/v1/badge/blackburn-rovers.svg</span><br>
-<br>
-<span class="muted"># by Badges ID</span><br>
-GET <span class="url">/v1/badge/{badges_id}.svg</span><br>
-<br>
-<span class="muted"># by your provider's team ID</span><br>
-GET <span class="url">/v1/badge?provider=opta&amp;team_id=…</span>
-            </div>
+            <div class="resolve"><b>licensedAsset</b> ?? <b>badgesAsset</b></div>
           </div>
         </div>
       </div>
@@ -459,162 +387,85 @@ GET <span class="url">/v1/badge?provider=opta&amp;team_id=…</span>
     </div>
   </section>
 
-  <!-- PROVIDER MAPPING -->
-  <section class="section" id="mapping" style="background:var(--md-surface-container-low);">
+  <!-- QUICKSTART -->
+  <section class="section" id="start" style="background:var(--surface); border-top:1px solid var(--hair); border-bottom:1px solid var(--hair);">
     <div class="wrap">
-      <div class="feature-row">
-        <div class="feature-copy">
-          <div class="kicker">Data-provider mapping</div>
-          <h2>Map to the team IDs your feed already uses</h2>
-          <p>Badges keeps a canonical team record with mappings to the identifiers used by external sports-data providers. Send the provider team ID from your feed and Badges resolves it to the right team and asset — no manual matching in your product.</p>
-          <div class="feature-list">
-            <div class="li"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Extensible to any provider — no schema changes</div>
-            <div class="li"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Bulk import, verification &amp; unmatched-team reporting</div>
-          </div>
-          <p class="disclaimer">Provider names are shown only as examples of supported mappings. Badges is not affiliated with or endorsed by any data provider, club, league or governing body, and no partnership is implied. Example IDs below are placeholders.</p>
-        </div>
-        <div class="feature-visual">
-          <div class="codecard">
-            <div class="cbar"><span class="method">JSON</span> <span class="u">canonical team record</span></div>
-            <div class="cbody">
-{<br>
-&nbsp;&nbsp;<span class="key">"badges_id"</span>: <span class="ok">"team_12345"</span>,<br>
-&nbsp;&nbsp;<span class="key">"name"</span>: <span class="ok">"Blackburn Rovers"</span>,<br>
-&nbsp;&nbsp;<span class="key">"slug"</span>: <span class="ok">"blackburn-rovers"</span>,<br>
-&nbsp;&nbsp;<span class="key">"providers"</span>: {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;<span class="key">"opta"</span>: <span class="muted">"OPTA_PLACEHOLDER_ID"</span>,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;<span class="key">"sportradar"</span>: <span class="muted">"SR_PLACEHOLDER_ID"</span><br>
-&nbsp;&nbsp;},<br>
-&nbsp;&nbsp;<span class="key">"assets"</span>: { <span class="key">"svg"</span>: <span class="ok">"…"</span>, <span class="key">"png"</span>: <span class="ok">"…"</span> }<br>
-}
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW IT WORKS -->
-  <section class="section" id="how">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="kicker">How it works</div>
-        <h2 class="h2">Three steps to consistent coverage</h2>
+      <div class="sec-head" style="margin-bottom:40px;">
+        <span class="eyebrow"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#0f6b41"/></svg> Quickstart</span>
+        <h2>From nothing to a rendered crest in three steps</h2>
       </div>
       <div class="steps">
         <div class="step">
-          <div class="num">1</div>
-          <h3>Tell us your coverage</h3>
-          <p>Which teams, competitions and data providers does your product use?</p>
+          <div class="n">01</div>
+          <h3>Get a free key</h3>
+          <p>Create one with your email, or test anything first with the public <code>key=demo</code>.</p>
         </div>
         <div class="step">
-          <div class="num">2</div>
-          <h3>Map your football data</h3>
-          <p>Badges connects its canonical team identities to the IDs already used by your feed.</p>
+          <div class="n">02</div>
+          <h3>Request a badge</h3>
+          <p>Call <code>/v1/badge/{slug}.svg</code> with your key as <code>?key=</code> or the <code>x-api-key</code> header.</p>
         </div>
         <div class="step">
-          <div class="num">3</div>
-          <h3>Render consistently</h3>
-          <p>Use Badges everywhere, or fall back to Badges wherever licensed artwork isn’t available.</p>
+          <div class="n">03</div>
+          <h3>Render it</h3>
+          <p>Drop the URL into an <code>&lt;img&gt;</code>, or inline the SVG. No build step, no asset pipeline.</p>
         </div>
+      </div>
+      <div class="code" style="margin-top:20px;max-width:760px;">
+        <div class="code-bar"><span class="m">HTML</span><span class="u">render a crest anywhere</span></div>
+<pre>&lt;img src=<span class="s">"https://badges.football/v1/badge/liverpool-fc.svg?key=demo"</span>
+     width=<span class="s">"48"</span> height=<span class="s">"48"</span> alt=<span class="s">"Liverpool FC"</span>&gt;</pre>
       </div>
     </div>
   </section>
 
   <!-- STATS -->
-  <section class="statsband">
+  <section class="section" style="padding:64px 0;">
     <div class="wrap">
-      <div class="stats-row">
-        <div class="stat"><div class="num">5,000+</div><div class="lbl">Teams</div></div>
-        <div class="stat"><div class="num">300+</div><div class="lbl">Competitions</div></div>
-        <div class="stat"><div class="num">100+</div><div class="lbl">Countries</div></div>
+      <div class="stats">
+        <div class="stat lead-stat"><div class="num">6,900+</div><div class="lbl">Teams in the library</div></div>
+        <div class="stat"><div class="num">172</div><div class="lbl">Countries</div></div>
+        <div class="stat"><div class="num">340+</div><div class="lbl">Leagues</div></div>
         <div class="stat"><div class="num">1</div><div class="lbl">Visual system</div></div>
       </div>
+      <p style="margin-top:20px;font-size:13px;color:var(--mut);max-width:48em;">Coverage is curated and grows over time. Newly added teams become callable as they're published.</p>
     </div>
   </section>
 
-  <!-- COMMERCIAL MODEL (was pricing) -->
-  <section class="section" id="model">
+  <!-- OPEN SOURCE -->
+  <section class="section" id="open" style="padding-top:0;">
     <div class="wrap">
-      <div class="sec-head">
-        <div class="kicker">Commercial model</div>
-        <h2 class="h2">Built around your coverage</h2>
-        <p>From a single football product to high-volume, multi-market platforms — scoped to your coverage, integration and usage, not a fixed plan.</p>
-      </div>
-      <div class="plans">
-        <div class="plan">
-          <div class="dim-ic"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93C7.06 19.43 4 16.07 4 12c0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41C17.92 5.77 20 8.65 20 12c0 2.08-.81 3.98-2.1 5.39z"/></svg></div>
-          <div class="pname">Coverage</div>
-          <div class="role">The competitions and teams your product needs</div>
-          <ul class="pfeat">
-            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Major competitions to the long tail</li>
-            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> New teams &amp; competitions added over time</li>
-          </ul>
+      <div class="osp">
+        <div>
+          <span class="eyebrow"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="#0f6b41"/></svg> Open</span>
+          <h2>Open, and free for non-commercial use</h2>
+          <p>badges.football is source-available and free to use in non-commercial projects. Read the code, open an issue, or map the dataset to your own identifiers. For commercial use, the license asks you to get in touch first.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/robking26/badges-football" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3.1-.3 6.3-1.5 6.3-6.8a5.3 5.3 0 0 0-1.5-3.7 4.9 4.9 0 0 0-.1-3.7s-1.2-.3-3.9 1.5a13.4 13.4 0 0 0-7 0C6.1.4 4.9.7 4.9.7a4.9 4.9 0 0 0-.1 3.7 5.3 5.3 0 0 0-1.5 3.7c0 5.3 3.2 6.5 6.3 6.8a3.4 3.4 0 0 0-1 2.6V22"/></svg>
+              View on GitHub
+            </a>
+            <a class="btn btn-secondary" href="LICENSE">Read the license</a>
+          </div>
         </div>
-        <div class="plan pop">
-          <div class="dim-ic"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 12l-2 2-2-2 2-2 2 2zm-2-6l2.12 2.12 2.5-2.5L12 1 7.38 5.62l2.5 2.5L12 6zm-6 6l2.12-2.12-2.5-2.5L1 12l4.62 4.62 2.5-2.5L6 12zm12 0l-2.12 2.12 2.5 2.5L23 12l-4.62-4.62-2.5 2.5L18 12zm-6 6l-2.12-2.12-2.5 2.5L12 23l4.62-4.62-2.5-2.5L12 18z"/></svg></div>
-          <div class="pname">Integration</div>
-          <div class="role">Map against your existing sports-data IDs</div>
-          <ul class="pfeat">
-            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Provider ID mapping &amp; bulk import</li>
-            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Standalone or licensed-asset fallback</li>
-          </ul>
+        <div class="lic">
+          <div class="lrow"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="currentColor"/></svg><span><b>Free for any non-commercial purpose</b> — personal, academic, charitable or evaluation use</span></div>
+          <div class="lrow"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="currentColor"/></svg><span><b>Read and modify the source</b> — fork it, study it, send a fix back</span></div>
+          <div class="lrow"><svg class="shield" viewBox="0 0 18 18"><path d="M4 2.25H14C14.97 2.25 15.75 3.03 15.75 4V9C15.75 12.73 12.73 15.75 9 15.75C5.27 15.75 2.25 12.73 2.25 9V4C2.25 3.03 3.03 2.25 4 2.25Z" fill="currentColor"/></svg><span><b>PolyForm Noncommercial 1.0.0</b> — a plain, purpose-built non-commercial license</span></div>
         </div>
-        <div class="plan">
-          <div class="dim-ic"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/></svg></div>
-          <div class="pname">Scale &amp; support</div>
-          <div class="role">Delivery and onboarding for your traffic</div>
-          <ul class="pfeat">
-            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> API / CDN delivery to match volume</li>
-            <li><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Commercial onboarding &amp; integration support</li>
-          </ul>
-        </div>
-      </div>
-      <div class="model-cta">
-        <button class="btn btn--filled" data-open="contact" data-ev="cta_model">Talk to us</button>
-        <a class="btn btn--text" href="#how">See how it works</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section" id="faq" style="background:var(--md-surface-container-low);">
-    <div class="wrap">
-      <div class="sec-head"><div class="kicker">FAQ</div><h2 class="h2">Questions, answered</h2></div>
-      <div class="faq">
-        <details class="faq-item" open>
-          <summary>Are these official club badges? <svg class="msym chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg></summary>
-          <div class="ans">No. Badges provides independently created visual identifiers using its own consistent design system. It is not affiliated with or endorsed by football clubs, leagues or governing bodies.</div>
-        </details>
-        <details class="faq-item">
-          <summary>Can I use Badges alongside licensed club artwork? <svg class="msym chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg></summary>
-          <div class="ans">Yes — this is a core use case. Keep using licensed artwork wherever you have it and use Badges as the fallback for teams where an official asset is unavailable.</div>
-        </details>
-        <details class="faq-item">
-          <summary>Can Badges map to my existing sports-data IDs? <svg class="msym chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg></summary>
-          <div class="ans">Badges is designed around provider mappings, so teams in your existing data feed can resolve directly to their corresponding Badges asset. Mapping is modelled per provider and extends to new providers without schema changes.</div>
-        </details>
-        <details class="faq-item">
-          <summary>Do I need to replace my existing badge library? <svg class="msym chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg></summary>
-          <div class="ans">No. Badges supplements it — keep your licensed assets and use Badges to extend visual coverage across the rest of your football inventory.</div>
-        </details>
-        <details class="faq-item">
-          <summary>Can you support my competitions? <svg class="msym chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg></summary>
-          <div class="ans">Tell us the competitions and teams your product needs and we’ll scope the coverage with you — <a href="#" data-open="contact" data-ev="cta_faq">talk to us</a>.</div>
-        </details>
       </div>
     </div>
   </section>
 
   <!-- FINAL CTA -->
-  <section class="section" style="padding-top:16px;">
+  <section class="section" style="padding-top:0;">
     <div class="wrap">
-      <div class="cta-band">
-        <h2>Consistent team identity across your football product</h2>
-        <p>Use Badges everywhere, or as the fallback beneath your licensed assets. Tell us your coverage and we’ll scope the integration.</p>
-        <div class="row">
-          <button class="btn btn--filled" data-open="contact" data-ev="cta_footer">Talk to us</button>
-          <a class="btn btn--text" href="#how">See how it works</a>
+      <div class="cta">
+        <h2>Start with a free key</h2>
+        <p>Create a key with your email and call the API in the next minute. Non-commercial use is free, forever.</p>
+        <div class="actions">
+          <button class="btn btn-primary" data-open="key">Get a free key</button>
+          <a class="btn btn-secondary" href="demo.html">See the live demo</a>
         </div>
       </div>
     </div>
@@ -623,85 +474,54 @@ GET <span class="url">/v1/badge?provider=opta&amp;team_id=…</span>
 
 <footer>
   <div class="wrap">
-    <div class="foot-grid">
-      <div class="brand" style="font-size:15px;">
-        <svg class="logo" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:24px;height:24px;">
-          <path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0F6B41" stroke="white" stroke-width="1.5"/>
-        </svg>
+    <div class="foot-top">
+      <a class="brand" href="#top" style="font-size:15px;">
+        <svg class="shield" viewBox="0 0 18 18" fill="none"><path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="#0f6b41" stroke="#ffffff" stroke-width="1.5"/></svg>
         badges.football
-      </div>
-      <div class="foot-right">
-        <a href="library.html" id="open-fulllib" class="foot-access"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6zm3 11c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg> Client sign in</a>
-        <span>© <span id="year"></span> badges.football</span>
+      </a>
+      <div class="foot-links">
+        <a href="integrate.html">Docs</a>
+        <a href="coverage.html">Coverage</a>
+        <a href="demo.html">Live demo</a>
+        <a href="https://github.com/robking26/badges-football" target="_blank" rel="noopener">GitHub</a>
+        <a href="LICENSE">License</a>
+        <a href="library.html">Sign in</a>
       </div>
     </div>
-    <p class="foot-legal">Badges provides independently created visual identifiers using its own design system, rather than reproductions of official club crests. Not affiliated with, endorsed by, or licensed from any club, league, governing body or data provider; team and provider names are used for identification only.</p>
+    <p class="foot-legal">
+      badges.football provides independently created visual identifiers using its own design system, rather than reproductions of official club crests. Not affiliated with, endorsed by, or licensed from any club, league, governing body or data provider; team and provider names are used for identification only.
+      <span class="cc">Website design by the <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener" style="color:var(--mut);text-decoration:underline;">unslop</a> method. © <span id="year"></span> badges.football · free for non-commercial use.</span>
+    </p>
   </div>
 </footer>
 
-<!-- CONTACT / DEMO DIALOG -->
+<!-- GET A FREE KEY -->
 <div class="overlay" id="overlay">
-  <div class="modal" role="dialog" aria-modal="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="key-title">
     <div class="modal-head">
-      <div class="mrow">
-        <h3 id="contact-title">Talk to us</h3>
-        <button class="x" id="contact-close" aria-label="Close"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
-      </div>
-      <p class="msub" id="contact-sub">Tell us about your product and coverage — we’ll follow up to scope the integration.</p>
+      <h3 id="key-title">Get a free key</h3>
+      <button class="x" id="key-close" aria-label="Close"><svg class="ico" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
     </div>
+    <p class="modal-sub">Create a key instantly. Free for non-commercial use.</p>
     <div class="modal-body">
-      <form id="contact-form">
-        <div style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true">
-          <label for="c-website">Website</label>
-          <input type="text" id="c-website" name="company_website" tabindex="-1" autocomplete="off">
+      <form id="key-form">
+        <div style="position:absolute;left:-9999px;" aria-hidden="true">
+          <label for="k-web">Website</label>
+          <input type="text" id="k-web" name="company_website" tabindex="-1" autocomplete="off">
         </div>
-        <div class="field"><label for="c-email">Work email</label><input type="email" id="c-email" placeholder="you@company.com" required></div>
-        <div class="field-row">
-          <div class="field"><label for="c-company">Company</label><input type="text" id="c-company" placeholder="Company" required></div>
-          <div class="field"><label for="c-name">Name</label><input type="text" id="c-name" placeholder="Your name"></div>
-        </div>
-        <div class="field"><label for="c-product">Product type</label>
-          <select id="c-product">
-            <option value="">Select…</option>
-            <option>Sportsbook</option>
-            <option>Sports-data provider</option>
-            <option>Fantasy / prediction</option>
-            <option>Live scores / results</option>
-            <option>Sports media</option>
-            <option>Football game or app</option>
-            <option>Other</option>
-          </select>
-        </div>
-        <div class="field"><label for="c-coverage">Approximate football coverage</label>
-          <select id="c-coverage">
-            <option value="">Select…</option>
-            <option>Top competitions only</option>
-            <option>Multiple countries</option>
-            <option>Global / long-tail</option>
-            <option>Not sure yet</option>
-          </select>
-        </div>
-        <div class="field-row">
-          <div class="field"><label for="c-provider">Data provider <span style="font-weight:400;opacity:.7">(optional)</span></label><input type="text" id="c-provider" placeholder="e.g. Opta, Sportradar, in-house"></div>
-          <div class="field"><label for="c-volume">Approx. volume <span style="font-weight:400;opacity:.7">(optional)</span></label>
-            <select id="c-volume">
-              <option value="">—</option>
-              <option>Under 100k / day</option>
-              <option>100k–1M / day</option>
-              <option>1M+ / day</option>
-            </select>
-          </div>
-        </div>
-        <div class="field"><label for="c-use">Intended use <span style="font-weight:400;opacity:.7">(optional)</span></label><textarea id="c-use" rows="2" placeholder="How you’d use Badges in your product…"></textarea></div>
-        <button type="submit" class="btn btn--filled btn--block" id="contact-submit">Get started</button>
+        <p class="err" id="key-err"></p>
+        <div class="field"><label for="k-email">Email</label><input type="email" id="k-email" placeholder="you@example.com" required></div>
+        <div class="field"><label for="k-label">Project name <span style="color:var(--mut)">(optional)</span></label><input type="text" id="k-label" placeholder="My football app"></div>
+        <button type="submit" class="btn btn-primary btn-block" id="key-submit">Create my key</button>
+        <p class="note">Your key authenticates API calls. We store your email only to issue and manage the key. By creating one you agree to use it for non-commercial purposes under the <a href="LICENSE">license</a>.</p>
       </form>
-      <div id="contact-thanks" class="thanks" style="display:none;">
-        <div class="tick"><svg class="msym" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
-        <h3>Thanks — we’ll be in touch.</h3>
-        <p>We’ll scope your coverage and integration, then issue a private API key for your product.</p>
-        <button class="btn btn--text" id="contact-done" style="margin-top:10px;">Close</button>
+      <div class="keyout" id="key-out">
+        <div class="field"><label>Your API key</label>
+          <div class="keybox"><code id="key-value"></code><button type="button" id="key-copy">Copy</button></div>
+        </div>
+        <p class="note" id="key-note">Store this safely. Pass it as <code>?key=…</code> or the <code>x-api-key</code> header. Start with the <a href="integrate.html">docs</a> or the <a href="demo.html">live demo</a>.</p>
+        <button type="button" class="btn btn-secondary btn-block" id="key-done" style="margin-top:6px;">Done</button>
       </div>
-      <p class="modal-foot" id="contact-foot">We only use this to scope your integration.</p>
     </div>
   </div>
 </div>
@@ -709,149 +529,98 @@ GET <span class="url">/v1/badge?provider=opta&amp;team_id=…</span>
 <script>
 (function(){
   "use strict";
-
-  /* ---- lightweight analytics ---- */
-  function track(event, props){
-    try{ (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: event }, props || {})); }catch(e){}
-    if (window.console && console.debug) console.debug('[track]', event, props || {});
-  }
-
   function badgeSVG(c, uid){
-    return (
-      '<svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">' +
-      '<path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="' + c.sf + '" stroke="' + c.ss + '" stroke-width="1.5"/>' +
-      '<path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" stroke="url(#g' + uid + ')" stroke-width="1.5"/>' +
-      '<path d="M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V16.5V1.5Z" fill="' + c.sh + '" fill-opacity="0.2"/>' +
-      '<defs><linearGradient id="g' + uid + '" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse">' +
-      '<stop offset="0.504635" stop-color="' + c.bs + '" stop-opacity="0.5"/>' +
-      '<stop offset="1" stop-color="' + c.bs + '" stop-opacity="0.2"/>' +
-      '</linearGradient></defs></svg>'
-    );
+    return '<svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">'
+      + '<path d="M4 2.25H14C14.9665 2.25 15.75 3.0335 15.75 4V9C15.75 12.7279 12.7279 15.75 9 15.75C5.27208 15.75 2.25 12.7279 2.25 9V4C2.25 3.0335 3.0335 2.25 4 2.25Z" fill="'+c.sf+'" stroke="'+c.ss+'" stroke-width="1.5"/>'
+      + '<path d="M4 0.75H14C15.7949 0.75 17.25 2.20507 17.25 4V9C17.25 13.5563 13.5563 17.25 9 17.25C4.44365 17.25 0.75 13.5563 0.75 9V4C0.75 2.20507 2.20507 0.75 4 0.75Z" stroke="url(#g'+uid+')" stroke-width="1.5"/>'
+      + '<path d="M9 1.5H14C15.3807 1.5 16.5 2.61929 16.5 4V9C16.5 13.1421 13.1421 16.5 9 16.5V16.5V1.5Z" fill="'+c.sh+'" fill-opacity="0.2"/>'
+      + '<defs><linearGradient id="g'+uid+'" x1="0" y1="18" x2="18" y2="0" gradientUnits="userSpaceOnUse">'
+      + '<stop offset="0.504635" stop-color="'+c.bs+'" stop-opacity="0.5"/><stop offset="1" stop-color="'+c.bs+'" stop-opacity="0.2"/>'
+      + '</linearGradient></defs></svg>';
   }
-
   var CLUBS = [
-    {s:"Arsenal FC",l:"Arsenal Football Club",c:"England",lg:"Premier League",sf:"#EF0107",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#9C824A"},
-    {s:"Manchester City",l:"Manchester City Football Club",c:"England",lg:"Premier League",sf:"#84BBFF",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#84BBFF"},
-    {s:"Inter Milan",l:"FC Internazionale Milano",c:"Italy",lg:"Serie A",sf:"#000000",ss:"#0055A0",sh:"#0055A0",bs:"#CFB013"},
-    {s:"FC Barcelona",l:"Futbol Club Barcelona",c:"Spain",lg:"La Liga",sf:"#004C99",ss:"#A60042",sh:"#A60042",bs:"#FFEE00"},
-    {s:"Rangers FC",l:"The Rangers Football Club",c:"Scotland",lg:"Scottish Premiership",sf:"#0000FF",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#FF0000"},
-    {s:"Celtic FC",l:"The Celtic Football Club",c:"Scotland",lg:"Scottish Premiership",sf:"#009933",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#009933"},
-    {s:"Borussia Mönchengladbach",l:"Borussia VfL 1900 Mönchengladbach",c:"Germany",lg:"Bundesliga",sf:"#000000",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#00CC00"},
-    {s:"FC Toulouse",l:"Toulouse Football Club",c:"France",lg:"Ligue 1",sf:"#8D42D4",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#8D42D4"},
-    {s:"Blackpool FC",l:"Blackpool Football Club",c:"England",lg:"EFL League One",sf:"#FF8C00",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#FF8C00"},
-    {s:"CSKA Sofia",l:"PFC CSKA Sofia",c:"Bulgaria",lg:"Bulgarian First League",sf:"#B3040C",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#B3040C"},
-    {s:"Northampton Town",l:"Northampton Town Football Club",c:"England",lg:"EFL League Two",sf:"#990000",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#990000"}
+    {sf:"#D10022",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#00A499"},
+    {sf:"#EF0107",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#9C824A"},
+    {sf:"#0A85FF",ss:"#C01B5D",sh:"#C01B5D",bs:"#FFC800"},
+    {sf:"#FFFFFF",ss:"#004996",sh:"#004996",bs:"#004996"},
+    {sf:"#DB072D",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#3D77FF"},
+    {sf:"#FCFCFC",ss:"#0A0909",sh:"#0A0909",bs:"#0A0909"},
+    {sf:"#1A66A8",ss:"#000000",sh:"#000000",bs:"#CFB013"},
+    {sf:"#FDF105",ss:"#000000",sh:"#000000",bs:"#FDF105"},
+    {sf:"#00093F",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#FF2000"},
+    {sf:"#B50909",ss:"#050505",sh:"#050505",bs:"#B50909"},
+    {sf:"#84BBFF",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#84BBFF"},
+    {sf:"#FFFFFF",ss:"#D2122E",sh:"#D2122E",bs:"#BDCDFF"},
+    {sf:"#0080FF",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#0080FF"},
+    {sf:"#CF321F",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#212B61"},
+    {sf:"#009933",ss:"#FFFFFF",sh:"#FFFFFF",bs:"#009933"}
   ];
-
-  /* ---- hero lobby grid (small badges + team names) ---- */
-  var SHORT = { "Manchester City":"Man City","FC Barcelona":"Barcelona","Borussia Mönchengladbach":"M'gladbach","FC Toulouse":"Toulouse","Northampton Town":"Northampton" };
+  // hero wall: one big crest, then tiles (fills a 4-col grid with a 2x2 lead)
   (function(){
-    var el = document.getElementById('hero-grid');
-    if(!el) return;
-    el.innerHTML = CLUBS.slice(0, 9).map(function(c,i){
-      var name = SHORT[c.s] || c.s;
-      return '<div class="gtile" title="' + c.s + '"><div class="gbadge">' + badgeSVG(c, 'hg' + i) + '</div><div class="gname">' + name + '</div></div>';
-    }).join('');
+    var el=document.getElementById('wall'); if(!el) return;
+    var html='<div class="wall-cell big">'+badgeSVG(CLUBS[0],'w0')+'</div>';
+    for(var i=1;i<11;i++){ html+='<div class="wall-cell">'+badgeSVG(CLUBS[i],'w'+i)+'</div>'; }
+    el.innerHTML=html;
+  })();
+  (function(){
+    var el=document.getElementById('wall2'); if(!el) return;
+    el.innerHTML=CLUBS.map(function(c,i){ return '<div class="wall-cell">'+badgeSVG(c,'x'+i)+'</div>'; }).join('');
   })();
 
-  /* ---- coverage marquee ---- */
-  (function(){
-    var el = document.getElementById('marquee');
-    if(!el) return;
-    el.innerHTML = CLUBS.concat(CLUBS).map(function(c,i){
-      return '<div class="m-badge" title="' + c.s + '">' + badgeSVG(c, 'm' + i) + '</div>';
-    }).join('');
-  })();
+  var nav=document.getElementById('nav');
+  window.addEventListener('scroll', function(){ nav.classList.toggle('scrolled', window.scrollY>6); }, {passive:true});
 
-  /* ---- app bar elevation on scroll ---- */
-  var appbar = document.getElementById('appbar');
-  window.addEventListener('scroll', function(){ appbar.classList.toggle('scrolled', window.scrollY > 8); }, {passive:true});
-
-  /* ---- contact / demo modal ---- */
-  var overlay = document.getElementById('overlay');
-  var cForm   = document.getElementById('contact-form');
-  var cThanks = document.getElementById('contact-thanks');
-  var cFoot   = document.getElementById('contact-foot');
-  var cSubmit = document.getElementById('contact-submit');
-
-  function openContact(){
-    cForm.style.display = ''; cThanks.style.display = 'none'; cFoot.style.display = '';
-    cSubmit.disabled = false; cSubmit.textContent = 'Get started';
-    overlay.classList.add('open'); document.body.style.overflow = 'hidden';
-    setTimeout(function(){ var e=document.getElementById('c-email'); if(e) e.focus(); }, 60);
-    track('contact_start');
-  }
-  function closeContact(){ overlay.classList.remove('open'); document.body.style.overflow = ''; }
-
-  document.addEventListener('click', function(e){
-    var opener = e.target.closest('[data-open="contact"]');
-    if(opener){ e.preventDefault(); track('cta_click', { location: opener.getAttribute('data-ev') || 'unknown' }); openContact(); return; }
-    var see = e.target.closest('[data-ev="see_how"]');
-    if(see){ track('see_how'); return; }
-  });
-  document.getElementById('contact-close').addEventListener('click', closeContact);
-  document.getElementById('contact-done').addEventListener('click', closeContact);
-  overlay.addEventListener('click', function(e){ if(e.target === overlay) closeContact(); });
-  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && overlay.classList.contains('open')) closeContact(); });
-
-  cForm.addEventListener('submit', function(e){
-    e.preventDefault();
-    var email = (document.getElementById('c-email').value || '').trim();
-    var domain = email.indexOf('@') >= 0 ? email.split('@')[1] : '';
-    var lead = {
-      email: email, domain: domain,
-      company: document.getElementById('c-company').value.trim(),
-      name: document.getElementById('c-name').value.trim(),
-      product: document.getElementById('c-product').value,
-      coverage: document.getElementById('c-coverage').value,
-      provider: document.getElementById('c-provider').value.trim(),
-      volume: document.getElementById('c-volume').value,
-      use: document.getElementById('c-use').value.trim(),
-      ts: Date.now()
-    };
-    cSubmit.disabled = true; cSubmit.textContent = 'Sending…';
-    // local copy (fallback if the network request fails)
-    try{
-      var leads = JSON.parse(localStorage.getItem('fba_leads') || '[]');
-      leads.push(lead); localStorage.setItem('fba_leads', JSON.stringify(leads));
-    }catch(err){}
-    track('contact_submit', { domain: domain, product: lead.product, coverage: lead.coverage, provider: lead.provider, volume: lead.volume });
-    // send to the lead endpoint (best-effort — thanks shows regardless)
-    var hp = document.getElementById('c-website');
-    var payload = {
-      email: lead.email, company: lead.company, name: lead.name, product: lead.product,
-      coverage: lead.coverage, provider: lead.provider, volume: lead.volume, use: lead.use,
-      company_website: hp ? hp.value : ''
-    };
-    function done(){ cForm.style.display = 'none'; cFoot.style.display = 'none'; cThanks.style.display = 'block'; }
-    try{
-      fetch('/v1/lead', { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify(payload) })
-        .then(function(r){ return r.json().catch(function(){ return {}; }); })
-        .then(function(res){ track('lead_sent', { delivered: !!(res && res.delivered) }); })
-        .catch(function(){ track('lead_send_failed'); })
-        .then(done, done);
-    }catch(err){ done(); }
+  // reveal on load
+  requestAnimationFrame(function(){
+    document.querySelectorAll('.reveal').forEach(function(el,i){
+      el.style.opacity=0; el.style.transform='translateY(8px)';
+      el.style.transition='opacity .5s var(--ease) '+(i*60)+'ms, transform .5s var(--ease) '+(i*60)+'ms';
+      requestAnimationFrame(function(){ el.style.opacity=1; el.style.transform='none'; });
+    });
   });
 
-  /* ---- section-view analytics for key sections ---- */
-  try{
-    if('IntersectionObserver' in window){
-      var seen = {};
-      var io = new IntersectionObserver(function(entries){
-        entries.forEach(function(en){
-          if(en.isIntersecting && !seen[en.target.id]){ seen[en.target.id] = 1; track('section_view', { id: en.target.id }); }
-        });
-      }, { threshold: 0.4 });
-      ['fallback','mapping','api'].forEach(function(id){ var el=document.getElementById(id); if(el) io.observe(el); });
-    }
-  }catch(e){}
+  // dialog
+  var overlay=document.getElementById('overlay'), form=document.getElementById('key-form'),
+      out=document.getElementById('key-out'), err=document.getElementById('key-err'),
+      submit=document.getElementById('key-submit');
+  function open(){ form.style.display=''; out.classList.remove('show'); err.classList.remove('show');
+    submit.disabled=false; submit.textContent='Create my key'; overlay.classList.add('open');
+    document.body.style.overflow='hidden'; setTimeout(function(){ var e=document.getElementById('k-email'); if(e) e.focus(); },60); }
+  function close(){ overlay.classList.remove('open'); document.body.style.overflow=''; }
+  document.addEventListener('click', function(e){ var o=e.target.closest('[data-open="key"]'); if(o){ e.preventDefault(); open(); } });
+  document.getElementById('key-close').addEventListener('click', close);
+  document.getElementById('key-done').addEventListener('click', close);
+  overlay.addEventListener('click', function(e){ if(e.target===overlay) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape' && overlay.classList.contains('open')) close(); });
 
-  /* ---- locked banner ---- */
-  try{ if(/[?&]locked=1/.test(window.location.search)){ document.getElementById('locked-banner').classList.add('show'); } }catch(e){}
+  form.addEventListener('submit', function(e){
+    e.preventDefault(); err.classList.remove('show');
+    var email=(document.getElementById('k-email').value||'').trim();
+    var label=(document.getElementById('k-label').value||'').trim();
+    var hp=(document.getElementById('k-web').value||'');
+    submit.disabled=true; submit.textContent='Creating…';
+    fetch('/v1/signup', { method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({ email:email, label:label, company_website:hp }) })
+      .then(function(r){ return r.json().then(function(j){ return { ok:r.ok, status:r.status, j:j }; }); })
+      .then(function(res){
+        if(res.ok && res.j.key){
+          document.getElementById('key-value').textContent=res.j.key;
+          form.style.display='none'; out.classList.add('show');
+        } else {
+          err.textContent = (res.j && res.j.message) || 'Could not create a key. Try again.';
+          err.classList.add('show'); submit.disabled=false; submit.textContent='Create my key';
+        }
+      })
+      .catch(function(){ err.textContent='Network error — try again.'; err.classList.add('show');
+        submit.disabled=false; submit.textContent='Create my key'; });
+  });
+  document.getElementById('key-copy').addEventListener('click', function(){
+    var v=document.getElementById('key-value').textContent;
+    try{ navigator.clipboard.writeText(v); this.textContent='Copied'; var b=this; setTimeout(function(){ b.textContent='Copy'; },1400); }catch(e){}
+  });
 
-  /* Client sign-in link goes straight to the library, which handles login. */
-
-  document.getElementById('year').textContent = new Date().getFullYear();
+  try{ if(/[?&]locked=1/.test(location.search)) document.getElementById('banner').classList.add('show'); }catch(e){}
+  document.getElementById('year').textContent=new Date().getFullYear();
 })();
 </script>
 </body>

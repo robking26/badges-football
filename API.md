@@ -11,7 +11,8 @@ team IDs your sports-data provider already uses.
 - **Versioned path:** `/v1/...` (rewrites to `/api/...`)
 - **Format:** SVG (`image/svg+xml`) — scales losslessly to any size
 - **CORS:** enabled (`Access-Control-Allow-Origin: *`) so browsers/apps can fetch or `<img>`-embed
-- **Teams:** 2,950 across the covered competitions
+- **Teams:** 6,900+ in the catalogue across 172 countries (published coverage is curated and grows over time)
+- **License:** free for non-commercial use ([PolyForm Noncommercial 1.0.0](LICENSE)); source-available
 
 > Badges provides independently created visual identifiers using its own
 > design system. It is not affiliated with, endorsed by, or licensed from any
@@ -28,9 +29,7 @@ Every data/image endpoint needs an API key. Pass it any of three ways:
 | Header | `x-api-key: YOUR_KEY` |
 | Bearer | `Authorization: Bearer YOUR_KEY` |
 
-- **Per-customer keys.** Each customer gets their own key, with its own plan,
-  rate limit and daily quota. A key identifies the customer for metering; there
-  is no shared production key.
+- **Free self-serve keys.** Create a key instantly with `POST /v1/signup` (`{ "email": "you@example.com" }`), or from the website. Keys are free for non-commercial use, each with its own plan, rate limit and metering.
 - **Public demo key:** `demo` (works out of the box for testing; heavily rate
   limited). Disable in production with `FBA_DISABLE_DEMO=1`.
 - For `<img>` embeds (which can't send headers) use the `?key=` query param.
@@ -45,7 +44,7 @@ Plans set default limits; a key can override `rpm`/`daily` individually
 | Plan | Requests/min | Requests/day |
 |---|---|---|
 | `demo` (public) | 300 | 10,000 |
-| `standard` (clients) | 3,000 | unlimited |
+| `standard` (free, self-serve) | 3,000 | unlimited |
 
 Every response carries rate-limit headers:
 
@@ -58,10 +57,10 @@ X-RateLimit-Reset: 1755302400        # unix seconds, start of next window
 When a limit is exceeded the API returns **`429`** with a `Retry-After`
 (seconds) header and a JSON body describing the `scope` (`minute` or `day`).
 
-### Client accounts (library + Figma plugin)
+### Managing your key (library + Figma plugin)
 
-Clients sign in to the **library** and the **Figma plugin** with an
-**email + password** and are handed the API key assigned to their account —
+Sign in to the **library** and the **Figma plugin** with your
+**email + password** to view and manage the free key issued to your account —
 the same key used for the API. One account unlocks all three surfaces, and
 revoking it cuts off all three.
 
